@@ -1,0 +1,536 @@
+1
+00:00:00,399 --> 00:00:13,279
+So this is now my, I guess, solution or take on this, um, chart that I give out for week one to criticize gun deaths in Florida.
+
+2
+00:00:14,160 --> 00:00:20,480
+That was the chart. So what are we seeing here? The chart type is an area chart.
+
+3
+00:00:21,079 --> 00:00:31,839
+An area chart is what we call the chart when we basically have a line chart and then we color or fill out the area underneath the line chart.
+
+4
+00:00:33,960 --> 00:00:43,759
+The data we see here are depth, and the author of this chart chose to map the death from top to bottom.
+
+5
+00:00:44,719 --> 00:00:49,159
+I guess because death are usually not considered to be a positive thing.
+
+6
+00:00:49,719 --> 00:00:57,079
+So to kind of, even though they are positive numbers, to map them downwards as if they were negative numbers.
+
+7
+00:00:59,279 --> 00:01:02,649
+The task we can kind of reverse engineer.
+
+8
+00:01:03,289 --> 00:01:12,329
+That is I guess, that they want to support. Here is an overview task or maybe also a trend seeking task because as you can see,
+
+9
+00:01:12,530 --> 00:01:18,569
+it's not about, for example, reading of individual values for certain years.
+
+10
+00:01:19,170 --> 00:01:27,010
+Yeah. So the axes are way to course to kind of easily find for a particular year the exact number.
+
+11
+00:01:28,089 --> 00:01:37,449
+So that cannot be it. It's really about the big picture and about seeing the trend of the development of these gun deaths.
+
+12
+00:01:39,649 --> 00:01:52,209
+Finally, there is a highlight positioned at the year 2005 and stating that in this year, Florida enacted the Stand Your Ground law.
+
+13
+00:01:52,809 --> 00:01:57,649
+So looking that law up, if you have the chance to do so,
+
+14
+00:01:58,170 --> 00:02:06,709
+it states here The Stand Your Ground law allows individuals to use deadly force if they reasonably believe
+
+15
+00:02:07,309 --> 00:02:14,189
+that such force is necessary to prevent imminent death or great bodily harm to themselves or another.
+
+16
+00:02:15,430 --> 00:02:24,069
+Unlike some other states, Florida does not require individuals to retreat to a place of safety instead of using deadly force.
+
+17
+00:02:25,949 --> 00:02:29,270
+So that's kind of the background of this chart.
+
+18
+00:02:30,549 --> 00:02:33,869
+Now let's take a look at what's good about this chart.
+
+19
+00:02:35,949 --> 00:02:43,750
+Well, first off, the choice of an area chart instead of a line chart makes sense here because these numbers,
+
+20
+00:02:44,549 --> 00:02:54,069
+these deaths are semantically an amount or account that aggregates that stacks up over the year.
+
+21
+00:02:54,949 --> 00:02:59,319
+Yeah. So that is not all numbers are created equally.
+
+22
+00:02:59,879 --> 00:03:06,599
+There are also numbers that aren't amounts or counts. So take for example, uh, let's say temperature values.
+
+23
+00:03:07,439 --> 00:03:15,919
+Yeah. Just because it was ten degrees yesterday and 12 degrees today and will be maybe seven degrees tomorrow,
+
+24
+00:03:16,639 --> 00:03:20,719
+I cannot kind of aggregate them and stack them up.
+
+25
+00:03:21,079 --> 00:03:25,599
+So they are not amounts that kind of aggregate in that way.
+
+26
+00:03:26,000 --> 00:03:34,680
+Yeah. I can of course, uh, formulate an average or a mean, but not in the sense of that they stack up.
+
+27
+00:03:35,319 --> 00:03:39,159
+Yeah. Another one would be, for example, grades you get in school.
+
+28
+00:03:39,599 --> 00:03:39,599
+Yeah.
+
+29
+00:03:39,840 --> 00:03:52,319
+So if I plotted my math grades from the first grade all the way to high school, I would also could make that into a line chart to kind of see a trend.
+
+30
+00:03:52,840 --> 00:04:02,490
+But these are not amounts. Yeah. It's not that um, two, B's stack up to one F or something like this.
+
+31
+00:04:02,969 --> 00:04:11,810
+This is not how it works. Yeah. So again, um, that would also then be better presented with a line chart.
+
+32
+00:04:12,129 --> 00:04:20,649
+So the Aria chart here works well for the data we have, I guess, uh, being such a count.
+
+33
+00:04:22,889 --> 00:04:26,410
+The second positive aspect is the sparsely used colors.
+
+34
+00:04:27,529 --> 00:04:36,529
+Um, and yes, the red color is even a little bit superfluous here, so it could have even been less color in this chart.
+
+35
+00:04:37,610 --> 00:04:49,329
+Um, but I guess the authors thought the importance of the chart, um, kind of warrants the, the use of the red color in principle.
+
+36
+00:04:49,849 --> 00:05:00,499
+But that is my very personal opinion. I try to leave red out of charts because red is a wonderful highlighting color.
+
+37
+00:05:00,899 --> 00:05:05,740
+It's the color that kind of jumps into the reader's eye.
+
+38
+00:05:06,699 --> 00:05:13,060
+Uh, the first. So just using it gratuitously, among other colors,
+
+39
+00:05:13,860 --> 00:05:21,500
+is kind of wasting a good resource that you would have to maybe then, uh, label something, highlight something, etc..
+
+40
+00:05:22,060 --> 00:05:24,540
+So that's why I usually in my own short designs,
+
+41
+00:05:24,979 --> 00:05:35,419
+I try to leave Red out of the picture so that I still have it available for other use if I ever need it, but that's a personal opinion, right?
+
+42
+00:05:35,659 --> 00:05:46,379
+So there is nothing wrong with this. Um, there was a comment, uh, in the discussion about colorblind people may be affected by this chart.
+
+43
+00:05:47,300 --> 00:05:52,660
+You can use a color blindness simulator like this one here.
+
+44
+00:05:52,939 --> 00:05:57,639
+That's the one I always use simply because it's the first one that comes up on Google.
+
+45
+00:05:58,759 --> 00:06:03,040
+Um, nothing special about it. And you can check for yourself.
+
+46
+00:06:03,719 --> 00:06:09,559
+So any charge you suspect of being problematic with respect to colorblindness,
+
+47
+00:06:10,759 --> 00:06:22,639
+you can simply upload that chart and then you can run it through different, um, simulations that simulated, uh, colorblindness types here.
+
+48
+00:06:23,519 --> 00:06:27,279
+Uh, and this is when you do this with the, uh, chart I gave you.
+
+49
+00:06:28,799 --> 00:06:32,279
+Um, you see that for the, uh, red green colorblindness?
+
+50
+00:06:33,799 --> 00:06:44,839
+This is no problem. Yes. Of course, the, um, color is no longer a bright red anymore, but it does in no way impede reading of the chart.
+
+51
+00:06:45,319 --> 00:06:54,839
+So that is is really not a problem here. It would have been a problem if red and green had been used together in the chart.
+
+52
+00:06:55,519 --> 00:06:59,290
+Right. But as long as you only using one. That's absolutely fine.
+
+53
+00:07:02,409 --> 00:07:07,649
+Then there is the highlight this eccentric label there.
+
+54
+00:07:08,089 --> 00:07:11,329
+So we talk. We speak about eccentric labels.
+
+55
+00:07:11,729 --> 00:07:17,009
+When there is a little lighter line here that connects the actual label to the data point.
+
+56
+00:07:18,370 --> 00:07:27,970
+And that is to explain us the possible reasons behind the observations of this, uh, stark increase in death.
+
+57
+00:07:28,370 --> 00:07:31,250
+That's, uh, following after year 2005.
+
+58
+00:07:32,729 --> 00:07:41,049
+So that's a nice touch because it gives us some insight behind the data or how the data may actually have come about,
+
+59
+00:07:41,489 --> 00:07:49,249
+or how these observations may have come about, um, that we otherwise would not have had potentially.
+
+60
+00:07:50,209 --> 00:07:56,540
+I mean, I wouldn't. Yeah. Because I'm not so, uh, fixed on the Florida Legislature.
+
+61
+00:07:58,019 --> 00:08:05,420
+It also helps to kind of, I guess, focus the attention of the reader to a particular point.
+
+62
+00:08:05,859 --> 00:08:11,419
+So it's a nice way into the chart to say, okay, start here and then look at both directions.
+
+63
+00:08:12,339 --> 00:08:14,300
+Yeah. So that also works quite well.
+
+64
+00:08:16,419 --> 00:08:29,339
+Finally, uh, the author, um, had the idea or made the attempt of creating a chart that I guess resembled something of a dripping blood metaphor.
+
+65
+00:08:30,459 --> 00:08:35,539
+Yeah. So, um, I guess that worked to a certain degree.
+
+66
+00:08:36,139 --> 00:08:40,620
+And, um. Yeah, that is certainly a good idea.
+
+67
+00:08:41,299 --> 00:08:46,940
+Yeah. Why am I saying this? Well. Uh, there is, um, precedents to that.
+
+68
+00:08:47,299 --> 00:08:58,600
+So here, you see, on the right side, uh, in award winning visualization from The New York Times about death in the Iraq war.
+
+69
+00:08:59,159 --> 00:09:02,600
+And, um, that I cut off the chart.
+
+70
+00:09:03,000 --> 00:09:12,679
+It's much larger. Uh, but that is really kind of the first one who ever used this dripping blood metaphor and, uh, won awards for it.
+
+71
+00:09:12,799 --> 00:09:19,440
+So there are other charts like this out there. Now, what is bad about this chart?
+
+72
+00:09:20,039 --> 00:09:25,919
+Many of you have correctly recognized that the white space in the chart.
+
+73
+00:09:26,439 --> 00:09:32,519
+So basically what's below this chart here can be and probably will be easily
+
+74
+00:09:32,919 --> 00:09:39,240
+misread as being the actual chart and red being the background color of the chart.
+
+75
+00:09:39,519 --> 00:09:47,039
+So that would mean that we actually have first glance a decrease of death instead of an increase of death.
+
+76
+00:09:47,279 --> 00:09:51,759
+Because the inverted y axis is not immediately visible.
+
+77
+00:09:52,199 --> 00:09:57,809
+It's not something that jumps the eye immediately. Yes, After looking at it for a while, you notice this.
+
+78
+00:09:58,250 --> 00:10:06,809
+But, um, yeah, as the the first impression is kind of a a flipped one, that is certainly a problem.
+
+79
+00:10:07,689 --> 00:10:16,049
+Yeah. Second aspect is that the dots, the data points are connected.
+
+80
+00:10:17,089 --> 00:10:22,649
+There has been, uh, applied some linear interpolation between them.
+
+81
+00:10:23,689 --> 00:10:26,969
+And that is questionable. Right.
+
+82
+00:10:27,329 --> 00:10:34,609
+Because it invites you to kind of read off between particular years and say, well, you know, in between there were that many deaths.
+
+83
+00:10:34,929 --> 00:10:40,529
+No, that's not right. Yeah. We only have the years, uh, the, the numbers per year.
+
+84
+00:10:40,929 --> 00:10:46,250
+And anything after 2005 was over already counts towards 2006.
+
+85
+00:10:47,929 --> 00:10:57,500
+Yeah. Now the argument that I guess can be made, Um, is that you want to indicate trend.
+
+86
+00:10:58,019 --> 00:11:03,620
+You want to show that, you know, not just a set of loose dots,
+
+87
+00:11:03,939 --> 00:11:13,219
+but you want to really focus the the reader's attention on the overall behavior that these dots exhibit.
+
+88
+00:11:15,259 --> 00:11:27,980
+In this case, uh, what I would suggest is to yes, you can connect the dots with a line, but then don't make it a line that goes all the way through.
+
+89
+00:11:28,339 --> 00:11:31,179
+Make it maybe a dotted line or a dashed line or something.
+
+90
+00:11:32,139 --> 00:11:41,419
+Uh, make the line, uh, in, let's say in a gray scale that is a little, uh, subdued so that it doesn't look like, uh,
+
+91
+00:11:41,740 --> 00:11:45,539
+as if there are data points here the same way as this is a black data point,
+
+92
+00:11:45,980 --> 00:11:49,899
+and we have the same solid black in between here and then at the solid black here.
+
+93
+00:11:50,179 --> 00:11:59,000
+Yeah. So that there is a clear distinction between the actual data points that are in the data, and then the, I guess,
+
+94
+00:11:59,360 --> 00:12:07,639
+helping lines that are supposed to to aid in recognizing the trend in the same
+
+95
+00:12:08,000 --> 00:12:11,759
+way as the grid lines in the background here are also a little de-emphasized,
+
+96
+00:12:12,759 --> 00:12:17,200
+right? So they are also not shown in black, but they are kind of subdued as well.
+
+97
+00:12:17,559 --> 00:12:30,679
+And I would suggest to do something similar for, for these, uh, connecting lines here then, uh, there is a bit of a confusing title.
+
+98
+00:12:31,919 --> 00:12:36,679
+Um, so the, the big title talks about gun deaths in Florida.
+
+99
+00:12:38,279 --> 00:12:44,600
+Um, and then the subtitle talks about the number of murders committed using firearms.
+
+100
+00:12:46,079 --> 00:12:49,599
+Now, gun deaths are not the same as murder, right?
+
+101
+00:12:49,959 --> 00:12:53,929
+So gun deaths also include, say, manslaughter suicide.
+
+102
+00:12:55,449 --> 00:13:03,009
+Accidents with guns, etc. so I'm left a little bit unsure what is being shown here.
+
+103
+00:13:03,250 --> 00:13:07,769
+So is it now all the gun deaths, including the murders? Or is it only the murders?
+
+104
+00:13:08,889 --> 00:13:12,730
+Yeah. So that should be straightened out.
+
+105
+00:13:13,449 --> 00:13:19,969
+That is not optimal. Now let's take a look at how to improve the chart.
+
+106
+00:13:20,689 --> 00:13:32,609
+Well, basically what would really help is to turn this chart from an area chart into a bar chart, or in this case a column chart as it is.
+
+107
+00:13:33,529 --> 00:13:39,570
+Yeah. So, uh, the idea behind that is that it takes care of two problems.
+
+108
+00:13:40,250 --> 00:13:46,009
+First, the problem of reading of the negative space.
+
+109
+00:13:46,889 --> 00:13:57,220
+Yeah. So here we clearly see, uh, the bars and we are not tempted to read off the whitespace, which we don't really interpret as Barthes.
+
+110
+00:13:58,620 --> 00:14:04,419
+Um, and also we are not attempted to read off some form of interpolation.
+
+111
+00:14:05,819 --> 00:14:10,579
+Yeah. Something that is not in the data because the data is given per year.
+
+112
+00:14:10,899 --> 00:14:15,220
+And here we show the data per year with one bar each.
+
+113
+00:14:16,779 --> 00:14:21,299
+So that makes it really clear what the resolution of the data is.
+
+114
+00:14:21,579 --> 00:14:24,579
+And it does not allow you to to really read it off differently.
+
+115
+00:14:26,179 --> 00:14:32,860
+What aids in this is to actually move the x axis from the bottom to the top,
+
+116
+00:14:33,699 --> 00:14:43,939
+because then it's really clear that we are basically looking, uh, at values that are below the x axis.
+
+117
+00:14:44,379 --> 00:14:49,779
+And then it makes sense to go from zero to, uh, what is that here, 2000.
+
+118
+00:14:50,740 --> 00:14:56,870
+In this case. Right. Even though these are not negative numbers, but they are also not good numbers.
+
+119
+00:14:57,389 --> 00:15:03,110
+Right. So we want to show them, uh, the larger they are, the worse they are.
+
+120
+00:15:03,469 --> 00:15:11,269
+And that is well done by, uh, by swapping or by by moving the x axis up top here.
+
+121
+00:15:11,949 --> 00:15:21,149
+And then finally, as I already mentioned, uh, clarify the title of the chart to to make clear what's been shown here.
+
+122
+00:15:21,949 --> 00:15:25,269
+Yeah, yeah. So that's my take on the chart.
+
+123
+00:15:26,189 --> 00:15:30,109
+Um, feel free to comment on it if you have found other things.
+
+124
+00:15:30,669 --> 00:15:37,149
+If you have questions about this, you can find more pointers, uh, on this chart.
+
+125
+00:15:37,589 --> 00:15:43,829
+So, uh, I will post these links also below the video so that you can easily access them.
+
+126
+00:15:44,549 --> 00:15:49,789
+The original source of the chart, which is the newspaper article from which it came from.
+
+127
+00:15:50,789 --> 00:15:59,450
+Um, then there are three, I guess other visualization experts, uh, who have, um, blogged and written about this chart.
+
+128
+00:16:00,490 --> 00:16:10,850
+And you can find their opinions here. And then finally, a backgrounder on negative space and how to use it properly.
+
+129
+00:16:12,089 --> 00:16:16,089
+From the Nature Methods column points of view,
+
+130
+00:16:16,729 --> 00:16:24,809
+which is a wonderful resource if you are getting into visualization in the same way as the, um, I guess what's it called?
+
+131
+00:16:25,169 --> 00:16:29,850
+Points of significance is a wonderful Nature Methods column.
+
+132
+00:16:30,329 --> 00:16:35,889
+If you're getting into statistics. Uh, the Points of view column is for getting into visualization.
+
+133
+00:16:36,569 --> 00:16:43,649
+And they have this one pager about negative space, which you should be able to access through the university network.
+
+134
+00:16:45,289 --> 00:16:50,570
+All right then I'll see you again next week for our next chart critique.
+

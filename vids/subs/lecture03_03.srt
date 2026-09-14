@@ -1,0 +1,460 @@
+1
+00:00:00,440 --> 00:00:04,080
+Welcome to this second installment of the Visualization Critique.
+
+2
+00:00:05,080 --> 00:00:14,320
+Today, with my resolution to the Georgia Covid 19 numbers chart the chart real briefly.
+
+3
+00:00:15,479 --> 00:00:19,920
+Uh, what does it show? It is a grouped column chart.
+
+4
+00:00:20,480 --> 00:00:28,440
+So we have a vertical bars here. And these bars are grouped together always in groups of five.
+
+5
+00:00:28,879 --> 00:00:37,159
+Each bar representing one county and the number of Covid 19 cases in that county there.
+
+6
+00:00:39,000 --> 00:00:42,679
+Um, the data is rather simple.
+
+7
+00:00:43,119 --> 00:00:54,920
+So we have the number of cases per county per day. Um, what the authors of this chart chose to do here is to map these in decreasing order.
+
+8
+00:00:55,599 --> 00:01:02,649
+So overall they map this in decreasing order I guess, of the total of each of these days.
+
+9
+00:01:03,129 --> 00:01:14,889
+So we see that the day with the most cases overall was the 28th of April, and the day with the lowest number of cases was here the 9th of May,
+
+10
+00:01:15,409 --> 00:01:18,409
+but also for each individual group,
+
+11
+00:01:19,409 --> 00:01:31,650
+they ordered the bars in a way so that it's always the maximum at the at the left most side and the minimum at the right most side.
+
+12
+00:01:32,089 --> 00:01:40,249
+Yeah. And the task I guess is to identify maximum values.
+
+13
+00:01:40,810 --> 00:01:43,170
+Otherwise this ordering doesn't really make sense.
+
+14
+00:01:43,449 --> 00:01:52,089
+So you really want to see okay which was the day which was the county with the most number of cases.
+
+15
+00:01:54,049 --> 00:01:58,409
+All right. So much about the chart as it is now.
+
+16
+00:01:59,049 --> 00:02:06,310
+What is good about this chart. Well, the color scheme works reasonably well, I'd say.
+
+17
+00:02:06,789 --> 00:02:10,430
+It may be a bit unconventional in the choice of the colors here.
+
+18
+00:02:11,430 --> 00:02:18,349
+Uh, but what makes me say that it works? Well, if we take a look at how the colors are distributed.
+
+19
+00:02:19,709 --> 00:02:27,389
+Um, we get kind of a feel to the color scale that is very much like, uh,
+
+20
+00:02:28,109 --> 00:02:33,549
+the categorical color scales that are also suggested by Paul Tolle on his website.
+
+21
+00:02:34,709 --> 00:02:41,469
+Uh, down here, I will put the link also, um, in the discussion part, uh, so that you can follow that up.
+
+22
+00:02:42,669 --> 00:02:48,389
+Um, so these are maybe not your usual kind of color scales that you use.
+
+23
+00:02:48,709 --> 00:02:51,229
+They are a bit more muted, a bit more accentuated.
+
+24
+00:02:52,829 --> 00:03:00,159
+Uh, they are not these bright, screaming, uh, categorical colors that you sometimes see in an Excel chart.
+
+25
+00:03:00,679 --> 00:03:12,839
+So, um, when we look at, um, the colorblindness safety, uh, again, I ran this image through the colorblindness simulator.
+
+26
+00:03:13,840 --> 00:03:18,400
+And, uh, here is the red green colorblindness, uh, simulated.
+
+27
+00:03:19,599 --> 00:03:22,039
+Again, it works reasonably well. Yeah.
+
+28
+00:03:22,280 --> 00:03:32,560
+So if we just take a look here at the first, we can see that there is a distinct difference between all five different bars we have here.
+
+29
+00:03:32,799 --> 00:03:37,679
+So, uh, it should be fairly easy to read off correctly.
+
+30
+00:03:40,919 --> 00:03:46,439
+Um, the colors are, I guess, okay ish, distributed.
+
+31
+00:03:48,000 --> 00:04:02,060
+Uh, usually what you would want for a categorical color scheme is that, uh, the colors are spread out as evenly as possible around the color wheels.
+
+32
+00:04:02,819 --> 00:04:14,740
+Yeah. So that there is a large perceptual distance between the colors and, uh, which I guess helps to not mistake one color for another.
+
+33
+00:04:16,300 --> 00:04:23,579
+Um, if I map the colors onto the color wheel, I did this here with, uh, Adobe color.
+
+34
+00:04:24,300 --> 00:04:27,060
+Um, you see the URL down there?
+
+35
+00:04:27,259 --> 00:04:38,060
+If you want to try it yourself, then you'll see that the colors distribute in those regions of the wheel that are neither green nor red.
+
+36
+00:04:38,819 --> 00:04:49,620
+Yeah. So, uh, that also explains why, uh, the colorblind simulator did not, uh, bring out any problems with red green colorblindness,
+
+37
+00:04:50,419 --> 00:04:55,699
+because these regions of the color wheel are more or less left out,
+
+38
+00:04:56,019 --> 00:05:02,829
+and the colors are spaced out Reasonably well in the remaining parts of the color wheel.
+
+39
+00:05:03,669 --> 00:05:06,789
+Yeah. Good.
+
+40
+00:05:07,310 --> 00:05:10,310
+What else is, uh, is good about this chart?
+
+41
+00:05:11,269 --> 00:05:17,189
+Um, what I also like about it is the light borders around the bars.
+
+42
+00:05:17,789 --> 00:05:20,989
+Yeah. So if you look closely, you see that around each bar?
+
+43
+00:05:21,789 --> 00:05:25,589
+Uh, there is kind of a brighter, lighter border, uh, around it.
+
+44
+00:05:25,789 --> 00:05:29,149
+And that really helps with the background foreground contrast.
+
+45
+00:05:30,349 --> 00:05:40,109
+So if we take this image and turn that into grayscale, uh, something like this, you see that, uh,
+
+46
+00:05:40,229 --> 00:05:47,429
+the luminance, of course, of these brighter borders makes it stick out much nicer with the background.
+
+47
+00:05:47,990 --> 00:05:58,509
+And also, uh, in contrast to the next neighboring bars, that is very much the same principle as you saw in the in the lecture,
+
+48
+00:05:59,959 --> 00:06:10,720
+where we were talking about these luminance contrast boundaries to offset two colors that have otherwise maybe a little too similar of illuminance.
+
+49
+00:06:12,079 --> 00:06:18,160
+So that is also a nice touch that helps to clearly distinguish the bars from each other.
+
+50
+00:06:19,839 --> 00:06:29,199
+What I also like is the use of this offsetting of the axis labels here on the x axis.
+
+51
+00:06:29,839 --> 00:06:36,199
+Yeah. So you see that the labels are a little too big to actually or to long to.
+
+52
+00:06:36,439 --> 00:06:47,120
+To put them side by side. So instead they use this kind of offsetting, uh, to keep the labels still horizontally and thus well readable.
+
+53
+00:06:48,079 --> 00:06:55,199
+Now, many other software programs would maybe have created you something like this where you have them diagonal labels.
+
+54
+00:06:56,479 --> 00:07:00,779
+Um, and they are harder to read than the horizontal ones.
+
+55
+00:07:01,219 --> 00:07:06,419
+So I also thought that it's a nice touch to the chart here.
+
+56
+00:07:08,139 --> 00:07:10,540
+Now what may not be so good about it?
+
+57
+00:07:10,979 --> 00:07:21,859
+Well, first and foremost, there is, of course, the problem that the temporal data is out of its chronological order and that can easily mislead.
+
+58
+00:07:22,539 --> 00:07:28,019
+And that was actually something that was also discussed publicly,
+
+59
+00:07:28,899 --> 00:07:40,819
+that this chart hinted at a decreasing trend of Covid cases, even though it really wasn't.
+
+60
+00:07:42,419 --> 00:07:49,739
+It really wasn't that much of a decreasing trend because, uh, it was just the dates being put out of order.
+
+61
+00:07:50,819 --> 00:07:54,100
+And that is that is problematic.
+
+62
+00:07:55,099 --> 00:08:03,029
+So the moment you have it, A temporal aspect in the data, and you choose to show this temporal aspect.
+
+63
+00:08:04,310 --> 00:08:11,750
+You, your reader, will usually also expect this to be in chronological order.
+
+64
+00:08:12,589 --> 00:08:20,670
+Yeah. In particular. So if you read again the charts description where it says the chart below represents
+
+65
+00:08:21,269 --> 00:08:27,470
+the most impacted counties over the past 15 years and the number of cases over time.
+
+66
+00:08:28,149 --> 00:08:35,870
+So there is kind of a continuum of time over which we are observing the number of cases.
+
+67
+00:08:36,269 --> 00:08:38,509
+At least that's what this description hints at.
+
+68
+00:08:39,069 --> 00:08:49,949
+Yet then again, this continuum of time has been taking out of order, and that makes it really, really easy to misread, potentially even to mislead.
+
+69
+00:08:53,549 --> 00:08:59,570
+Then, as mentioned before, the order within each group is inconsistent.
+
+70
+00:09:00,769 --> 00:09:13,049
+So because of the ordering from largest bar to shortest bar to smallest bar, um, we get these ever changing orders among the bars.
+
+71
+00:09:13,970 --> 00:09:20,809
+Now, I in my belief, this makes the reading of the chart cumbersome.
+
+72
+00:09:21,689 --> 00:09:28,089
+I am a stickler for consistency. I would like to have the bars always in the same order.
+
+73
+00:09:29,250 --> 00:09:36,730
+That being said, I know that other opinions of other visualization experts out there exist that say,
+
+74
+00:09:37,009 --> 00:09:40,250
+well, this is exactly how you actually should order the bars.
+
+75
+00:09:40,730 --> 00:09:43,809
+I don't think so. I don't like it.
+
+76
+00:09:44,569 --> 00:09:52,209
+I think it is counterproductive to do this. But then again, just so that, you know, other people out there argue the other way around.
+
+77
+00:09:52,929 --> 00:10:02,700
+Yeah. So both is valid. Uh, but yeah, I'm I'm having a hard time really reading this chart without this always changing order there.
+
+78
+00:10:04,779 --> 00:10:11,379
+Finally, uh, the grouping of the cases of the different counties.
+
+79
+00:10:12,779 --> 00:10:18,700
+Yeah. So grouping the five different counties together here in this group and then this group,
+
+80
+00:10:18,939 --> 00:10:22,979
+and then this group invites the reader to compare among the counties,
+
+81
+00:10:23,819 --> 00:10:31,499
+you know, to compare and say, oh, this is a they have the same number of cases and uh, they have twice as many cases, etc., etc..
+
+82
+00:10:32,459 --> 00:10:36,099
+The problem is that these counties have very different populations.
+
+83
+00:10:37,459 --> 00:10:47,819
+So just comparing the absolute numbers is not really meaningful in this regard because uh, that may be, uh,
+
+84
+00:10:48,179 --> 00:10:55,539
+I don't know, 1% of the population in the county, or it may be one per mil of the population in the county.
+
+85
+00:10:55,899 --> 00:11:04,269
+And that would, of course, be important to know. I mean, how frequent are these Covid cases across the county?
+
+86
+00:11:06,189 --> 00:11:18,229
+So if we look here, you see that, for example, for this first group, the the blue bar up front that this whole county is actually, uh,
+
+87
+00:11:18,750 --> 00:11:29,110
+only ranking on place ten in terms of population, whereas the third bar, which is like half the size, is, uh, the largest county.
+
+88
+00:11:29,949 --> 00:11:33,629
+So comparing them side by side is problematic.
+
+89
+00:11:35,629 --> 00:11:39,190
+Note that these numbers are not the numbers from 2020.
+
+90
+00:11:40,549 --> 00:11:50,309
+Uh, they are a little later, 2021, 2022. But just to get the point across, right, I did not really go through and to find some historical records of,
+
+91
+00:11:50,669 --> 00:11:53,990
+of of where this, uh, what the actual numbers were in 2020.
+
+92
+00:11:55,829 --> 00:12:00,009
+So this is a problem as well. Now, how can we improve this chart?
+
+93
+00:12:01,049 --> 00:12:12,529
+Uh, well, uh, actually, the, um, the people who put the chart out, uh, this, uh, whatever ministry or whatever it, uh, in Georgia,
+
+94
+00:12:13,250 --> 00:12:27,929
+they're, uh, they, uh, improved it rather quickly, I guess within a day or two, uh, after, uh, some, uh, media coverage about this.
+
+95
+00:12:28,129 --> 00:12:29,690
+So that was actually quite the coverage.
+
+96
+00:12:30,730 --> 00:12:38,649
+Uh, and I have a link of a very detailed account of that, uh, in the discussion, uh, as well in the discussion entry.
+
+97
+00:12:39,889 --> 00:12:42,289
+So how did they improve it?
+
+98
+00:12:42,610 --> 00:12:55,009
+Well, they basically, um, fixed the first two problems, namely the chronological order, and they made also the order per group consistent.
+
+99
+00:12:56,329 --> 00:12:59,499
+Yeah. So we always have the same order now in each group.
+
+100
+00:12:59,899 --> 00:13:02,980
+And we have the x axis sorted chronologically.
+
+101
+00:13:04,419 --> 00:13:13,299
+Yeah. So that's a good start. The only problem that still remains is that the chart still invites this comparison between different counties,
+
+102
+00:13:13,819 --> 00:13:16,979
+even though they have different populations. Yeah.
+
+103
+00:13:18,379 --> 00:13:25,340
+Alberto Cairo has done a redesign of the chart that also fixes this.
+
+104
+00:13:25,939 --> 00:13:32,219
+Uh, third problem. And this, I guess, would be what you usually expect to see.
+
+105
+00:13:32,779 --> 00:13:43,779
+So here we make it clear that, uh, that we have the individual, I guess, uh, case numbers per county,
+
+106
+00:13:44,379 --> 00:13:52,379
+and we are only inviting the reader to directly compare the numbers within each part.
+
+107
+00:13:52,860 --> 00:13:58,879
+Then there is a little gap, and then the next county comes, and then a little gap, the next county comes, etc..
+
+108
+00:13:59,759 --> 00:14:09,679
+Yeah. So making it a little clearer that you should not, uh, really compare this number to this number or something, because the,
+
+109
+00:14:10,399 --> 00:14:16,759
+the base population over which these cases have been determined is very different among these different counties.
+
+110
+00:14:19,399 --> 00:14:25,080
+Yeah. That's, uh, already it for, for this, um, visualization critique.
+
+111
+00:14:26,439 --> 00:14:33,359
+Um, as I mentioned, the press coverage, Alberto Cairo's, uh, take on the, on the chart.
+
+112
+00:14:33,759 --> 00:14:40,039
+And I also dug up a bit of a backgrounder of, uh, what?
+
+113
+00:14:40,799 --> 00:14:49,559
+You should, I guess, uh, take care of when you do group bar charts and what are the pitfalls not to fall into?
+
+114
+00:14:50,120 --> 00:14:54,639
+I have also provided a link for that. All right.
+
+115
+00:14:54,959 --> 00:14:57,319
+Thanks for watching and see you next week.
+

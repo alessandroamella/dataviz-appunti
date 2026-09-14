@@ -11,10 +11,22 @@ This repository **is** an [Obsidian](https://obsidian.md) vault: open the repo r
 | `appunti/` | The notes, one Markdown file per lecture: `YYYY-MM-DD - Lecture N.md` (lecture date). |
 | `appunti/assets/` | Every image embedded in a note. Flat, no subfolders. |
 | `docs/` | The lecturer's slide decks, `lectureNN.pdf` (40–70 MB each, image-heavy). |
-| `subtitles/` | Auto-generated Panopto transcripts, `YYYY-MM-DD - lectureN.srt`. |
+| `vids/videos/` | The lecture recordings, `lectureNN.mp4` / `tasessionNN.mp4` (a session split over several recordings gets a `_MM` suffix: `lecture03_01.mp4`). |
+| `vids/subs/` | One `.srt` transcript per recording, same basename — `lecture03_01.srt` ↔ `lecture03_01.mp4`. |
 | `.obsidian/` | Vault config. |
 
-The date in a `.srt` filename is the *recording* date and doesn't always match the lecture date in the note filename — **match by lecture number, not by date**.
+Recordings and transcripts are named after the **session**, not the date, so they're matched to a note by lecture number. One lecture can be several files — check for every `_MM` part.
+
+### Linking a moment in a recording
+
+A note links a spot in the lecture with an Obsidian media fragment on the bare filename: `[[lecture03_01.mp4#t=2292|38:12]]` opens the recording at 38:12 (`38*60 + 12 = 2292`). Timestamps are relative to their own part, not to the start of the lecture.
+
+A frame worth keeping — a live demo, something drawn on the whiteboard — is extracted to `appunti/assets/` and embedded like any other image:
+
+```sh
+ffmpeg -ss 2292 -i vids/videos/lecture03_01.mp4 -frames:v 1 -q:v 2 \
+  appunti/assets/lecture03-demo-brushing-2292.png
+```
 
 ### Image naming
 
@@ -24,14 +36,14 @@ Images are embedded as **bare wikilinks** — `![[lecture02-p046.png]]` — with
 
 ### Git LFS
 
-`docs/**` and `appunti/assets/**` are tracked with [Git LFS](https://git-lfs.com) (see `.gitattributes`). Install it before cloning:
+`docs/**`, `appunti/assets/**` and `vids/videos/**` are tracked with [Git LFS](https://git-lfs.com) (see `.gitattributes`). Install it before cloning:
 
 ```sh
 git lfs install
 git clone <repo-url>
 ```
 
-New PDFs and PNGs dropped into those folders go to LFS automatically.
+New PDFs, PNGs and MP4s dropped into those folders go to LFS automatically. The `.srt` files in `vids/subs/` are plain text and stay out of LFS.
 
 ## Course outline
 
@@ -60,7 +72,7 @@ pdftoppm -png -r 150 -f 12 -l 12 docs/lecture03.pdf appunti/assets/lecture03-p
 mogrify -trim +repage appunti/assets/lecture03-p012.png
 ```
 
-Then grep the matching `subtitles/*.srt` for what the lecturer said but didn't put on a slide, and write the note in `appunti/`.
+Then grep the matching `vids/subs/*.srt` for what the lecturer said but didn't put on a slide, and write the note in `appunti/`.
 
 Only save images that carry something the text can't — diagrams, example charts, color scales, illusions, Gestalt figures. Pure bullet-text slides get transcribed, not screenshotted.
 
