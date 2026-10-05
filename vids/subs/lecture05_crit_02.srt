@@ -1,0 +1,764 @@
+1
+00:00:00,440 --> 00:00:06,400
+All right. Here comes visualization critique number six of yet another Covid graph.
+
+2
+00:00:07,559 --> 00:00:17,359
+So what did we look at this week? There was this chart which is without doubt connected scatter plot.
+
+3
+00:00:17,679 --> 00:00:20,760
+So we have some attribute on the x axis.
+
+4
+00:00:21,439 --> 00:00:25,199
+In this case it's the increase or decrease in death per day.
+
+5
+00:00:25,679 --> 00:00:32,159
+And we have some other value on the y axis in this case the number of deaths per day.
+
+6
+00:00:32,559 --> 00:00:39,919
+And then we just connect the dots being placed there in their chronological sequence.
+
+7
+00:00:41,280 --> 00:00:50,640
+And here they have done this not only for one series of dots, but actually for seven different series from seven different countries.
+
+8
+00:00:54,039 --> 00:00:58,039
+Um, the task well, it's maybe a little debatable.
+
+9
+00:00:59,039 --> 00:01:09,900
+It could be an overview task to kind of get the big picture of, uh, multiple countries of um, or.
+
+10
+00:01:10,780 --> 00:01:16,340
+Yeah, multiple countries or, and their trends over this time period of roughly four months.
+
+11
+00:01:17,219 --> 00:01:25,140
+Or it could also be for comparing the different trajectories with each other.
+
+12
+00:01:26,500 --> 00:01:31,579
+Um, that is kind of unclear from the, I guess, from the chart itself.
+
+13
+00:01:34,420 --> 00:01:37,500
+Now let's take a look at what's good about it.
+
+14
+00:01:37,979 --> 00:01:44,139
+It is certainly a unique. And I wrote here an innovative way of showing the data.
+
+15
+00:01:44,739 --> 00:01:51,859
+So if you have seen Covid charts, uh, as a line graph and you've seen them a million of times,
+
+16
+00:01:52,259 --> 00:01:58,339
+and that comes the 1,000,004th giant chart, uh, you are probably not going to pay a lot of attention.
+
+17
+00:01:59,500 --> 00:02:04,319
+Uh, this kind of catches your attention, right? This is a different way of presenting this numbers.
+
+18
+00:02:05,439 --> 00:02:09,000
+Uh, so there is there is something to be said for that.
+
+19
+00:02:09,639 --> 00:02:16,280
+And, uh, at least online commentators, uh, at least some of them found the same.
+
+20
+00:02:16,759 --> 00:02:22,719
+So thought that this is actually a, uh, quite a remarkable way of showing this kind of data.
+
+21
+00:02:25,039 --> 00:02:29,680
+What else is good about it? Well, it at least for the Northern hemisphere.
+
+22
+00:02:30,639 --> 00:02:37,520
+So that is certainly something to be taken into account here, that all these seven countries are all from the Northern Hemisphere,
+
+23
+00:02:38,159 --> 00:02:42,919
+and we may not have the same patterns in the Southern Hemisphere in the same time period.
+
+24
+00:02:44,439 --> 00:02:55,879
+Um, we can see how the Covid numbers first, first went up and then came back down again for all these different countries.
+
+25
+00:02:56,519 --> 00:03:04,979
+And that is, I guess, also what The author of the chart, at least given the chart titles, etc.,
+
+26
+00:03:05,620 --> 00:03:13,060
+and the articles being written about it, um, meant to convey first and foremost that things are getting better.
+
+27
+00:03:13,539 --> 00:03:16,939
+They are slowing down. Numbers are going down again. Yeah.
+
+28
+00:03:19,179 --> 00:03:24,219
+Also, you can see that certain patterns, uh, become visible here.
+
+29
+00:03:24,699 --> 00:03:38,860
+So for example, we have this little, uh, sling or not here for the US trajectory where there is a short resurgence of Covid.
+
+30
+00:03:39,539 --> 00:03:46,020
+So we get into the positives. Uh, so deaths are starting to increase again.
+
+31
+00:03:46,379 --> 00:03:51,620
+We see that also because the absolute numbers are going back up again and then coming back down.
+
+32
+00:03:52,139 --> 00:03:55,699
+And that is peaking here around the 26th of May.
+
+33
+00:03:56,099 --> 00:03:59,400
+And we see the same for the UK. Yeah.
+
+34
+00:03:59,679 --> 00:04:08,999
+So we also have an albeit smaller little, uh, not here uh, also peaking at around 26 of May.
+
+35
+00:04:10,319 --> 00:04:17,879
+Yeah. So these particular patterns, these knots become visible in these, uh, connected, uh, scatter plots?
+
+36
+00:04:21,000 --> 00:04:24,560
+Yeah. Uh, yeah. Here, I meant to show this to you.
+
+37
+00:04:24,719 --> 00:04:28,399
+So here you see the knots again? Uh, in in big.
+
+38
+00:04:28,920 --> 00:04:33,399
+Yeah. It is not quite clear whether the other countries had similar patterns.
+
+39
+00:04:33,879 --> 00:04:43,839
+So whether they also have this resurgence peaking at around the 26th of May because it's really hard to decipher anything here.
+
+40
+00:04:44,319 --> 00:04:48,519
+And also, the 26th of May is not labeled for the other trajectories.
+
+41
+00:04:49,399 --> 00:04:53,360
+So it's, uh, not really possible to see any of that.
+
+42
+00:04:57,319 --> 00:05:04,139
+Uh. What else? Oh yeah. The author also used different luminance of the colors.
+
+43
+00:05:04,620 --> 00:05:14,980
+So it's not only colors of the same luminance. Um, but actually there are some lighter colors, there are some darker colors, and that is quite nice.
+
+44
+00:05:15,699 --> 00:05:22,060
+If these kind of graphs get printed in grayscale or black and white, as it might be the case for a newspaper.
+
+45
+00:05:22,899 --> 00:05:26,620
+Yeah. So if we turn this grayscale, I mean, it's not perfect.
+
+46
+00:05:27,899 --> 00:05:33,980
+Um, but it's also not as bad as it could be if all the colors had the same luminance.
+
+47
+00:05:34,579 --> 00:05:40,420
+Yeah. So there is at least some, uh. Yeah, a few of them you can actually tell apart.
+
+48
+00:05:41,180 --> 00:05:46,339
+Yeah. Good. So what's bad about it?
+
+49
+00:05:46,699 --> 00:05:49,339
+Well, there is actually quite a lot that's bad about it.
+
+50
+00:05:50,180 --> 00:05:58,600
+Um, you will find online, for example, this tweet that calls for a temporary ban on on data visualization of Covid.
+
+51
+00:05:59,759 --> 00:06:05,279
+Uh, it also was included in the list of, uh, the worst infographics of 2020.
+
+52
+00:06:06,639 --> 00:06:10,800
+You see it here together with another graphic that you already know.
+
+53
+00:06:11,759 --> 00:06:19,519
+Uh, so there has been quite a lot of criticism, despite a few singular voices saying, well, I actually find it quite enticing.
+
+54
+00:06:22,519 --> 00:06:26,920
+Let's take a look. Uh, of what we can find in terms of data.
+
+55
+00:06:29,599 --> 00:06:38,279
+The problem with the data is that in order to yield these very nice trajectories in the connected scatter plot, you need to heavily smooth the data.
+
+56
+00:06:39,759 --> 00:06:45,120
+Um, so you recall that on the y axis, uh, it was, uh, the seven day average.
+
+57
+00:06:45,799 --> 00:06:51,319
+And on the x axis, they took the average over, I guess the three days.
+
+58
+00:06:51,839 --> 00:06:54,160
+So the past day, the current day and the next day.
+
+59
+00:06:55,479 --> 00:07:04,939
+Um, and that, of course, makes you wonder how real the data we are looking at really is, if it's that heavily smoothed.
+
+60
+00:07:06,539 --> 00:07:11,899
+Also, the numbers are hardly comparable and may likely be wrong.
+
+61
+00:07:12,739 --> 00:07:16,139
+Yeah. So for example China down here with the smallest numbers.
+
+62
+00:07:17,299 --> 00:07:24,459
+Um, that is highly unlikely that that is that these official numbers from China have anything to do with the truth.
+
+63
+00:07:25,019 --> 00:07:30,300
+And it's, uh. Yeah, it's questionable to include them in this chart.
+
+64
+00:07:32,139 --> 00:07:41,220
+Also, they are hardly comparable because of, uh, not only have these numbers or every country has different ways of counting these numbers,
+
+65
+00:07:42,060 --> 00:07:46,100
+but also they are not normalized by population count.
+
+66
+00:07:46,620 --> 00:07:54,980
+Yeah. So it's really hard to, to, to get a feel for is that like a large number for this country or is that a small number for this country.
+
+67
+00:07:55,299 --> 00:07:59,279
+How well are the countries doing In comparison to each other.
+
+68
+00:08:02,560 --> 00:08:09,399
+The plot will. The connected scatter plot is not the most easiest plot to read,
+
+69
+00:08:10,039 --> 00:08:18,959
+and it is certainly not a plot that a layperson who is not into data visualization will find immediately accessible.
+
+70
+00:08:20,679 --> 00:08:33,599
+Um, Andy Kirk, uh, you know him from, uh, this, um, this, uh, handouts, this reading material that I gave you, um, says in this, uh,
+
+71
+00:08:34,559 --> 00:08:44,399
+page of the book about connected scatter plots that they are unfamiliar to many audiences, and it can be quite demanding to learn how to read them.
+
+72
+00:08:44,879 --> 00:08:50,000
+It may be necessary to provide a how to read guide illustrating what the axis values
+
+73
+00:08:50,480 --> 00:08:55,600
+represent and what it means when connecting lines are moving in different directions.
+
+74
+00:08:57,120 --> 00:09:02,460
+Now, And in more recent publication, he goes even one step further, uh,
+
+75
+00:09:03,019 --> 00:09:11,620
+and saying connected scatterplots are generally seen as one of the most complex chart types for the unfamiliar reader to work out how to read,
+
+76
+00:09:12,340 --> 00:09:15,379
+given the amount of different attributes working together in the display.
+
+77
+00:09:16,259 --> 00:09:21,179
+It is therefore vital that as much help is given to the reader as possible with how
+
+78
+00:09:21,339 --> 00:09:24,819
+to read guides and illustrations of what the different directions of change mean.
+
+79
+00:09:25,299 --> 00:09:30,340
+Yeah. So he's even more adamant about this chart being really complex.
+
+80
+00:09:30,860 --> 00:09:36,100
+And, uh, it's not only, uh, here, he still writes, it may be necessary.
+
+81
+00:09:36,860 --> 00:09:41,659
+He he writes. It is therefore vital to provide this help to the reader.
+
+82
+00:09:42,220 --> 00:09:50,700
+Yeah. So that may be questionable for a short time that you want to potentially reach millions of readers.
+
+83
+00:09:51,860 --> 00:09:55,460
+Um. What else?
+
+84
+00:09:56,500 --> 00:10:00,080
+Um. it's heavily over plotted. Uh, particular down here.
+
+85
+00:10:00,319 --> 00:10:02,959
+We have already, uh, briefly touched on this before.
+
+86
+00:10:03,839 --> 00:10:08,759
+Uh, so it's extremely hard to make out any patterns or anything from from whatever is going on here.
+
+87
+00:10:10,079 --> 00:10:18,039
+Um, my main gripe with this chart, though, is that in essence, x and y axis show the same parameter.
+
+88
+00:10:19,199 --> 00:10:25,319
+Yeah. So on the y axis you have the number of deaths. And on the x axis you have basically the first derivative.
+
+89
+00:10:26,439 --> 00:10:32,959
+And that is that is a strange choice for a connected scatter plot.
+
+90
+00:10:34,000 --> 00:10:39,480
+Um, because usually we humans aren't that bad when we have a line chart.
+
+91
+00:10:40,279 --> 00:10:44,639
+We can not only see, oh, there, it's peaking and there is a little a minimum,
+
+92
+00:10:45,159 --> 00:10:52,919
+etc. but we are pretty good at seeing whether it's going up rather steeply or whether it's going up in a rather smooth and shallow way.
+
+93
+00:10:53,839 --> 00:10:58,699
+Uh, so gauging, The amount of increase or decrease.
+
+94
+00:10:59,699 --> 00:11:09,099
+So the first derivative is usually not a problem we have that we may want to encode it explicitly as it's done here in this chart.
+
+95
+00:11:10,819 --> 00:11:20,459
+Um, so if one wanted to go with a scatter plot, it would be much better to actually use a real second attribute that has nothing to do with the first,
+
+96
+00:11:21,139 --> 00:11:27,340
+to get some some actual insight that goes beyond the line chart by itself.
+
+97
+00:11:28,299 --> 00:11:35,220
+Yeah. Also, in terms of the visuals, uh, this is certainly not colorblind safe.
+
+98
+00:11:35,659 --> 00:11:41,460
+So if we put this chart in the colorblindness simulator, uh, we yield something like this.
+
+99
+00:11:42,699 --> 00:11:51,459
+Um, but in essence, you don't really need the colorblindness simulator for that because you already see that red and green have been used in there.
+
+100
+00:11:51,699 --> 00:11:56,029
+So, um, that should already be a warning sign or a flag to you.
+
+101
+00:11:58,589 --> 00:12:02,229
+Um, the labeling is patchy. Yeah. As I put it here.
+
+102
+00:12:02,509 --> 00:12:08,710
+So not only are the different trajectories labeled differently at different time points.
+
+103
+00:12:09,909 --> 00:12:13,629
+Uh, for. Yeah, it's really no apparent reason.
+
+104
+00:12:14,789 --> 00:12:17,919
+Uh, so it's to me, it's really unclear why. The 5th of April.
+
+105
+00:12:18,230 --> 00:12:22,629
+I mean, you could argue that maybe if it's always labeling here the the extreme points,
+
+106
+00:12:22,949 --> 00:12:30,629
+I guess these little bumps that stick out and why it's really unclear to me what what this has to do with anything.
+
+107
+00:12:32,069 --> 00:12:35,029
+Um, that also made it hard to actually refined.
+
+108
+00:12:35,629 --> 00:12:46,710
+Other 26th of May in these plots to see whether this pattern, uh, persists across not only the UK and the US, but also other countries.
+
+109
+00:12:48,269 --> 00:12:55,970
+Also, in terms of the directionality of the labels, I'm not sure why these labels are angled here.
+
+110
+00:12:56,769 --> 00:12:59,769
+They could. Well, at least this one. This one and this one.
+
+111
+00:12:59,969 --> 00:13:06,649
+They could in the same way also here also be horizontal and much easier to read.
+
+112
+00:13:07,649 --> 00:13:12,169
+Um, so I'm really unsure why the different angles are necessary.
+
+113
+00:13:13,409 --> 00:13:16,730
+Uh, in many places. Um.
+
+114
+00:13:17,169 --> 00:13:20,129
+What else? Oh yeah. The ordering of the countries in the legend.
+
+115
+00:13:21,809 --> 00:13:31,009
+Um, it's not visible here, but, uh, if you have taken a look at it, you will have kind of wondered why is it ordered in this particular way?
+
+116
+00:13:31,329 --> 00:13:35,649
+It's not by population count. It's not alphabetically. So what's going on here?
+
+117
+00:13:36,329 --> 00:13:44,369
+Well, if you then compare it with the lockdown dates that are shown here, you will see that, uh,
+
+118
+00:13:44,809 --> 00:13:52,690
+the author chose to order the countries in the legend, according to, uh, in chronological order of their lockdown date.
+
+119
+00:13:52,969 --> 00:13:57,829
+So the first country is the one that did the first lockdown and the last country is the one that did the last lockdown.
+
+120
+00:13:59,110 --> 00:14:06,309
+Again, it is really strange because that is not something, not a way in which I would look up these countries, right?
+
+121
+00:14:06,589 --> 00:14:10,749
+Because I don't know these orders. I know what number they start with.
+
+122
+00:14:10,949 --> 00:14:18,789
+I might, you know, have a feeling for whether it's a large country or a small country and may use that for orienting myself in this legend,
+
+123
+00:14:19,389 --> 00:14:22,070
+but using the lockdown date is a very strange choice.
+
+124
+00:14:24,110 --> 00:14:34,990
+I'm also not sure why the negative values here, uh, for the decrease, are put in these brackets instead of just having minuses and pluses here.
+
+125
+00:14:35,909 --> 00:14:41,070
+Uh, again, a bit of an awkward choice. All right.
+
+126
+00:14:42,669 --> 00:14:49,710
+Now, how to improve it? Well, there are a number of quick fixes you could do if you just want to go with this chart and just improve,
+
+127
+00:14:50,509 --> 00:14:54,710
+I guess some of the most egregious points we have there.
+
+128
+00:14:55,009 --> 00:15:01,409
+So one is that the data, as I wrote, is hardly comparable and slightly wrong.
+
+129
+00:15:02,129 --> 00:15:11,129
+The first obvious choice is to remove China, because you can definitely not compare Chinese numbers with any of the other numbers worldwide.
+
+130
+00:15:12,370 --> 00:15:22,850
+The other one is that for the not being colorblind safe, of course, instead of the colored as he used or the author used.
+
+131
+00:15:23,490 --> 00:15:26,769
+You could also use colorblind safe colors.
+
+132
+00:15:27,370 --> 00:15:34,570
+Now, if you try that, if you go to what happened here, if you go to the color brewer,
+
+133
+00:15:36,329 --> 00:15:46,649
+you will actually find that if you take colorblind safe and qualitative as you would want and have it the moment you hit five different,
+
+134
+00:15:47,929 --> 00:15:51,610
+um, categories, it doesn't give you anything.
+
+135
+00:15:52,209 --> 00:15:55,149
+Yeah, it comes up empty. No color schemes to match this criteria.
+
+136
+00:15:55,789 --> 00:16:01,830
+Only when you go down to four, you get a singular color scheme that apparently is colorblind safe.
+
+137
+00:16:04,109 --> 00:16:08,789
+So, um, what other choices do you have?
+
+138
+00:16:09,309 --> 00:16:16,549
+Well, I told you in the in the lecture that particularly for categorical colors, qualitative colors,
+
+139
+00:16:16,990 --> 00:16:25,549
+as we have them here for our countries, there is a portals website that you could go to.
+
+140
+00:16:26,069 --> 00:16:29,069
+And that was uh, Paul Toles website.
+
+141
+00:16:29,789 --> 00:16:33,389
+And there you see here the link qualitative data.
+
+142
+00:16:33,789 --> 00:16:43,029
+If you hit that immediately comes up this color scheme that he calls bright qualitative color scheme that is colorblind safe.
+
+143
+00:16:43,990 --> 00:16:49,789
+And uh, we only need six colors anymore because we removed China if you recall.
+
+144
+00:16:50,189 --> 00:17:00,929
+So China. So we can basically take these Six colorful colors here, uh, and have a colorblind safe categorical color scheme.
+
+145
+00:17:01,929 --> 00:17:07,930
+Uh, quote this side, this say, okay, you know, it's been vouched for and there are others.
+
+146
+00:17:08,289 --> 00:17:13,089
+If you scroll down further, uh, in on portal site, there is for example.
+
+147
+00:17:14,009 --> 00:17:22,730
+So this was called bright. He calls this one vibrant, um, yet another color scheme that is, uh, colorblind safe.
+
+148
+00:17:23,970 --> 00:17:27,730
+Yeah. And what else do we have?
+
+149
+00:17:28,129 --> 00:17:39,609
+We have the, uh, reordering the countries in the legend, uh, by population, um, or alphabetically, whatever.
+
+150
+00:17:40,049 --> 00:17:46,369
+You like the labeling? Yeah. Straighten out those labels that are unnecessarily angled.
+
+151
+00:17:46,930 --> 00:17:57,509
+That could also be horizontal. And for the x axis, simply use minus and plus to indicate whether there is a decrease on the increase in numbers.
+
+152
+00:17:58,789 --> 00:18:07,069
+Yeah. So that would be the quick fixes if you want to stick. Otherwise with the basic chart if you want to do a complete overhaul.
+
+153
+00:18:08,349 --> 00:18:19,309
+Um, this is one that I found online where they basically, um, just use the good old, um, the good old line chart.
+
+154
+00:18:20,109 --> 00:18:23,269
+And I have cut it off.
+
+155
+00:18:23,549 --> 00:18:28,589
+So I'm only showing the first four countries just to be on the safe side.
+
+156
+00:18:28,909 --> 00:18:36,869
+They also included the first derivative here, but I'm really not sure to what end.
+
+157
+00:18:37,109 --> 00:18:41,589
+I would remove that. Also, it doesn't make sense to have them on the same scale.
+
+158
+00:18:42,750 --> 00:18:50,670
+Um, because you see, even though when there is a rather sharp increase, this is hardly visible here.
+
+159
+00:18:51,389 --> 00:18:57,409
+Yeah. And Again. We humans aren't stupid, right?
+
+160
+00:18:57,730 --> 00:19:02,609
+I mean, it's not that we just. When we look at such a chart here, we are only reading of absolute levels.
+
+161
+00:19:03,049 --> 00:19:13,210
+Now we can see that something is going up, uh, rather steeply, uh, or whether it comes down in a, in a more smooth or in a more steep way.
+
+162
+00:19:13,609 --> 00:19:17,329
+Right. So we are good at judging first derivatives, reading them offs.
+
+163
+00:19:17,730 --> 00:19:21,970
+Yeah. So that is not a problem at all. This chart here.
+
+164
+00:19:22,529 --> 00:19:29,930
+This part is actually not needed at all. Also, you can see that this little, uh,
+
+165
+00:19:30,089 --> 00:19:40,250
+resurgence of Covid on the 26th of May that I pointed out to you in the UK and the US and the other chart is also quite well visible here.
+
+166
+00:19:40,609 --> 00:19:46,170
+So you don't need the connected scatterplot to look for these little knots and slings and whatnot.
+
+167
+00:19:46,569 --> 00:19:49,890
+I mean you just take one look at this and it is apparent right.
+
+168
+00:19:50,730 --> 00:19:56,430
+So sometimes the easiest solution is just to go with what's out there.
+
+169
+00:19:57,309 --> 00:20:03,829
+Um, because it really works well for a singular variable like the number of deaths.
+
+170
+00:20:06,509 --> 00:20:11,069
+Another option. Uh, I'm not really sure whether to call it overhaul or not.
+
+171
+00:20:11,909 --> 00:20:16,789
+Um, would be to actually bring in a secondary variable.
+
+172
+00:20:17,589 --> 00:20:25,750
+Of course, that creates a whole new chart. Uh, but then the use of the connected scatter plot is truly warranted.
+
+173
+00:20:27,470 --> 00:20:35,829
+Um, and in this case, which is actually quite a famous and well known visualization by, by Martin Lambrecht.
+
+174
+00:20:37,109 --> 00:20:46,710
+Um, he does that by bringing together not only the average, uh, deaths, uh, but also the average hospitalizations.
+
+175
+00:20:49,629 --> 00:21:01,609
+Um, so he, um, I guess addresses my main point of criticism that the x and y axis show the same thing and and puts different things on them.
+
+176
+00:21:02,529 --> 00:21:10,930
+He also does something which I like, which is yes, he also needs to smooth this curve to make it look readable,
+
+177
+00:21:11,769 --> 00:21:15,849
+but he does not hide the underlying, uh, raw data.
+
+178
+00:21:16,649 --> 00:21:23,529
+As you can see here. So you see the squiggly lines underneath that are somewhat de-emphasized.
+
+179
+00:21:24,490 --> 00:21:28,769
+Yeah. That is the raw data as it goes back and forth and back and forth and back and forth.
+
+180
+00:21:29,210 --> 00:21:37,609
+And then he has the smooth data, uh, on top of it, which really helps to,
+
+181
+00:21:38,009 --> 00:21:46,849
+to gauge also whether to trust the smooth line or whether, you know, you want to take a second look at the data or something.
+
+182
+00:21:47,689 --> 00:21:52,269
+So this is a rather well made visualization.
+
+183
+00:21:53,149 --> 00:21:58,469
+Really? Uh, we are also the use of the connected scatterplot is warranted.
+
+184
+00:22:01,509 --> 00:22:07,190
+Yeah. Here are the, uh, pointers and links to what I was just, uh, mentioning.
+
+185
+00:22:08,669 --> 00:22:14,749
+Uh, feel free to look them up. I will put them in the comments as well.
+
+186
+00:22:16,109 --> 00:22:23,230
+Uh, one grain of salt, though, this, uh, newer quote from Andy Kirk, uh, I pulled from this, uh, source.
+
+187
+00:22:24,389 --> 00:22:31,189
+Uh, you will not have access to that through the university network, as the university has not, uh,
+
+188
+00:22:31,429 --> 00:22:35,709
+despite me putting in requests every year that I need this for the course,
+
+189
+00:22:36,069 --> 00:22:41,829
+they have not yet, uh, paid up, uh, to get access to this particular source.
+
+190
+00:22:42,669 --> 00:22:47,429
+Um, but, uh, it's there. You can nevertheless cite it if you want.
+
+191
+00:22:48,629 --> 00:22:52,589
+Yes. With that. Thanks for watching and see you again next week.
+

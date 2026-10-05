@@ -1,0 +1,2192 @@
+1
+00:00:00,120 --> 00:00:14,480
+Welcome, everyone. So the plan for today is to, uh, warm ourselves up for the big design exercise next week, where we'll be working on your project.
+
+2
+00:00:15,439 --> 00:00:18,760
+Today we are going to get those creative juices flowing, right?
+
+3
+00:00:19,039 --> 00:00:22,039
+I mean, I'm myself not a particular creative person.
+
+4
+00:00:22,519 --> 00:00:31,160
+I'm an engineer by training. So, you know, all of this, uh, I guess, uh, sketching stuff and whatnot doesn't come natural to me.
+
+5
+00:00:31,559 --> 00:00:40,640
+So it makes a good sense to kind of get in the mood and kind of expand of what we usually think about when thinking about visualization,
+
+6
+00:00:41,399 --> 00:00:48,359
+just so that we don't overlook one of them, maybe crazier and more interesting ideas that might be out there.
+
+7
+00:00:48,640 --> 00:00:52,320
+And that's our purpose for today there. It's a two parter.
+
+8
+00:00:52,759 --> 00:01:01,240
+In the first part, we are going to do a design exercise that's, uh, I forgot what I call this.
+
+9
+00:01:02,399 --> 00:01:05,879
+I keep switching the numbers around every year. I don't know why.
+
+10
+00:01:07,200 --> 00:01:10,920
+Uh, just to make it 30 and 75.
+
+11
+00:01:11,599 --> 00:01:18,319
+I called it this year. So we have a 30 and 75 exercise where we'll be visualizing these two numbers.
+
+12
+00:01:19,319 --> 00:01:28,159
+And then in the second part, I have a number of other exercises where it's basically about visualization redesigns.
+
+13
+00:01:28,719 --> 00:01:31,840
+So I'm going to show you a visualization that may not particular optimal.
+
+14
+00:01:32,439 --> 00:01:35,480
+And then we discuss in which ways to redesign them. Yeah.
+
+15
+00:01:36,359 --> 00:01:46,920
+And hopefully this will give you a bit of a toolkit that you can then also employ on your own visualizations and for the design exercise next week.
+
+16
+00:01:47,479 --> 00:01:52,279
+So we're going to start with this.
+
+17
+00:01:52,839 --> 00:02:01,439
+And this is group work. So you can just in the groups you're sitting together somehow find yourself together and, uh.
+
+18
+00:02:02,399 --> 00:02:16,079
+Yes. 30 and 75. Two numbers. And the goal for this first hour is to come up with as many ways as possible to visualize these two numbers,
+
+19
+00:02:16,519 --> 00:02:20,559
+or the relation of these two numbers to each other. Huh.
+
+20
+00:02:21,439 --> 00:02:35,680
+So, of course, uh, the, I guess, uh, most straightforward option that's on the table would be something like having two bars,
+
+21
+00:02:36,560 --> 00:02:41,000
+one that is height 30 and one that is height 75.
+
+22
+00:02:42,599 --> 00:02:49,039
+Yeah, that would be the first option. Another option would be to use size.
+
+23
+00:02:50,079 --> 00:02:54,439
+Yeah. So we have one circle that covers an area of 30.
+
+24
+00:02:54,879 --> 00:02:58,229
+And then we have another circle that covers an area of 75.
+
+25
+00:02:59,109 --> 00:03:03,029
+Something like that. Yeah. Now these are two options.
+
+26
+00:03:04,509 --> 00:03:08,189
+Your goal is to find as many options as you can think of.
+
+27
+00:03:08,549 --> 00:03:14,789
+The crazier the better. Uh, the only constraint is it's still must be expressive.
+
+28
+00:03:15,469 --> 00:03:19,870
+Right. So you cannot just make things up. That has nothing to do with 30 and 75 anymore.
+
+29
+00:03:21,389 --> 00:03:26,150
+In the past years, we have certainly always gone about 50 different options.
+
+30
+00:03:27,030 --> 00:03:29,590
+In good years we have even scratched the 70.
+
+31
+00:03:30,509 --> 00:03:39,870
+So at the end of this first hour, I want to have at least 50 different ways to visualize these two numbers on the whiteboard.
+
+32
+00:03:42,229 --> 00:03:46,150
+Questions. Easy as pie.
+
+33
+00:03:46,429 --> 00:03:50,509
+Right. All right. I give you 2 or 3 minutes. Oh, actually is not a group.
+
+34
+00:03:50,869 --> 00:03:54,429
+The group exercise comes in the second step for now, just individually for yourself.
+
+35
+00:03:54,829 --> 00:03:59,789
+Think about as many ways as possible to visualize these two numbers.
+
+36
+00:04:01,030 --> 00:04:11,189
+You can come up with. Spit them out as quickly as you can, 2 or 3 minutes just by yourself.
+
+37
+00:04:12,750 --> 00:04:16,230
+So you start with what you've seen in the lecture, the different channels.
+
+38
+00:04:17,269 --> 00:04:24,990
+Yeah, we had angle, we had position. We had all kinds of other things, not just, uh, length and size.
+
+39
+00:04:26,750 --> 00:04:32,709
+You think about all the different charts I've shown you, racetrack plots and what have you, all the craziness.
+
+40
+00:04:34,310 --> 00:04:39,110
+Yeah. And then you just take it from there and, uh, think outside of the box.
+
+41
+00:04:39,949 --> 00:04:44,310
+What else is there in the next part?
+
+42
+00:04:45,430 --> 00:04:56,189
+What we are going to do is. You work together now with whomever you are sitting together, 2 or 3 people.
+
+43
+00:04:58,189 --> 00:05:04,790
+And I give you seven more minutes in which your task is to find as many additional ways as.
+
+44
+00:05:08,909 --> 00:05:15,389
+Numbers. So among all the ones that you already have is kind of a union among the options that you came up with as a little group.
+
+45
+00:05:16,229 --> 00:05:21,709
+Are there any more? Yeah. Again, it can be crazy, but it must be expressive.
+
+46
+00:05:22,870 --> 00:05:30,069
+And a pro tip is you can actually come up with new ideas by constraining yourself by saying,
+
+47
+00:05:30,349 --> 00:05:37,269
+okay, if I only use one line, how could I represent these two numbers?
+
+48
+00:05:38,029 --> 00:05:42,389
+If I only use black and white, how can I represent it if I only use round objects?
+
+49
+00:05:43,069 --> 00:05:46,949
+How could I represent these two numbers, etc.? Right? So by adding a constraint,
+
+50
+00:05:48,029 --> 00:05:51,069
+you actually get new ideas and you have to because you have to think around
+
+51
+00:05:51,389 --> 00:05:54,589
+these constraints and you come up with crazy ideas than you had them before.
+
+52
+00:05:55,269 --> 00:05:58,550
+So try to put all of these on there somewhere.
+
+53
+00:05:59,589 --> 00:06:02,389
+And then we're going to collect on the whiteboard. All right.
+
+54
+00:06:02,589 --> 00:06:08,629
+You can keep discussing those of you or you already have an option that's not on the whiteboard yet.
+
+55
+00:06:09,310 --> 00:06:12,829
+Just jump up, grab a marker and put it on there.
+
+56
+00:06:13,310 --> 00:06:17,870
+Try to avoid duplicates. Right. I mean, it's not completely because it's very hard to keep an overview.
+
+57
+00:06:18,310 --> 00:06:22,029
+I will strike them out later, but if possible, try to avoid them.
+
+58
+00:06:22,189 --> 00:06:26,990
+So if your idea is already on there, pick another one from your long list and put that on there as well.
+
+59
+00:06:27,349 --> 00:06:33,869
+Right. Just come up and if you don't have anything to share, just keep discussing and come up with new ideas and whatever.
+
+60
+00:06:35,229 --> 00:06:43,949
+Yes. All right. It's time to I mean, if there were if you have anything urgent to add, please do so.
+
+61
+00:06:45,069 --> 00:06:49,420
+But it's starting to get more on the silly side now, from what I see.
+
+62
+00:06:50,779 --> 00:06:57,620
+Uh, so anyone still missing something on the whiteboard that should be there?
+
+63
+00:07:00,740 --> 00:07:05,220
+Anything that you have on your sheets that you want to add here.
+
+64
+00:07:05,779 --> 00:07:12,180
+Last chance to bring the count up, and then I'm going to.
+
+65
+00:07:12,699 --> 00:07:15,740
+I'm not sure what kind of color am I using? Maybe orange.
+
+66
+00:07:16,219 --> 00:07:20,059
+No one seems to have used orange. Or only 1 or 2.
+
+67
+00:07:21,299 --> 00:07:27,619
+Good. So then let's start looking at this.
+
+68
+00:07:31,099 --> 00:07:35,139
+So let's start with our regular channels. Right. I already gave you these two.
+
+69
+00:07:35,379 --> 00:07:38,540
+So this would be number one. This would be number two.
+
+70
+00:07:39,259 --> 00:07:47,019
+This would be length. This would be area we have here something about angles Slash areas.
+
+71
+00:07:48,180 --> 00:07:51,339
+Yeah. Kind of a disassembled pie chart, you could say.
+
+72
+00:07:52,379 --> 00:07:58,379
+Uh, which is certainly a way to go. There was a here is something about angles.
+
+73
+00:08:00,019 --> 00:08:03,339
+Yeah. Uh, in a different way to use the actual angle.
+
+74
+00:08:04,859 --> 00:08:09,739
+I think that's a duplicate of of this one here.
+
+75
+00:08:10,060 --> 00:08:16,379
+Right. Which also uses the actual angle. Uh, and I mean, here they are being added up.
+
+76
+00:08:16,779 --> 00:08:20,220
+They are not. But that's we don't know what kind of quantity this is, right?
+
+77
+00:08:20,500 --> 00:08:27,300
+Whether we can actually add them or not. So I would say this is, uh, pretty much the same as number four.
+
+78
+00:08:30,979 --> 00:08:39,899
+There was uh, here is something that is, I guess, donut chart thingy.
+
+79
+00:08:42,019 --> 00:08:51,340
+Uh, where we assume that the two quantities add up to, I guess, a meaningful rule, and we are showing how.
+
+80
+00:08:51,980 --> 00:08:55,059
+Whatever that meaningful rule is, is being distributed, right?
+
+81
+00:08:55,939 --> 00:08:59,539
+So if these were ingredients and a bread, I don't know.
+
+82
+00:08:59,740 --> 00:09:05,500
+One is flour, the other one is water or whatnot. Right. Then you would kind of show this in this particular way.
+
+83
+00:09:05,939 --> 00:09:08,939
+So that's five.
+
+84
+00:09:09,459 --> 00:09:12,579
+Anything else that's angular. We're going to get to this in just a second.
+
+85
+00:09:13,819 --> 00:09:19,979
+Uh am I overlooking here is of course something angular slash using the right.
+
+86
+00:09:20,339 --> 00:09:23,979
+Yeah. The the length. So that's uh, the racetrack plot.
+
+87
+00:09:24,939 --> 00:09:30,899
+That would be number six, right. Um, are these angles?
+
+88
+00:09:31,259 --> 00:09:34,860
+No, this is just a length. Anything else?
+
+89
+00:09:35,139 --> 00:09:38,299
+Angles. Okay. And then we have. Where was I?
+
+90
+00:09:41,299 --> 00:09:45,460
+Yeah. This guy. What is this? I'm having a hard time making sense of this.
+
+91
+00:09:45,659 --> 00:09:49,860
+Who put this up? Where's the. Yeah, where's the 35 and the 70?
+
+92
+00:09:50,539 --> 00:10:02,460
+The 30 and the 75 in here. But how is like.
+
+93
+00:10:02,659 --> 00:10:06,980
+This is like one full turn would be a little more than one full turn.
+
+94
+00:10:10,259 --> 00:10:14,980
+Now, one full turn would be would be here. Right. So this is one and a half full turns is 75.
+
+95
+00:10:15,659 --> 00:10:20,899
+Why is that? I'm having a hard time kind of making sense of this scale that you using.
+
+96
+00:10:33,339 --> 00:10:37,099
+So how would I know as a reader that this is 75. That this.
+
+97
+00:10:41,299 --> 00:10:45,419
+A label on it, of course, but, uh. Yeah.
+
+98
+00:10:49,339 --> 00:10:56,979
+So we were at number six, right? So let's make this number seven, and I give you half a point for that.
+
+99
+00:10:58,819 --> 00:11:02,939
+Yeah. Because it's a it doesn't work without labels.
+
+100
+00:11:03,699 --> 00:11:10,779
+Really. Uh, there's nothing in it that somehow, uh, that says that this is 75 or something like that.
+
+101
+00:11:12,899 --> 00:11:18,259
+Good. Then let's continue. Um, what else we got here?
+
+102
+00:11:20,500 --> 00:11:24,980
+Oh, stacked bar graph. Yeah.
+
+103
+00:11:27,179 --> 00:11:30,779
+Similar to that. Similar to to that guy here.
+
+104
+00:11:31,100 --> 00:11:35,059
+Yeah. Which just, uh, kind of wound around that bar graph.
+
+105
+00:11:35,299 --> 00:11:39,139
+So this could be the other half point here. Yeah. Uh.
+
+106
+00:11:44,409 --> 00:11:48,889
+Good. Then we have here.
+
+107
+00:11:50,370 --> 00:11:54,250
+What what what is this? Who put this up?
+
+108
+00:11:54,529 --> 00:11:58,929
+What am I looking at? Uh, okay.
+
+109
+00:11:59,289 --> 00:12:02,730
+Shade? Yeah. Okay. Okay. Yeah. That's a very crude approximation, then.
+
+110
+00:12:02,929 --> 00:12:06,450
+Yes. Uh, but yes, that's of course, absolutely a possibility.
+
+111
+00:12:07,329 --> 00:12:10,689
+So using shade, we have something similar here. Right.
+
+112
+00:12:15,649 --> 00:12:20,250
+Okay. Okay. Yes, yes. That's, uh. Inherently dissimilar, I agree.
+
+113
+00:12:21,129 --> 00:12:24,330
+So we have it here. We have here color shades that you also put that up.
+
+114
+00:12:24,769 --> 00:12:29,649
+No. So now but these are, uh, I see you use this as as hex values.
+
+115
+00:12:31,089 --> 00:12:35,329
+I'm not sure whether you can. Actually, I don't think that scales very well.
+
+116
+00:12:35,969 --> 00:12:39,369
+Uh, so 30 hex is and 75.
+
+117
+00:12:40,610 --> 00:12:45,970
+Hex is not as is not the same proportion as 30 decimal and 75 decimal.
+
+118
+00:12:47,049 --> 00:12:51,370
+Uh, so that's, uh, an interesting idea.
+
+119
+00:12:51,649 --> 00:12:56,370
+I give you half a point, but it's not going to work the way you think it would.
+
+120
+00:12:59,610 --> 00:13:05,409
+Huh. So that's color. Where else do we got color down here?
+
+121
+00:13:05,809 --> 00:13:09,330
+Something. But what am I looking at here? That looks also color ish.
+
+122
+00:13:10,730 --> 00:13:13,929
+Who put that? Yeah. What is that? Yes.
+
+123
+00:13:15,089 --> 00:13:25,089
+Yeah. Okay, so. And you are indicating from it's a bivariate, a diverging color scale with what is that, 50 in the middle?
+
+124
+00:13:26,250 --> 00:13:31,769
+Uh, yeah. Why? Just for fun.
+
+125
+00:13:33,849 --> 00:13:38,529
+Why is it diverging? What is there? it clearly is diverging.
+
+126
+00:13:39,009 --> 00:13:45,129
+It's going from light blue to dark blue, and it's going from light black to dark black.
+
+127
+00:13:49,730 --> 00:13:52,730
+Caught you. Right? So. Okay, but but heat map is a good idea.
+
+128
+00:13:52,929 --> 00:14:00,210
+So. So of course you can color code this. Yeah. Absolutely. Yeah. This is, this is, uh, this is I just wouldn't use a diverging color scale for this.
+
+129
+00:14:00,370 --> 00:14:04,169
+This is all. Yeah. Uh, yeah. Of course.
+
+130
+00:14:10,769 --> 00:14:14,809
+Two colors, but they just have black and blue and black.
+
+131
+00:14:15,649 --> 00:14:21,169
+But no no no no no. Here you don't just have black and blue, I mean.
+
+132
+00:14:24,729 --> 00:14:28,249
+Yeah. You get the point. It's a it's just the, the choice of color scale.
+
+133
+00:14:28,569 --> 00:14:33,169
+It's a little, uh, it's a little awkward. So we were at 11, so that would be then 12.
+
+134
+00:14:37,370 --> 00:14:40,450
+Um. 12.
+
+135
+00:14:44,409 --> 00:14:48,809
+Here. Same principle here. Yeah, that's actually how I would do it.
+
+136
+00:14:48,929 --> 00:14:51,970
+I mean, this one is discretized, this color scale there, right. You have the different.
+
+137
+00:14:52,649 --> 00:14:56,450
+So that would also be like a it's kind of a clone of 12 right.
+
+138
+00:14:57,969 --> 00:15:01,089
+Um do we have anything else with color.
+
+139
+00:15:02,649 --> 00:15:08,330
+I don't see anything quite yet. All right then, let's move on.
+
+140
+00:15:08,649 --> 00:15:12,970
+We have, uh, so 12. We have font size, of course.
+
+141
+00:15:15,289 --> 00:15:18,809
+Yeah. So that is absolutely a possibility. That would be 13.
+
+142
+00:15:23,129 --> 00:15:28,289
+Do we have anything else with, uh, this one is also, of course, an interesting variant.
+
+143
+00:15:29,049 --> 00:15:33,639
+Yeah. Users have a lot of space, but Why not?
+
+144
+00:15:33,879 --> 00:15:39,679
+You know, it has a kind of the quality of a of a waffle chart, a little bit like this and that, you know, where you have this.
+
+145
+00:15:39,839 --> 00:15:43,199
+So that's that's absolutely fine. So that would be, uh, 14.
+
+146
+00:15:48,919 --> 00:15:55,000
+14. Then, uh, what else am I looking at here?
+
+147
+00:15:55,240 --> 00:15:59,039
+This is yeah. Let's get to the unit visualizations now.
+
+148
+00:15:59,199 --> 00:16:03,359
+So this here is clearly a unit visualization. So that would be 15.
+
+149
+00:16:07,599 --> 00:16:12,359
+Same here. Only instead of uh dashes they use uh squares.
+
+150
+00:16:13,519 --> 00:16:17,960
+So in a sense I don't know. It is also 15.
+
+151
+00:16:19,359 --> 00:16:25,599
+No I would I would make it 16. It really has a waffle chart kind of feel to it, which this clearly doesn't.
+
+152
+00:16:26,399 --> 00:16:34,120
+So then we have this one here, Uh, I think, but these should probably be similar, right?
+
+153
+00:16:34,319 --> 00:16:38,959
+This is just squares and this is circles. So this is a relatively the same.
+
+154
+00:16:39,399 --> 00:16:45,639
+And they. Yeah. Yes I totally yeah. So that is uh, I would say this is a clone of 16.
+
+155
+00:16:48,159 --> 00:16:51,600
+Oh here we have a, here we have the color here. Okay. So that was a unit visualizations.
+
+156
+00:16:53,439 --> 00:16:59,039
+What about these. Are these supposed to be 35 and 75 dots or who put these up?
+
+157
+00:17:00,079 --> 00:17:02,239
+These bar charts. Yeah. What's. Yeah. Okay.
+
+158
+00:17:03,039 --> 00:17:12,240
+So that would also be then I guess, uh, I mean, it's a cool idea actually, with, uh, that they kind of come together as bars.
+
+159
+00:17:12,639 --> 00:17:16,439
+Right. That so it's not it's not just the the number of dots.
+
+160
+00:17:16,680 --> 00:17:19,880
+It's also the height, which is kind of a really nice idea.
+
+161
+00:17:20,839 --> 00:17:30,240
+It's double encoded 17. Um, well, this one here is.
+
+162
+00:17:31,559 --> 00:17:36,440
+I know, I know. I mean, it's a.
+
+163
+00:17:41,000 --> 00:17:46,480
+This visualization is one of those visualization where it's easier to just spell out the numbers than to look at this visualization.
+
+164
+00:17:47,200 --> 00:17:52,720
+Right. I mean, this makes things just so complicated to parse, uh, that I would strongly object.
+
+165
+00:17:53,399 --> 00:17:58,199
+Ever use something like this? Uh, just our curiosity.
+
+166
+00:17:58,839 --> 00:18:04,400
+Who was the. Yeah. Cool. Okay, good. So I'm not doing this.
+
+167
+00:18:04,720 --> 00:18:09,799
+We're not doing this. It's fun though. Here we have. Uh, this is, uh, also unit visualization.
+
+168
+00:18:10,359 --> 00:18:14,359
+Right. This is dots in the same way as here, only in 3D for some reason.
+
+169
+00:18:15,879 --> 00:18:22,559
+Uh, I should. Yeah. So 17 more unit visualizations.
+
+170
+00:18:23,639 --> 00:18:32,199
+Yes. Here we have blocks. So that's similar to, I guess number 16 down there, only that there are no gaps in between.
+
+171
+00:18:33,480 --> 00:18:46,039
+Here we have here this is the waffle chart. Uh, so that is then the, uh, also 16 clone 16.
+
+172
+00:18:46,679 --> 00:18:49,759
+Here's a unit visualization. Double encoding. Right.
+
+173
+00:18:50,119 --> 00:18:53,279
+So it's not just the units, but they also kind of. No, it's not really.
+
+174
+00:18:53,759 --> 00:18:57,480
+You would have a hard time judging the accumulated length of this.
+
+175
+00:18:58,079 --> 00:19:03,359
+So I would also give it just a whatever else we have.
+
+176
+00:19:03,599 --> 00:19:08,160
+16 I just put it as 16. So it's just a matter of repeating things.
+
+177
+00:19:10,879 --> 00:19:15,759
+Um, good. Then what else we got?
+
+178
+00:19:16,000 --> 00:19:19,759
+Volume. That's clearly something new.
+
+179
+00:19:19,960 --> 00:19:24,920
+There would be 18 if I, if I'm not mistaken, 18.
+
+180
+00:19:26,679 --> 00:19:31,719
+Uh, we have a data store. Sure.
+
+181
+00:19:32,200 --> 00:19:41,480
+Why not? Uh, 19 here you have, uh, wavelength.
+
+182
+00:19:44,039 --> 00:19:49,000
+Yeah. So frequency. That would be 20.
+
+183
+00:19:50,440 --> 00:19:54,039
+And he wanted amplitude. No, no.
+
+184
+00:19:54,279 --> 00:19:58,519
+Here. Something like that. Right. So that would be then 21.
+
+185
+00:20:01,200 --> 00:20:06,000
+Um. Roman numerals. Really bad visualization.
+
+186
+00:20:06,759 --> 00:20:11,039
+Right? I mean, uh, if if, uh, this this is on par with this one, right?
+
+187
+00:20:11,279 --> 00:20:15,920
+I mean, uh, just writing them out as decimal, uh, makes them easier to parse than, uh.
+
+188
+00:20:16,399 --> 00:20:23,909
+Yeah. So, uh, it's a fun idea, but but no, it goes against the the spirit of, you know,
+
+189
+00:20:24,269 --> 00:20:28,710
+building something that is at least a little quicker than looking at the numbers by themselves.
+
+190
+00:20:29,349 --> 00:20:37,109
+Yeah. Um. This is a polar bear graph or what am I looking at?
+
+191
+00:20:39,269 --> 00:20:43,509
+Who did that? Yeah. So.
+
+192
+00:20:44,309 --> 00:20:47,950
+Okay, so, so. But it's only the length. Right. You're not encoding anything in the angle.
+
+193
+00:20:49,710 --> 00:20:53,069
+Yeah. Okay. Yeah.
+
+194
+00:20:54,269 --> 00:20:59,750
+Sure. Yeah, yeah. It's a. One.
+
+195
+00:21:00,109 --> 00:21:08,230
+Right? No. 21 we have here. So 22. So then we have the musical notation.
+
+196
+00:21:10,869 --> 00:21:14,190
+And now we get into the, uh, sonification of things.
+
+197
+00:21:14,509 --> 00:21:19,990
+Right. Which you could also say is, uh, here for the waveform of something.
+
+198
+00:21:21,269 --> 00:21:26,589
+Um, you could, of course, encode this into the pitch of a node.
+
+199
+00:21:27,589 --> 00:21:35,269
+Yeah, but whether you need to be careful about this because, uh, there are these, uh,
+
+200
+00:21:35,669 --> 00:21:44,869
+psycho perceptual laws that say that our perception, regardless of which sense we are targeting, does not scale linear,
+
+201
+00:21:45,509 --> 00:21:54,710
+but it actually scales exponentially, meaning that if we want to encode something that is double the,
+
+202
+00:21:55,909 --> 00:22:02,749
+uh, quantity, we need to actually go one order of magnitude higher in terms of how we encode that.
+
+203
+00:22:03,429 --> 00:22:07,989
+Now, since you have used the musical notation here, that probably makes sense.
+
+204
+00:22:09,069 --> 00:22:16,670
+Uh, if you would translate that directly into the actual frequency, then you need to be careful of this, right.
+
+205
+00:22:17,149 --> 00:22:21,789
+So it's not really visualization but sonification. But but that would work.
+
+206
+00:22:22,389 --> 00:22:26,789
+That would work. Yeah. You could encode these two in this particular way.
+
+207
+00:22:28,029 --> 00:22:31,910
+So I'm not sure what to do with it. It's kind of beside the point, but it's also nice.
+
+208
+00:22:32,829 --> 00:22:36,109
+So I, I don't know. What do you say? Half a point.
+
+209
+00:22:36,389 --> 00:22:39,709
+Full point. Full point. Okay. Okay. I'm not.
+
+210
+00:22:39,829 --> 00:22:45,470
+I'm not arguing. Okay. Good. Good. I'm good.
+
+211
+00:22:45,829 --> 00:22:49,109
+I like that. Um, then we have.
+
+212
+00:22:51,349 --> 00:22:55,309
+What is this here, an instant chart or what is this supposed to mean? An instant chart would be where they are both on the same.
+
+213
+00:22:55,509 --> 00:22:59,430
+What? What is this? Who put this? Yeah. What's.
+
+214
+00:22:59,909 --> 00:23:07,269
+What's the idea behind it? Why not make it a bar graph? Did you change your bed and then at least make it a lollipop?
+
+215
+00:23:10,710 --> 00:23:15,710
+Yeah. And then I give you food points. Um, then we have.
+
+216
+00:23:17,109 --> 00:23:25,509
+Let's take the Serious ones first. Uh, we have here the, uh, isotype, which is a fun way of doing it.
+
+217
+00:23:25,710 --> 00:23:32,390
+So that's definitely 25. That's definitely a way in which you could encode this.
+
+218
+00:23:35,669 --> 00:23:41,669
+Isotype is what I showed you as a resolution to when you have icons instead of bars.
+
+219
+00:23:42,990 --> 00:23:47,869
+Right. Because icons do not only scale in height, but they also scale in width,
+
+220
+00:23:48,149 --> 00:23:52,669
+which created this bias that when you scale them in height, they also become very thick, right?
+
+221
+00:23:52,869 --> 00:24:02,190
+This is why they had to cut off the feet or the scale, uh, for the for the singers there and the basketball profiles and what else that was.
+
+222
+00:24:02,429 --> 00:24:06,069
+Right. Because otherwise they would be like, you cannot just scale them high.
+
+223
+00:24:06,189 --> 00:24:09,509
+They were super, uh, tiny, right? Skinny.
+
+224
+00:24:09,869 --> 00:24:16,309
+So that's why you actually use little multiples of them and stack them on top of each other.
+
+225
+00:24:16,509 --> 00:24:23,140
+And this is what they have done here with the five. So that's that's absolutely fine.
+
+226
+00:24:24,539 --> 00:24:31,099
+Here. This one is, uh. What is this one position?
+
+227
+00:24:32,740 --> 00:24:36,740
+Actually, not a bad idea. Yeah. So that, uh, in its simplicity.
+
+228
+00:24:38,819 --> 00:24:43,220
+That would be 26. Here we have another one position.
+
+229
+00:24:43,899 --> 00:24:48,219
+What is encoded here? Why do I have two points each? Yeah.
+
+230
+00:24:53,500 --> 00:24:57,859
+But but what have you, uh, encoded here on on x and Y.
+
+231
+00:25:04,019 --> 00:25:08,779
+But where do they come from or. What is that? I, I'm.
+
+232
+00:25:10,259 --> 00:25:13,500
+Oh. So this is so. No, I, I still don't get it.
+
+233
+00:25:22,819 --> 00:25:26,339
+So how would I encode the 75 in this?
+
+234
+00:25:29,139 --> 00:25:32,939
+Why? One is seven.
+
+235
+00:25:33,579 --> 00:25:42,539
+Five. But how is this? But what is the x axis then?
+
+236
+00:25:47,059 --> 00:25:51,619
+So we have a univariate data set here. Even though it only contains two data items.
+
+237
+00:25:52,019 --> 00:25:52,299
+It is univariate.
+
+238
+00:25:52,899 --> 00:26:02,579
+We only have one variable uh, and we cannot invent a second variable, which is also an issue that I have with this plot here, by the way.
+
+239
+00:26:03,740 --> 00:26:10,420
+Uh, where there is like a time component or something has been invented on top of the two numbers.
+
+240
+00:26:11,579 --> 00:26:15,460
+Uh, so you are showing something that's not in the data, I would argue.
+
+241
+00:26:29,019 --> 00:26:32,940
+Yeah I don't. This is this is, uh. This doesn't make sense. I'm sorry.
+
+242
+00:26:34,740 --> 00:26:43,059
+Can't do can't do this. Here we have 30 and 75 where we have a double encoded on X and Y.
+
+243
+00:26:44,179 --> 00:26:49,019
+Yeah. So we also have a 30 down here and a 75 down here.
+
+244
+00:26:49,379 --> 00:26:51,259
+And that that makes sense.
+
+245
+00:26:51,539 --> 00:26:57,940
+That's something that you could do even though it is just a bit more verbose than, than this one on a single axis I would say.
+
+246
+00:26:58,859 --> 00:27:02,660
+So that would be 27, if I'm not mistaken.
+
+247
+00:27:06,579 --> 00:27:13,779
+Um, good. Let's move on. Um, here we have the same only double encoding also into size, right.
+
+248
+00:27:14,019 --> 00:27:19,180
+So it's basically a combination of of 27 and of number two.
+
+249
+00:27:20,220 --> 00:27:25,420
+Yeah. So this one here combines 27 and two with each other.
+
+250
+00:27:28,419 --> 00:27:35,859
+Yeah. Good. Here we have a bidirectional bar graph which is fine.
+
+251
+00:27:36,099 --> 00:27:41,099
+Yeah there's a question. Yeah.
+
+252
+00:27:53,659 --> 00:28:03,179
+Well then we get into this realm here. Right? Uh, so taking apart the numbers makes you lose the the order of magnitude of them.
+
+253
+00:28:03,500 --> 00:28:07,740
+You can no longer compare them in the way that you would see clearly.
+
+254
+00:28:08,339 --> 00:28:15,299
+Oh, 75 is like a little more than like, it's like 2.5 times 30 or something like that, right?
+
+255
+00:28:15,579 --> 00:28:22,460
+It doesn't work anymore. And there's so, so so you are basically obscuring the data more than you are actually showing something,
+
+256
+00:28:23,460 --> 00:28:28,099
+which is my argument for not including them as much as I like the spirit.
+
+257
+00:28:28,539 --> 00:28:32,140
+But we're going to do this next week in the design exercise.
+
+258
+00:28:32,699 --> 00:28:36,059
+We have a similar thing right where you will be throwing most of your ideas.
+
+259
+00:28:36,339 --> 00:28:40,579
+You'll be throwing away because in the end they they, they are just crap.
+
+260
+00:28:41,220 --> 00:28:46,380
+Yeah, but among the crap there's like this one diamond that you found that you would never have gotten to,
+
+261
+00:28:47,299 --> 00:28:50,980
+uh, if you hadn't gone through all the crap ideas first.
+
+262
+00:28:51,659 --> 00:28:57,539
+Yeah. So that's the idea. Yeah. So be pragmatic about this.
+
+263
+00:28:58,579 --> 00:29:10,130
+Good. So this here again, this is a it's a univariate data set, but not a then we have here uh, this is another form of angle, but it's a.
+
+264
+00:29:10,849 --> 00:29:14,650
+You sometimes have these gauges, right, with which you can actually show things.
+
+265
+00:29:15,009 --> 00:29:23,089
+So as a gauge I would probably even though it uses of course angle and some shape or form, I would probably give it the 28.
+
+266
+00:29:24,730 --> 00:29:27,809
+You have that as a standard UI element and some libraries.
+
+267
+00:29:30,329 --> 00:29:37,569
+Um, okay. So that was, that was here the bidirectional bar graph, which is fine.
+
+268
+00:29:38,889 --> 00:29:46,969
+29 then we have temperatures also nothing against that.
+
+269
+00:29:47,490 --> 00:29:53,730
+30 we have the fullness of the moon, even though it's a bit sketchy how it's being sketched.
+
+270
+00:29:54,169 --> 00:30:05,329
+But uh, uh, that also is a valid way of representing here we have more like a pictogram 30 and 75.
+
+271
+00:30:06,089 --> 00:30:11,130
+You have a cup of water that is lukewarm and that is, uh, uh, hotter.
+
+272
+00:30:12,929 --> 00:30:17,249
+Yeah. So that would also, I guess, be possible.
+
+273
+00:30:19,449 --> 00:30:25,089
+Yeah. Yeah. That.
+
+274
+00:30:25,329 --> 00:30:29,529
+I do not know. This looks like what's on my clothes when I put it in a washing machine.
+
+275
+00:30:31,490 --> 00:30:34,769
+Maybe they mean the person put their hand in the water. That's the.
+
+276
+00:30:35,490 --> 00:30:38,970
+That's the reason. No, but then it doesn't work. What did we just learn about sensations?
+
+277
+00:30:41,049 --> 00:30:44,930
+Exactly. Because then they don't skill. So? So that would not work.
+
+278
+00:30:45,129 --> 00:30:51,609
+You would not get the sensation of something that is 2.5 times as warm as the other if you scale linearly.
+
+279
+00:30:52,289 --> 00:30:57,369
+Yeah. Then you would need to actually adjust the temperature to be like much higher.
+
+280
+00:30:58,970 --> 00:31:02,529
+Uh, I don't know who put this up.
+
+281
+00:31:03,889 --> 00:31:07,169
+Tell us your intentions. Yeah.
+
+282
+00:31:07,609 --> 00:31:11,849
+Temperature. Like as the sensation or as, like a visual cue?
+
+283
+00:31:12,409 --> 00:31:16,089
+Visually. Okay, good. So. But I'm still happy with it.
+
+284
+00:31:16,250 --> 00:31:23,130
+It's. It's absolutely something you can do. Um, to use these pictograms, it's, uh.
+
+285
+00:31:23,289 --> 00:31:28,210
+Yeah. If you go into the infographics world, you will see a lot of these pictograms being used.
+
+286
+00:31:28,529 --> 00:31:32,170
+Yeah. So 32. Now, let's make our way through.
+
+287
+00:31:32,409 --> 00:31:35,929
+We have this one here. Uh, I guess this is depth.
+
+288
+00:31:36,689 --> 00:31:42,889
+Yeah. So how far back something is and that we don't have yet.
+
+289
+00:31:43,689 --> 00:31:49,769
+So that would be 33. Then we have a couple of crazes here.
+
+290
+00:31:50,009 --> 00:31:54,289
+What am I looking at? What is this?
+
+291
+00:31:54,809 --> 00:31:59,849
+Anyone can help me understand this. Uh, sorry.
+
+292
+00:32:00,569 --> 00:32:09,250
+Yeah. So. Yeah. Yeah.
+
+293
+00:32:09,649 --> 00:32:13,729
+Okay. I see what you did here. Yeah. Yeah, yeah. Uh, sorry.
+
+294
+00:32:14,129 --> 00:32:18,729
+I really like the spirit. I like the spirit in which she approached the the thing.
+
+295
+00:32:19,569 --> 00:32:23,529
+But you overshot a little. Uh, what is this?
+
+296
+00:32:29,250 --> 00:32:34,210
+Is a tree. But there are numbers in here that, uh, that aren't in the data set.
+
+297
+00:32:37,250 --> 00:32:40,490
+To do what? Across what? I mean, look at our search space.
+
+298
+00:32:40,769 --> 00:32:47,730
+It's really small. We have 30 and 75. Uh, I'm there also from your end there.
+
+299
+00:32:48,929 --> 00:32:52,129
+It's yours. Same direction. Yeah. You're the creative people over there.
+
+300
+00:32:52,250 --> 00:32:59,450
+I like it, I like it, I like it, I'm very happy with it. But, yeah. Any good reason why I should give you a.
+
+301
+00:33:15,919 --> 00:33:21,719
+It's kind of an additive, I don't know. It doesn't have a quantitative notion to it.
+
+302
+00:33:22,279 --> 00:33:25,480
+If they weren't the labels, I would have no means of saying, oh,
+
+303
+00:33:25,639 --> 00:33:30,039
+this is actually two times five, 2.5 times higher than the other or something like this.
+
+304
+00:33:30,240 --> 00:33:33,920
+It's a it's just a structure somehow without any.
+
+305
+00:33:35,359 --> 00:33:38,920
+Anything that allows me to gauge the actual numbers. Let's put it like that.
+
+306
+00:33:42,959 --> 00:33:48,319
+Yeah. Well, we I mean, you know, there is a certain blur in between these two, as you noticed, right?
+
+307
+00:33:49,039 --> 00:33:53,119
+So, yeah, I don't know, half a point.
+
+308
+00:33:53,639 --> 00:33:59,799
+Let's, uh, cut this discussion short. Uh, Half a point.
+
+309
+00:34:00,319 --> 00:34:03,759
+So. Bup bup bup bup bup. What is this? Outdegree I see.
+
+310
+00:34:03,959 --> 00:34:08,519
+Okay. Yeah, this is actually funny. Uh, that that would.
+
+311
+00:34:08,799 --> 00:34:15,879
+And that would work. Uh. Then we have population of a city.
+
+312
+00:34:17,360 --> 00:34:21,119
+Okay, this is back to the pictograms. Right? So we have another pictogram here.
+
+313
+00:34:22,239 --> 00:34:25,519
+Uh, 36. We have cooking duration.
+
+314
+00:34:27,920 --> 00:34:32,760
+Yeah. Same again. Like temperature 37. Gas concentration.
+
+315
+00:34:33,960 --> 00:34:39,960
+Smell. It's very hard to visualize. Smell, but guess on.
+
+316
+00:34:42,079 --> 00:34:45,440
+Oh. Yeah.
+
+317
+00:34:46,000 --> 00:34:49,239
+That's a little apparatus with a touch.
+
+318
+00:34:50,159 --> 00:34:54,599
+That's the apparatus. Well, if I gave a half a point to the.
+
+319
+00:34:55,000 --> 00:34:58,920
+Or gave a point for for for the sonification, I also need to give a point for the simplification.
+
+320
+00:35:00,519 --> 00:35:04,239
+Uh. I can't help that. But, uh, of course.
+
+321
+00:35:04,719 --> 00:35:10,000
+Yeah, don't linearly scale, but yeah. Exponential. I have a cluster analysis.
+
+322
+00:35:10,679 --> 00:35:17,239
+How do you cluster two numbers? To me these are just I mean I could say these are two outliers.
+
+323
+00:35:18,360 --> 00:35:23,559
+I mean from what there's nothing in between. Uh, what what what does that mean?
+
+324
+00:35:27,639 --> 00:35:30,880
+Plus size. Ah, these are two.
+
+325
+00:35:31,159 --> 00:35:36,519
+And now I see what you did here. Okay, so it's just people in the room.
+
+326
+00:35:36,799 --> 00:35:41,279
+What? What do you mean? Is there really so many, so few people in cluster analysis who's taking cluster analysis?
+
+327
+00:35:42,199 --> 00:35:45,320
+It's not as many as here right now. See that?
+
+328
+00:35:45,839 --> 00:35:50,239
+All right. Good point. You get a point for that array. Um labeled.
+
+329
+00:35:50,960 --> 00:35:54,280
+Yeah. We already I mean this is uh yes. You can of course label things.
+
+330
+00:35:55,119 --> 00:35:58,719
+You can write it out. Uh, that's that's one way of doing it.
+
+331
+00:35:59,319 --> 00:36:11,639
+And then we have a lot of sensations here. So we have soft and hard, uh, as pictogram or as a sensation that would then be 41, uh, spiciness or.
+
+332
+00:36:11,839 --> 00:36:15,039
+That's a tough one. Uh, yeah.
+
+333
+00:36:15,360 --> 00:36:18,960
+Yeah, I know, I know, I know coiled coils.
+
+334
+00:36:25,679 --> 00:36:30,239
+So that would be 35 turns and that would be 75 turns. Technical difficulty.
+
+335
+00:36:30,719 --> 00:36:35,599
+But yeah. Okay, I get what? Yeah. Uh, animal speed.
+
+336
+00:36:36,400 --> 00:36:40,440
+Yes. Pictogram. Uh, h yes.
+
+337
+00:36:41,639 --> 00:36:51,480
+That's, uh, in the in two years ago, I had, uh, I had, uh, someone drawing this and this.
+
+338
+00:36:54,239 --> 00:37:01,199
+Uh, yeah. And and then there was another group who drew something exactly like that.
+
+339
+00:37:02,319 --> 00:37:06,399
+And one group said, well, this is clearly the 30 and this is the 75.
+
+340
+00:37:07,000 --> 00:37:13,079
+Because that's how many hairs they have on their heart. The others had swapped around and said, no, this one is, uh, 75 years old.
+
+341
+00:37:13,239 --> 00:37:16,800
+He doesn't have as much hair anymore as this guy here who's 30.
+
+342
+00:37:17,239 --> 00:37:22,519
+Right. So you see, the issue with pictograms, uh, can be problematic.
+
+343
+00:37:23,920 --> 00:37:28,280
+Um, so that is age 45, then. Resolution. That's a funny one.
+
+344
+00:37:28,480 --> 00:37:32,599
+Yes, I like that. That is actually a very that's a that's really a funny one.
+
+345
+00:37:33,000 --> 00:37:37,519
+Vaults. Okay. This is getting I told you it's getting crazy. Celebrity wealth.
+
+346
+00:37:40,799 --> 00:37:45,359
+Uh, this is the net worth of certain individuals.
+
+347
+00:37:46,079 --> 00:37:50,159
+So this one's done, and the right is whatever takes it.
+
+348
+00:37:50,319 --> 00:37:57,109
+And it's Assuming that you would have a way to compare the wealth of people in a very obvious way.
+
+349
+00:37:57,589 --> 00:38:03,829
+Okay, yeah. So that goes in the direction pictogram. But you need to know a little bit about the world to do that.
+
+350
+00:38:04,429 --> 00:38:08,110
+So 48. Then we have uh. Okay.
+
+351
+00:38:08,509 --> 00:38:21,869
+This is just fancy bar graphs here, I like it. Um, then we have oh, this is a unit visual or this is actually a an a relative to the fives to the.
+
+352
+00:38:22,829 --> 00:38:25,949
+Well, where are my fives here. Through the isotype.
+
+353
+00:38:28,269 --> 00:38:36,309
+Yeah. Only they use a different. Um, they use a different unit for the isotopes and they use a different chart form.
+
+354
+00:38:36,549 --> 00:38:40,509
+Right here we have two bars. And here we have kind of more of a bidirectional bar graph.
+
+355
+00:38:40,869 --> 00:38:45,469
+But otherwise it's a, it's a clone of the 25 idea speed.
+
+356
+00:38:45,989 --> 00:38:52,230
+We already have animal speed. I'm not going to give more for. Yeah Fresh damage.
+
+357
+00:38:55,469 --> 00:39:01,070
+Okay, that's a bit of a mental gymnastics there, right? I have to yeah.
+
+358
+00:39:01,949 --> 00:39:05,429
+Okay, so that would be where were we in 49?
+
+359
+00:39:05,949 --> 00:39:11,869
+That would be 50. Three device going different speeds.
+
+360
+00:39:12,230 --> 00:39:20,750
+How much damage it will cost? Possibly I don't know, maybe two different.
+
+361
+00:39:21,670 --> 00:39:26,429
+The the bubble. The bubbles. Yeah. Yeah.
+
+362
+00:39:26,750 --> 00:39:29,989
+Density we had somewhere. It's more like this.
+
+363
+00:39:31,589 --> 00:39:34,629
+More like a trick. Effectiveness. More like. More like this.
+
+364
+00:39:34,909 --> 00:39:38,230
+What they have in 3D. You have in 2D? Yeah.
+
+365
+00:39:38,589 --> 00:39:41,629
+They talk about like the, like gravity. Ah.
+
+366
+00:39:42,029 --> 00:39:46,029
+Okay. So. So how much of a pull it has I see. So it's the same number of dots.
+
+367
+00:39:48,309 --> 00:39:51,630
+Okay. Yeah. Alrighty. So there will be 51.
+
+368
+00:39:54,549 --> 00:39:58,629
+It was a try to show the brightness of luminance.
+
+369
+00:39:59,190 --> 00:40:03,309
+Yeah, but I don't know how to do it. All good.
+
+370
+00:40:03,989 --> 00:40:07,469
+52 petals. Absolutely.
+
+371
+00:40:09,109 --> 00:40:15,749
+Can be done. 53. Have I missed anything?
+
+372
+00:40:18,549 --> 00:40:22,949
+Yeah. What is this one? Wait. Yeah, that's a good one, actually, yes.
+
+373
+00:40:24,670 --> 00:40:30,349
+So that would be 54. All right, we got them.
+
+374
+00:40:30,549 --> 00:40:41,389
+All right. Good. So this exercise is to show you that there is way more design options out there than the few channels that are in McKinley's table.
+
+375
+00:40:42,509 --> 00:40:46,229
+Yeah. Uh, that doesn't mean that you should go all overboard and be like.
+
+376
+00:40:46,829 --> 00:40:54,909
+But you can. And if your subject matter of the data set that you choose for your project warrants it, then why not?
+
+377
+00:40:55,509 --> 00:41:00,869
+Yeah. If the audience you're communicating your data set to warrants it, why not?
+
+378
+00:41:01,349 --> 00:41:08,269
+Why make the same old boring charts? Why not make that you know, this monster that I showed you the chart junk, right?
+
+379
+00:41:08,909 --> 00:41:15,590
+If you are in need of a monster to communicate your data in a way that sticks with the reader,
+
+380
+00:41:16,429 --> 00:41:20,989
+you now have 50 something different options of doing that.
+
+381
+00:41:21,429 --> 00:41:31,349
+Yeah, I wouldn't advise to use some of them, but, uh, others uh, yeah, I actually quite a nice idea here.
+
+382
+00:41:33,670 --> 00:41:40,510
+So take this into consideration next week when we do the design exercise for your concrete project.
+
+383
+00:41:41,029 --> 00:41:46,099
+And now we finally get into our break. Uh, Holy moly, we already wait.
+
+384
+00:41:46,739 --> 00:41:49,980
+So, um, let's see. How do we do this?
+
+385
+00:41:51,339 --> 00:42:00,299
+Uh, 35. We meet back here at 135, and then we have 25 more minutes to do some short and, uh, and color exercises.
+
+386
+00:42:01,539 --> 00:42:05,219
+Yeah. Back here at 135. Good.
+
+387
+00:42:05,900 --> 00:42:11,820
+So then let's get going and, uh, talk about some short exercises.
+
+388
+00:42:12,819 --> 00:42:17,059
+We go through them as many as we can fit into the remaining 25 minutes.
+
+389
+00:42:18,299 --> 00:42:30,419
+The first one is this in a bar chart, you want to show comparisons between older and younger men and between older and younger women.
+
+390
+00:42:31,739 --> 00:42:37,659
+Which of the three color schemes do you use? A, B, or C?
+
+391
+00:42:39,099 --> 00:42:46,820
+I give you two. Minutes to ponder this.
+
+392
+00:42:47,900 --> 00:42:51,539
+You are allowed to discuss with your neighbor if you want to. It's not forbidden.
+
+393
+00:42:52,859 --> 00:42:57,219
+So who here in the room would say option A?
+
+394
+00:42:57,539 --> 00:43:02,820
+Option A is the way to go. Anyone who's fond of option A.
+
+395
+00:43:05,179 --> 00:43:08,460
+No one. Not a single one.
+
+396
+00:43:12,179 --> 00:43:20,619
+Okay. Good for you. Why not? What makes option A not a good choice for this data.
+
+397
+00:43:20,940 --> 00:43:24,139
+For this task in the back.
+
+398
+00:43:31,219 --> 00:43:36,820
+Yeah. So what have they done here with the colors? What do you think?
+
+399
+00:43:37,219 --> 00:43:41,539
+How did they create this crazy color scheme? The New York Post.
+
+400
+00:43:42,139 --> 00:43:45,260
+Yeah. In two different categories.
+
+401
+00:43:46,659 --> 00:43:52,579
+So they just split that. Exactly. So this is a continuous multicolor scale that they discretized.
+
+402
+00:43:53,739 --> 00:44:02,300
+And then just cut in the middle uh saying okay the first four bins are for the min and the last four bins are for the women.
+
+403
+00:44:03,019 --> 00:44:06,659
+Yeah. It has all the earmarks of a bad color scale. It's not perceptually equidistant.
+
+404
+00:44:07,339 --> 00:44:11,259
+Sometimes we have a jump from one color used to a completely different color.
+
+405
+00:44:11,619 --> 00:44:15,300
+You. Uh, sometimes the colors are almost equal.
+
+406
+00:44:17,259 --> 00:44:25,059
+Yeah. So. And there is nothing in these colors that would somehow indicate the difference between these two categories.
+
+407
+00:44:26,059 --> 00:44:31,980
+Men and women. Option B who's for option B?
+
+408
+00:44:33,779 --> 00:44:41,979
+Okay, we have more hands in the air. Why?
+
+409
+00:44:42,539 --> 00:44:51,860
+What would you say? Only one of the five to have it.
+
+410
+00:44:52,819 --> 00:44:58,779
+And also to come up with none. So you have the blue one for the man and the orange?
+
+411
+00:44:59,299 --> 00:45:03,899
+Yellow for the women. But you can't see the difference.
+
+412
+00:45:07,099 --> 00:45:12,059
+What differences do you mean? Yeah.
+
+413
+00:45:13,579 --> 00:45:19,019
+I mean, you could slightly have the same objection as before,
+
+414
+00:45:20,259 --> 00:45:27,819
+where we go from one color you to another, from orange to yellow, for the women and for the men.
+
+415
+00:45:28,099 --> 00:45:31,260
+We only go from one blue to another blue. Right.
+
+416
+00:45:31,859 --> 00:45:35,139
+So there's a tiny man to it. Yeah.
+
+417
+00:45:37,019 --> 00:45:40,860
+Those of you who did not choose this color scale, why not?
+
+418
+00:45:42,299 --> 00:45:45,939
+And I'm among them, but I'm not giving my reasons quite yet.
+
+419
+00:45:46,579 --> 00:45:51,219
+Yes. What would you say? The gains are really large.
+
+420
+00:45:52,099 --> 00:45:57,139
+You can't tell fine differences over time. In each. Over time in.
+
+421
+00:45:57,980 --> 00:46:09,099
+Oh, you mean over age just through bins. And it may not be very good for the task and the book is just not well scanned.
+
+422
+00:46:10,859 --> 00:46:18,579
+What would you say? What should I test?
+
+423
+00:46:19,859 --> 00:46:23,739
+Yes, it oversimplifies the data.
+
+424
+00:46:25,219 --> 00:46:31,820
+I would strongly object as being put together with the old men, right?
+
+425
+00:46:32,659 --> 00:46:35,179
+I mean, my dad is an old man. I am certainly not.
+
+426
+00:46:35,619 --> 00:46:42,730
+Yeah, So of course, and if you're looking at that data from the perspective of my seven year old daughter.
+
+427
+00:46:43,409 --> 00:46:51,769
+All of you are old guys, right? So this is very subjective, where you say, what's the comparison between older and younger?
+
+428
+00:46:52,809 --> 00:47:01,289
+Yeah. It is very subjective. And when you make these big bins you are taking agency away from your reader.
+
+429
+00:47:02,369 --> 00:47:08,730
+You are railroading them down. One interpretation that you think is right, but you don't let your reader decide for themselves.
+
+430
+00:47:10,170 --> 00:47:17,929
+And that does not necessarily make be wrong, but I personally would not use it.
+
+431
+00:47:18,170 --> 00:47:24,170
+I would feel I'm, you know, kind of I'm not a dictator to my readers.
+
+432
+00:47:24,569 --> 00:47:34,329
+Right? I mean, I'm I present the data in the most useful way I can think of and, uh, but then I leave as much agency as I can,
+
+433
+00:47:34,650 --> 00:47:40,690
+even an esthetic visualization to the readers to kind of draw their conclusions from them.
+
+434
+00:47:41,449 --> 00:47:57,650
+There is a comment. Yes. I think I found a so that's your objection to be?
+
+435
+00:47:58,409 --> 00:48:02,170
+Yes. That's okay. Yeah, that's that's one of these issues.
+
+436
+00:48:02,569 --> 00:48:06,209
+Right. If, if red means good or bad or Canada.
+
+437
+00:48:07,329 --> 00:48:11,690
+Yeah. There is no color that we inherently associate with old or young.
+
+438
+00:48:13,129 --> 00:48:17,729
+So you may have that feeling someone else in the room may feel the exact opposite.
+
+439
+00:48:18,210 --> 00:48:21,809
+Right. A different culture may or may feel completely opposite.
+
+440
+00:48:22,369 --> 00:48:26,130
+Yeah. So again, with these arguments, I would be careful.
+
+441
+00:48:26,969 --> 00:48:30,769
+If you cannot observe it, I would not make any assumptions about it.
+
+442
+00:48:32,690 --> 00:48:37,730
+Um, but it is certainly a, I guess, a consideration.
+
+443
+00:48:39,250 --> 00:48:43,369
+Uh, if you are designing this, of course you would not design something that would not work for yourself.
+
+444
+00:48:44,289 --> 00:48:49,610
+Yeah. Questions about this? Yes.
+
+445
+00:48:51,529 --> 00:48:56,249
+Data that Lee has to say. Yeah.
+
+446
+00:48:56,569 --> 00:48:59,809
+Then of course you you you have then you need to show what's there. Yeah.
+
+447
+00:49:00,449 --> 00:49:05,530
+If, if the data is only in the over 40 and under 40, then of course that's what you have to do.
+
+448
+00:49:06,609 --> 00:49:17,769
+You can't go against that. You can invent data. Yeah. It's not clear how the the resolution of the data is not clear from the question.
+
+449
+00:49:18,929 --> 00:49:25,929
+It isn't. No. So if one was to make it simplifying the assumption that there are only younger and older.
+
+450
+00:49:29,369 --> 00:49:36,010
+Yeah. But that, of course, would make the whole exercise moot because then only obviously B is the right answer.
+
+451
+00:49:36,690 --> 00:49:42,130
+If you don't have the the resolution in the underlying data to even show these finer categories.
+
+452
+00:49:43,170 --> 00:49:47,329
+Yeah. So of course. Good. Yeah.
+
+453
+00:49:49,489 --> 00:49:58,329
+The color scheme to be even more effective or even better probably that like what?
+
+454
+00:49:58,529 --> 00:50:01,809
+The bunch thing that are running.
+
+455
+00:50:04,409 --> 00:50:12,769
+I mean, you can take a look at this blog post that I linked in one of the slide decks about, uh, color coding gender.
+
+456
+00:50:14,170 --> 00:50:23,530
+Yeah. To kind of get an idea of what I guess the best practices in the field are, and whether yellow and blue are the right way to go here,
+
+457
+00:50:24,129 --> 00:50:30,839
+or whether you want to actually draw on, on some, I guess, other body of work or predecessor would say,
+
+458
+00:50:31,000 --> 00:50:34,119
+okay, I actually like how this particular color scale, right?
+
+459
+00:50:34,839 --> 00:50:40,359
+But otherwise there is nothing inherently wrong with with doing it this way.
+
+460
+00:50:40,960 --> 00:50:50,440
+Yeah. So. Next one now is scatter plot in a scatter plot.
+
+461
+00:50:50,759 --> 00:50:55,679
+You want to show the distribution of performance for for sales teams.
+
+462
+00:50:56,679 --> 00:51:02,519
+But your goal is to highlight the performance of the European sales force against all others.
+
+463
+00:51:03,519 --> 00:51:07,000
+Which of the following four color schemes do you use?
+
+464
+00:51:12,159 --> 00:51:23,679
+So you have a scatter plot. And in that scatter plot, however they put performance in there, I don't know what performance is.
+
+465
+00:51:24,000 --> 00:51:31,760
+It's maybe a sales Numbers versus revenue generated or something like this.
+
+466
+00:51:32,279 --> 00:51:35,719
+And then you have, uh, you have Europe.
+
+467
+00:51:39,239 --> 00:51:51,039
+You have North America, you have Asia, and you have Africa or something like this.
+
+468
+00:51:51,639 --> 00:51:57,480
+Yeah. Because. Yes.
+
+469
+00:51:57,799 --> 00:52:05,559
+They have labels. Yeah. Yeah, yeah. They have labels in the plot. Are not up for debate.
+
+470
+00:52:05,960 --> 00:52:12,920
+We can talk about that. So I gave you three minutes to discuss or think about it by yourself.
+
+471
+00:52:13,960 --> 00:52:17,920
+And then we compare. All right then let's.
+
+472
+00:52:20,839 --> 00:52:26,759
+Let's have a vote option A who's option A Anyone in the room for option A?
+
+473
+00:52:27,719 --> 00:52:33,960
+No takers? Okay, good.
+
+474
+00:52:34,920 --> 00:52:49,159
+Why not? In the back? Yeah. A similar color used, right.
+
+475
+00:52:49,440 --> 00:52:52,840
+It would somehow infer a grouping that's not warranted.
+
+476
+00:52:53,799 --> 00:52:57,759
+Yeah. Mhm. Any other concerns here.
+
+477
+00:53:02,879 --> 00:53:06,119
+With respect to the task. So that would be expressiveness right.
+
+478
+00:53:06,319 --> 00:53:12,199
+It would not be expressive of the underlying data because it would show something that's not there.
+
+479
+00:53:12,799 --> 00:53:20,239
+Yeah. This grouping. But with respect to the task. So our task is to highlight the performance of the European sales.
+
+480
+00:53:21,480 --> 00:53:26,519
+What would you say. No.
+
+481
+00:53:27,159 --> 00:53:30,639
+Yellow is not necessarily something where you say, oh man, that jumps out at me, right?
+
+482
+00:53:31,279 --> 00:53:36,399
+Even though I've had students in this class saying, yeah, totally does. Uh, but okay.
+
+483
+00:53:37,359 --> 00:53:44,759
+It's. Yeah. And then of course, you have not only a grouping, but you also have an order based on the different luminance.
+
+484
+00:53:45,480 --> 00:53:53,000
+Right. So this somehow puts an order between Asia and Africa and between it's this is a this is far from optimal.
+
+485
+00:53:53,559 --> 00:54:01,719
+Right. So thank you for not taking this option B who is for option B.
+
+486
+00:54:04,039 --> 00:54:08,119
+Okay. We got a few takers. In the front.
+
+487
+00:54:08,519 --> 00:54:15,519
+What would you say. Why option B since we wanted to highlight your piece we wanted here to be blue.
+
+488
+00:54:16,079 --> 00:54:21,000
+And since blue and yellow are good for colorblindness as well because this one is fitting.
+
+489
+00:54:22,879 --> 00:54:26,319
+How do you know what is highlighted here? Is Europe highlighted.
+
+490
+00:54:26,799 --> 00:54:31,119
+Are the other three countries highlighted? Yes.
+
+491
+00:54:35,399 --> 00:54:44,719
+There is no clear visual hierarchy between these colors. It just groups three countries or three regions together against the other.
+
+492
+00:54:45,279 --> 00:54:48,959
+But it's nothing that says this one is the one you should pay attention to as opposed to these.
+
+493
+00:54:52,159 --> 00:55:03,440
+So it's not a clear accentuation of these three countries that are there as contextual information to better gauge how well or not well, Europe does.
+
+494
+00:55:03,679 --> 00:55:11,639
+There's a comment. So the thing is, I'm only choosing because I don't like the gray color, you see.
+
+495
+00:55:11,960 --> 00:55:19,480
+Okay. Yeah. That's, uh see, I don't like that. That book where I stole these exercises from, uh, came out before the Ukraine war.
+
+496
+00:55:19,960 --> 00:55:24,829
+And for some reason, that author, he really likes the blue and yellow together, right?
+
+497
+00:55:25,109 --> 00:55:29,069
+And for me, it's like a big okay, you know, go away. I don't want your politics in my graphs.
+
+498
+00:55:29,469 --> 00:55:31,469
+Right? I don't want any associations here. Right.
+
+499
+00:55:32,029 --> 00:55:42,069
+So, uh, you have these nuances or these subtexts that may come out from different colors and of course, also personal preferences.
+
+500
+00:55:43,509 --> 00:55:55,829
+Yeah. Um, but there's nothing that rules out gray, as you know, being being not not right or something like that, but it's it's free.
+
+501
+00:55:56,349 --> 00:56:00,269
+It's I feel it's too light of a trade because like, if someone has a visual impairment.
+
+502
+00:56:01,629 --> 00:56:05,109
+Yeah, there could be the projector or whatnot. I wouldn't put it.
+
+503
+00:56:05,469 --> 00:56:12,710
+Yeah yeah yeah yeah yeah. So yes, blacktop, that would be fine.
+
+504
+00:56:13,549 --> 00:56:18,829
+Now the black would be a little too strong for my taste. Uh, Actually.
+
+505
+00:56:20,269 --> 00:56:27,309
+But I, I like a great out version because graying something out always means they are d accentuated.
+
+506
+00:56:28,029 --> 00:56:37,109
+They are not as important. Right. A great out button is one that I cannot click it, that there is an inherent notion to something being grayed out.
+
+507
+00:56:37,670 --> 00:56:37,670
+Yeah.
+
+508
+00:56:38,789 --> 00:56:51,190
+So that's why I'm personally I'm also a more of a fan of see plus the Ukraine thing, but I cannot put that on the author because that was not around.
+
+509
+00:56:51,509 --> 00:56:59,349
+But I don't think we have time for for many more examples, but we will see the other examples later in the semester then.
+
+510
+00:56:59,869 --> 00:57:04,949
+And you will see that the yellow and and blue is coming again and again and again.
+
+511
+00:57:05,230 --> 00:57:08,789
+And he really likes these two colors. Right. Good.
+
+512
+00:57:09,149 --> 00:57:12,949
+Who's on C with me. Most of you.
+
+513
+00:57:13,629 --> 00:57:17,309
+And then do we have any takers for D. Yes.
+
+514
+00:57:17,829 --> 00:57:22,269
+Why? Um, because it's a scatterplot on a bar chart.
+
+515
+00:57:22,629 --> 00:57:27,589
+So if you have C or B or the other three blend together, it's just a mass of grade point.
+
+516
+00:57:27,949 --> 00:57:34,030
+Yes. Representing the poor category. The question is do they have two right.
+
+517
+00:57:34,389 --> 00:57:41,429
+I mean if it's just contextual information to allow me to better gauge Europe's
+
+518
+00:57:41,949 --> 00:57:46,590
+performance just to kind of it doesn't really matter what regions these are.
+
+519
+00:57:47,429 --> 00:57:55,429
+It just matters how much better or worse Europe does as opposed to the rest of the group because.
+
+520
+00:57:56,230 --> 00:58:04,030
+So comparing it to the others for ideas are pretty and in some ways visualizing it.
+
+521
+00:58:04,149 --> 00:58:08,309
+It could be Europe. Persecute math. All right. Let me put it in the other way.
+
+522
+00:58:08,869 --> 00:58:16,949
+If you were at a, uh, at a discussion with your manager talking about your sales numbers, right?
+
+523
+00:58:18,349 --> 00:58:23,590
+You would be able to see yours. You would be able to see the rest of your teams, but there would be no names on them.
+
+524
+00:58:24,669 --> 00:58:27,789
+Yeah. For I guess, privacy reasons or whatnot,
+
+525
+00:58:28,149 --> 00:58:35,389
+they would just be gray dots around you so that you have kind of an idea of where you are in terms of revenue and in terms of sales numbers,
+
+526
+00:58:35,869 --> 00:58:42,269
+so that you have a basis to discuss this with this, your manager, without stepping on the toes of your colleagues who are in there.
+
+527
+00:58:42,549 --> 00:58:49,349
+Right. And, uh, I see this as kind of a similar example, uh,
+
+528
+00:58:49,669 --> 00:58:57,389
+where the resolution of actually being able to tell these three apart from each other may not be needed.
+
+529
+00:59:03,109 --> 00:59:08,309
+But if there's like a almost like a blind scatterplot, then answer me this.
+
+530
+00:59:09,349 --> 00:59:12,750
+How does that highlight Europe. It does.
+
+531
+00:59:13,149 --> 00:59:16,899
+They're No. No, exactly.
+
+532
+00:59:18,059 --> 00:59:20,940
+Worried about, uh, misrepresenting the data?
+
+533
+00:59:21,419 --> 00:59:32,459
+So, I mean, then you need at least to, I guess, uh, reduce the, uh, saturation of these bubbles or something like this to, to kind of, you know,
+
+534
+00:59:32,619 --> 00:59:40,420
+make them a little bit more grayish and take out the color fullness from them so that Europe still kind of jumps out among the rest of them.
+
+535
+00:59:41,099 --> 00:59:49,260
+Yeah. Good. We continue this, uh, later in the semester whenever we have a few minutes to spare.
+
+536
+00:59:50,379 --> 00:59:54,299
+Uh, because I have a couple more of those. And next week.
+
+537
+00:59:55,019 --> 01:00:02,179
+Very important. You need to have your group formed. Ideally, you also have already signed up in bright space for a group slot.
+
+538
+01:00:03,139 --> 01:00:10,219
+Yeah, not everyone has done that yet. And you have your data set and your task ready.
+
+539
+01:00:10,699 --> 01:00:13,739
+So what is it that you actually want to do with that data set?
+
+540
+01:00:14,259 --> 01:00:18,939
+Do you want to compare it to another data set? Do you want to be able to slice and dice it?
+
+541
+01:00:19,059 --> 01:00:24,860
+Do you want to make an explorative interface that allows the reader to look into the data by themselves?
+
+542
+01:00:25,579 --> 01:00:29,699
+To you want to make an overview visualization?
+
+543
+01:00:30,539 --> 01:00:35,500
+What is it? Who is your audience? Your intended audience? What's your intended output device?
+
+544
+01:00:36,299 --> 01:00:41,539
+All of these constraints that we have talked about in our first session when we discussed with Jimmy.
+
+545
+01:00:42,299 --> 01:00:49,139
+Yeah. You now need to get clear for yourself and for your project at the latest by next Wednesday.
+
+546
+01:00:50,940 --> 01:00:59,860
+Yeah. So then I'll see you all on Monday for our lecture on visualization design, where we go through the theory of how to design a visualization.
+
+547
+01:01:00,500 --> 01:01:05,619
+And then on Wednesday we get into practice of doing this for your projects.
+
+548
+01:01:06,779 --> 01:01:09,179
+Thank you very much. Have a nice day. Bye bye.
+

@@ -1,0 +1,3788 @@
+1
+00:00:00,150 --> 00:00:11,820
+Good morning everybody. Good morning. So program for this week we will be looking into data preprocessing specifically geared
+
+2
+00:00:11,820 --> 00:00:17,250
+towards visualization and vice versa visualization geared towards pre-processing.
+
+3
+00:00:18,149 --> 00:00:30,309
+And then in on on Wednesday we will be having our big show of the uh, what's it called, the black head visualizations.
+
+4
+00:00:30,389 --> 00:00:41,069
+So in the third hour today, you are going to prepare together with your project group a visualization that is intentionally misleading,
+
+5
+00:00:41,309 --> 00:00:48,539
+like s misleading as it gets. Yeah. I will, uh, say everything about this once we get there.
+
+6
+00:00:48,899 --> 00:00:52,350
+Um, that would be the different categories. You can win prizes.
+
+7
+00:00:52,739 --> 00:00:59,079
+It is just for you to get it all out of your system and to be as evil as possible, at least once in your life.
+
+8
+00:00:59,099 --> 00:01:03,149
+Your unethical. Yeah. Uh, visualization.
+
+9
+00:01:03,390 --> 00:01:07,829
+That's our goal for this week. Try to do your worst.
+
+10
+00:01:08,189 --> 00:01:13,889
+Yeah. Um, so that's what we are going to to start preparing in the third hour and then, uh,
+
+11
+00:01:13,890 --> 00:01:22,859
+showcasing on on Wednesday in the session and of course, discussing trying to do visualization critique on each other's submissions.
+
+12
+00:01:25,420 --> 00:01:29,079
+Today. Um, I have in.
+
+13
+00:01:29,619 --> 00:01:39,699
+Yeah, an appointment at noon, because I'm sharing a defense today, so I won't be able to hold office hours today.
+
+14
+00:01:41,229 --> 00:01:46,359
+If you have anything urgent that you want to discuss, then please send me an email.
+
+15
+00:01:46,359 --> 00:01:52,540
+I'm happy to make, uh, appointments out of the usual, uh, outside of the usual office hours.
+
+16
+00:01:53,229 --> 00:01:55,329
+Or just come in next week.
+
+17
+00:01:56,199 --> 00:02:06,279
+Also, that means that I have to be over at the computer science, like noon or shortly after noon, which means that I'm really in a in a hassle.
+
+18
+00:02:06,369 --> 00:02:13,899
+So I have a big ask for you if it would be okay if we shorten the breaks today to ten
+
+19
+00:02:13,900 --> 00:02:19,750
+minutes so that we can end ten minutes early and then everything will run smoothly.
+
+20
+00:02:20,049 --> 00:02:23,169
+Yeah, perfect. Okay. Thank you very much. There's a question.
+
+21
+00:02:28,539 --> 00:02:36,460
+That is completely up to you. There are prizes, um, depending on how effective you are in this third hour today.
+
+22
+00:02:37,150 --> 00:02:41,319
+You can of course, just submit what you accomplished then.
+
+23
+00:02:41,680 --> 00:02:46,749
+Um, but, you know, if you really want to tweak the [INAUDIBLE] out of your, uh,
+
+24
+00:02:46,750 --> 00:02:52,210
+visualization, if you want to polish it further, I'm not holding you back.
+
+25
+00:02:53,019 --> 00:03:00,249
+Yeah, but the idea is, of course, at least to give you the 45 minutes here today so that you don't have to do it all at home.
+
+26
+00:03:00,519 --> 00:03:09,699
+And, uh, to help you bootstrap, uh, a little, uh, so that I guess you can then divvy up the work and do whatever is left, uh, by yourselves.
+
+27
+00:03:10,239 --> 00:03:13,629
+Yeah. So it should not be an additional burden.
+
+28
+00:03:13,659 --> 00:03:19,090
+That's the idea, right? It's a fun exercise, not something that comes on top of your project and everything else.
+
+29
+00:03:19,989 --> 00:03:28,659
+Good. More questions. If that's not the case, then let's start with our quiz.
+
+30
+00:03:29,479 --> 00:03:37,699
+The, uh, link is in the. Brightspace and the code is on the blackboard.
+
+31
+00:03:37,699 --> 00:03:40,759
+And let me just get this started here.
+
+32
+00:03:44,099 --> 00:03:49,939
+Here we go. Where we go here. First question.
+
+33
+00:03:56,429 --> 00:03:59,489
+Which of these tasks is unipolar?
+
+34
+00:04:00,449 --> 00:04:05,129
+Let's take a look. Query. Look up. Undo or add.
+
+35
+00:04:22,250 --> 00:04:33,329
+Okay. Well done. Yes. So look up undo at all all bipolar task, meaning there is a natural opposite to that.
+
+36
+00:04:33,569 --> 00:04:37,019
+Look up. You remember inverse look up. Yeah.
+
+37
+00:04:37,019 --> 00:04:43,980
+So looking from the data context into the data content and vice versa.
+
+38
+00:04:44,669 --> 00:04:50,249
+Undo. Redo add. Remove for query.
+
+39
+00:04:50,459 --> 00:04:53,660
+There is no such task. Now there is no query.
+
+40
+00:04:53,669 --> 00:04:57,059
+Or there's no opposite to querying something.
+
+41
+00:04:58,169 --> 00:05:01,699
+Yeah. And yes I know you are filtering and you will remove stuff again.
+
+42
+00:05:01,839 --> 00:05:10,300
+Yeah, yeah. But like in all for all yeah purposes, this, uh, query is a unipolar task.
+
+43
+00:05:10,319 --> 00:05:13,920
+You will not find anyone in the literature saying otherwise.
+
+44
+00:05:16,699 --> 00:05:21,350
+Good questions about this. And let's compare.
+
+45
+00:05:23,349 --> 00:05:27,619
+The hustler. Look at that. Okay.
+
+46
+00:05:31,659 --> 00:05:34,719
+Next question. Question number two.
+
+47
+00:05:40,269 --> 00:05:49,779
+Which of these is not a guiding visualization design principle intuitive design, reactive design, ethical design or deliberate design?
+
+48
+00:06:06,209 --> 00:06:11,589
+Yep. Exactly. So there were four guiding design principles.
+
+49
+00:06:12,289 --> 00:06:16,599
+Now, we started with the one that's missing here in the list, which was functional design.
+
+50
+00:06:17,229 --> 00:06:21,789
+Yeah. First and foremost we want our visualization to function as it should.
+
+51
+00:06:22,060 --> 00:06:27,310
+Yeah. Form follows function. Uh, already the powerhouse, uh, people said.
+
+52
+00:06:27,310 --> 00:06:31,110
+Right. So function is like our most important tenant.
+
+53
+00:06:31,120 --> 00:06:35,920
+If it doesn't function, you can throw it in the garbage. Yes, it looks nice, but it doesn't function right.
+
+54
+00:06:36,310 --> 00:06:39,430
+So what? So functional design was the first one.
+
+55
+00:06:39,759 --> 00:06:45,639
+The next one was deliberate design. Everything in our visualization is there for a purpose.
+
+56
+00:06:46,250 --> 00:06:55,989
+Yeah. If I can point to any of the design decisions of the parts of the design, say, why is it there, you better have a good answer, right?
+
+57
+00:06:55,990 --> 00:07:00,490
+In the same way, as a mechanical engineer who builds a gearbox, there should not be,
+
+58
+00:07:00,789 --> 00:07:05,199
+you know, this this extra gear in there that has no just for for good measure.
+
+59
+00:07:05,259 --> 00:07:08,620
+Right. I just put it there. Uh, no. Exactly.
+
+60
+00:07:08,649 --> 00:07:16,810
+You work the same way as a mechanical engineer would work, where every piece in that gearbox has its function has its role.
+
+61
+00:07:17,109 --> 00:07:25,239
+And the same goes for a good visualization. And by the way, the same also goes for a good project report.
+
+62
+00:07:25,419 --> 00:07:30,849
+The same goes for a good presentation. There should not be any fluff in there that should.
+
+63
+00:07:30,849 --> 00:07:33,909
+Everything should serve a purpose, should serve a function.
+
+64
+00:07:36,060 --> 00:07:42,839
+Then we had intuitive design. The visualization should not be more complex than the underlying data.
+
+65
+00:07:44,939 --> 00:07:51,959
+And then ethical design that we are. That we are not misleading with our visualization.
+
+66
+00:07:52,500 --> 00:08:06,209
+That we follow the visualization, the data, wherever it leads to that we are a, um, I guess it kind of we see ourselves as as lawyers of the data.
+
+67
+00:08:06,239 --> 00:08:09,629
+Right? So that's what the data says. That's what I bring out.
+
+68
+00:08:09,659 --> 00:08:13,259
+Yeah. I'm not bringing out anything that's not in the data. That's not my job.
+
+69
+00:08:13,529 --> 00:08:16,740
+That would be unethical and reactive design.
+
+70
+00:08:17,579 --> 00:08:23,160
+It's just something, you know, from web design or whatnot that you or app design that you really like to have that,
+
+71
+00:08:23,519 --> 00:08:28,199
+you know, is, uh, changes with different form factors of the screen and whatnot.
+
+72
+00:08:28,589 --> 00:08:35,639
+Uh, that's kind of a nice to have, right. But already when you have a static visualization, it can really be a guiding visualization principle,
+
+73
+00:08:35,639 --> 00:08:39,960
+because if it's static, there's nothing reactive about it. Questions.
+
+74
+00:08:41,610 --> 00:08:44,690
+Again, the four guiding design principles.
+
+75
+00:08:44,699 --> 00:08:48,869
+Yeah. Most important slide from last lecture. Make sure to revisit that.
+
+76
+00:08:59,240 --> 00:09:02,320
+Okay. Next question.
+
+77
+00:09:09,029 --> 00:09:13,679
+How to create a continuous to create continuous data from point wise data.
+
+78
+00:09:14,159 --> 00:09:20,460
+You can use a linear interpolation, use inverse distance weighting, stratified sampling or hierarchical clustering.
+
+79
+00:09:34,720 --> 00:09:42,360
+Okay? Yes. Good. You can clearly see the two terms that are only part of today's lecture.
+
+80
+00:09:42,379 --> 00:09:48,769
+So no one knew what they are. That's wonderful. Uh, we're going to talk about stratified sampling and hierarchical clustering.
+
+81
+00:09:48,980 --> 00:09:56,600
+A little later today when we, uh, interpolate pointwise data into continuous data,
+
+82
+00:09:56,600 --> 00:10:00,590
+then we use inverse distance weighting or the shepherd's interpolation.
+
+83
+00:10:01,610 --> 00:10:05,299
+And what the shepherd's interpolation did is it took the k nearest neighbors of the
+
+84
+00:10:05,299 --> 00:10:11,059
+point for which we want to interpolate a value looks for the k nearest neighbors,
+
+85
+00:10:11,059 --> 00:10:18,950
+wherever those measuring stations or measurement points are, and then it uses a weighted average of these,
+
+86
+00:10:19,279 --> 00:10:23,329
+and these weights are inversely proportional to the distance.
+
+87
+00:10:23,329 --> 00:10:32,179
+So the further away one of those k nearest neighbors is, the lesser influence that value will have on that average that I'm forming.
+
+88
+00:10:32,179 --> 00:10:36,289
+And the closer it is, the higher its influence on that average.
+
+89
+00:10:36,769 --> 00:10:40,639
+Yeah. That was the principal idea behind Shepherd's interpolation.
+
+90
+00:10:43,679 --> 00:10:47,769
+Questions about this. All right.
+
+91
+00:10:51,120 --> 00:10:57,950
+So the hustler. What's up? Okay.
+
+92
+00:10:58,069 --> 00:11:01,639
+Libby takes over. Next question.
+
+93
+00:11:10,649 --> 00:11:16,919
+What task is shown here? Is it a comparison task?
+
+94
+00:11:17,000 --> 00:11:20,889
+A look up task. Relation seeking task on inverse comparison.
+
+95
+00:11:33,819 --> 00:11:37,349
+I know that's a tough one, I know. Okay.
+
+96
+00:11:37,360 --> 00:11:43,870
+Well done. Wow. Good. So comparison would look something like this.
+
+97
+00:11:45,159 --> 00:11:49,779
+Potato number one. Potato number two. This is our data context.
+
+98
+00:11:51,219 --> 00:11:58,179
+This is our data content. And if we want to compare two items.
+
+99
+00:11:59,500 --> 00:12:12,669
+And we look first up the values. And then we compare these values to find their relation.
+
+100
+00:12:15,839 --> 00:12:19,099
+There would be a comparison task and look. Task.
+
+101
+00:12:19,870 --> 00:12:26,899
+Where's my. A robot task was already kind of part of this.
+
+102
+00:12:26,990 --> 00:12:31,350
+A lookup task is. This?
+
+103
+00:12:31,860 --> 00:12:38,519
+Yeah. So I have given a particular point in space and time, and I want to know which value was measured there.
+
+104
+00:12:40,230 --> 00:12:49,169
+Inverse comparison. That is, of course again.
+
+105
+00:12:50,809 --> 00:13:03,679
+I have two data items. And for an inverse comparison, I have given two values.
+
+106
+00:13:03,679 --> 00:13:07,190
+Two data values. Yeah. So I do two inverse lookups.
+
+107
+00:13:09,500 --> 00:13:14,389
+To see. Okay. Where in the data context do these values occur.
+
+108
+00:13:14,809 --> 00:13:21,139
+And then I compare. These two values with each other.
+
+109
+00:13:21,799 --> 00:13:35,539
+The example we had for inverse comparison was something like, um, how long did it take for the Apple stock to reach $200 after it reached?
+
+110
+00:13:36,049 --> 00:13:44,809
+I don't know, $100, something like that. So you have the first time it reaches $100, the first time it reaches $200.
+
+111
+00:13:45,949 --> 00:13:50,539
+You look, where in time was that or when and time was that, and then you look okay.
+
+112
+00:13:50,539 --> 00:13:55,470
+What's the. Yeah. What's the relation between these two time points?
+
+113
+00:13:55,980 --> 00:14:08,409
+That's an inverse comparison. This one is a religion seeking task, meaning we have given a particular relation s and we want to know.
+
+114
+00:14:11,389 --> 00:14:20,580
+Where it happens. Yeah. So let's take all of us here as the data set.
+
+115
+00:14:21,029 --> 00:14:27,330
+Yeah. The relation would be, uh, lives within.
+
+116
+00:14:28,360 --> 00:14:36,970
+200m of the other person. So I would look up there in the data content.
+
+117
+00:14:37,629 --> 00:14:42,610
+All of our, um, yeah, all of our addresses where we live.
+
+118
+00:14:43,569 --> 00:14:51,619
+And then I. Look for where this relation is met, living within 200m of each other.
+
+119
+00:14:52,099 --> 00:14:56,149
+And then I go over to the data context and look at the names.
+
+120
+00:14:56,539 --> 00:14:59,690
+So who are these persons that are living so closely together.
+
+121
+00:15:00,110 --> 00:15:05,599
+Yeah. So that would be an inverse relation seeking or a relation seeking.
+
+122
+00:15:05,599 --> 00:15:12,439
+I have the relation. And uh and I now seek all the points that adhere to it.
+
+123
+00:15:15,319 --> 00:15:20,419
+Good questions about this. You may want to revisit those slides again.
+
+124
+00:15:20,750 --> 00:15:28,340
+The beauty of the Andrea framework is that it ties in directly with our data abstraction of data context and data content.
+
+125
+00:15:28,370 --> 00:15:33,740
+No other task frameworks do that. That's why I chose this because it has this nice connection.
+
+126
+00:15:34,009 --> 00:15:38,779
+So once you have figured out what data, content and data context is in your project,
+
+127
+00:15:39,229 --> 00:15:44,199
+then you can also formulate the task in this way and say, okay, what am I looking up?
+
+128
+00:15:44,209 --> 00:15:48,699
+Am I looking up from the values, from the data content into the data context or vice versa?
+
+129
+00:15:48,709 --> 00:15:52,879
+Or am I looking for relations? Or what is it really that I'm trying to do here?
+
+130
+00:15:55,569 --> 00:15:59,509
+Good. And let's see. Again.
+
+131
+00:15:59,539 --> 00:16:12,179
+It was a hard question. I'm aware of that. All right, last question.
+
+132
+00:16:14,689 --> 00:16:27,039
+If it ever comes up there. Which one of these is not a step of the design activity framework?
+
+133
+00:16:27,129 --> 00:16:30,850
+Make, understand, evaluate or ideate.
+
+134
+00:16:48,269 --> 00:16:54,330
+Huh? Look at that. So that design activity framework had four steps.
+
+135
+00:16:54,959 --> 00:17:02,639
+The first step was the understand step, where we try to understand the domain situation and generate a,
+
+136
+00:17:03,329 --> 00:17:05,940
+I guess, a description of the visualization problem.
+
+137
+00:17:06,240 --> 00:17:13,440
+Ideally a bit of a formalized or generalized description in the form of a data and task abstraction.
+
+138
+00:17:14,129 --> 00:17:17,859
+Then once we have that, we start ideating.
+
+139
+00:17:17,879 --> 00:17:21,119
+Second step. Yeah five design sheets method.
+
+140
+00:17:21,149 --> 00:17:30,449
+You've done this in the session. Yeah. So you take your visualization problem and you try to generate lo fi mockups or prototypes.
+
+141
+00:17:31,230 --> 00:17:36,630
+Once you have these lo fi prototypes, you can start the make step.
+
+142
+00:17:36,799 --> 00:17:44,579
+Yeah. So you choose one and you build a hi fi prototype from it that still does not have like live data.
+
+143
+00:17:44,579 --> 00:17:52,349
+And it's not, you know, no undo redo and all this stuff, but it has the basic visualization functionality and you can show this to actual users.
+
+144
+00:17:52,769 --> 00:17:56,190
+And after the make step, once you have fine tuned your design,
+
+145
+00:17:56,519 --> 00:18:02,250
+you can have the deploy step where you then take your design and then you actually put it into production,
+
+146
+00:18:02,430 --> 00:18:05,720
+which could mean a complete reimplementation of that prototype.
+
+147
+00:18:05,730 --> 00:18:08,819
+Yeah, depending on where you want to place it.
+
+148
+00:18:09,450 --> 00:18:17,630
+Evaluation is not an explicit step in the design activity framework, but it is embedded in each step.
+
+149
+00:18:17,639 --> 00:18:27,629
+If you recall Munster's nested model where I showed you for each, I guess, uh, transition from one layer to the next layer in the model.
+
+150
+00:18:27,639 --> 00:18:38,249
+So when we go from the domain situation to the, uh, data and task abstraction, there was already the first form of evaluation in the form of,
+
+151
+00:18:38,639 --> 00:18:45,929
+uh, of, of interviews in the form of questionnaires, etc., to kind of find out did we abstract it right?
+
+152
+00:18:46,559 --> 00:18:49,650
+Then that was the next step where we.
+
+153
+00:18:49,649 --> 00:18:56,729
+Idiot. Yeah. And that was then going from the data and task abstraction to the visual encoding and interaction idiom.
+
+154
+00:18:57,210 --> 00:19:08,609
+And that was then again where we could evaluated by of course, looking at first principles, uh, showing it to the stakeholders, etc. and so forth.
+
+155
+00:19:08,619 --> 00:19:15,329
+So for each of these steps, that valuation is kind of build in and you backtrack your steps in case the evaluation failed.
+
+156
+00:19:15,329 --> 00:19:22,470
+So you see that something isn't working because you of course want to spot something that isn't working as early as possible in this process.
+
+157
+00:19:22,980 --> 00:19:28,769
+If you spot it after you have deployed it, then you have already sunk in a lot of hours and cost into the project.
+
+158
+00:19:29,009 --> 00:19:38,910
+Of course, you want to spot it as early as possible, so that you can make changes without having to undo too much of the work you have done already.
+
+159
+00:19:40,369 --> 00:19:44,670
+Questions about this. All right.
+
+160
+00:19:46,279 --> 00:19:50,180
+Then. Let's see who our winner is.
+
+161
+00:19:56,419 --> 00:19:59,469
+Looks like Yelp. So who needs help?
+
+162
+00:19:59,679 --> 00:20:03,399
+Yup. Yeah. Congratulations. Mhm.
+
+163
+00:20:05,200 --> 00:20:09,519
+All right. That was our quick recap.
+
+164
+00:20:11,059 --> 00:20:16,759
+Let's move this over. Honor the way. So let's talk data pre-processing.
+
+165
+00:20:19,109 --> 00:20:22,500
+We are here. Almost done with the first half of the semester.
+
+166
+00:20:23,009 --> 00:20:31,170
+You may not have noticed it, but there's quite a lot of contents that I have thrown at you, uh, over the previous weeks.
+
+167
+00:20:31,450 --> 00:20:40,470
+Yeah. So it stacks up quickly. Data pre-processing should usually be kind of the first step.
+
+168
+00:20:41,539 --> 00:20:50,089
+But at least in the past, I've tried this to actually cover the visualization pipeline in order, and it didn't go so well because,
+
+169
+00:20:50,119 --> 00:20:55,430
+you know, students arriving here at this lecture, they want to hear something about visualization.
+
+170
+00:20:56,210 --> 00:21:01,460
+And then if you start off with data pre-processing, you get these blank looks.
+
+171
+00:21:01,759 --> 00:21:04,430
+So I moved the data pre-processing,
+
+172
+00:21:04,429 --> 00:21:13,429
+which would be the analysis and possibly the filter stage of the data of the this pipeline to the to the end of this, uh, half of the semester.
+
+173
+00:21:15,389 --> 00:21:18,719
+Why should we talk about pre-processing? Well.
+
+174
+00:21:20,720 --> 00:21:27,380
+Often. Uh, you have, um, the issue that you get data.
+
+175
+00:21:28,069 --> 00:21:31,579
+You don't know much about. Yeah. You are not an expert.
+
+176
+00:21:31,579 --> 00:21:34,909
+People say, here's my data. Please visualize it for me. Okay. All right.
+
+177
+00:21:34,909 --> 00:21:38,049
+Yeah. Is it clean? Yeah, of course my data is clean. Yeah.
+
+178
+00:21:38,059 --> 00:21:43,339
+Okay. So you start and then you look at the data.
+
+179
+00:21:43,339 --> 00:21:46,430
+Here is a parallel coordinates visualization.
+
+180
+00:21:46,609 --> 00:21:53,749
+You've seen this already. We will be talking about parallel coordinates in depth uh in the second half of the semester.
+
+181
+00:21:53,750 --> 00:22:00,380
+So if you are not uh, if you're a bit puzzled of what's going on here, don't worry, we'll cover that.
+
+182
+00:22:02,059 --> 00:22:06,500
+Basically what you have here are all the different attributes in the data.
+
+183
+00:22:06,950 --> 00:22:14,569
+On one quantitative axis, you could say also that goes from the minimum value to the maximum value.
+
+184
+00:22:15,109 --> 00:22:18,289
+And then you connect with a polyline your observations. Right.
+
+185
+00:22:18,289 --> 00:22:26,660
+So uh, whatever you you observed in one measurement, you just connect with one of these, uh, strokes of lines there.
+
+186
+00:22:28,259 --> 00:22:32,369
+This is a very nice visualization to take a look at your data.
+
+187
+00:22:32,939 --> 00:22:36,419
+If you don't know anything about it, and if it's quantitative, of course.
+
+188
+00:22:37,470 --> 00:22:46,019
+Why? Because you will immediately see that there are certain things that stick out that seem kind of implausible.
+
+189
+00:22:46,409 --> 00:22:51,359
+Yeah. So for example, you have here, uh, the oxygen levels.
+
+190
+00:22:51,539 --> 00:22:59,999
+So what this data is maybe I should explain this first. Um, this is maritime data from some oceanographic institute.
+
+191
+00:23:00,000 --> 00:23:07,409
+So what they do is they, uh, have this, uh, boat, this research vessel, and that travels, I don't know,
+
+192
+00:23:07,409 --> 00:23:15,839
+every other week, it travels the same route across the Baltic and takes measurements in certain intervals.
+
+193
+00:23:15,869 --> 00:23:20,039
+So they have these probes that they let down into the, uh, sea,
+
+194
+00:23:20,039 --> 00:23:25,650
+and then they measure the temperature and the oxygen levels and, uh, uh, salinity and whatnot.
+
+195
+00:23:26,009 --> 00:23:31,339
+And they do this. Uh, regularly so that they can kind of.
+
+196
+00:23:31,849 --> 00:23:38,210
+Yeah, kind of find out how the Baltic Sea is doing and, uh, whether there are any issues, etc.
+
+197
+00:23:38,929 --> 00:23:44,689
+So that's what this data here is. So you see that they have your oxygen levels of 100%.
+
+198
+00:23:45,829 --> 00:23:50,569
+Which of course can be even if the center was up in the air.
+
+199
+00:23:50,599 --> 00:23:57,259
+There is not 100% oxygen in the air, so there is immediately something that sticks out to you where you say,
+
+200
+00:23:57,259 --> 00:24:02,390
+okay, you know, what's what's going on there? What's what's this? Salinity.
+
+201
+00:24:02,419 --> 00:24:07,549
+100%. Right? I mean, that's a solid block of salt that we're talking about here.
+
+202
+00:24:07,579 --> 00:24:13,730
+Yeah. Again, implausible. Temperature 110 degrees.
+
+203
+00:24:13,899 --> 00:24:17,599
+Yeah. Boiling temperatures. Again, something we say. Okay. This can't be.
+
+204
+00:24:19,089 --> 00:24:23,710
+Now you talk to the guys who gave you the data and they like, yeah, no, no, it's clean data.
+
+205
+00:24:23,740 --> 00:24:27,579
+This is how we always mark our missing values. All right.
+
+206
+00:24:27,730 --> 00:24:35,230
+Thank you for not telling me. Right. I mean, this could have majorly screwed up your visualization because if you have temperatures,
+
+207
+00:24:35,470 --> 00:24:43,660
+a few temperatures here in the hundreds, all the meet, all the interesting values are squished down into this small section down here.
+
+208
+00:24:45,039 --> 00:24:49,660
+If I had known that I could actually remove this 100, that this is not a valid measurement.
+
+209
+00:24:50,379 --> 00:24:57,539
+Then of course I can use the full access for for this interesting part of the actual measured values,
+
+210
+00:24:57,819 --> 00:25:08,200
+which currently are completely indiscernible down there. So it is important to take a look at your raw data just to kind of find these things
+
+211
+00:25:08,199 --> 00:25:13,269
+out and be able to ask these clarifying questions to whoever gave you your data.
+
+212
+00:25:15,319 --> 00:25:20,420
+And we have not done any preprocessing yet. Right. This is just the first look.
+
+213
+00:25:21,409 --> 00:25:25,489
+Sometimes you can do pre-processing. Yeah. Here's a nice story.
+
+214
+00:25:26,449 --> 00:25:27,919
+Data entered by humans.
+
+215
+00:25:28,250 --> 00:25:34,609
+Human data entry is such a common problem that symptoms of it are mentioned in at least ten of the other issues described here.
+
+216
+00:25:35,029 --> 00:25:40,430
+There is no worse way to screw up data than to let a single human type it in without validation.
+
+217
+00:25:40,609 --> 00:25:45,680
+For example, I once acquired the complete dog licensing database for Cook County, Illinois.
+
+218
+00:25:46,279 --> 00:25:50,420
+Instead of requiring the person registering their dog to choose a breed from a list,
+
+219
+00:25:50,629 --> 00:25:53,959
+the creators of the system had simply given them a text field to type it in.
+
+220
+00:25:54,649 --> 00:25:58,639
+As a result, the database contained at least 250 spellings of Chihuahua.
+
+221
+00:25:59,359 --> 00:26:03,349
+Even with the best tools available data, this message can't be saved.
+
+222
+00:26:03,769 --> 00:26:11,420
+They are effectively meaningless. This is not that important with dog data, but you don't want it happening with wounded soldiers or stock takers.
+
+223
+00:26:11,449 --> 00:26:16,699
+Beware human entered data. Yeah. So, a tale from the trenches.
+
+224
+00:26:17,179 --> 00:26:20,299
+Um. You run into these issues.
+
+225
+00:26:21,169 --> 00:26:25,969
+And I've had student projects running into these issues during the course.
+
+226
+00:26:26,169 --> 00:26:31,489
+Yeah, where they chose a data set that in the end turned on. Maybe it wasn't such a great choice.
+
+227
+00:26:31,639 --> 00:26:37,189
+Yeah. So again, careful with human entered data in this case.
+
+228
+00:26:38,480 --> 00:26:43,700
+Often. You can also have too many data to make a decent visualization of it.
+
+229
+00:26:44,809 --> 00:26:53,480
+Again, think of the filtering step in the visualization pipeline that's not only there to reduce the data to the ones that you actually want to see,
+
+230
+00:26:53,480 --> 00:26:56,779
+but also to reduce the data in case it's too many.
+
+231
+00:26:57,259 --> 00:27:07,339
+What you will see here is all the crimes on the crime spots in Philadelphia in a 7 to 8 year time range there.
+
+232
+00:27:07,730 --> 00:27:13,190
+So whenever a crime happened in Philadelphia they put a dot on the map.
+
+233
+00:27:13,189 --> 00:27:18,679
+It's a so called dot map. We will talk about maps also in the second half of the semester.
+
+234
+00:27:18,679 --> 00:27:26,179
+Some more you can see if you put all of that data into the uh, map on the left side here,
+
+235
+00:27:26,750 --> 00:27:31,609
+that, I mean, it looks like Philadelphia is completely crime riddled, right?
+
+236
+00:27:31,639 --> 00:27:36,019
+I mean, there is just no safe place to buy property that it's just not I mean, you know,
+
+237
+00:27:36,259 --> 00:27:42,529
+no matter where you go, you're going to get stabbed or dragged or beaten to pulp or whatever, right?
+
+238
+00:27:42,529 --> 00:27:48,019
+So of course, that is a misrepresentation of the underlying data.
+
+239
+00:27:48,019 --> 00:27:52,910
+It's just due to having so many data points that they completely over plot each other.
+
+240
+00:27:53,119 --> 00:27:56,930
+And you can make out the differences in density anymore.
+
+241
+00:27:57,679 --> 00:28:06,409
+If you instead sample the data and you see that on the left it says 700,000 data points.
+
+242
+00:28:06,409 --> 00:28:14,839
+On the right, it's only a little more than 5000 data points that are well chosen though, and this is a particular sampling mechanism used here.
+
+243
+00:28:16,250 --> 00:28:22,039
+Then you can suddenly see these differences in the density and the crime densities.
+
+244
+00:28:22,039 --> 00:28:26,389
+Right. You can see that there is this, uh, place downtown or whatever.
+
+245
+00:28:26,389 --> 00:28:31,309
+Yeah. Which doesn't look good. Uh, and then maybe along this street here.
+
+246
+00:28:31,730 --> 00:28:37,490
+Um, but apart from that, I mean, you have here in the suburbs, uh, it looks pretty decent.
+
+247
+00:28:38,459 --> 00:28:48,809
+So. Sampling or reduction of the data is an important aspect that you may need to carry out to bring out anything at all.
+
+248
+00:28:49,589 --> 00:28:56,730
+Yeah, it's not about showing each and every individual data items, it's about showing that insight from the data.
+
+249
+00:28:56,759 --> 00:28:59,970
+Yeah. Remember information visualization versus data visualization.
+
+250
+00:29:00,449 --> 00:29:06,809
+You could say this is it here again right. We have data on the left and information on the right.
+
+251
+00:29:09,379 --> 00:29:18,409
+So. I'm going to give you my view on data pre-processing, which consists of three stages.
+
+252
+00:29:19,639 --> 00:29:29,099
+Data profiling. This is the first stage when we sometimes don't even have the data yet, where we need to find out how can we get it?
+
+253
+00:29:29,119 --> 00:29:36,619
+How much can we get and where? Once you got it, you want to then validate the data and see okay.
+
+254
+00:29:36,889 --> 00:29:41,689
+Is it you know, is it complete? Um, are the duplicates in there?
+
+255
+00:29:42,470 --> 00:29:45,650
+Do I have, uh, values that seem fishy?
+
+256
+00:29:47,659 --> 00:29:52,159
+Then the second stage is the data wrangling. So once you have found out what's that?
+
+257
+00:29:52,159 --> 00:29:55,519
+There is something wrong with your data that you have data quality issues.
+
+258
+00:29:55,970 --> 00:30:00,500
+You need to fix them. And that's what the data wrangling step does.
+
+259
+00:30:00,619 --> 00:30:08,069
+So this is about, uh, checking for correctness and fixing fuzing potentially data also from multiple sources.
+
+260
+00:30:08,089 --> 00:30:11,599
+I'm not going to talk about this too much. This is more of a database question.
+
+261
+00:30:12,049 --> 00:30:16,549
+Uh, but this is also where it comes in so that you can kind of double check.
+
+262
+00:30:18,039 --> 00:30:23,839
+And then once you have your cleaned data, you are still not done.
+
+263
+00:30:23,859 --> 00:30:28,390
+You need to do a data transformation or reduction in case the data is too large.
+
+264
+00:30:29,049 --> 00:30:33,490
+So this is then where the sampling or potentially also aggregation comes into play.
+
+265
+00:30:34,689 --> 00:30:39,779
+And then only then you're ready to visualize this.
+
+266
+00:30:40,329 --> 00:30:50,349
+These stages I have, uh, taken loosely, I have to admit, uh, from this paper, the, uh, Kendall, um, in 2011.
+
+267
+00:30:50,740 --> 00:30:57,430
+So it's, uh, it's a pretty, I guess, logical pipeline to go through when thinking about data pre-processing.
+
+268
+00:30:59,559 --> 00:31:05,130
+Let's start with data profiling. So. Data profiling.
+
+269
+00:31:06,049 --> 00:31:15,680
+Is the process of diagnosing a new or otherwise unknown data set for its access modalities and data space characteristics.
+
+270
+00:31:17,730 --> 00:31:25,680
+Access modalities means that in many practical cases, you are not allowed to get the full data set.
+
+271
+00:31:27,500 --> 00:31:31,069
+For various reasons GDPR reasons, for example.
+
+272
+00:31:31,679 --> 00:31:39,909
+Yeah. Or confidentiality reasons if it's an industrial data set or if you are allowed to get the full data set,
+
+273
+00:31:39,919 --> 00:31:46,069
+you are not allowed to get the actual values, but, uh, you get it in an anonymized version,
+
+274
+00:31:46,069 --> 00:31:53,029
+possibly also in an obfuscated version where there is a little noise that they have added onto all
+
+275
+00:31:53,029 --> 00:31:58,910
+the values so that you cannot backtrack their individual operations in the company or whatnot.
+
+276
+00:32:02,199 --> 00:32:12,489
+This sounds strange, but I've met PhD students who have done their PhD on, uh, analyzing the what's the called?
+
+277
+00:32:13,539 --> 00:32:24,339
+Not not tires to the wheels, I guess, of the, uh, passenger cars from the German railway.
+
+278
+00:32:24,669 --> 00:32:33,639
+Uh, so they have analyzed these wheels because there was an issue while back where they had these, uh, micro fissures and then suddenly,
+
+279
+00:32:33,639 --> 00:32:39,819
+you know, the they needed to detect them early so that the wheel doesn't break along the way and the train derails.
+
+280
+00:32:41,169 --> 00:32:44,949
+So there was this guy who had to analyze this data, but he was not given the data.
+
+281
+00:32:45,859 --> 00:32:47,599
+Because that was a top secret.
+
+282
+00:32:47,809 --> 00:32:54,740
+So he was given something else instead some synthetic data, something that they kind of made up and said, analyze this instead.
+
+283
+00:32:54,740 --> 00:33:02,240
+And when your method works on this, then we can also, in secret, use your method on our secret data that you are not getting.
+
+284
+00:33:02,839 --> 00:33:07,640
+And the same may be for visualization that you develop.
+
+285
+00:33:07,879 --> 00:33:15,389
+So you are tasked to develop a visualization, but you are never going to see the actual data that it's going to to visualize.
+
+286
+00:33:15,429 --> 00:33:22,639
+Yeah, you might be given some fake data or something like this to build around it, but uh, the actual data may not be there.
+
+287
+00:33:23,209 --> 00:33:27,589
+So access modalities can be an issue that you need to be aware of.
+
+288
+00:33:27,619 --> 00:33:36,619
+Yeah. Those of you who have looked into doing their course project with the Spotify API or with the Twitter API will
+
+289
+00:33:36,619 --> 00:33:44,509
+already have run into this issue that you only have so many queries in so many hours that you can that you can issue.
+
+290
+00:33:47,649 --> 00:33:51,429
+Even if you have the data you need to find out.
+
+291
+00:33:52,769 --> 00:33:56,369
+How to. Yeah. How to make sense of the data.
+
+292
+00:33:56,369 --> 00:34:01,140
+How to read the data. What does a byte in that data actually mean?
+
+293
+00:34:02,399 --> 00:34:10,289
+Are the characters encoded as Ascii as UTF eight and ISO 8859.
+
+294
+00:34:10,619 --> 00:34:12,090
+What's the character encoding?
+
+295
+00:34:12,690 --> 00:34:20,760
+Yeah, so that you don't get some garbage characters that you can then of course not really query for not really match against other characters.
+
+296
+00:34:21,929 --> 00:34:23,849
+If you have multiple data sources,
+
+297
+00:34:24,210 --> 00:34:30,510
+they can of course use different encodings and you need to bring them on par first so that you can actually fuze them later.
+
+298
+00:34:31,079 --> 00:34:35,630
+You can have different number formats. Different date formats.
+
+299
+00:34:35,869 --> 00:34:42,860
+Different time formats. Your times may be given in different time zones or time standards.
+
+300
+00:34:43,960 --> 00:34:51,349
+Yeah. That was, uh. A student project some years back who looked into flight delays.
+
+301
+00:34:52,349 --> 00:34:58,840
+In the US. And that data set was was a big, uh.
+
+302
+00:34:59,079 --> 00:35:09,340
+I'll give them such so much pain in the head because the times where local times for the different time zones, wherever the plane landed and started.
+
+303
+00:35:09,699 --> 00:35:17,259
+So you could actually have a plane start before it landed because it shifted, it flew across a time zone boundary.
+
+304
+00:35:17,259 --> 00:35:22,629
+And then so, so all kinds of craziness was in the data that they had to first adjust for.
+
+305
+00:35:25,179 --> 00:35:29,739
+You can also have different coordinate formats for geo positions, right?
+
+306
+00:35:30,309 --> 00:35:38,199
+So this is something you need to find out before you can even work with the data and start visualizing it.
+
+307
+00:35:38,289 --> 00:35:44,679
+Yeah. What formats are the data given in. And then you have the data space characteristics.
+
+308
+00:35:45,819 --> 00:35:52,509
+And these data space characteristics are important for you to determine whether you are looking at something plausible.
+
+309
+00:35:55,500 --> 00:35:58,750
+And that includes, of course, something like the data type.
+
+310
+00:35:58,769 --> 00:36:05,610
+So if you are expecting a number but you receive a string, uh, you already know that something is up.
+
+311
+00:36:05,860 --> 00:36:13,070
+Yeah. If you expect a, an integer but you receive a float, you already know that something is up.
+
+312
+00:36:13,079 --> 00:36:16,800
+But it can go deeper than that, more into the semantics of the data.
+
+313
+00:36:17,099 --> 00:36:25,679
+So for example, uh, you expect an IP address and suddenly that thing has five dots for whatever reasons.
+
+314
+00:36:26,009 --> 00:36:31,079
+Yeah. You expect an email address. But the thing is missing that symbol.
+
+315
+00:36:32,309 --> 00:36:37,920
+Yeah. And the same goes for, of course, coordinates for license plates for CPR numbers.
+
+316
+00:36:37,949 --> 00:36:44,130
+They all follow a particular pattern. And that is something you can check for.
+
+317
+00:36:44,519 --> 00:36:51,360
+You know, instead of then visualizing something that is not true that is faulty, you check for these things.
+
+318
+00:36:52,349 --> 00:36:56,309
+Value ranges. Yeah. So geo position latitude longitude.
+
+319
+00:36:56,579 --> 00:37:03,929
+They should be within these intervals of uh 90 degrees or 180 degrees plus minus.
+
+320
+00:37:05,489 --> 00:37:08,489
+If you have units given for a temperature measurement.
+
+321
+00:37:09,389 --> 00:37:13,019
+Then you can also determine the value range. Yeah.
+
+322
+00:37:13,500 --> 00:37:20,250
+If the temperature is given in Celsius there should be no value in there that's below absolute zero.
+
+323
+00:37:21,359 --> 00:37:26,549
+Or Fahrenheit or Kelvin, respectively. You can look for placeholders in the data.
+
+324
+00:37:26,819 --> 00:37:37,129
+Yeah. So sometimes, um, missing data is signified by putting placeholders like they did in that first example with,
+
+325
+00:37:37,139 --> 00:37:40,829
+uh, 100 centigrade spoiling temperature in the Baltic Sea.
+
+326
+00:37:41,670 --> 00:37:51,360
+Yeah. So if you look for I used here the, uh, c plus plus notation, uh, for float, if you looked for the maximum number that the float can take,
+
+327
+00:37:51,779 --> 00:37:58,469
+um, that might actually be a placeholder for something else and not be a real measured value.
+
+328
+00:38:01,269 --> 00:38:04,539
+Consistency. That's interesting.
+
+329
+00:38:04,539 --> 00:38:10,690
+If you have a sensor that is noisy. Yeah, that let's say it's a temperature sensor.
+
+330
+00:38:11,049 --> 00:38:20,129
+And, uh. It gives you always the temperature to the, I don't know, six decimal decimal after the after the comma.
+
+331
+00:38:21,449 --> 00:38:24,659
+But you already know that. You know, the sensor is not that good.
+
+332
+00:38:24,659 --> 00:38:30,179
+Yeah, it's not able to actually tell you the difference in temperatures that precisely.
+
+333
+00:38:30,329 --> 00:38:36,239
+So you know that the last 4 or 5 digits are just noise, are just garbage.
+
+334
+00:38:36,239 --> 00:38:51,219
+You can remove them, right? Now imagine this noisy sensor delivers you a value that says 21 centigrade 21.00000000.
+
+335
+00:38:53,730 --> 00:39:04,739
+I guess. Yes, there is a tiny chance, like an infinitesimal chance that this could happen, but it is so small.
+
+336
+00:39:05,159 --> 00:39:12,599
+In particular, if it does not only happen once, but maybe also a couple of times, that is something that should.
+
+337
+00:39:13,690 --> 00:39:16,809
+Keep you, make you awake, right? Say, okay, what's happening there?
+
+338
+00:39:16,809 --> 00:39:21,129
+Why, what? What happened to these numbers? Why are they so what?
+
+339
+00:39:21,130 --> 00:39:26,860
+Why are they missing the noise? Yeah. Yes. Maybe they were missing and someone entered them manually.
+
+340
+00:39:26,920 --> 00:39:36,369
+Um, I guess it was 21 centigrade today, huh? So important information topology of the data structure.
+
+341
+00:39:36,880 --> 00:39:44,800
+So if you, uh, if you know that your data adheres to a particular topology, for example, is a hierarchy.
+
+342
+00:39:45,900 --> 00:39:54,659
+And check for that. Yeah, the easiest check would be to just check if the number of notes is one higher than the number of edges,
+
+343
+00:39:55,049 --> 00:40:02,669
+which, if you think back to your discrete math lectures, uh, is always given for a tree or hierarchy.
+
+344
+00:40:03,029 --> 00:40:09,149
+You can, of course, also run a full security check to see if there are cycles in that topology you are given.
+
+345
+00:40:10,139 --> 00:40:17,549
+Why am I making such a big deal of this? I have once wasted a week of my life when working for IBM,
+
+346
+00:40:17,549 --> 00:40:25,769
+and they asked me to visualize their managerial hierarchy for all of IBM worldwide with a couple of hundred thousand employees.
+
+347
+00:40:26,920 --> 00:40:32,570
+Um. And my software kept crashing and I didn't know why.
+
+348
+00:40:32,869 --> 00:40:38,150
+I went over the algorithm again and again and again. It kept crashing, it kept crashing, it kept crashing.
+
+349
+00:40:39,109 --> 00:40:48,019
+And the reason was that I assumed that if they say manager of the hierarchy, that it is an actual hierarchy, but it isn't.
+
+350
+00:40:48,369 --> 00:40:54,429
+Turns out. Life is more complicated, and that hierarchy actually contains cycles.
+
+351
+00:40:54,429 --> 00:40:58,329
+That one is the manager of, another is, uh, it's the manager.
+
+352
+00:40:58,329 --> 00:41:01,449
+And then this guy is then managed again by this guy. Right.
+
+353
+00:41:01,449 --> 00:41:07,570
+So you have these crazy cycles in this managerial hierarchy which turns out to be none.
+
+354
+00:41:07,900 --> 00:41:12,940
+Yeah. So do not trust the data. Even if they tell you you can trust the data.
+
+355
+00:41:12,940 --> 00:41:16,119
+Don't. You're just sinking your time.
+
+356
+00:41:16,119 --> 00:41:23,440
+So the first thing whenever you do a visualization and someone gives you a data is you don't do the visualization, you check the data.
+
+357
+00:41:24,250 --> 00:41:32,630
+Is that data actually as they promise it to be? I guarantee you in 80 to 90% of the case that it isn't.
+
+358
+00:41:33,139 --> 00:41:36,780
+So before you even start working, you say, okay, please do it again.
+
+359
+00:41:36,799 --> 00:41:40,699
+I can't visualize this data. This is bull crap. Whatever you did there, it's not a hierarchy.
+
+360
+00:41:40,699 --> 00:41:44,359
+It's whatever. Yeah. Uh, you have temperatures that are out of bounds.
+
+361
+00:41:44,359 --> 00:41:48,499
+You have? Yeah. All of this? Yeah. Please fix your data first and then come back to me.
+
+362
+00:41:48,500 --> 00:41:54,389
+And then I build your visualization for you. Before you waste your time on crappy data.
+
+363
+00:41:56,239 --> 00:42:01,400
+You can also look at other plausibility metrics distribution of numbers or words.
+
+364
+00:42:01,579 --> 00:42:08,960
+So for example, it is well known that in any data that or in most let's say most of the data that occurs naturally,
+
+365
+00:42:09,440 --> 00:42:13,009
+we have this distribution of the first digits in numbers.
+
+366
+00:42:13,009 --> 00:42:19,009
+So if you count the first digits of all the measurements you have, they should follow.
+
+367
+00:42:19,009 --> 00:42:22,939
+This distribution should roughly follow. What you see here is Benford's law.
+
+368
+00:42:24,359 --> 00:42:31,229
+So there should be one third. Almost one third of all measured values should start with a one, and so forth.
+
+369
+00:42:32,109 --> 00:42:37,359
+There's a similar law called Zipf's law for the distribution of words.
+
+370
+00:42:37,630 --> 00:42:48,070
+So if you take the words, you count how often they appear in a text, and then you put them like they did here in this ranking.
+
+371
+00:42:48,069 --> 00:42:53,649
+So you have the most frequent word, then you have the next frequent word and the next frequent word,
+
+372
+00:42:53,650 --> 00:42:56,469
+and the next frequent road all the way to the least frequent word.
+
+373
+00:42:56,650 --> 00:43:04,179
+Then if you plot the rank versus the frequency, as you see here, they should follow this distribution that you see here.
+
+374
+00:43:05,789 --> 00:43:12,210
+So in any text that is, I guess not machine generated, but written by actual humans, this should be the case.
+
+375
+00:43:13,019 --> 00:43:17,249
+This law, Benford's law, by the way, is used by forensic accountants.
+
+376
+00:43:17,250 --> 00:43:21,659
+So when they go into companies to try to find out, are they cheating on the Texas?
+
+377
+00:43:21,659 --> 00:43:29,429
+Are they cooking the books? This is one of the indicators that they are using to see where in the books might be the issue.
+
+378
+00:43:29,549 --> 00:43:37,989
+Yeah. Where are deviations from Benford's law? Benford's law is been used in in many applications.
+
+379
+00:43:38,019 --> 00:43:42,429
+Here you see that they use it for, uh, sensor data on.
+
+380
+00:43:42,449 --> 00:43:47,739
+Uh, what is that? Um, lightning locating systems.
+
+381
+00:43:47,980 --> 00:43:54,670
+Well, whatever that is. So, uh, it is not something that that is in the sense, as I said, for natural occurring data.
+
+382
+00:43:54,670 --> 00:43:58,530
+But natural occurring data can also be measurements coming from a sensor.
+
+383
+00:43:58,539 --> 00:44:02,239
+Right. So. They have used it in music.
+
+384
+00:44:02,629 --> 00:44:14,029
+Yeah. So here they compare, um, the first digit frequencies in Beethoven's sonata note durations versus Benford's distribution.
+
+385
+00:44:14,039 --> 00:44:19,780
+So the durations of notes, uh, the follows follows.
+
+386
+00:44:19,969 --> 00:44:29,719
+You see here pretty nicely. Uh. Benford's law. There is a wonderful YouTube video, um, from this, this math guy.
+
+387
+00:44:30,139 --> 00:44:35,690
+And, uh, he actually explains there was this, uh, conspiracy theory going around,
+
+388
+00:44:35,719 --> 00:44:40,980
+uh, in the the first time Trump got elected, I believe, was the first time.
+
+389
+00:44:40,980 --> 00:44:46,219
+What was it to say? I've I've forgotten, honestly. No, I think that's when would when Trump lost to Biden.
+
+390
+00:44:46,579 --> 00:44:53,989
+Yeah. Was when Biden was elected. Um, they looked also at Benford's law there and the different, um,
+
+391
+00:44:53,989 --> 00:44:59,300
+I guess percentages that both candidates got in different counties, uh, around the US.
+
+392
+00:44:59,480 --> 00:45:06,949
+And, uh, people pointed out here that, uh, the percentages that Trump got nicely follows Benford's law.
+
+393
+00:45:07,369 --> 00:45:12,590
+You see this in red here? Whereas, uh, Biden's percentages do not follow Benford's law.
+
+394
+00:45:12,829 --> 00:45:19,879
+And, uh, this guy here explains in this nice YouTube video why this is actually how it is supposed to be.
+
+395
+00:45:19,879 --> 00:45:22,339
+Because Benford's law is not universal.
+
+396
+00:45:22,339 --> 00:45:28,729
+There are certain cases where it does not apply and where it's actually the other way around where if you see data that follows,
+
+397
+00:45:28,730 --> 00:45:32,659
+Benford's law should make you suspicious because it really shouldn't.
+
+398
+00:45:32,989 --> 00:45:37,849
+Yeah. Um, so one of these data, our election data, which is interesting.
+
+399
+00:45:38,150 --> 00:45:42,340
+So, uh, just a pointer if you're interested. Good.
+
+400
+00:45:43,989 --> 00:45:48,579
+You also want to make use of any known value ranges that you have.
+
+401
+00:45:49,150 --> 00:45:59,050
+Yeah. So um, for example, for temperature, if you know the attribute is not just temperature but is maybe body temperature,
+
+402
+00:45:59,679 --> 00:46:06,460
+then you can assume that the value should lie somewhere between ten disintegrates and 50 centigrade.
+
+403
+00:46:06,859 --> 00:46:08,929
+Yeah. So I looked this up on Wikipedia.
+
+404
+00:46:08,949 --> 00:46:18,670
+The minimum body temperature that someone survived was 14.2 centigrade, and the maximum that someone survived was 46.5 centigrade.
+
+405
+00:46:19,119 --> 00:46:25,269
+Yeah. So add a little bit of buffer and everything between 10 and 15 should be kind of okay ish.
+
+406
+00:46:25,659 --> 00:46:32,340
+Yeah. Even though you should kind of think twice if you see something at actually, you know, 11 or 49.
+
+407
+00:46:32,349 --> 00:46:36,069
+But anything outside is clearly is clearly not a measured value.
+
+408
+00:46:36,069 --> 00:46:40,329
+It can't be room temperature. Right. So unless it is, uh,
+
+409
+00:46:40,539 --> 00:46:50,210
+I guess if refrigeration room or something like this you would expect or sorta you would expect the room temperature to be somewhere between zero and,
+
+410
+00:46:50,230 --> 00:46:55,210
+uh, and 60 centigrade surface temperature on the Earth.
+
+411
+00:46:55,929 --> 00:47:00,070
+Yeah, between -100 and 10 degrees and plus 100 centigrade.
+
+412
+00:47:00,309 --> 00:47:08,019
+Yeah. The minimum roast, uh, record was, uh, measured in and arctica with almost -90 centigrade in 90,
+
+413
+00:47:08,019 --> 00:47:12,340
+83, the maximum record was in Death Valley with almost.
+
+414
+00:47:12,639 --> 00:47:16,000
+Yeah, 60 centigrade in 1913.
+
+415
+00:47:16,359 --> 00:47:19,809
+Now, it depends a little bit on what is meant by surface temperature.
+
+416
+00:47:20,650 --> 00:47:23,230
+Uh, there are different ideas of what that is.
+
+417
+00:47:23,500 --> 00:47:31,570
+Some measure may of mean by surface temperature, the air that's measured like ten centimeters above the surface or something like that.
+
+418
+00:47:31,839 --> 00:47:36,269
+Others mean the actual temperature of the surface of the rock or of the soil.
+
+419
+00:47:36,279 --> 00:47:42,339
+And if you take that, then you can go even up to plus 70 centigrade.
+
+420
+00:47:42,369 --> 00:47:46,840
+Yeah. Uh, which was measured there in Iran in 2004.
+
+421
+00:47:47,710 --> 00:47:52,449
+So regardless of what you what kind of surface temperature you mean,
+
+422
+00:47:52,719 --> 00:48:00,820
+-100 and centigrade plus 100 centigrade seems to be a safe bet for for any temperature measured, uh, on the surface of the Earth.
+
+423
+00:48:01,839 --> 00:48:06,879
+Good. And I'll come back to the standards after our break.
+
+424
+00:48:07,150 --> 00:48:14,079
+We take the break until 10:15. And then talk a little bit about standards.
+
+425
+00:48:14,650 --> 00:48:18,219
+All right. Good. Then let's continue.
+
+426
+00:48:19,719 --> 00:48:23,079
+So I was talking about standards.
+
+427
+00:48:23,589 --> 00:48:31,989
+Um, because the everything I've shown you so far is where then your customer would come and say, uh, don't worry about it.
+
+428
+00:48:31,989 --> 00:48:37,989
+Don't worry. We our data adheres to standard XYZ.
+
+429
+00:48:38,379 --> 00:48:42,369
+We use ISO norms, such and such. We. Yeah.
+
+430
+00:48:42,369 --> 00:48:48,309
+Don't worry. Everything is standard. Conform. Uh, it must be for regulation purposes and whatnot.
+
+431
+00:48:49,150 --> 00:48:53,650
+There is an issue with standards are actually not just one. There are multiple issues with standards.
+
+432
+00:48:54,099 --> 00:48:58,570
+And one is that first of all, you may have competing standards.
+
+433
+00:48:59,170 --> 00:49:02,619
+It's not just the one industry leading one, but there are others.
+
+434
+00:49:02,980 --> 00:49:08,799
+People, uh, like to go with from the same standard.
+
+435
+00:49:08,799 --> 00:49:23,079
+You have different versions. So whenever I guess a yeah, when, when when new data comes around that is not captured by the existing standards.
+
+436
+00:49:23,769 --> 00:49:28,809
+The standard is dependent and there are more features added to the standard.
+
+437
+00:49:28,809 --> 00:49:32,920
+Oh, and now we also are allowed to store this. And now we are also allowed to store that.
+
+438
+00:49:34,650 --> 00:49:39,750
+Often there is a certain flexibility in interpreting the standard.
+
+439
+00:49:41,420 --> 00:49:53,210
+Also, anyone who has ever tried to open a Microsoft office document in Libra office or in some other and vice versa will know this issue.
+
+440
+00:49:53,389 --> 00:49:57,170
+Yeah, it kinda looks the same. But then again the details, right?
+
+441
+00:49:57,440 --> 00:50:05,510
+There are certain things where it does not align. Even if your data is standardized.
+
+442
+00:50:05,599 --> 00:50:10,559
+You still need to validate it against the standard and see does it actually adhere to the standard?
+
+443
+00:50:10,579 --> 00:50:15,829
+Because just because them saying so does not mean mean that that's actually what's happening.
+
+444
+00:50:17,239 --> 00:50:26,869
+And then you have the case that, you know, they have a use case where not all information can actually be shoved into that standard.
+
+445
+00:50:26,929 --> 00:50:35,000
+You cannot capture all the necessary information, maybe metadata, uh, about the data, etc., within that standard.
+
+446
+00:50:35,690 --> 00:50:43,940
+So let me show you an example that I came across, uh, in my dealings with climate scientists.
+
+447
+00:50:44,839 --> 00:50:52,439
+And what you are seeing here on the right side is a data standard.
+
+448
+00:50:52,519 --> 00:50:57,710
+So this is a description of a data set. It's not the data set itself, but it's the data set description.
+
+449
+00:50:58,039 --> 00:51:00,409
+You don't have to understand what you are seeing there.
+
+450
+00:51:00,859 --> 00:51:13,759
+The most important part is I guess in this little box up top there, we have given our, um, you see that there is the the units is a meter.
+
+451
+00:51:14,119 --> 00:51:21,199
+Uh, we have a certain field value that tells us which value is being used if no data value is actually there.
+
+452
+00:51:21,199 --> 00:51:27,889
+Right. This our, uh, placeholder value. If we don't have anything, then this fill value should be in there.
+
+453
+00:51:28,129 --> 00:51:34,009
+Coordinates are given as long, lat, etc. Um, and then what it does there is.
+
+454
+00:51:35,519 --> 00:51:38,539
+It has this grid mapping rotated.
+
+455
+00:51:38,549 --> 00:51:42,569
+Paula, just for completeness sake, I put this function rotated here as well.
+
+456
+00:51:43,199 --> 00:51:49,260
+You don't need to worry about it. So what does this data set description describe?
+
+457
+00:51:49,559 --> 00:51:56,519
+This is a simulation a snow cover simulation where they ran I guess this model,
+
+458
+00:51:56,519 --> 00:52:06,030
+this climate model on some some big computers to kind of I think starting from the 1960s or something,
+
+459
+00:52:06,029 --> 00:52:17,189
+so that they also could compare with historic data and then also going then further into the future to predict how the snow cover will be,
+
+460
+00:52:17,699 --> 00:52:28,549
+uh, in different parts, as you can see here of Europe. Now, as you usually run these simulations on a grid that is focused around the origin.
+
+461
+00:52:28,549 --> 00:52:37,429
+So zero zero. That's why we need this rotated pool description, because zero zero would be somewhere on the equator.
+
+462
+00:52:38,029 --> 00:52:48,769
+So in order to move that, uh, the coordinates from that simulation up to where Europe actually is and align it with Europe,
+
+463
+00:52:48,980 --> 00:52:55,989
+that's what this function does. That's. I guess as much as we need to know about this,
+
+464
+00:52:55,989 --> 00:53:04,869
+what's interesting now is that we have different softwares doing the visualization of that data set based on this data set description.
+
+465
+00:53:06,039 --> 00:53:15,389
+So here you see the software of ISO. If you had to criticize this visualization, what do you think would be amiss with it?
+
+466
+00:53:18,789 --> 00:53:26,960
+So I guess. Lighter values mean more snow and darker values mean less snow.
+
+467
+00:53:27,359 --> 00:53:38,759
+Yeah. Yes. Yes.
+
+468
+00:53:38,759 --> 00:53:46,509
+So where? Don't they have any data? I mean, we know. That would.
+
+469
+00:53:46,549 --> 00:53:53,629
+Yeah, I think it's not part of that simulation, but I think it's more about the, uh, the water surfaces here.
+
+470
+00:53:54,289 --> 00:54:01,400
+You know, the water surfaces are still shown as zero centimeters of snow, even though there can be no snow on the water surface.
+
+471
+00:54:01,649 --> 00:54:09,979
+Yeah. So that should have been marked out because that is where this field value, uh, would be.
+
+472
+00:54:10,159 --> 00:54:14,960
+Yeah. On the water surface, because there is no there is nothing in terms of snow there.
+
+473
+00:54:15,710 --> 00:54:26,480
+So here the software, a VSO doesn't really comprehend this field value properly to mask out the.
+
+474
+00:54:27,670 --> 00:54:31,389
+The water surfaces and only show snow cover on land.
+
+475
+00:54:32,449 --> 00:54:37,389
+And yes, there's green light and other issues. Let's move to the next software.
+
+476
+00:54:38,619 --> 00:54:44,260
+This one here is open. Which part of the standard did it mess up?
+
+477
+00:54:47,839 --> 00:54:54,529
+So we see that the water surface is now nicely removed from the visualization.
+
+478
+00:54:58,079 --> 00:55:04,760
+Yeah. Yes.
+
+479
+00:55:05,299 --> 00:55:10,609
+So this function rotated pool did not get executed to move it from that simulation frame.
+
+480
+00:55:10,639 --> 00:55:16,940
+Yeah. Which centers around zero zero which is on the equator to Europe.
+
+481
+00:55:17,119 --> 00:55:23,000
+And that's why in the background you can still see the outline of parts of Africa.
+
+482
+00:55:23,420 --> 00:55:27,920
+And then you have superimposed that simulation data from Europe.
+
+483
+00:55:28,219 --> 00:55:32,780
+Yeah. So that's what open the X did not get.
+
+484
+00:55:34,809 --> 00:55:40,119
+Next software ferret. What did ferrets screw up?
+
+485
+00:55:40,989 --> 00:55:45,659
+Yeah. Yeah.
+
+486
+00:55:45,659 --> 00:55:51,559
+That's, uh, there is a resolution problem, uh, with, uh, with a grid size that they, you don't, don't get.
+
+487
+00:55:52,440 --> 00:55:59,249
+I know you're Danish, and you, you know, you are deeply offended, but, uh, but that's not not the point here, right?
+
+488
+00:55:59,250 --> 00:56:10,199
+This is, uh, this is just a simulation. Maybe not a good one because Denmark is missing, but, uh, in terms of interpreting these, uh, data standards.
+
+489
+00:56:16,159 --> 00:56:23,440
+What did ferrets screw up? Yeah.
+
+490
+00:56:28,139 --> 00:56:32,130
+Yeah, that's that's unfortunate, but that's not, uh, not a screw up.
+
+491
+00:56:32,609 --> 00:56:36,029
+It's. No, as it says, no in the data description. Don't use a rainbow.
+
+492
+00:56:36,420 --> 00:56:39,599
+So we can't really hold it against that. Yeah. I mean.
+
+493
+00:56:43,359 --> 00:56:49,329
+It's a little harder to see here, but it also did not execute the rotated poll,
+
+494
+00:56:49,449 --> 00:56:55,959
+only that it does not have the, um, outline of Africa in the background.
+
+495
+00:56:55,960 --> 00:57:02,380
+But you can see that from looking at the scales where you see the latitude longitude.
+
+496
+00:57:02,469 --> 00:57:06,010
+You see that again, this image is centered around zero zero.
+
+497
+00:57:06,609 --> 00:57:13,539
+Yeah. So it was not properly moved to where Europe actually is.
+
+498
+00:57:13,599 --> 00:57:17,860
+You know, it's still it's shown within that grid in which the simulation ran.
+
+499
+00:57:20,129 --> 00:57:23,869
+And then finally. Oh. What happened to you? Finally.
+
+500
+00:57:24,769 --> 00:57:30,199
+This is NCL. And NCL does everything right.
+
+501
+00:57:31,849 --> 00:57:35,300
+Even the color scale. And that's.
+
+502
+00:57:36,599 --> 00:57:48,409
+Not a big surprise, because Nclh is the company behind that standard netCDF in which the data set is described.
+
+503
+00:57:48,419 --> 00:57:53,789
+Right? So in the same way as, of course, Microsoft Office is best at opening Microsoft Office files.
+
+504
+00:57:54,949 --> 00:58:02,010
+Nclh is best at opening netCDF files simply because it's the same company behind both of them,
+
+505
+00:58:02,279 --> 00:58:06,749
+and everyone else is just catching up with their description of the standard.
+
+506
+00:58:08,480 --> 00:58:18,829
+So just as a, I guess, some visual to to bring it home that standards armed as bulletproof as companies make them out to be.
+
+507
+00:58:21,059 --> 00:58:27,269
+Let's move to data wrangling. So we have, um, our data.
+
+508
+00:58:27,809 --> 00:58:36,239
+We know how to access it. We, um, I guess, know how to check for plausibility issues.
+
+509
+00:58:37,019 --> 00:58:42,539
+And now we have possibly found issues. So, you know, comes data wrangling.
+
+510
+00:58:42,539 --> 00:58:52,379
+And data wrangling is the process of making any raw data set useful by identifying and treating missing data values,
+
+511
+00:58:52,379 --> 00:58:59,399
+duplicates and possibly contradicting entries, formatting issues, and other problems of data quality.
+
+512
+00:59:01,789 --> 00:59:06,590
+For missing values, we can use data imputation versus data imputation.
+
+513
+00:59:07,549 --> 00:59:12,249
+Duplicate entries there. Uh, we use a deduplication.
+
+514
+00:59:12,259 --> 00:59:19,699
+You can either delete the duplicate or you can merge the duplicates with each other for formatting issues.
+
+515
+00:59:20,029 --> 00:59:29,359
+Yeah. Um, you have, uh, I guess basically validation to check against a given file format or standard.
+
+516
+00:59:30,079 --> 00:59:35,900
+Um, but yeah, issues, uh, can occur there, as we already mentioned.
+
+517
+00:59:36,349 --> 00:59:45,110
+And then you have certain issues with data quality. So data can be affected by uncertainty, can be affected by accuracy issues etc.
+
+518
+00:59:45,619 --> 00:59:49,789
+And they are harder to fix. They are just part of the data.
+
+519
+00:59:49,789 --> 00:59:55,729
+They are ingrained in the data. So you've seen already a little bit in the Covid visualizations that we looked at.
+
+520
+00:59:55,730 --> 01:00:02,300
+Yeah. Where we used this, uh, sliding window to smoothen the data a little bit if it's too noisy.
+
+521
+01:00:02,779 --> 01:00:07,549
+But uh, overall, any uncertainty or accuracy is part of the data.
+
+522
+01:00:09,019 --> 01:00:15,170
+Let's talk about missing data values, because that's, I guess, the most common issue that you will see in data.
+
+523
+01:00:16,549 --> 01:00:26,449
+And you have a couple of options here. So this is, uh, an image that shows the number of farm laborers in the US.
+
+524
+01:00:27,679 --> 01:00:35,619
+So with every census, every four years they do a census in the US and, uh, I believe every four I know it's every ten.
+
+525
+01:00:35,629 --> 01:00:38,089
+I think it's every ten years. Something like that doesn't really matter.
+
+526
+01:00:38,119 --> 01:00:44,449
+Every ten years I believe they do a census in the U.S. and they count, as in this case, the number of farm laborers.
+
+527
+01:00:46,559 --> 01:00:51,750
+Now there's an issue. The census from 1890 is missing.
+
+528
+01:00:51,779 --> 01:00:56,249
+We don't have that census data anymore because it was lost your due to a fire.
+
+529
+01:00:58,449 --> 01:01:04,000
+So what can you do? The placeholder zero can either be drawn as such.
+
+530
+01:01:04,269 --> 01:01:11,659
+As you can see here on the left. You could say this is the most truthful representation of the data, because that's what the data is.
+
+531
+01:01:11,669 --> 01:01:18,449
+If there's a zero in the data, you plot the data. It's not your job to know anything about the data, to interpret the data or whatever, right?
+
+532
+01:01:18,449 --> 01:01:23,369
+If they give you a zero, you draw a zero. But then again, you kind of know that this is [INAUDIBLE].
+
+533
+01:01:23,789 --> 01:01:31,139
+Yeah. The data, it did not drop down to zero farm laborers, only to then ten years later, jump up again.
+
+534
+01:01:32,250 --> 01:01:43,559
+So you can also impute that data value imputation means that you kind of try to guesstimate a value that is, you know, round about.
+
+535
+01:01:43,559 --> 01:01:49,440
+Right. And here they used linear interpolation.
+
+536
+01:01:49,440 --> 01:01:52,530
+So they used the last known value and the next known value,
+
+537
+01:01:52,529 --> 01:01:59,569
+and then just drew a line through them and then looked at okay, the middle point of that, that's 18 1990.
+
+538
+01:01:59,579 --> 01:02:03,179
+How much how many is that. Yeah. And plotted it like this.
+
+539
+01:02:03,179 --> 01:02:08,250
+So you have this little part here where they have this straight line added.
+
+540
+01:02:10,629 --> 01:02:17,339
+You can also do data imputation. Remove the data completely also in your visualization and have it look like this.
+
+541
+01:02:17,349 --> 01:02:22,000
+Right. So we have the data here and we have the data there. We have no data for this interval here.
+
+542
+01:02:22,059 --> 01:02:32,650
+I don't know what it was. Also a possibility. The problem with the imputation is that you are showing data that is not there.
+
+543
+01:02:33,399 --> 01:02:40,949
+Yeah, you put it on par with the actual observed data, even though it is just imputed data.
+
+544
+01:02:40,960 --> 01:02:44,559
+It's just data that you made up to kind of make the curve whole.
+
+545
+01:02:46,259 --> 01:02:49,289
+The problem with data imputation is that.
+
+546
+01:02:50,309 --> 01:02:53,159
+Maybe in this one case it is still permissible.
+
+547
+01:02:53,159 --> 01:03:01,449
+But if this happens too often, you get a very patchy line and it's very hard to actually determine a trend from that visually.
+
+548
+01:03:01,649 --> 01:03:05,849
+So remember, we want that line to be that automobile for the mind.
+
+549
+01:03:06,149 --> 01:03:15,869
+So we yes, we want to of course be as truthful as possible to the underlying data, but also as helpful as possible to the human reader.
+
+550
+01:03:16,349 --> 01:03:25,320
+And if the human reader is to gauge trends from that, if you have a lot of missing patches, this becomes really hard.
+
+551
+01:03:26,159 --> 01:03:36,269
+So there's something to be said for and against both of these options, which is why you will also sometimes find the right version here where the.
+
+552
+01:03:37,359 --> 01:03:48,939
+Imputation was used, but then the, uh, imputed value is not shown on par with all the observed values, but it's kind of muted.
+
+553
+01:03:48,939 --> 01:03:54,089
+It's the accentuation. This is just a helper line to help you better gauge the trend.
+
+554
+01:03:54,099 --> 01:03:57,460
+But this is not an actual value that has been measured here.
+
+555
+01:03:59,929 --> 01:04:06,780
+So these are our options. If you want to impute data, there are different ways of doing this.
+
+556
+01:04:07,799 --> 01:04:09,779
+Last observation carried forward.
+
+557
+01:04:10,230 --> 01:04:19,409
+This is where you just reuse the value that you've observed last and say okay, this stays valid until I have the next valid value coming in.
+
+558
+01:04:25,049 --> 01:04:27,749
+Then you can, uh. Yeah.
+
+559
+01:04:27,779 --> 01:04:38,279
+Use this kind of a linear interpolation so you can do a mean value imputation, which computes the average between the two values.
+
+560
+01:04:39,359 --> 01:04:44,279
+You can use a median value imputation, which is kind of the center value if you have a set.
+
+561
+01:04:45,239 --> 01:04:49,559
+Or you can use a mode value imputation which uses the most frequent value.
+
+562
+01:04:51,489 --> 01:04:54,969
+So yeah, if I take all of our ages here in class.
+
+563
+01:04:55,119 --> 01:05:03,070
+Yeah. And let's say age of 25 comes up as though, well, the most of you being of age 25,
+
+564
+01:05:03,399 --> 01:05:12,789
+then I would assume for the next one coming into the door for whom I don't have that data mode value would mean it's probably also 25,
+
+565
+01:05:13,089 --> 01:05:16,329
+because one third in the class is 25, something like that.
+
+566
+01:05:17,859 --> 01:05:25,839
+Now. Oh, this is a bit, uh, off center here, but, uh, we use the mean value imputation for continuous data.
+
+567
+01:05:26,109 --> 01:05:32,259
+Of course. Remember our data types. Yeah. So we can actually form averages for continuous data.
+
+568
+01:05:33,730 --> 01:05:36,869
+We use the median value for ordinal data. Yeah.
+
+569
+01:05:36,879 --> 01:05:39,549
+So in order to find the median you need to have an order.
+
+570
+01:05:39,879 --> 01:05:46,659
+So you need to be able to to stack them and then take the middle element and say okay what is my median.
+
+571
+01:05:48,039 --> 01:05:51,579
+And we use the mode value for categorical data. Yeah.
+
+572
+01:05:51,699 --> 01:05:58,659
+So not for ages. But if we used our eye color for example uh then that would be what we use.
+
+573
+01:06:00,899 --> 01:06:11,729
+You can use linear interpolation. So you just, uh, take all of the data and, uh, and average them, uh, to form kind of, uh, linear interpolation.
+
+574
+01:06:12,059 --> 01:06:18,960
+Linear regression is also a possibility where you try to fit this regression line if you have quantitative,
+
+575
+01:06:19,469 --> 01:06:25,409
+uh, values, and then you use points from that regression line to fill in any missing values.
+
+576
+01:06:25,539 --> 01:06:30,840
+You also have any value on this axis here is missing.
+
+577
+01:06:30,960 --> 01:06:34,860
+Then you just look up its value that it was observed on this.
+
+578
+01:06:34,859 --> 01:06:39,389
+And then you go over and say okay, then it gets this value or vice versa.
+
+579
+01:06:39,599 --> 01:06:44,940
+If any value on this axis is missing, then you look up its value in this, which is hopefully present,
+
+580
+01:06:45,269 --> 01:06:52,320
+and then you just look over, see okay, what what value does the regression line predict or give me.
+
+581
+01:06:54,629 --> 01:07:01,619
+And, uh, if it's, um, uh, qualitative values, you use logistic regression instead.
+
+582
+01:07:02,159 --> 01:07:08,610
+So here you have this curve in the middle that you see there, which is the probability for being.
+
+583
+01:07:08,609 --> 01:07:16,319
+And this is really small here, uh, our studying and here we have probability of passing the exam.
+
+584
+01:07:17,649 --> 01:07:21,639
+On the on this axis. So you see probability of passing the exam.
+
+585
+01:07:21,639 --> 01:07:24,849
+These are all the observations I have from people who pass the exam.
+
+586
+01:07:25,809 --> 01:07:34,119
+And these are observations from people who failed the exam. And you see the more hours they studied, the less likely they become to fail the exam.
+
+587
+01:07:34,419 --> 01:07:40,449
+The more hours they study, the more likely they become to, uh, to pass the exam.
+
+588
+01:07:40,869 --> 01:07:49,239
+So in order to. Yeah, if I now have a student for whom I don't have that value, did they pass the exam or not?
+
+589
+01:07:49,839 --> 01:07:59,269
+I can just look at how many hours did they study? Uh, maybe two hours and ten minutes, and then I can get a probability.
+
+590
+01:07:59,779 --> 01:08:04,999
+Yeah. So they have a one third probability of passing and two thirds of failing.
+
+591
+01:08:05,299 --> 01:08:12,739
+And then I can just throw a coin and impute that value. Yeah, that's how logistic regression works.
+
+592
+01:08:14,259 --> 01:08:22,559
+In a nutshell. Yeah. This is not a data science class. Now for amputation.
+
+593
+01:08:23,550 --> 01:08:30,720
+Um, we have these rules of thumb that, uh, we do row of ice deletion in our table.
+
+594
+01:08:30,720 --> 01:08:38,970
+In our data table. If the missing data is less than 5% of the data set, meaning.
+
+595
+01:08:40,279 --> 01:08:43,789
+For my whole for my whole data set.
+
+596
+01:08:44,269 --> 01:08:49,729
+For less than 5%. I don't know whether they passed or fail the exam.
+
+597
+01:08:50,929 --> 01:08:54,469
+For the remaining 95% or more. I know this.
+
+598
+01:08:56,059 --> 01:09:02,709
+Then I. Just remove those rows where I don't have that knowledge saying, okay,
+
+599
+01:09:02,710 --> 01:09:09,520
+these 95% is a good enough sample to still give me valid insight into the data set.
+
+600
+01:09:09,519 --> 01:09:13,809
+I can do without these few lines where that value is missing.
+
+601
+01:09:15,760 --> 01:09:20,829
+I do. Column wise deletion. If the missing data is over 40%.
+
+602
+01:09:20,829 --> 01:09:31,659
+So if over for for over 40% of my I guess data entries, I don't have the value of whether they passed or failed the exam.
+
+603
+01:09:32,590 --> 01:09:39,250
+I rather remove the entire column. Say okay, then I go without this pass fail information.
+
+604
+01:09:40,519 --> 01:09:46,879
+Then having to remove more than 40% of my of my data set, which would be too much.
+
+605
+01:09:47,389 --> 01:09:53,929
+Again, these are rules of thumb. Yeah, you can find plenty of, uh, literature that says otherwise.
+
+606
+01:09:53,929 --> 01:09:57,619
+This is just something that in practice you can kind of go by.
+
+607
+01:09:59,269 --> 01:10:02,439
+And then for the remaining in betweens. Right.
+
+608
+01:10:02,449 --> 01:10:06,050
+So if you have missing data that is more than 5%.
+
+609
+01:10:06,319 --> 01:10:09,409
+So it's actually a little too much to do row based deletion.
+
+610
+01:10:09,739 --> 01:10:15,409
+But less than 40%. It's it's actually not enough to to delete the whole column.
+
+611
+01:10:15,800 --> 01:10:26,989
+This is then where you use imputation. Then the other option is pairwise deletion.
+
+612
+01:10:27,829 --> 01:10:32,989
+This is where you remove items only from analysis that use them.
+
+613
+01:10:34,319 --> 01:10:46,439
+And pairwise deletion is is problematic because let's say I have the hours of study and I have the whether the exam was passed or failed.
+
+614
+01:10:47,840 --> 01:10:53,970
+And then I run in. Analysis over the exams passed or failed.
+
+615
+01:10:54,689 --> 01:11:04,079
+And I just remove those rows where I don't have the data. And then I run another analysis on that column on hours of study.
+
+616
+01:11:04,229 --> 01:11:09,960
+And I just remove those rows where I don't have that data about how many hours the students studied.
+
+617
+01:11:11,359 --> 01:11:19,970
+The problem is that I now have two results that are likely no longer comparable, because I have removed different rows here that I have removed there.
+
+618
+01:11:20,720 --> 01:11:25,250
+And also the missing values here can be spread differently than the missing values here.
+
+619
+01:11:25,699 --> 01:11:32,840
+And that means I have yielded these analysis results over two different cohorts.
+
+620
+01:11:33,079 --> 01:11:37,640
+And it's impossible to to, um, compare them with each other.
+
+621
+01:11:39,699 --> 01:11:45,850
+So pairwise deletion is a bit of a two edged sword. If you are only running one analysis, then it's fine.
+
+622
+01:11:46,149 --> 01:11:50,140
+But, uh, if it's more than that, uh, you need to be very wary of it.
+
+623
+01:11:51,899 --> 01:11:55,439
+Yes. So different variables based on different itemsets.
+
+624
+01:11:57,389 --> 01:12:04,899
+Again. What I showed you are rules of thumb. And so I said, for example, column wise deletion.
+
+625
+01:12:05,260 --> 01:12:09,399
+You do this if the missing data is larger than 40%.
+
+626
+01:12:12,939 --> 01:12:18,819
+But you can easily create a case where even if 90% of your data is missing,
+
+627
+01:12:19,329 --> 01:12:25,210
+you may still be able to to do something useful with it with the remaining 10%.
+
+628
+01:12:26,420 --> 01:12:30,079
+And the question is, under which circumstances does that work?
+
+629
+01:12:30,829 --> 01:12:34,729
+And there are two things that need to be to come together. The first one is.
+
+630
+01:12:36,409 --> 01:12:38,210
+That the data is missing randomly.
+
+631
+01:12:39,720 --> 01:12:51,760
+Uh, so, uh, that by removing these 90% for which you don't have the data items does not introduce a bias in your analysis by saying,
+
+632
+01:12:51,760 --> 01:13:02,229
+oh, it turns out that for the 10% where I actually have that data, that's all, I don't know, females in the age range of 25 to 30.
+
+633
+01:13:02,229 --> 01:13:05,350
+And for all the others, I don't have that data for whatever reason. Yeah.
+
+634
+01:13:05,529 --> 01:13:08,649
+Then that would of course introduce a bias into your analysis.
+
+635
+01:13:08,649 --> 01:13:14,649
+But if these missing data are just spread randomly across all the other attributes, you're fine.
+
+636
+01:13:14,649 --> 01:13:16,899
+You can just work with this 10% sample.
+
+637
+01:13:18,630 --> 01:13:28,550
+And of course, the data set needs to be large enough that a 10% sample will still work and yield, uh, statistically significant results for you.
+
+638
+01:13:28,909 --> 01:13:38,729
+Yeah. So if the data set is too small that a sample of 10% is no longer meaningful, then yeah, you better, um.
+
+639
+01:13:40,599 --> 01:13:49,409
+You better not, uh, not use that sample. There is a visualization that's called the missingness map.
+
+640
+01:13:49,649 --> 01:13:56,250
+And that is a nice help for you to to make these decisions about your data set.
+
+641
+01:13:57,179 --> 01:14:02,999
+What you will see here is each data row is actually shown as a line of pixels going across.
+
+642
+01:14:03,420 --> 01:14:06,809
+And each attribute is one column that you will see here.
+
+643
+01:14:06,809 --> 01:14:13,979
+So whenever a data value is present in a row and the column is colored blue,
+
+644
+01:14:14,219 --> 01:14:22,619
+and whenever it's missing like these orange dots here or dashes, then that means that this particular data attribute is missing.
+
+645
+01:14:24,170 --> 01:14:31,819
+And you order the rows so that those with the most attributes massing missing are at the top,
+
+646
+01:14:32,510 --> 01:14:39,470
+and you order the columns, the attributes that those with the most values missing are towards the right.
+
+647
+01:14:42,069 --> 01:14:45,279
+And that nicely subdivides your data space.
+
+648
+01:14:45,309 --> 01:14:52,989
+You can now see here we have a bunch of attributes that are good candidates for column wise deletion.
+
+649
+01:14:53,229 --> 01:14:58,000
+Right. There are so many. Well, he was missing there, and it's probably.
+
+650
+01:14:58,029 --> 01:15:01,210
+It probably doesn't make a lot of sense to run analysis over these.
+
+651
+01:15:01,809 --> 01:15:05,829
+Yeah. So why not remove them from the, uh, from the table?
+
+652
+01:15:08,069 --> 01:15:12,659
+Up here. You have candidates for vice deletion.
+
+653
+01:15:12,840 --> 01:15:18,539
+So these are all data entries, all data rows where so many values are missing that.
+
+654
+01:15:18,719 --> 01:15:24,599
+Well it might make good sense to to remove these rows completely.
+
+655
+01:15:26,779 --> 01:15:31,220
+And the remainder. What's in this purple box here?
+
+656
+01:15:32,449 --> 01:15:36,319
+These are then candidates for pairwise deletion or imputation.
+
+657
+01:15:37,619 --> 01:15:42,510
+And also you see that from the remaining data set, only a very few values are still missing.
+
+658
+01:15:42,809 --> 01:15:47,879
+In order to make that data set whole. You can use imputation.
+
+659
+01:15:48,329 --> 01:15:51,149
+Or you can also use pairwise deletion.
+
+660
+01:15:51,149 --> 01:15:57,779
+Just say, you know, I leave it as it is, and only the moment the analysis hits one of these values that is missing.
+
+661
+01:15:57,779 --> 01:16:03,510
+Then I remove ad hoc this this one data row where this happens.
+
+662
+01:16:05,300 --> 01:16:11,119
+Also missing this map. Very intuitive way of making, uh, these decisions I mentioned earlier.
+
+663
+01:16:14,579 --> 01:16:20,789
+You may also want to, uh, visualize missing data explicitly in your.
+
+664
+01:16:21,829 --> 01:16:27,500
+In your charts. So here you see, um, some early examples of that.
+
+665
+01:16:28,670 --> 01:16:34,310
+We're having this bar graph on the left or this histogram on the right.
+
+666
+01:16:34,760 --> 01:16:42,470
+You see that there's always this extra little bar that's a little set to the side for the data where we don't have the values.
+
+667
+01:16:42,619 --> 01:16:53,899
+Yeah. So for the country data that are missing for the whatever is counted there in this histogram for when we don't have that value.
+
+668
+01:16:54,139 --> 01:17:01,699
+So then we cannot put it in any of the regular bins that we have this extra bin set to the side for all the ones where we simply don't know.
+
+669
+01:17:03,229 --> 01:17:07,250
+Same for the scatterplot. Right. So you have your regular scatterplot here.
+
+670
+01:17:08,029 --> 01:17:14,689
+Then you have all the values that are missing the y value kind of plotted here on the x axis.
+
+671
+01:17:15,109 --> 01:17:20,449
+All the values that I'm missing the x value are being plotted on the y axis.
+
+672
+01:17:21,349 --> 01:17:29,899
+And then on top of that you have this distribution down here where you see again the values that are missing x the values that are missing y.
+
+673
+01:17:30,229 --> 01:17:38,989
+And then most importantly you also see the values here that are missing x and y both because they are nowhere in this chart.
+
+674
+01:17:39,979 --> 01:17:47,960
+And now you have this little yeah, stacked bar or whatever this is supposed to be where you can actually select these values.
+
+675
+01:17:48,619 --> 01:17:56,750
+That would not be possible from the main chart. But if you want to find out how do these values that like x and y correlate.
+
+676
+01:17:57,750 --> 01:18:06,359
+To my other attributes. Then you can just click on this little box here and remember brushing and linking.
+
+677
+01:18:06,750 --> 01:18:14,460
+They will then light up in all the other views where they are shown because they they actually have values given now.
+
+678
+01:18:14,789 --> 01:18:21,899
+And that allows you to, for example, see whether your missing data are distributed randomly or not.
+
+679
+01:18:22,109 --> 01:18:29,670
+Other are they clustered to a particular region in other visualizations, or are they just spread around?
+
+680
+01:18:33,289 --> 01:18:41,810
+Deduplication. That, uh, is something that I guess occurs when you again have.
+
+681
+01:18:41,829 --> 01:18:44,949
+Yeah. Usually this human entry entered data.
+
+682
+01:18:44,979 --> 01:18:56,049
+Yeah. So here is an example that I just stole from Wikipedia with a table of Social Security numbers, names, dates of birth, sex, city of residence.
+
+683
+01:18:56,050 --> 01:19:03,279
+And you have different ways of encoding these different ways of, uh, spelling the names, uh, etc.
+
+684
+01:19:04,689 --> 01:19:11,369
+And. Uh, one way to deal with it is to use.
+
+685
+01:19:12,359 --> 01:19:15,089
+The unique identifiers that you know of. Right.
+
+686
+01:19:15,090 --> 01:19:25,229
+So if you have something like Social Security number, CPR number, that's usually a good bet, uh, for identifying duplicate entries with each other.
+
+687
+01:19:25,559 --> 01:19:31,319
+Yeah. As it's also the case here for this one and this one William Smith.
+
+688
+01:19:32,399 --> 01:19:40,140
+But of course, it's not a foolproof way. You may have records where this information is missing, as you can see here.
+
+689
+01:19:40,559 --> 01:19:46,169
+Or maybe it's even contradicting. Yeah. So you have two different Social Security numbers for the same person.
+
+690
+01:19:46,769 --> 01:19:51,269
+And because of that they are kind of put into different as different records.
+
+691
+01:19:52,569 --> 01:19:58,600
+And another option to go by is to use what's called quasi identifiers.
+
+692
+01:19:58,779 --> 01:20:05,439
+So quasi identifiers are not unique identifiers like the Social security number or the CPR number.
+
+693
+01:20:05,889 --> 01:20:13,329
+But if you take them together, let's say it's very unlikely for someone else to have the same combination of values.
+
+694
+01:20:13,599 --> 01:20:22,929
+Also, in this case, I mean, we don't have a lot here, but we could take the name and the date of birth and the sex and say, okay, you know, people,
+
+695
+01:20:22,929 --> 01:20:28,839
+even if the Social Security numbers does not align, uh, if they have the same name,
+
+696
+01:20:28,840 --> 01:20:32,979
+if they have the same date of birth and the same sex, they are probably the same person.
+
+697
+01:20:33,399 --> 01:20:35,409
+Yeah. And then you merge them with each other.
+
+698
+01:20:35,889 --> 01:20:42,909
+You can, of course use more attributes than that to, to use this quasi or to build up this quasi identifier.
+
+699
+01:20:47,189 --> 01:20:57,960
+For the names. You may want something like, uh, a fuzzy matching because you saw that there are maybe different spellings.
+
+700
+01:20:58,349 --> 01:21:08,609
+Yeah. Uh, there are different algorithms to do that. Uh, there are phonetic matching algorithms that don't look so much at how something is spelled.
+
+701
+01:21:08,609 --> 01:21:15,180
+But if you would read that out, does that sound the same as if you read that other word out aloud?
+
+702
+01:21:16,050 --> 01:21:26,520
+And then they do these phonetic matchings. The meta phone algorithm is, uh, probably the most well-known phonetic matching algorithm you can find.
+
+703
+01:21:26,519 --> 01:21:32,339
+It's, uh, simplest version, version one on Wikipedia.
+
+704
+01:21:32,789 --> 01:21:40,619
+And you see that what it does here is it basically takes the string and it transforms it into something of a normal form,
+
+705
+01:21:40,979 --> 01:21:44,100
+uh, and then matches this normal form based on,
+
+706
+01:21:44,460 --> 01:21:53,369
+on some rules that it has baked in, uh, that are supposed to capture these phonetic qualities of the different parts of the string.
+
+707
+01:21:55,539 --> 01:22:00,549
+Um, yeah. The original by the phone shown here is, uh, on Wikipedia.
+
+708
+01:22:00,550 --> 01:22:04,000
+You can. The double meta phone is, uh, open source.
+
+709
+01:22:04,000 --> 01:22:11,920
+You can find it, uh, online. And metaphor three is, uh, is commercially available, but we have a license.
+
+710
+01:22:11,920 --> 01:22:18,010
+So if you need, uh, phonetic matching for your, um, cross project, let me know.
+
+711
+01:22:18,010 --> 01:22:21,130
+I'm happy to share the code with you that you can use it for that.
+
+712
+01:22:24,880 --> 01:22:28,209
+There are alternatives. Yeah, better phone is not the only one.
+
+713
+01:22:28,210 --> 01:22:33,460
+There is cave of phone. There are soundchecks. Uh, um, all kinds of different versions.
+
+714
+01:22:33,789 --> 01:22:39,879
+What I found very interesting, and I have not had time to dive into more deeply is that,
+
+715
+01:22:39,880 --> 01:22:47,979
+uh, on this blog here, they actually used a vector of different, uh, phonetic matchings.
+
+716
+01:22:48,760 --> 01:22:52,930
+Uh, so saying, okay, different algorithms have different strengths and weaknesses.
+
+717
+01:22:53,139 --> 01:23:00,309
+Instead of just running one, we run all of them, all of the phonetic matching algorithms, which then gives us this vector of matchings.
+
+718
+01:23:00,309 --> 01:23:08,739
+And then we use that instead to make uh, um a more or a better fuzzy matching than was possible before.
+
+719
+01:23:11,550 --> 01:23:15,329
+I've already talked a little bit about or said about data quality.
+
+720
+01:23:15,449 --> 01:23:23,579
+Yeah. Um, there may be uncertainty in your data, not only through technical sources like the sensor you're using.
+
+721
+01:23:23,909 --> 01:23:30,119
+Um, having, you know, a little bias or always measuring like, uh, you know,
+
+722
+01:23:30,179 --> 01:23:36,359
+one centigrade more than than it should be, or, uh, a clock running too fast or whatever it is.
+
+723
+01:23:36,479 --> 01:23:44,970
+Yeah. There may also be human sources. So manual data collection, you see here on the right an actual example of a field cheat.
+
+724
+01:23:44,979 --> 01:23:49,170
+So when, uh, researchers and I guess, uh,
+
+725
+01:23:49,529 --> 01:23:56,850
+engineers and whoever needs to go out and to make observations and measurements in the wild, they fill out these field sheets.
+
+726
+01:23:57,329 --> 01:23:58,710
+And this is how they look like.
+
+727
+01:23:59,130 --> 01:24:09,149
+Uh, sometimes you can measure sometimes, uh, you know, that your measurement will be inaccurate because of the surroundings, uh, not being perfect.
+
+728
+01:24:10,050 --> 01:24:19,470
+Um, so this is how actual data looks like, and then this data gets typed into some database, and that doesn't mean that suddenly it is pristine.
+
+729
+01:24:20,340 --> 01:24:30,389
+Yeah. This is where it came from. So you always need to be aware that data is not just this automated process that just logs sensor readings,
+
+730
+01:24:30,389 --> 01:24:33,869
+and you have complete data and it's all fine.
+
+731
+01:24:33,899 --> 01:24:39,840
+No, there can be, um, outages of the electricity and the sensor is down for a while.
+
+732
+01:24:39,840 --> 01:24:46,379
+That can be, uh, too high humidity in the, uh, sensing area, which, uh,
+
+733
+01:24:46,380 --> 01:24:53,789
+messes up the sensor and it suddenly can't measure as, uh, as well anymore, etc. can be all kinds of sources.
+
+734
+01:24:53,880 --> 01:25:01,409
+Yeah. And then sometimes the uncertainty is also part of the, of the whole data gathering process.
+
+735
+01:25:01,420 --> 01:25:07,890
+So if that is a stochastic process, if you run a simulation, a, uh, a sample simulation, for example,
+
+736
+01:25:08,130 --> 01:25:17,699
+there are deliberate random variables in there that lead to uncertain results simply because we don't know.
+
+737
+01:25:17,829 --> 01:25:22,770
+Yeah. When we run a climate simulation on how the climate will be in 100 years from now,
+
+738
+01:25:23,369 --> 01:25:29,970
+honestly, we don't know how the carbon output will be in 20, 30, 40 years from now.
+
+739
+01:25:30,359 --> 01:25:38,789
+So what we do instead is we run these simulations with randomness inside, say, okay, if it was,
+
+740
+01:25:39,119 --> 01:25:45,010
+uh, reduced by 70%, if it was reduced by 10%, if it's actually more and not reduced at all.
+
+741
+01:25:45,029 --> 01:25:52,229
+Right. So there is this, um, this random variable that is to capture this parameter that we don't know,
+
+742
+01:25:52,380 --> 01:25:55,140
+and then we just look at all the possible outcomes and say,
+
+743
+01:25:55,139 --> 01:26:02,279
+okay, you know, if everything goes well, we see here that if that parameter doesn't go higher than 30%, things don't look too grim.
+
+744
+01:26:02,279 --> 01:26:09,930
+And everything beyond that. Yeah. So that is this inherent uncertainty that you will then get from these stochastic processes.
+
+745
+01:26:14,090 --> 01:26:18,500
+Finally. Data transformation. So.
+
+746
+01:26:21,079 --> 01:26:24,829
+We have. We know our data. We have cleaned it up.
+
+747
+01:26:25,429 --> 01:26:32,119
+Now it's time to preprocess it in the sense of that we may want to run an analysis on it.
+
+748
+01:26:32,149 --> 01:26:36,949
+Maybe a clustering analysis, maybe a principal component analysis, whatever it may be.
+
+749
+01:26:37,340 --> 01:26:43,970
+And also to reduce our data. And the best option to reduce your data.
+
+750
+01:26:44,000 --> 01:26:48,949
+The simplest option is usually sampling. Just taking a subset of that data.
+
+751
+01:26:50,689 --> 01:26:55,430
+And you are all, I guess, aware of uniform random sampling.
+
+752
+01:26:55,639 --> 01:27:05,629
+You just, you know, take randomly whatever 5% of the data points and use these instead of the full data set.
+
+753
+01:27:07,619 --> 01:27:12,840
+There are other sampling mechanisms out there. There's, for example, stratified sampling.
+
+754
+01:27:14,289 --> 01:27:21,430
+So stratified sampling makes sure that you get across subgroups the numbers exactly right.
+
+755
+01:27:21,969 --> 01:27:27,069
+Yeah. So random sampling proportionally proportionately across subgroups.
+
+756
+01:27:28,519 --> 01:27:33,619
+The example I've put here is sampling 1000 EU students proportionately across faculties.
+
+757
+01:27:36,059 --> 01:27:40,469
+Meaning that I look at. How many students do we have overall?
+
+758
+01:27:41,609 --> 01:27:46,829
+And what's the percentage of the net students? What's the percentage of the tech students?
+
+759
+01:27:46,859 --> 01:27:50,319
+What's the percentage of the BSc students and so forth.
+
+760
+01:27:50,340 --> 01:27:52,319
+What's the percentage of the health students?
+
+761
+01:27:53,399 --> 01:28:01,649
+And then I make sure that in my sample of a thousand students, they adhere exactly to the same proportions as well.
+
+762
+01:28:02,819 --> 01:28:06,569
+If I used random sampling they would be round about.
+
+763
+01:28:06,569 --> 01:28:10,439
+They would kind of adhere to it as well, simply because that's how random sampling works.
+
+764
+01:28:10,439 --> 01:28:15,659
+But I cannot guarantee that it's maybe two more healthy students than should actually be there,
+
+765
+01:28:15,659 --> 01:28:19,739
+and three less that students than should actually be there or something like that.
+
+766
+01:28:20,009 --> 01:28:27,509
+But if it is, for example, a political process or something like this, of course they want their two votes and don't want to.
+
+767
+01:28:27,599 --> 01:28:37,049
+So you need to make sure that you sample precisely according to the proportions of these subgroups.
+
+768
+01:28:37,050 --> 01:28:46,680
+And this is what stratified sampling does. Quota sampling is yet another way of sampling.
+
+769
+01:28:46,689 --> 01:28:54,220
+So here we also have subgroups. Yeah. But now we want to impose a particular quota on our sampling.
+
+770
+01:28:55,000 --> 01:29:05,859
+Example here 1000 EU students of which 500 should be male and 500 female, regardless of their their inherent distribution in the student body.
+
+771
+01:29:06,789 --> 01:29:09,789
+And then that sampling should be proportional across faculties.
+
+772
+01:29:10,899 --> 01:29:21,069
+Yeah. So that would be photo sampling where I make sure that I have, uh, the same number in this case of both of these sub cohorts.
+
+773
+01:29:21,849 --> 01:29:30,309
+And that can make a lot of sense. So in particular, if you are doing research, let's say, uh, on minorities,
+
+774
+01:29:30,729 --> 01:29:35,829
+if you just do a random sampling, you will never get enough data points on the minorities.
+
+775
+01:29:36,279 --> 01:29:43,449
+If, uh, if you don't put a quota there and say, you know, I need at least 20 or 50 or whatever it is,
+
+776
+01:29:43,750 --> 01:29:49,960
+data points so that I can draw statistically significant and relevant conclusions from the data.
+
+777
+01:29:50,439 --> 01:29:54,069
+Yeah. So this is this form of biasing.
+
+778
+01:29:54,250 --> 01:30:06,699
+The sampling may have very good reasons. You've seen this already for, uh, geospatial sampling.
+
+779
+01:30:07,000 --> 01:30:15,639
+It gets a little more complicated. Um, I'm not going into the how this sampling works here, but also if you want to make sure,
+
+780
+01:30:15,639 --> 01:30:18,219
+of course, you can always use your uniform random sampling.
+
+781
+01:30:18,399 --> 01:30:27,010
+But if you want to truly make sure that you are not by accident, by randomness over representing some areas and under representing others,
+
+782
+01:30:27,309 --> 01:30:36,759
+then there are also ways to do it here that rely on space filling curves and fractals to to to sample this in a way that is truly,
+
+783
+01:30:37,189 --> 01:30:46,029
+um, truly just let's see. You've also seen this already in the direction lecture the sampling lengths.
+
+784
+01:30:46,239 --> 01:30:49,710
+Yeah. So where you have again parallel coordinates.
+
+785
+01:30:49,719 --> 01:30:57,819
+So we have different attributes here on these axes. And then we have our lengths here to make sense of this.
+
+786
+01:30:57,819 --> 01:31:01,180
+Otherwise completely over plotted uh area.
+
+787
+01:31:01,179 --> 01:31:04,469
+And then you can adjust how much the land should sample.
+
+788
+01:31:04,479 --> 01:31:07,959
+Should it be a 1% sample. Should it be a 3% sample.
+
+789
+01:31:07,960 --> 01:31:12,970
+Should it be a 10% sample? You can actually adjust the with these sliders on the side.
+
+790
+01:31:17,479 --> 01:31:24,020
+And then. Aggregating data. That's also a possibility to reduce your data.
+
+791
+01:31:25,019 --> 01:31:33,809
+Instead of showing individual data items, she would then show groups of items and placeholders or representatives of those cluster representatives.
+
+792
+01:31:35,439 --> 01:31:43,510
+And what we like in visualization is to use hierarchical aggregation or hierarchical clustering for that.
+
+793
+01:31:44,259 --> 01:31:47,559
+And there is a good reason. You see hierarchical clustering already here.
+
+794
+01:31:47,559 --> 01:31:52,179
+Right. So we have uh individual nodes and then or points here.
+
+795
+01:31:52,329 --> 01:31:59,079
+And then based on which points are closest together, you know two points are being merged into one cluster.
+
+796
+01:32:00,039 --> 01:32:07,300
+And then next level up, two clusters with two points each are being merged to a larger cluster and so forth,
+
+797
+01:32:07,509 --> 01:32:15,999
+all the way until you have then this big cluster, this big group that contains all of the data points, uh, at the end.
+
+798
+01:32:16,569 --> 01:32:22,630
+And the same here. If you use convex hulls instead of rectangles, you can use different constructions to do that.
+
+799
+01:32:23,590 --> 01:32:28,810
+Why do we want this hierarchy in data visualization so much?
+
+800
+01:32:29,599 --> 01:32:33,669
+The reason is shown in this nice little video.
+
+801
+01:32:35,269 --> 01:32:40,099
+I hope it plays. Yes. So.
+
+802
+01:32:41,670 --> 01:32:48,460
+Here. You see that we can go in this graph representation from the individual nodes all the way.
+
+803
+01:32:50,119 --> 01:32:53,959
+To this very high level depiction we see.
+
+804
+01:32:53,960 --> 01:32:57,529
+Okay. And overall it's three clusters in there. And then we can kind of.
+
+805
+01:32:58,599 --> 01:33:03,329
+Drill down again. To show more details.
+
+806
+01:33:04,939 --> 01:33:09,199
+The beauty of this is that all of this comes out in one go.
+
+807
+01:33:09,199 --> 01:33:12,890
+From the hierarchical clustering, I have the full clustering hierarchy,
+
+808
+01:33:13,099 --> 01:33:19,579
+and I can move up that hierarchy and down that hierarchy to show more level of detail or less level of detail,
+
+809
+01:33:20,329 --> 01:33:24,949
+depending on what my research question is, depending on how much screen real estate I have.
+
+810
+01:33:25,429 --> 01:33:28,969
+Yeah, I can then use that hierarchy to that.
+
+811
+01:33:31,399 --> 01:33:35,000
+So. Towards the end. Reading.
+
+812
+01:33:35,009 --> 01:33:41,529
+Recommendation. Um. This anecdote that I showed in the beginning.
+
+813
+01:33:41,920 --> 01:33:48,129
+Uh, from the Chihuahuas, there is this quartz guide on bad data, which is really worth while.
+
+814
+01:33:48,130 --> 01:33:50,199
+Reading has a lot of these anecdotes in there.
+
+815
+01:33:50,769 --> 01:34:00,339
+Uh, and you will find interesting bits and pieces that I think are very helpful in dealing with data quality issues.
+
+816
+01:34:00,550 --> 01:34:03,979
+This guide is written by practitioners.
+
+817
+01:34:04,009 --> 01:34:10,779
+You know, this is not an academic reading. This is really of what they have found troublesome in their practice of data analysis.
+
+818
+01:34:10,989 --> 01:34:15,729
+And they have made this guide from it. Uh, so it is a very different read.
+
+819
+01:34:15,759 --> 01:34:22,299
+It's not very systematic or anything. It's just a collection of really good anecdotes and interesting things to think about.
+
+820
+01:34:22,420 --> 01:34:28,029
+Yeah. So, uh, if you have some time to kill, uh, that's definitely something you should take a look at.
+
+821
+01:34:29,449 --> 01:34:32,630
+Next week we are going to talk.
+
+822
+01:34:33,989 --> 01:34:36,000
+Are we going to do our recap lecture?
+
+823
+01:34:37,529 --> 01:34:44,880
+Uh, and that recap lecture, we are mainly going to write, uh, to revisit the models that we have talked about so far.
+
+824
+01:34:44,889 --> 01:34:49,079
+So for example, Munster's nested model, we are going to talk about the visualization pipeline.
+
+825
+01:34:49,380 --> 01:34:58,859
+I will also introduce you to one last model. And we are going to use the whole space on the blackboard here to to chart it all out the landscape of
+
+826
+01:34:58,859 --> 01:35:03,779
+what you've learned so far and position the different bits and pieces in it and connect things with it,
+
+827
+01:35:03,779 --> 01:35:08,430
+etc. Yeah. So I'm not sure how well that comes across on the video.
+
+828
+01:35:08,849 --> 01:35:16,439
+Um, if you have a choice to make, maybe that would be a good, uh, lecture to actually attend in person if you want to prepare,
+
+829
+01:35:16,439 --> 01:35:20,399
+if you have not yet read this, uh, chapter number two from our book.
+
+830
+01:35:20,939 --> 01:35:31,859
+It was already in the reading list, but we will be talking about these, um, models that you will, uh, read about here again next week.
+
+831
+01:35:32,069 --> 01:35:37,920
+So maybe you want to refresh your memory and, uh, and reread that chapter,
+
+832
+01:35:37,920 --> 01:35:44,369
+or just skim it again so that you are on top of these models when we will be discussing them and connecting them.
+
+833
+01:35:46,590 --> 01:35:53,609
+As always, a bunch of, uh, literature resources, uh, for the, uh, slides that I shown you.
+
+834
+01:35:54,059 --> 01:35:59,459
+And then after the break, we are going to talk about the black hat visualization.
+
+835
+01:35:59,699 --> 01:36:03,600
+Yeah. So how to prepare an intentionally misleading visualization.
+
+836
+01:36:04,050 --> 01:36:12,899
+And what are the winning criteria? Because I said prices are plural as not just one, uh, one price there.
+
+837
+01:36:12,929 --> 01:36:16,319
+You can screw up in multiple ways, and each of them will be rewarded.
+
+838
+01:36:16,979 --> 01:36:21,600
+So we'll see each other back here in ten minutes, 11, 13.
+
+839
+01:36:21,960 --> 01:36:26,159
+And we'll then talk about black hat visualization. 1113 back here.
+
+840
+01:36:26,670 --> 01:36:29,689
+All right. Then let's.
+
+841
+01:36:31,059 --> 01:36:38,469
+Get started with the black head visualization. So again, this is, uh, yeah,
+
+842
+01:36:38,469 --> 01:36:48,759
+something of a highlight every year where you do a data visualization design that is a little different than what you have done before,
+
+843
+01:36:48,759 --> 01:36:52,749
+because before you have always tried to build something that is helpful,
+
+844
+01:36:52,750 --> 01:36:57,880
+something that is actually truthful to the data, to a Jimmy to help you in your course project, etc.
+
+845
+01:36:58,779 --> 01:37:06,880
+The idea is now to put yourself in the shoes of an adversary who wants to build a visualization that misleads.
+
+846
+01:37:08,579 --> 01:37:16,680
+And that will be also a good chance for you to revisit all of these potential issues that I had on the
+
+847
+01:37:16,679 --> 01:37:22,499
+whiteboard in the session at some point that we looked at from a visualization critiquing point of view,
+
+848
+01:37:22,500 --> 01:37:25,750
+so we wanted to find them in existing visualizations.
+
+849
+01:37:25,769 --> 01:37:30,539
+Now you are tasked to basically build them or bake them into your own visualizations.
+
+850
+01:37:32,019 --> 01:37:39,009
+How does that work? Well. I have these four data sets for you.
+
+851
+01:37:39,039 --> 01:37:45,520
+They are in a zip file on, uh, on brightspace. You can find them in in this week's, uh, page there.
+
+852
+01:37:47,559 --> 01:37:52,029
+So it's, uh, temperatures in Dallas, Denver, Oklahoma City and Seattle.
+
+853
+01:37:52,960 --> 01:37:58,420
+And you have the actual temperatures as well as the ten years moving average already pre-computed.
+
+854
+01:38:00,949 --> 01:38:05,989
+When you build a visualization for this data, you don't have to take all of these.
+
+855
+01:38:06,349 --> 01:38:08,749
+Right. So it's just to give you a bit of options.
+
+856
+01:38:09,380 --> 01:38:16,430
+But if you say I'm only going to or my group is only to, uh, visualize the Seattle temperatures, that's absolutely fine.
+
+857
+01:38:17,000 --> 01:38:24,800
+Yeah. But in case you want to have a little bit more to play around with, I give you four, uh, series of temperatures.
+
+858
+01:38:28,229 --> 01:38:36,149
+All right. So you'll find it again under Brightspace content first half of the semester and then week 40 that zip file.
+
+859
+01:38:37,340 --> 01:38:41,960
+The task is to create an intentionally misleading visualization of the data.
+
+860
+01:38:43,819 --> 01:38:48,050
+There's only one rule and that says you may not falsify the data.
+
+861
+01:38:49,189 --> 01:38:55,130
+So you still have a valid mapping from the data on to visuals.
+
+862
+01:38:55,789 --> 01:39:00,109
+Now it's not just randomly assigned points or anything like that, right?
+
+863
+01:39:00,139 --> 01:39:06,199
+That's not a valid mapping. It's a mapping that can be, I guess, traced back from a point that you put.
+
+864
+01:39:06,199 --> 01:39:09,379
+Why is the point there? Oh yeah. Because the mapping worked in that way.
+
+865
+01:39:09,380 --> 01:39:12,409
+And I'm doing a kind of a transform. And then it ends up there.
+
+866
+01:39:15,719 --> 01:39:20,489
+The process. The tooling you use is completely up to you. I'm not imposing anything on you.
+
+867
+01:39:21,090 --> 01:39:23,729
+Uh, my personal recommendation.
+
+868
+01:39:23,729 --> 01:39:34,859
+What I like to use is, uh, LibreOffice, the spreadsheet application from Libre office, because, uh, that allows you to export to SVG.
+
+869
+01:39:35,699 --> 01:39:45,210
+And then you can import that SVG into Inkscape, uh, and then make manual adjustments to the chart if you want.
+
+870
+01:39:45,630 --> 01:39:53,340
+Yeah. So using Libra of this color for the, for the raw, uh, figure and then Inkscape for the post-processing.
+
+871
+01:39:53,340 --> 01:39:59,000
+But you can also use raw graphs for example. Also allows SVG export or any other tool.
+
+872
+01:39:59,009 --> 01:40:01,319
+You can even draw it by hand. I don't really care. Right.
+
+873
+01:40:01,319 --> 01:40:08,010
+It's not about the technical realization, it's about the thought you put into making it as misleading as possible.
+
+874
+01:40:10,840 --> 01:40:22,239
+The hand in is as a PDF or image file in a separate thread in your Project Groups discussion board by 8 p.m. tomorrow.
+
+875
+01:40:23,659 --> 01:40:32,810
+So your project groups discussion board, in case you have not yet seen, uh, this when you go, uh.
+
+876
+01:40:34,090 --> 01:40:39,930
+Come on. When you go here to activities and discussions.
+
+877
+01:40:41,559 --> 01:40:46,539
+Then you have here you only see one project group, right?
+
+878
+01:40:46,569 --> 01:40:53,050
+I see all of them. So this is meant for you to organize yourself within your project group.
+
+879
+01:40:53,079 --> 01:40:57,399
+Some of you have already used that to discuss data sets and post links and whatnot.
+
+880
+01:40:58,029 --> 01:41:04,619
+Um, and, uh. You use this for this exercise also to hand in your.
+
+881
+01:41:04,619 --> 01:41:12,180
+So I will go through the project groups. This way. I immediately know which group it is that I have to attribute a hand into.
+
+882
+01:41:13,979 --> 01:41:18,539
+Um, again, please post only PDFs or images.
+
+883
+01:41:18,569 --> 01:41:25,949
+I am not going to open up your Jupyter notebooks. I am not going to open up your virus infested PowerPoint slides.
+
+884
+01:41:26,340 --> 01:41:32,340
+Uh, yeah. Don't even try that on me. Uh, so PDF or images.
+
+885
+01:41:34,799 --> 01:41:38,049
+By 8 p.m. tomorrow. So 8 p.m. tomorrow. Probably a little later.
+
+886
+01:41:38,079 --> 01:41:47,010
+Like 20 minutes later or something. I will then compile everything in one big presentation that we can then go through, uh, on Wednesday.
+
+887
+01:41:49,579 --> 01:41:53,539
+The results again. We will be discussing during the session on Wednesday.
+
+888
+01:41:55,729 --> 01:41:59,539
+Evaluation categories. There will be three categories in which you can win.
+
+889
+01:42:00,259 --> 01:42:03,739
+The first one is to go for the longest visualization,
+
+890
+01:42:03,739 --> 01:42:11,510
+which means the group that managed to squeeze the most visualization mistakes into one chart by count.
+
+891
+01:42:11,809 --> 01:42:16,249
+Also, we just we will be counting how many you put in there.
+
+892
+01:42:16,819 --> 01:42:20,569
+I think the current record lies with seven.
+
+893
+01:42:21,809 --> 01:42:26,989
+Mistakes in one short. So. Let's see if you can top that.
+
+894
+01:42:28,460 --> 01:42:35,600
+The ugliest. By popular vote, we will determine which chart is the ugliest visualization.
+
+895
+01:42:37,559 --> 01:42:45,959
+And the most unethical. That is, the group whose visualization most convincingly conveyed the exact opposite of what's in the data.
+
+896
+01:42:46,319 --> 01:42:50,939
+Also, by popular vote, you also put yourself in the shoes of your mother.
+
+897
+01:42:51,369 --> 01:42:55,489
+Yeah, if she would see that chart in a newspaper, would she totally believe it?
+
+898
+01:42:55,500 --> 01:42:59,720
+Even though it shows that the temperatures are going down? Huh?
+
+899
+01:43:00,489 --> 01:43:03,579
+That's what we're looking for. So three categories.
+
+900
+01:43:04,299 --> 01:43:11,109
+When you submit your chart to the discussion board, please write which category you are entering in.
+
+901
+01:43:11,710 --> 01:43:14,109
+Yeah. So that I can prepare the voting and everything.
+
+902
+01:43:15,460 --> 01:43:24,909
+So my pro tip is that so far, I've never seen a group win that has tried to win more than one category at the same time.
+
+903
+01:43:25,210 --> 01:43:30,329
+Yeah. So every year I groups that say we want to enter in all three categories.
+
+904
+01:43:30,340 --> 01:43:34,720
+Well you can, but usually it means that you are mediocre in all three of them.
+
+905
+01:43:35,049 --> 01:43:38,889
+If you find you and you are to be just the ugliest possible visualization,
+
+906
+01:43:38,889 --> 01:43:45,669
+it may not have as many visualization mistakes in there, but it will just be, you know, excel at being ugly.
+
+907
+01:43:45,880 --> 01:43:54,800
+Or if you try to squeeze in as many, uh, mistakes as possible, then it probably won't be as ugly or as convincing.
+
+908
+01:43:54,819 --> 01:43:58,809
+You know, the convincing ones usually don't have that many mistakes, maybe 2 or 3,
+
+909
+01:43:58,809 --> 01:44:04,029
+that they combine in a clever way so that they are hard to spot, uh, to be still convincing.
+
+910
+01:44:04,210 --> 01:44:08,100
+So it's a different, I guess, goals to optimize for.
+
+911
+01:44:08,109 --> 01:44:12,460
+And my suggestion would be to pick one within your group and to optimize for that.
+
+912
+01:44:14,380 --> 01:44:19,810
+The nitty gritty. What counts as a visualization design mistake when we do the counting?
+
+913
+01:44:20,500 --> 01:44:24,639
+So what counts? Cut off axes, of course. Glass slippers.
+
+914
+01:44:24,639 --> 01:44:28,499
+Perspective distortions. Bad color scales, right?
+
+915
+01:44:28,509 --> 01:44:31,809
+So I love to see a lot of rainbows and not.
+
+916
+01:44:32,319 --> 01:44:37,510
+Uh, app using the crystal principles, showing groups where there are none, etc.
+
+917
+01:44:37,659 --> 01:44:44,680
+Yeah, that all counts. What doesn't count is over plotting or too small images, right?
+
+918
+01:44:44,679 --> 01:44:50,949
+So just because you scale your plot all the way down and you can't see anything anymore, that doesn't make it a bad visualization.
+
+919
+01:44:50,949 --> 01:44:59,799
+It's just you just scaled it down too much, right? So that's that's not really a a mapping issue or a design issue that, um, yeah.
+
+920
+01:44:59,799 --> 01:45:04,479
+Just because you put too much data in one plot using subpar channels.
+
+921
+01:45:04,599 --> 01:45:11,349
+Yeah. So saying, oh, I'm such a bad boy, I used height instead of position.
+
+922
+01:45:11,619 --> 01:45:16,059
+Oh, McKinley would whoop my ass for that right now. That is. That's not what's happening, right?
+
+923
+01:45:16,059 --> 01:45:19,779
+I mean, sometimes you don't have. You only have so many channels, right?
+
+924
+01:45:20,079 --> 01:45:23,439
+And you cannot always use position for everything.
+
+925
+01:45:23,619 --> 01:45:30,340
+So it is it lies in the nature of a visualization that you may have to use subpar channels.
+
+926
+01:45:30,609 --> 01:45:42,850
+Yeah. What is a mistake though is of course using a channel that is maybe used for, uh, quantitative data, like a magnitude channel in, uh, in color.
+
+927
+01:45:45,109 --> 01:45:51,199
+Even though you have categorical data and you would actually want to use an identity channel instead.
+
+928
+01:45:51,229 --> 01:45:55,960
+Yeah, that is a clear mistake. Mapping data randomly.
+
+929
+01:45:55,979 --> 01:46:01,409
+I already mentioned that. And also when you have multiple effects due to a single design decision.
+
+930
+01:46:01,409 --> 01:46:08,060
+So for example, you made the design decision to make a 3D chart that will only count as one issue, which is 3D.
+
+931
+01:46:08,069 --> 01:46:18,659
+Everything else, the perspective distortion, uh, the uh occlusion, all the issues that pop up, uh, won't count as individual ones.
+
+932
+01:46:18,750 --> 01:46:24,569
+Yeah. So 3D is then the big mistake. Any questions?
+
+933
+01:46:25,289 --> 01:46:28,979
+The idea is that you start now working on this.
+
+934
+01:46:29,759 --> 01:46:32,249
+Uh, again, tooling is completely up to you.
+
+935
+01:46:32,699 --> 01:46:41,250
+Um, hopefully you have enough time to at least bootstrap it together in your group so that then you can finish it.
+
+936
+01:46:41,460 --> 01:46:45,060
+Uh, you don't have to meet again until tomorrow night or something.
+
+937
+01:46:45,059 --> 01:46:50,459
+You can just finish it in a distributed fashion until then, and submit it in your discussion forum.
+
+938
+01:46:50,969 --> 01:46:56,279
+Any questions from your side? Good.
+
+939
+01:46:56,279 --> 01:47:02,000
+If that's not the case, then you'll get started. I'll be around, uh, until 10 to 12.
+
+940
+01:47:02,009 --> 01:47:05,609
+Right? So if any questions emerge in the meantime, let me know.
+
+941
+01:47:06,149 --> 01:47:09,569
+Yeah. And, yeah, everything else is up to you.
+
+942
+01:47:09,599 --> 01:47:13,559
+Uh, usually students like to do one big visualization,
+
+943
+01:47:13,559 --> 01:47:18,989
+but if you want to do small multiples and have the four cities or each year individually or whatever,
+
+944
+01:47:18,989 --> 01:47:22,979
+it's completely up to you how you want to design your visualization.
+
+945
+01:47:23,189 --> 01:47:26,309
+Yeah. All right then get going.
+
+946
+01:47:26,309 --> 01:47:32,789
+Do your worst. And, uh, the prices are really good, so please, I have no picture of them, but they are in my office already.
+
+947
+01:47:33,210 --> 01:47:35,399
+Uh, waiting for you. Good.
+

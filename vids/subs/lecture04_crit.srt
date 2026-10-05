@@ -1,0 +1,1160 @@
+1
+00:00:00,120 --> 00:00:04,799
+All right. Welcome back. Let's get started here.
+
+2
+00:00:05,559 --> 00:00:12,960
+So the procedure is the same. As you will realize over the course of this semester.
+
+3
+00:00:14,119 --> 00:00:18,679
+I will present you with a visualization very much like I'll do in the exam.
+
+4
+00:00:19,879 --> 00:00:27,519
+I'll give you then a few minutes to discuss. To discuss with your neighbors, uh, what you make of this visualization.
+
+5
+00:00:29,039 --> 00:00:35,759
+What you want to find in these visualization is usually the one thing that sinks the boat, right?
+
+6
+00:00:36,079 --> 00:00:40,799
+Yes, there is a lot of things wrong with it. And you can criticize this, that and the other thing.
+
+7
+00:00:41,119 --> 00:00:45,719
+But there's usually one thing that is like outlandishly wrong.
+
+8
+00:00:46,600 --> 00:00:51,920
+And you know, what's the strongest point you have against this visualization?
+
+9
+00:00:52,679 --> 00:01:00,049
+Saying this makes this visualization crap. Yeah. And we're going to collect then afterwards all your different things that you think are wrong.
+
+10
+00:01:00,489 --> 00:01:06,609
+And once we are through, I'll show you, uh, my, uh, my few slides that I have.
+
+11
+00:01:06,849 --> 00:01:14,090
+For each visualization, you can find these visualizations on the bright space in case you want them in big, big in front of you.
+
+12
+00:01:14,969 --> 00:01:22,810
+Uh, and zoom in in particular for the second visualization today. That might be worthwhile to do, uh, because it has a very strange format.
+
+13
+00:01:23,969 --> 00:01:30,650
+Um, yeah. So this is the first visualization, just a few words about it.
+
+14
+00:01:31,170 --> 00:01:39,010
+So, uh, yes, the American political system works in that way that I guess, uh,
+
+15
+00:01:39,289 --> 00:01:50,209
+each state in the US has to vote at some point for the presidential nominee of the Democrats and the Republicans that they want to put on the ballot.
+
+16
+00:01:50,689 --> 00:02:03,569
+So there are usually a couple of, uh, I guess, contestants. And in the end, after all, these states have, uh, Voted, one of them becomes the nominee.
+
+17
+00:02:04,289 --> 00:02:12,610
+That then goes into the race against the other party. This one here is from 2016 for the Republican Party and it shows.
+
+18
+00:02:13,210 --> 00:02:20,650
+I guess at which point in time the different states have these primary voting going on.
+
+19
+00:02:21,609 --> 00:02:27,329
+Yeah, that's I guess, the best I can explain this.
+
+20
+00:02:28,729 --> 00:02:33,969
+Um, and yeah, I'll give you, I don't know, at least three minutes tops.
+
+21
+00:02:34,409 --> 00:02:40,409
+Five. We'll see where you are in three minutes. Discuss with your neighbors, and then we collect what you found.
+
+22
+00:02:41,250 --> 00:02:45,849
+All right, then, let's start collecting thoughts.
+
+23
+00:02:46,889 --> 00:02:53,330
+What would you think? What do you think is, uh, what would sink the boat here?
+
+24
+00:02:53,530 --> 00:02:57,729
+What is the most egregious mistake they made, in your opinion?
+
+25
+00:02:59,659 --> 00:03:03,340
+Yes, they assume that the day of the month is a quantity.
+
+26
+00:03:04,659 --> 00:03:08,139
+Yes, it's rather just a number. It is just a number.
+
+27
+00:03:08,539 --> 00:03:12,379
+Exactly. It's not a quantity. So that's the most egregious mistake they made.
+
+28
+00:03:13,259 --> 00:03:18,780
+You want to pile on? Yes. I think, um, there's a lot of stupid things, obviously.
+
+29
+00:03:19,539 --> 00:03:25,860
+Um, I assume, like, it's confusing that it's not sorted by when it is in time, but I think, uh,
+
+30
+00:03:26,459 --> 00:03:35,499
+we've talked about the worst thing is that you can't actually really read the date of the month properly because, uh, the bars is not clear.
+
+31
+00:03:36,459 --> 00:03:40,539
+This is the 27th of the 26th, for example. Yeah.
+
+32
+00:03:41,500 --> 00:03:49,020
+So but that's, uh, I guess a measure. I mean, that can easily be fixed by adding more gridlines or labels or whatnot.
+
+33
+00:03:49,500 --> 00:03:58,860
+Right. But, uh, the fundamental mistakes that invalidates the entire chart is indeed the use of a bar chart in the first place.
+
+34
+00:03:59,579 --> 00:04:05,299
+Yeah, as was mentioned. So that is, of course, completely egregious.
+
+35
+00:04:06,339 --> 00:04:13,219
+Uh, to, to indicate the day of the month as a quantity. I gave you that example when we were talking about the data types.
+
+36
+00:04:13,899 --> 00:04:20,419
+Right. Because my birthday is on the 26th of a of a month, and your birthday may be on the 14th of a month.
+
+37
+00:04:20,779 --> 00:04:24,620
+That doesn't make my birthday so much better than yours or yours. So much better than mine or anything.
+
+38
+00:04:25,099 --> 00:04:29,019
+It's just different numbers for different, you know, days of the week.
+
+39
+00:04:29,459 --> 00:04:34,259
+There's not even an order between them. I mean, of course, a temporal order, but not an order in the sense of, you know,
+
+40
+00:04:34,420 --> 00:04:37,620
+that one is somehow larger or smaller than the other or something like this.
+
+41
+00:04:38,539 --> 00:04:42,299
+Yes. Um, the color grading is absolutely meaningless.
+
+42
+00:04:43,579 --> 00:04:48,100
+It doesn't mean it. I don't think they should.
+
+43
+00:04:48,579 --> 00:04:52,579
+The months are a good category to color code in general.
+
+44
+00:04:52,939 --> 00:04:58,430
+But even if you were, this is just like the hue Is basically the rainbow color scheme.
+
+45
+00:04:58,669 --> 00:05:02,309
+It doesn't really why is you. I mean exactly so.
+
+46
+00:05:02,589 --> 00:05:05,949
+First of all, we agree that this is this is complete [INAUDIBLE] from the outset.
+
+47
+00:05:06,430 --> 00:05:09,189
+But then, okay, let's just run with it and say, okay,
+
+48
+00:05:09,750 --> 00:05:18,629
+if we wanted to color code months into colors, their origin, they are exactly months are ordinal.
+
+49
+00:05:19,189 --> 00:05:24,269
+And they have used. What kind of a channel here? Yeah.
+
+50
+00:05:24,550 --> 00:05:35,350
+How do we call this channel. They have used an identity channel.
+
+51
+00:05:36,269 --> 00:05:40,589
+Yeah. So color you is an identity channel. All we can do is we can establish identity.
+
+52
+00:05:41,709 --> 00:05:44,790
+Yeah, we can match categorical, as you put it.
+
+53
+00:05:45,069 --> 00:05:49,829
+Yeah. You would still get full points in the exam, but it does make sense to know the terminology, right?
+
+54
+00:05:50,029 --> 00:05:54,550
+I mean, that's part of why you're sitting here that in the end you can talk like a professional about this.
+
+55
+00:05:55,069 --> 00:06:03,629
+So exactly. So we have, uh, an identity channel, and all we can see is that February is not March, and March is not April.
+
+56
+00:06:04,069 --> 00:06:07,269
+But we have no inherent order between these months.
+
+57
+00:06:07,589 --> 00:06:11,550
+And this comes back to reading this off, right?
+
+58
+00:06:11,870 --> 00:06:16,910
+Because just because two bars have the same height does not mean that they are at the same point in time,
+
+59
+00:06:17,229 --> 00:06:23,869
+but one can be in a different month than the other. But you will always have to make the round trip to the legend to read of the months,
+
+60
+00:06:24,269 --> 00:06:28,629
+because there is nothing inherent in the color that allows you to to kind of read this off.
+
+61
+00:06:29,149 --> 00:06:36,910
+Which of the bars comes comes before. Yeah. Uh, is it a valid date to say that it just doesn't represent my data?
+
+62
+00:06:37,149 --> 00:06:46,750
+Because even if there was a scatter plot, uh, some, like a large orange bar could be before a small blue one like that.
+
+63
+00:06:47,229 --> 00:06:52,989
+Yeah, this would just be a timing, right? Uh, let me think.
+
+64
+00:06:55,229 --> 00:07:00,919
+Let me think. Yes, I believe so. So I will show you two, uh, redesigns later.
+
+65
+00:07:02,159 --> 00:07:05,159
+Uh, and I think both of them use, uh, time as a.
+
+66
+00:07:05,839 --> 00:07:11,480
+Yeah, I've noticed you combine, of course, because that's what you want to bring out.
+
+67
+00:07:11,680 --> 00:07:17,879
+Right. When are the primaries. So what's our most important channel that we have.
+
+68
+00:07:18,519 --> 00:07:25,839
+That's position to do that. Right. And position is not used for the time in a meaningful way here.
+
+69
+00:07:26,199 --> 00:07:32,240
+Right. So using a timeline makes way more sense in the ordering of various things than not.
+
+70
+00:07:33,199 --> 00:07:37,079
+Yes. Who knows what the ordering of the x axis is about?
+
+71
+00:07:38,519 --> 00:07:42,079
+I had a student actually educating me on this because I was.
+
+72
+00:07:42,519 --> 00:07:46,800
+I was of the same opinion as you were, right? Until that student said no, no, no, no, no.
+
+73
+00:07:47,039 --> 00:07:51,719
+There is a there is a reason to the madness. No it's not.
+
+74
+00:07:51,919 --> 00:07:55,329
+North and south. Population? Yes.
+
+75
+00:07:55,609 --> 00:08:02,369
+Population. Exactly. So it starts with the, uh, with the states with the highest population, and then it goes down.
+
+76
+00:08:03,409 --> 00:08:11,289
+I wouldn't have known that either. But that's the reason why I have very clever students sitting here, uh, to to educate me on this.
+
+77
+00:08:11,489 --> 00:08:17,569
+Yes. So whether this is a good order, it's another question, but there is at least some order.
+
+78
+00:08:17,889 --> 00:08:21,129
+Yes. You should be studying the population.
+
+79
+00:08:22,329 --> 00:08:34,450
+So anything else that you see if that was your exam visualization, critique, what else might you want to put on top of the pile?
+
+80
+00:08:39,209 --> 00:08:43,369
+There's one more issue. What would you say?
+
+81
+00:08:44,610 --> 00:08:49,049
+Uh, it's a stretch, but the spacing is a bit. No, no it's not it's not a stretch.
+
+82
+00:08:49,409 --> 00:08:53,090
+It's quite straightforward. No.
+
+83
+00:08:53,889 --> 00:08:56,929
+Not really. Yeah. It's a week. Yeah.
+
+84
+00:08:57,289 --> 00:09:01,009
+So it makes perfect sense. What would you say?
+
+85
+00:09:02,449 --> 00:09:05,729
+Maybe. Why only some months? Not others.
+
+86
+00:09:06,529 --> 00:09:10,370
+No. Well, that's, uh, when the presidential primaries happen, right?
+
+87
+00:09:10,610 --> 00:09:15,049
+So this is just the, uh, value range that that's given that that is okay.
+
+88
+00:09:15,610 --> 00:09:20,889
+Yeah. Uh, there's not all the ones on the scale, and there's, uh, there's most part of zero.
+
+89
+00:09:21,250 --> 00:09:28,049
+There's not one. No, that's not what I mean. It's not as finicky as this.
+
+90
+00:09:28,329 --> 00:09:31,969
+There's much more in your face. Yeah. Yeah.
+
+91
+00:09:33,009 --> 00:09:36,769
+Months. Uh, days. It's nothing that is one is better than this one.
+
+92
+00:09:37,049 --> 00:09:42,129
+So bar graphs is a real representation. Yeah, we've covered that already.
+
+93
+00:09:42,449 --> 00:09:46,049
+You're absolutely right. Yes. What would you say?
+
+94
+00:09:47,449 --> 00:09:50,929
+Yeah. It's a very clean. Yes, exactly.
+
+95
+00:09:51,809 --> 00:10:01,139
+Wonderful. Thank you for noticing this. Yes. So even if that coloring was permitted, it's still not colorblind safe.
+
+96
+00:10:03,740 --> 00:10:07,659
+Yeah. So this is not accessible. All right. Let me show you my little rundown.
+
+97
+00:10:09,620 --> 00:10:13,419
+Uh. Republican primaries.
+
+98
+00:10:13,939 --> 00:10:18,899
+Let's try this. Yeah. No. Change the font.
+
+99
+00:10:22,019 --> 00:10:26,899
+And, uh, I see. Wait wait wait wait.
+
+100
+00:10:29,179 --> 00:10:37,980
+That's the one. Okay, so here we go.
+
+101
+00:10:38,459 --> 00:10:41,659
+Republican primaries. Here is the beauty in all its glory again.
+
+102
+00:10:42,100 --> 00:10:45,419
+And let's first take a look at, uh.
+
+103
+00:10:45,659 --> 00:10:50,820
+And that's, by the way, also recommended for the exam. Before you start criticizing the chart.
+
+104
+00:10:51,779 --> 00:10:54,899
+Just collect your observation. What kind of chart are we looking at?
+
+105
+00:10:55,219 --> 00:10:58,699
+This is a column chart. What data do we have?
+
+106
+00:10:59,579 --> 00:11:05,779
+We have the day of the month encoded in height. We have the month encoded into color, in this case color.
+
+107
+00:11:06,139 --> 00:11:12,779
+You and we have the US state or territory as kind of the x position on the x axis.
+
+108
+00:11:13,819 --> 00:11:22,379
+The task, the reading task for which this seems to be designed is impossible to determine, right?
+
+109
+00:11:22,620 --> 00:11:27,820
+I mean, there is just there is no reading task that this supports except of creating utter confusion.
+
+110
+00:11:29,139 --> 00:11:32,899
+Yeah, so that's fine. Then let's move on.
+
+111
+00:11:33,899 --> 00:11:37,539
+First of all, I've taken this image from Reddit.
+
+112
+00:11:38,100 --> 00:11:43,340
+It is unfortunately no longer available online, so that's why I also don't give you otherwise.
+
+113
+00:11:43,980 --> 00:11:47,139
+The last slide always contains a link to the source of this visualization.
+
+114
+00:11:48,219 --> 00:11:54,029
+This one is no longer available, which is a shame because the common thread underneath was just gold, right?
+
+115
+00:11:54,309 --> 00:11:58,870
+And I give you, give you a short, uh.
+
+116
+00:12:00,069 --> 00:12:04,149
+Come on. Give you here a couple of. I'm not reading them.
+
+117
+00:12:04,350 --> 00:12:13,509
+It's not, uh, not very clean language. Uh, not useful, but, uh, people were, uh, not happy, right?
+
+118
+00:12:14,149 --> 00:12:18,190
+There is literally zero insight to be gleaned from this wretched thing.
+
+119
+00:12:19,149 --> 00:12:29,990
+Uh, and they are absolutely right. It has actually gotten so far that, uh, this chart sparked a competition of whether someone can do even worse.
+
+120
+00:12:31,230 --> 00:12:36,789
+Uh, and, uh, let me just, uh, I have two, two examples here.
+
+121
+00:12:37,509 --> 00:12:42,870
+So, uh, uh, people took up that channel challenge and, uh, made visualizations.
+
+122
+00:12:43,789 --> 00:12:48,629
+Of course, if a 2D bar chart wasn't bad enough, you can always turn it into the 3D bar chart.
+
+123
+00:12:48,949 --> 00:12:56,189
+Makes perfect sense, right? Good. Um, now let's take a look in terms of expressiveness.
+
+124
+00:12:57,189 --> 00:13:00,669
+First of all, it is an inappropriate chart type. That's the one that sinks the boat.
+
+125
+00:13:00,990 --> 00:13:05,590
+Right? So dates days aren't amounts or quantities to be shown as bars.
+
+126
+00:13:07,189 --> 00:13:17,349
+And that was rightfully identified. The second one is and that was also identified by your colors are categorical but the months are ordinal.
+
+127
+00:13:18,509 --> 00:13:23,549
+Yeah. So that is not expressive of the underlying data type there.
+
+128
+00:13:24,709 --> 00:13:30,509
+In terms of effectiveness, I've striked that out that the x axis is sorted in a peculiar way.
+
+129
+00:13:30,669 --> 00:13:35,149
+I mean, at least it is sorted. Let's put it like that. Uh, whether it makes sense.
+
+130
+00:13:35,789 --> 00:13:44,110
+Well, I guess in a certain world I could argue for this order of the x axis, because of course,
+
+131
+00:13:44,469 --> 00:13:53,159
+the states with the highest population also have the most representatives then in whatever final convention there is,
+
+132
+00:13:53,319 --> 00:13:58,679
+where they actually vote for the, uh, for the actual candidate.
+
+133
+00:13:59,480 --> 00:14:08,519
+Yeah. So, of course, the Californian vote plays a huge role because there's a lot of representatives that then go on to this final convention.
+
+134
+00:14:09,639 --> 00:14:13,600
+But it is not colorblind safe. Well, it's modern and it's actually pretty bad, right?
+
+135
+00:14:13,839 --> 00:14:19,399
+So here is the color. When I run this through the colorblindness simulator, this is what comes out.
+
+136
+00:14:19,839 --> 00:14:25,479
+It's really bad. Yeah. So it's not just red and green, even though that would be the one that triggers us.
+
+137
+00:14:26,240 --> 00:14:30,600
+Uh, but it's also the blue and purple, and it's just all over the place.
+
+138
+00:14:32,519 --> 00:14:36,799
+Good efficiency. Well.
+
+139
+00:14:39,679 --> 00:14:43,000
+As I put here, any other form of showing the data would be more efficient to read.
+
+140
+00:14:44,279 --> 00:14:47,679
+So even though it does not create or it does not.
+
+141
+00:14:48,719 --> 00:14:53,079
+Um, It's not a lot of effort to create this bar graph.
+
+142
+00:14:53,360 --> 00:14:58,559
+It is still too much for the outcome, right? Because the outcome is completely useless, so you'd be better off,
+
+143
+00:14:58,799 --> 00:15:04,200
+as also one of the Reddit commenters put it by just listing the numbers and be done with it.
+
+144
+00:15:05,079 --> 00:15:08,839
+Oh, and here how to improve the chart.
+
+145
+00:15:09,439 --> 00:15:16,479
+So here is from the Washington Post. So again, you see that they have a timeline, at least roughly.
+
+146
+00:15:16,959 --> 00:15:20,079
+They use this I guess, per week, which makes a lot of sense.
+
+147
+00:15:20,799 --> 00:15:31,039
+And then they use stacked bar chart to show basically when the most important primaries happen in the different states.
+
+148
+00:15:31,679 --> 00:15:38,639
+The only thing that I'm not particularly, uh, digging here is the color coding.
+
+149
+00:15:39,599 --> 00:15:43,359
+I'm not entirely sure what why they chose the colors they chose here.
+
+150
+00:15:44,319 --> 00:15:51,209
+Uh, I'm not sure why. Uh, proportional and proportional with winner take all chance.
+
+151
+00:15:51,689 --> 00:15:53,929
+Where this is a darker gray than this. Where winner.
+
+152
+00:15:54,569 --> 00:16:03,289
+It's I don't know, because if winner take all is the common denominator between this and this one, then they should both be the I don't know.
+
+153
+00:16:03,490 --> 00:16:10,090
+It doesn't really make sense to me, but apart from that, um, this would be something like.
+
+154
+00:16:11,289 --> 00:16:21,090
+I guess that would be even better. Uh, I guess there is some I mean, to have the proportionality on one end and to have then the the winners.
+
+155
+00:16:21,809 --> 00:16:29,929
+I don't know, you could probably argue for that, but still, I find it very hard to parse, and it does not save me the round trip to the legend.
+
+156
+00:16:30,529 --> 00:16:36,090
+Yeah. This is not an intuitive color coding that I can get behind, but otherwise this is already pretty nice.
+
+157
+00:16:37,209 --> 00:16:41,689
+And, uh, this one is even nicer.
+
+158
+00:16:42,289 --> 00:16:45,409
+And I think that should be a video or no, it's not.
+
+159
+00:16:46,490 --> 00:16:50,059
+Why is that not a video? There it is.
+
+160
+00:16:52,099 --> 00:16:56,499
+So that's the animated version where they actually have this for across the different years.
+
+161
+00:16:57,019 --> 00:17:02,460
+And you can see also how different states move their primaries from one year to the next.
+
+162
+00:17:02,699 --> 00:17:06,859
+And you can then you on hover you get this little cartography that shows the states.
+
+163
+00:17:07,220 --> 00:17:10,579
+It's a very nice interactive graphic that you know.
+
+164
+00:17:10,779 --> 00:17:18,019
+The Washington Post then puts on their website for their online article. Uh, well done, I'd say good.
+
+165
+00:17:18,619 --> 00:17:22,220
+And uh, yes, here is, uh, for the Washington Post article.
+
+166
+00:17:22,619 --> 00:17:28,420
+Again, the original image is unfortunately gone, but I have copies of all the bad visualizations online.
+
+167
+00:17:29,339 --> 00:17:32,500
+Uh, so even if they delete it, I can still use them.
+
+168
+00:17:33,940 --> 00:17:39,220
+Good questions. Are we all good? Then let's take a look at the next example.
+
+169
+00:17:41,859 --> 00:17:52,660
+And that's this boy here. The history of pandemics and the history of pandemics is you see, there is a lot of it has this awkward form factor here.
+
+170
+00:17:53,220 --> 00:17:57,299
+So it might make sense if you want to open up that image in front of you.
+
+171
+00:17:58,180 --> 00:18:06,859
+Uh, again, it's linked on the bright space, and I give you again, four minutes to discuss this with your neighbors.
+
+172
+00:18:07,819 --> 00:18:10,819
+It's pretty self-explanatory what the visualization shows.
+
+173
+00:18:13,099 --> 00:18:17,420
+Four minutes, starting now. Then let's collect our thoughts on this.
+
+174
+00:18:19,139 --> 00:18:29,419
+So the first question, as always, would be which issue sinks the boat on this one?
+
+175
+00:18:31,500 --> 00:18:37,460
+If you had one objection to raise in the meeting with the marketing department, what would it be?
+
+176
+00:18:38,139 --> 00:18:42,579
+Yes, I mentioned stores like credit layout.
+
+177
+00:18:44,539 --> 00:18:49,910
+Yeah. So I mean I if I was the marketing guy, right?
+
+178
+00:18:50,149 --> 00:18:55,109
+I would say, well, it's of course obvious the pandemics that are like way in the past.
+
+179
+00:18:55,589 --> 00:18:59,509
+They are less of importance to us here and now, today.
+
+180
+00:19:00,149 --> 00:19:06,789
+So perspective distortion makes a lot of sense. I put them into ID, accentuate them by making them smaller,
+
+181
+00:19:07,190 --> 00:19:15,190
+putting them in the background and having those pandemics that are in the here now in the foreground, big and bright and red and easy to read.
+
+182
+00:19:16,269 --> 00:19:23,710
+Uh, so I could counter that. Yes.
+
+183
+00:19:24,990 --> 00:19:34,829
+If you compare the the with the far back bowls or Tiger bowls, we cannot compare the size as they are.
+
+184
+00:19:35,629 --> 00:19:45,069
+Yes, yes. So that's of course a direct consequence of using this two and a half D visualization.
+
+185
+00:19:45,869 --> 00:19:51,990
+Right. If you recall my notes on 3D visualization, what we have here is two and a half D.
+
+186
+00:19:52,109 --> 00:19:56,789
+We have a 2D base representation and then we have 3D objects sitting on top of that.
+
+187
+00:19:57,429 --> 00:20:10,069
+Yeah. Uh, and the I guess the main idea of this visualization would be to kind of put these different pandemics in relation based on their,
+
+188
+00:20:11,230 --> 00:20:13,470
+uh, I guess, uh, numbers of death.
+
+189
+00:20:14,190 --> 00:20:24,509
+And that purpose is completely, um, derailed by actually having the perspective distortion and putting the, the bubbles.
+
+190
+00:20:25,509 --> 00:20:28,869
+So the bubbles are not comparable. That's that's the issue. Yeah.
+
+191
+00:20:30,069 --> 00:20:34,109
+Yes. Um, I feel like some of this information isn't accurate.
+
+192
+00:20:35,389 --> 00:20:39,389
+Like, for example, Ebola says it's from 2014 to 2016, but whatever.
+
+193
+00:20:39,990 --> 00:20:43,029
+Right. I'm not an expert. Let's not dig into the history of pandemics.
+
+194
+00:20:43,750 --> 00:20:46,759
+We are not pandemics. Cysts. What do I know?
+
+195
+00:20:48,399 --> 00:20:54,479
+They're not really represented as intervals, but they want to be represented as intervals, like the pandemic or whatever.
+
+196
+00:20:54,919 --> 00:20:57,959
+But there's repeated occurrences, like it's just not. Yeah.
+
+197
+00:20:58,119 --> 00:21:09,839
+So they have an issue certainly with in particular the, uh, I guess data from back in the day, um, where the numbers are very uncertain,
+
+198
+00:21:11,599 --> 00:21:19,640
+and also the time span in which the I guess the pandemics were hit in the world are rather uncertain.
+
+199
+00:21:20,480 --> 00:21:22,400
+And how do you represent that?
+
+200
+00:21:23,240 --> 00:21:33,960
+Uh, so I guess they use the fuzzy nature of these balls, uh, to kind of get at least some notion of uncertainty in there.
+
+201
+00:21:34,799 --> 00:21:39,440
+Uh, not sure, but yeah, that's certainly an issue. Yes.
+
+202
+00:21:40,440 --> 00:21:45,640
+If you are trying to show how bad an epidemic is, you should probably scale it by the police?
+
+203
+00:21:46,359 --> 00:21:50,680
+Yes. Thank you so much. That would have been my next question. Absolutely, absolutely.
+
+204
+00:21:51,799 --> 00:22:00,240
+You cannot compare these absolute numbers even if they put them on the same like in a 2D visualization, you can still not compare them,
+
+205
+00:22:00,559 --> 00:22:06,680
+because there were very few fewer people in the world, like 1000 or 2000 years ago than there are now.
+
+206
+00:22:07,519 --> 00:22:12,640
+So the numbers of death need, of course, to be normalized based on the population count.
+
+207
+00:22:14,039 --> 00:22:25,039
+Yeah, absolutely. Absolutely. And so we have issues here on different levels of the visualization pipeline.
+
+208
+00:22:25,439 --> 00:22:30,039
+We have an issue. And the analysis step right. It's not normalized even though it should be.
+
+209
+00:22:30,399 --> 00:22:37,399
+We have an issue. Uh, I can't say anything about the filtering step, but certainly about the mapping step, right.
+
+210
+00:22:37,720 --> 00:22:42,759
+With the mapping onto these. I don't even know what's been mapped onto.
+
+211
+00:22:43,039 --> 00:22:50,569
+Is it the area or is it the volume of these bubbles, I don't know. Yeah, yeah, we have one.
+
+212
+00:22:51,009 --> 00:22:56,690
+But the spike in bubbles probably represents like the corona virus that is against the sphere.
+
+213
+00:22:57,289 --> 00:23:06,369
+But most of these bubbles is not like viruses. So although representing and comparing viruses to bacteria.
+
+214
+00:23:06,970 --> 00:23:10,130
+But but then probably. But again what. Yeah.
+
+215
+00:23:10,609 --> 00:23:12,849
+But yeah you are absolutely right.
+
+216
+00:23:13,929 --> 00:23:19,969
+But then again I wouldn't have known that because I'm not a I don't I can't tell a virus from a bacterium, let's put it like that.
+
+217
+00:23:20,129 --> 00:23:24,089
+Right. I'm a visualization guy. I can tell blue from red, uh, that's my superpower.
+
+218
+00:23:25,329 --> 00:23:30,650
+Uh, but apart from that. Right. So, uh, let's the the data underneath.
+
+219
+00:23:31,769 --> 00:23:38,369
+Uh, we cannot. Or at least I don't dare to. I mean, you know, they will probably have experts or whatnot, but yes, you are right.
+
+220
+00:23:38,889 --> 00:23:43,009
+That, of course, shows a commonality that's not there.
+
+221
+00:23:43,460 --> 00:23:47,220
+Yeah. Mhm. Um what is the the x axis.
+
+222
+00:23:48,139 --> 00:23:56,579
+And since it seems to be kind of what are the quadrants I guess uh the horizontal line around the vertical.
+
+223
+00:23:57,139 --> 00:24:03,939
+Yeah. So the x axis doesn't mean anything. They just use the x space so that they have to minimize over plotting or overlap.
+
+224
+00:24:04,500 --> 00:24:07,740
+Yeah. Because otherwise you in 3D you have occlusion. Yeah.
+
+225
+00:24:08,019 --> 00:24:14,180
+Was one of the issues that we had with 3D visualization. And to alleviate that they can just jiggle it a bit around.
+
+226
+00:24:14,619 --> 00:24:22,420
+Right. But the criticism that follows from that is precision is one of our main, main channels.
+
+227
+00:24:23,460 --> 00:24:29,059
+Why throw that away just for jiggling things around instead of actually encoding something into it?
+
+228
+00:24:29,659 --> 00:24:34,859
+Yeah. Uh, so you can turn your observation into a criticism.
+
+229
+00:24:35,460 --> 00:24:38,500
+A valid criticism here. Mhm. Yes.
+
+230
+00:24:40,539 --> 00:24:48,500
+What about the colors? Yes. So again, they are not particularly encoding anything using colors.
+
+231
+00:24:49,939 --> 00:24:56,819
+And that could also be used to encode something. I'm not sure whether they are doing this, but if they are doing this they are not doing it right.
+
+232
+00:24:57,059 --> 00:25:02,619
+I will show you in a moment that the color coding is if it's meant that way, not used consistently.
+
+233
+00:25:04,139 --> 00:25:12,499
+Yeah. Uh, this smaller data points you just cannot see like Mersenne centers at the end.
+
+234
+00:25:12,740 --> 00:25:19,980
+And there's also an inconsistency with some of them are ongoing like MERS and Covid.
+
+235
+00:25:20,500 --> 00:25:24,380
+There shouldn't be ongoing, but only Covid is dashed or whatever that texture is.
+
+236
+00:25:25,460 --> 00:25:29,619
+Yeah. Some of them have repeats like they resurface, but they're only shown once.
+
+237
+00:25:30,019 --> 00:25:34,259
+Like there's no way there were only two years of the bottom. Left?
+
+238
+00:25:34,939 --> 00:25:41,179
+Yeah. Good. In the interest of time, let's, uh, let's take a look at the resolution here.
+
+239
+00:25:41,460 --> 00:25:45,789
+So this is a two and a half D bubble timeline.
+
+240
+00:25:46,869 --> 00:25:53,309
+I will have a link to. The bubble timeline is actually an official chart type and you can look that up.
+
+241
+00:25:53,869 --> 00:25:58,230
+I will make the slides available. I put them on Bright Space tonight.
+
+242
+00:25:58,669 --> 00:26:01,109
+Right. So you can look at that.
+
+243
+00:26:03,470 --> 00:26:10,829
+The more recent pandemics being shown prominently in the foreground, while historic pandemics are naturally emphasized smaller in the background.
+
+244
+00:26:11,349 --> 00:26:19,869
+Right. So, okay. Uh, data is each instance of a pandemic is represented by this fuzzy 3D mark.
+
+245
+00:26:20,750 --> 00:26:28,710
+The year is mapped to a position on the time axis, and the death toll is mapped to size in some way.
+
+246
+00:26:28,909 --> 00:26:35,949
+It is unclear how they actually map to the size, and whether they map to the area or the volume, or what are they are doing.
+
+247
+00:26:36,829 --> 00:26:46,430
+The task could be an overview task could also be it's very hard to really put a comparison task into this because these bubbles are just extreme.
+
+248
+00:26:47,069 --> 00:26:50,190
+They are impossible to compare. Yeah, so it could be an overview task.
+
+249
+00:26:52,669 --> 00:26:59,349
+So let's see expressiveness. There is of course the perspective distortion that prevents us to compare the pandemics.
+
+250
+00:27:00,909 --> 00:27:04,269
+Yeah. Introducing this live factor that we didn't get to talk about last week.
+
+251
+00:27:05,189 --> 00:27:11,309
+The blur factor basically means that there is no proportionality, right?
+
+252
+00:27:11,629 --> 00:27:21,789
+So if I have a jump of a times ten in the underlying data, you see that the jump in the corresponding graphics,
+
+253
+00:27:22,349 --> 00:27:27,349
+if you start counting pixels is only by 50% or something like this.
+
+254
+00:27:27,829 --> 00:27:35,109
+Right. So it's not it should otherwise be 300 pixels if it was really the area they are mapping onto.
+
+255
+00:27:37,669 --> 00:27:47,479
+So that introduces this live factor Effectiveness numbers are questionable to compare because world population has changed over time.
+
+256
+00:27:48,159 --> 00:27:54,839
+We already got that. And in terms of efficiency, there's really no sense behind the color mapping.
+
+257
+00:27:56,039 --> 00:28:00,039
+Also, the colors of the balls do not match the colors of the labels in each case.
+
+258
+00:28:00,279 --> 00:28:07,000
+So you see that sometimes the labels have a particular color and these do not necessarily match up.
+
+259
+00:28:07,799 --> 00:28:14,079
+Oh, let me see. Where are we here. So I have here orange and red together.
+
+260
+00:28:15,639 --> 00:28:19,719
+Uh, and there was. Do I have one more here?
+
+261
+00:28:20,879 --> 00:28:23,919
+Fuzzy look of the marks also, I think I was looking.
+
+262
+00:28:24,279 --> 00:28:30,359
+It doesn't really make sense. If I look at the plagues. Right. The plagues would be, you know, what have I, flu?
+
+263
+00:28:30,959 --> 00:28:35,799
+Yeah. If I say flu. So here the flu is green.
+
+264
+00:28:36,240 --> 00:28:44,119
+Here's another flu that's red. Here is a, uh the more flush swine flu is also green.
+
+265
+00:28:44,720 --> 00:28:49,240
+So you could say, okay, all the flus are green, but then you have this flu, which is red, and it's just inconsistent.
+
+266
+00:28:49,919 --> 00:28:54,999
+It doesn't make sense if you took it as a categorical color coding.
+
+267
+00:28:55,480 --> 00:29:01,160
+Yeah. There's a remark. Color coding in regards to color blindness matter in a graph like this.
+
+268
+00:29:01,519 --> 00:29:11,640
+Because the next thing you could check for this, I don't think that I found like a huge issue in particular as the colors doesn't mean anything.
+
+269
+00:29:12,159 --> 00:29:18,599
+It's not that, you know, you rely on, uh, people reading off the colors perfectly because the colors are all over the place anyway.
+
+270
+00:29:19,559 --> 00:29:24,640
+Uh, yeah. You don't need colorblindness safety. Yeah, but they are, of course, thrown in gratuitously.
+
+271
+00:29:25,720 --> 00:29:29,799
+So here are a couple of, uh, redesigns. Same issue.
+
+272
+00:29:30,199 --> 00:29:37,759
+Only here they have a rescaled the bubbles, uh, or these fuzzy things based on the world population at that time.
+
+273
+00:29:38,079 --> 00:29:43,650
+So you get a bit of a different picture. Uh, so that at least takes care of one of these problems.
+
+274
+00:29:45,049 --> 00:29:48,210
+Here is another one that actually does, uh, 2d.
+
+275
+00:29:49,609 --> 00:29:57,730
+Uh, that's actually quite a nice visualization. With the death tolls there being these, uh, bubbles coming out.
+
+276
+00:29:58,289 --> 00:30:01,529
+The only issue is that the timeline doesn't align there.
+
+277
+00:30:01,769 --> 00:30:07,650
+So it's not that one turn of the spiral is always a thousand years or something like this.
+
+278
+00:30:08,209 --> 00:30:16,529
+It doesn't align well, which makes it very hard to to read off, but otherwise this is at least 2D.
+
+279
+00:30:17,689 --> 00:30:20,769
+Yeah. How easy it is to actually compare this area to this area.
+
+280
+00:30:21,129 --> 00:30:27,929
+I don't know, but, uh, yeah. And it's not, uh, scaled according to the world population etc. so it has all the other problems.
+
+281
+00:30:28,369 --> 00:30:31,410
+Then again, here is one.
+
+282
+00:30:32,049 --> 00:30:39,809
+This one uses an isometric view. So you basically have the same kind of distortion all over, Which is interesting.
+
+283
+00:30:40,529 --> 00:30:50,049
+Let's put it like that with a deck with the centuries being on the x axis, and then the years or the decades in each century being on the y axis.
+
+284
+00:30:50,329 --> 00:30:54,690
+If you want to call this y, and then the decades within the century being on the x axis.
+
+285
+00:30:55,289 --> 00:31:04,970
+And here is a 2D part of this, where they have like a tiny little rectangle here, which then makes up the current pandemics back in the day.
+
+286
+00:31:07,409 --> 00:31:16,489
+Here are some links also to the image source the chart type, the bubble timeline if you want to read up on that and the improved version.
+
+287
+00:31:18,129 --> 00:31:21,329
+Good. We're going to do this much more over the course of this semester.
+
+288
+00:31:21,970 --> 00:31:29,609
+Right. So I'll see you on Wednesday for the Ta session where we do our design and exercises.
+
+289
+00:31:30,529 --> 00:31:37,289
+And, uh, yeah, if you want to talk to me, I'll be up in the foyer in just five minutes or so.
+
+290
+00:31:38,169 --> 00:31:38,769
+Thank you very much.
+

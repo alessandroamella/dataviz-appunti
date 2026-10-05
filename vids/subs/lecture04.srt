@@ -1,0 +1,3192 @@
+1
+00:00:00,000 --> 00:00:04,280
+Good morning everyone. So it's going to be one of those lectures where the audio doesn't work.
+
+2
+00:00:05,120 --> 00:00:11,160
+So I'm going to pipe up and I'll see how to, I guess, merge the different uh, uh,
+
+3
+00:00:11,479 --> 00:00:16,640
+audio streams and video streams in the post-production tonight with my glass of red wine.
+
+4
+00:00:17,120 --> 00:00:21,960
+It's always a bit of a hassle. So great to see you all here.
+
+5
+00:00:22,399 --> 00:00:27,480
+We have a different presentation software today, even if it's as crappy as the old presentation software.
+
+6
+00:00:27,879 --> 00:00:31,160
+At least this one is for free. I don't pay money for it, so there is already an upside.
+
+7
+00:00:31,599 --> 00:00:35,039
+Even if we get the same number of crashes as before, we'll see how that goes.
+
+8
+00:00:35,640 --> 00:00:39,799
+The plan for this week is as follows.
+
+9
+00:00:40,159 --> 00:00:42,799
+We're going to, of course do our multimeter quiz first.
+
+10
+00:00:43,079 --> 00:00:49,960
+Then we're going to talk about interaction and data visualization so that you have all the puzzle pieces together to.
+
+11
+00:00:50,239 --> 00:00:56,799
+Then next week talk about visualization design and do the big design exercise for your course project.
+
+12
+00:00:57,879 --> 00:01:05,569
+Yeah. So that also means that by next week it would be good if you had set it on a data set and on kind of,
+
+13
+00:01:05,929 --> 00:01:11,649
+I guess, a direction from which to look at that data set, what to bring out of this data set.
+
+14
+00:01:11,890 --> 00:01:18,650
+What particular is your particular interest in the data set, etc., so that you can make best use of that design exercise.
+
+15
+00:01:20,090 --> 00:01:21,530
+So we're going to talk about interaction.
+
+16
+00:01:22,209 --> 00:01:29,609
+And in the third hour today we are going to talk about or have three two visualization critiques we are going through.
+
+17
+00:01:30,250 --> 00:01:35,329
+Yeah. So basically the same thing that you saw the canned version of only in a more interactive manner.
+
+18
+00:01:35,890 --> 00:01:39,930
+And on Wednesday we are going to, I guess,
+
+19
+00:01:40,329 --> 00:01:50,170
+ramp our creative juices up by doing some color and visualization design exercises so that when next week it's about your project,
+
+20
+00:01:51,009 --> 00:01:55,209
+you, I guess you are in the in the creative mood of doing this.
+
+21
+00:01:55,409 --> 00:01:58,780
+You have done this a bit and flex your muscle there a bit.
+
+22
+00:01:59,140 --> 00:02:04,260
+Yeah. So that's the overall idea for today. Um, office hour today?
+
+23
+00:02:04,539 --> 00:02:11,060
+I already posted it on Bright Space. Uh, I won't be able to make it back to the office and talk to you all.
+
+24
+00:02:11,460 --> 00:02:15,780
+So since I actually liked it last week where we talked upstairs in the foyer.
+
+25
+00:02:16,739 --> 00:02:22,179
+Uh, let's do that again. So right after I'm done with my lecture here, I will be upstairs there.
+
+26
+00:02:22,859 --> 00:02:27,499
+Uh, grab a table or something, and you just come in for about an hour and then around at 1 p.m..
+
+27
+00:02:27,780 --> 00:02:30,900
+I have to leave for that, uh, faculty board meeting.
+
+28
+00:02:31,180 --> 00:02:34,939
+I have to attend. Yeah. Alrighty. Oh.
+
+29
+00:02:35,259 --> 00:02:45,500
+One more thing. Uh, I know that we have a few new faces, so, uh, we are now well past the three digits in the number of participants in this course.
+
+30
+00:02:46,579 --> 00:02:50,059
+Uh, there are still students coming into this course.
+
+31
+00:02:50,620 --> 00:02:58,620
+If you are new to this course, uh, make sure to reach out to me, uh, so that we can discuss maybe any questions you may have.
+
+32
+00:02:59,139 --> 00:03:05,659
+Also, please make sure to sign up for an exam slot. Otherwise, you will have a problem at the end of the semester.
+
+33
+00:03:06,739 --> 00:03:11,019
+Good. So without further ado, let's do our menti meter quiz.
+
+34
+00:03:11,739 --> 00:03:19,219
+The code is on the blackboard. You can also use the link in the on bright space that I posted there.
+
+35
+00:03:19,739 --> 00:03:25,379
+And where is why is there is. Ah okay. And let's start this.
+
+36
+00:03:27,899 --> 00:03:32,019
+Good. What is this. Go away. So week number three.
+
+37
+00:03:32,500 --> 00:03:36,539
+Everyone who wants to join has joined or someone needs more time.
+
+38
+00:03:40,340 --> 00:03:44,379
+Mhm. All right. Then let's get started.
+
+39
+00:03:46,539 --> 00:03:54,150
+Where are you? There. 3036.
+
+40
+00:03:56,909 --> 00:04:04,110
+That's a low number. People you have, uh, I don't know where the remaining two thirds of our class are, but, uh, we need to beef up.
+
+41
+00:04:04,549 --> 00:04:09,309
+This is, uh, one third. Participation is not a good number, so let's get going.
+
+42
+00:04:13,909 --> 00:04:20,069
+Line charts are scaled according to which principle is it tilting to 35 degrees,
+
+43
+00:04:20,509 --> 00:04:25,230
+banking to 45 degrees, sloping to 25 degrees, or binning to 55 degrees.
+
+44
+00:04:38,589 --> 00:04:41,709
+And here we go. Banking to 45 degrees. Yes.
+
+45
+00:04:42,110 --> 00:04:47,029
+Most of you knew that. Exactly. So that's what we ideally want from our line chart.
+
+46
+00:04:47,469 --> 00:04:54,239
+If it is tilted that we want to align that tilt roughly With a 45 degree angle.
+
+47
+00:04:56,479 --> 00:05:00,639
+Again, it does not have to be like a global thing. You can also chop the line up.
+
+48
+00:05:00,879 --> 00:05:08,279
+If it is a fluctuating more and then kind of scaled so that each individual part is round about.
+
+49
+00:05:09,479 --> 00:05:14,359
+Uh, yeah. That you have kind of a good, uh, good angle there.
+
+50
+00:05:14,719 --> 00:05:23,039
+Yeah, we saw that. Otherwise it gets either to steep or to flat, which makes it hard to perceive certain aspects of the line chart.
+
+51
+00:05:24,079 --> 00:05:29,160
+And the other three options I just invented. Any questions about this?
+
+52
+00:05:31,279 --> 00:05:34,399
+Yes. Was it approximate? Yes. Roundabout.
+
+53
+00:05:35,439 --> 00:05:40,600
+Yeah, exactly. So there's no need to get hung up on the 45 degrees.
+
+54
+00:05:41,000 --> 00:05:47,920
+But it is something that, you know, if possible, you want to try to make your chart look like this.
+
+55
+00:05:48,519 --> 00:05:53,410
+Good. And let's see 33 is the magic number.
+
+56
+00:05:55,849 --> 00:06:02,369
+Let's see. Okay. Question number two.
+
+57
+00:06:05,689 --> 00:06:07,889
+And here we go.
+
+58
+00:06:11,729 --> 00:06:20,729
+Which of these charts requires the data to sum to a meaningful whole grouped area charts, stacked area charts histograms or group bar charts.
+
+59
+00:06:37,250 --> 00:06:46,490
+Yes. So for stacked area charts, you remember we had these individual layers that are being put on top of each other.
+
+60
+00:06:47,529 --> 00:06:53,769
+Usually the x axis is time, and then you have some other quantity that you measure over time.
+
+61
+00:06:54,370 --> 00:07:01,569
+Yeah. And I was giving the examples, the standard example where you have a company and that company has a bunch of different divisions.
+
+62
+00:07:02,370 --> 00:07:07,529
+Each of these divisions has a certain amount of revenue they make at each point in time.
+
+63
+00:07:07,930 --> 00:07:11,730
+And these different revenues, they stack up to a meaningful whole.
+
+64
+00:07:12,250 --> 00:07:17,410
+That silhouette at the top of the chart, then, is the overall revenue of that company.
+
+65
+00:07:18,649 --> 00:07:23,769
+Yeah, that wouldn't make sense for I know if you have something that's completely unrelated.
+
+66
+00:07:24,810 --> 00:07:30,449
+Yeah. Uh, I don't know the what was what could we do?
+
+67
+00:07:31,049 --> 00:07:36,969
+The grades that each of you is getting over the course of the exam season or something like that.
+
+68
+00:07:37,209 --> 00:07:41,529
+Right. Stacking them up doesn't make any. Doesn't make any sense.
+
+69
+00:07:41,889 --> 00:07:45,250
+There is nothing meaningful to that silhouette or anything like that.
+
+70
+00:07:45,930 --> 00:07:52,139
+Yeah. So stacked Area charts. Another chart for which this is of course true would be stacked bar charts.
+
+71
+00:07:53,779 --> 00:08:00,699
+Yeah. So the moment you are stacking layers or boxes or areas or whatever it is on top of each other,
+
+72
+00:08:00,979 --> 00:08:07,019
+one mark on top of the other, that stacking needs to make sense, needs to be meaningful.
+
+73
+00:08:08,099 --> 00:08:13,419
+For group area charts, we don't have no stacking histograms. There is no stacking group bar charts.
+
+74
+00:08:13,739 --> 00:08:17,219
+There is no stacking. They are just side by side. Yeah. And there you can actually.
+
+75
+00:08:17,539 --> 00:08:21,099
+They're actually there to compare apples with oranges. Yeah. Okay.
+
+76
+00:08:21,500 --> 00:08:26,100
+How many apples. How many oranges. Oh yeah. So questions about this.
+
+77
+00:08:29,179 --> 00:08:44,539
+Okay. Next question.
+
+78
+00:08:55,269 --> 00:09:01,669
+All right. Which cognitive distortion affects stacked area charts.
+
+79
+00:09:02,549 --> 00:09:08,149
+Is it perspective distortion? Is it the line with illusion the anchoring bias or perceptual distance.
+
+80
+00:09:23,350 --> 00:09:34,470
+Okay. So perspective distortion can be because perspective distortion is something that only happens in 3D where we have a 3D perspective.
+
+81
+00:09:35,750 --> 00:09:43,230
+So stacked area charts aren't at least not naturally a 3D version, unless you kind of put it in 3D and tilt it or whatnot.
+
+82
+00:09:43,549 --> 00:09:49,000
+Then you can of course introduce perspective distortion, but by design there is no perspective distortion in them.
+
+83
+00:09:49,839 --> 00:09:50,759
+Anchoring bias.
+
+84
+00:09:51,439 --> 00:10:00,359
+That was what I showed you in the Ta session, where they were giving two different groups of participants different visualizations to look at first,
+
+85
+00:10:01,039 --> 00:10:05,879
+and then ask them how well are the clusters separated in this visualization thereafter?
+
+86
+00:10:06,360 --> 00:10:12,039
+And depending on what they saw before, they were judging this visualization very, very differently.
+
+87
+00:10:13,120 --> 00:10:16,200
+That is the so-called anchoring bias or priming bias.
+
+88
+00:10:16,919 --> 00:10:23,200
+Now, because they were primed individually by different visualizations and used that as an anchor to then compare,
+
+89
+00:10:24,000 --> 00:10:27,919
+kind of put the other one in relation and in relation to the first visualization they saw.
+
+90
+00:10:28,639 --> 00:10:33,440
+Well, it either looked as if the clusters were, well, better separated or less good separated.
+
+91
+00:10:34,799 --> 00:10:39,759
+Yeah. So that was the anchoring bias. Perceptual equidistant is of course no bias at all.
+
+92
+00:10:39,919 --> 00:10:44,600
+This is something that we want from our color scales a good color scale, or actually any scale?
+
+93
+00:10:45,399 --> 00:10:48,960
+A good scale should be perceptually equidistant. Yeah.
+
+94
+00:10:49,199 --> 00:10:55,599
+We will see other examples of scales that are not color scales that are not perceptually equidistant throughout the semester.
+
+95
+00:10:56,559 --> 00:11:05,840
+Perceptual equidistant, meaning that if I have the same delta in the underlying data, I also want to have a similar visual effect.
+
+96
+00:11:06,799 --> 00:11:15,000
+Yeah. If I have a delta of one and it goes from one color you to another color you, then that should be the case throughout the entire color scale.
+
+97
+00:11:16,120 --> 00:11:20,879
+So that leaves the line with the illusion. And the line with illusion was roughly.
+
+98
+00:11:21,240 --> 00:11:27,840
+And I'm trying to sketch this here was when we had our, um, uh, in our stacked area chart.
+
+99
+00:11:28,120 --> 00:11:34,440
+We had a layer like this, and that layer would have like a sharp increase or something like this at times.
+
+100
+00:11:35,079 --> 00:11:41,169
+And then you have this. And then of course, this is a bad sketch,
+
+101
+00:11:41,490 --> 00:11:51,889
+but then the idea was that it looked less wide in this area where there was actually the increase then where it was rather horizontal.
+
+102
+00:11:53,089 --> 00:12:00,209
+And the reason is that we as humans tend to read off with as this, uh.
+
+103
+00:12:02,689 --> 00:12:09,329
+As this. Even though we map, of course, when we have the time axis down here, we have one time point here,
+
+104
+00:12:10,049 --> 00:12:17,169
+then it would actually be this would be the width that we mapped onto it.
+
+105
+00:12:17,809 --> 00:12:17,809
+Yeah.
+
+106
+00:12:18,730 --> 00:12:31,769
+So what we do is that we try to order the layers so that they are ideally as I guess straight as horizontal as possible so that this doesn't happen.
+
+107
+00:12:32,809 --> 00:12:37,210
+There are other visualizations in which this can happen. Sankey diagrams, parallel sets.
+
+108
+00:12:37,490 --> 00:12:47,899
+We will talk about them a little later in the semester, and there are actually packages out there that, uh, accommodate for that.
+
+109
+00:12:48,139 --> 00:12:56,500
+So they, they enlarge this a bit, uh, so that it appears as if, even if you read it off like this, as if they have the same width.
+
+110
+00:12:57,419 --> 00:13:02,860
+Yeah. I will show you an example later in the semester. Questions about this.
+
+111
+00:13:06,500 --> 00:13:16,100
+So that was one of the reasons why we did all of this rigamarole with reordering the, uh, uh, the layers in the, in the stacked area charts.
+
+112
+00:13:19,819 --> 00:13:25,139
+What other reasons were there for reordering the layers in the stacked area charts?
+
+113
+00:13:25,459 --> 00:13:31,339
+I gave you two more. So this was one to reduce the effect of the line with illusion.
+
+114
+00:13:31,899 --> 00:13:38,350
+Yeah. Uh, one caused continuous data to see about, It starts and stops.
+
+115
+00:13:40,149 --> 00:13:43,549
+Exactly. So to remove discontinuities, right.
+
+116
+00:13:43,789 --> 00:13:49,230
+When a new layer was suddenly appearing, then it would disrupt all the layers above and would kind of rip them apart.
+
+117
+00:13:49,589 --> 00:13:52,949
+And it would stop here and it would kind of continue up here. We don't want that.
+
+118
+00:13:53,110 --> 00:13:59,710
+That was the reason number two. And there was a third reason. Wasn't that to move like fake peaks?
+
+119
+00:14:00,269 --> 00:14:12,710
+Exactly. Because, uh, the behavior of underlying layers kind of, uh, transports over or kind of carries over to the layers, your stack on top.
+
+120
+00:14:13,069 --> 00:14:26,269
+So if you have a layer, uh, at the bottom that has, that has a peak here, then even if you only put straight layers,
+
+121
+00:14:27,269 --> 00:14:33,470
+straight layers on top of that, they will all appear as if they have a peak there, even though they don't have a peak, right?
+
+122
+00:14:33,669 --> 00:14:40,710
+They have actually, they are very straight. It's just that they, uh, they they mirror the peak that's underneath them.
+
+123
+00:14:41,110 --> 00:14:47,789
+Right? So you want these straight layers to go further down, uh, so that, uh,
+
+124
+00:14:48,029 --> 00:14:53,470
+and those that are more volatile and have these peaks to be further up in the stack of your stacked aerial charts.
+
+125
+00:14:53,750 --> 00:14:58,750
+Yes. These were the three reasons. Very good, very good questions.
+
+126
+00:15:01,029 --> 00:15:15,590
+All right. Good, then.
+
+127
+00:15:21,149 --> 00:15:28,429
+Come on. So. The chart you're seeing here what chart type is that.
+
+128
+00:15:29,669 --> 00:15:35,840
+Is that a line chart a racetrack plot an area chart or a connected scatterplot.
+
+129
+00:15:46,879 --> 00:15:49,960
+Yes. Okay. That was easy. I'm happy. Yes.
+
+130
+00:15:50,279 --> 00:15:55,000
+This is of course a connected scatterplot. This is not a line chart right.
+
+131
+00:15:55,319 --> 00:15:58,559
+Line charts usually don't come a kind of a circle back on themselves.
+
+132
+00:15:59,279 --> 00:16:03,919
+Right. They can't because you just have usually a time on the x axis.
+
+133
+00:16:04,359 --> 00:16:10,079
+And then you have one observation per time point. And then you just connect these observations with each other.
+
+134
+00:16:10,359 --> 00:16:13,639
+They cannot circle back like it's the case here.
+
+135
+00:16:14,039 --> 00:16:18,200
+Right. This this cannot happen. Or here. This swing back here. This can't happen in a line chart.
+
+136
+00:16:19,120 --> 00:16:22,559
+Yeah. So it's not a line chart. A racetrack plot.
+
+137
+00:16:23,279 --> 00:16:26,720
+That was one of the radial visualizations that I showed you.
+
+138
+00:16:27,399 --> 00:16:30,879
+That is, in essence, a circular bar graph.
+
+139
+00:16:31,199 --> 00:16:37,729
+That's what you know from the Apple Watch, right where you have your activity tracker and it kind of looks like this.
+
+140
+00:16:42,969 --> 00:16:49,489
+Right. So this would be a racetrack plot and it's not an area chart.
+
+141
+00:16:49,729 --> 00:16:55,929
+We have just spoken about area charts. Area charts are just line charts where you color the the area underneath the line.
+
+142
+00:16:56,729 --> 00:16:59,889
+Yeah. You can think of them as continuous bar graphs. Yeah.
+
+143
+00:17:00,490 --> 00:17:10,130
+Which also means, by the way, that you should not cut the y axis on in area chart because you no longer have just a line in the middle of nowhere,
+
+144
+00:17:10,649 --> 00:17:13,849
+but you actually have in an amount you color up this area.
+
+145
+00:17:14,169 --> 00:17:19,889
+And if you cut that, you get into the same troubles as you get with cutting the y axis for bar graphs.
+
+146
+00:17:20,930 --> 00:17:27,210
+Yeah. Questions about this. All right.
+
+147
+00:17:29,089 --> 00:17:44,220
+And let's see. Here we are. Okay, last question, I believe.
+
+148
+00:17:44,619 --> 00:17:47,900
+Yes. And here we go.
+
+149
+00:17:50,819 --> 00:17:56,299
+How to deal with overcrowded scatterplots. Use transparency.
+
+150
+00:17:57,500 --> 00:18:18,980
+Use heatmaps. Use jittering or use binning. Okay.
+
+151
+00:18:20,980 --> 00:18:25,059
+What was the difference between overcrowding and over plodding?
+
+152
+00:18:25,539 --> 00:18:43,099
+Who recalls. What would you say overfitting is when there's several points on the exact same spot,
+
+153
+00:18:43,980 --> 00:18:47,819
+and over time is when there's just too many points for me to make sense of it.
+
+154
+00:18:48,220 --> 00:18:52,819
+Exactly. So over plotting could be that you only see one.
+
+155
+00:18:53,460 --> 00:18:58,619
+One point was there actually a million dots being drawn on top of each other?
+
+156
+00:18:58,819 --> 00:19:04,460
+This would be a heavily over plotted, uh, visualization, but it's not overcrowded.
+
+157
+00:19:05,579 --> 00:19:14,740
+It's still plenty of space here. Right. Overcrowding is where you don't necessarily have over plotting, but where you just have points everywhere.
+
+158
+00:19:15,819 --> 00:19:26,059
+So many points that you basically don't see, uh, the tree for how do they say the, the, the word for all the trees or whatever that, that saying goes.
+
+159
+00:19:26,299 --> 00:19:29,430
+Right. So, so so basically you can't really make sense of it.
+
+160
+00:19:29,549 --> 00:19:35,230
+You don't know what's going on. It's full of dots. They might even be side by side.
+
+161
+00:19:35,869 --> 00:19:39,950
+So you have entirely dark areas here or whatever. It's impossible.
+
+162
+00:19:40,950 --> 00:19:47,509
+And for this overcrowding case. Right. This is where we either use binning.
+
+163
+00:19:48,069 --> 00:19:53,190
+So these were these two dimensional heat two dimensional histograms where we
+
+164
+00:19:54,309 --> 00:19:59,470
+subdivide the drawing area either in this tessellation of hexagons or squares.
+
+165
+00:20:00,669 --> 00:20:04,269
+And then we just count how many points are falling into each of these hexagon.
+
+166
+00:20:04,909 --> 00:20:09,829
+And we color code that ideally with something else that's not the rainbow color scale.
+
+167
+00:20:11,309 --> 00:20:19,390
+And there is a you can. Think of a heatmap as kind of a continuous version of that.
+
+168
+00:20:19,669 --> 00:20:25,399
+Right. So where in the binning you have these discrete areas that you color code.
+
+169
+00:20:26,039 --> 00:20:33,160
+The heat map then goes pixel by pixel so that you have this smooth, I guess interpolation between dense spots and less dense spots.
+
+170
+00:20:34,440 --> 00:20:40,240
+Jittering and transparency. This is what we used. For over plotting.
+
+171
+00:20:41,440 --> 00:20:49,680
+Yeah. To kind of untangle the precision a bit by adding a random offset and having having points.
+
+172
+00:20:50,839 --> 00:20:55,599
+Yeah, kind of in the same vicinity here. Not too much, but just so kind of.
+
+173
+00:20:55,759 --> 00:21:02,839
+And then we use transparency. So instead of drawing the points in an opaque manner, we had like I don't know,
+
+174
+00:21:03,240 --> 00:21:09,480
+alpha value of 30 or 40% so that you could see, okay, here is a light gray dot.
+
+175
+00:21:09,759 --> 00:21:13,599
+That means there is probably not that many other points being put on top of it.
+
+176
+00:21:13,799 --> 00:21:19,759
+But if you put a lot of these, uh, semi-transparent points on top of each other,
+
+177
+00:21:20,039 --> 00:21:25,849
+they will become darker and darker so that this gives you a bit of a visual indication, right?
+
+178
+00:21:26,289 --> 00:21:30,569
+And it's certainly easier to do this than to compute a heat map or such.
+
+179
+00:21:30,889 --> 00:21:36,169
+If the libraries do that, all for you. But if you had to do it by hand, then, uh, just jitter it a bit.
+
+180
+00:21:37,250 --> 00:21:46,009
+Yeah. Questions? Everyone's happy.
+
+181
+00:21:46,490 --> 00:21:59,609
+Good. Then. It looks like Miller is the winner.
+
+182
+00:22:00,369 --> 00:22:06,049
+Mill in the room? Yes. Congratulations. Good.
+
+183
+00:22:08,169 --> 00:22:13,729
+Then let's move on. Any any other leftover questions from last lecture?
+
+184
+00:22:16,730 --> 00:22:22,250
+Good. And let's try a look with this.
+
+185
+00:22:23,529 --> 00:22:27,329
+So indirection we are.
+
+186
+00:22:30,970 --> 00:22:34,009
+We are here. Yeah. So we have talked about the basics.
+
+187
+00:22:34,809 --> 00:22:44,609
+Now we are going into uh the building blocks and processes in interaction today, then the visualization design next week.
+
+188
+00:22:45,129 --> 00:22:52,809
+And then we look a little bit into data pre-processing. Um, not so much because I think that's like a super important topic.
+
+189
+00:22:53,649 --> 00:22:59,209
+Many of you are data scientists and know more about data preprocessing than the lecture will cover.
+
+190
+00:22:59,689 --> 00:23:07,569
+But just to get everyone up to speed, after all, in our visualization pipeline, there is this analysis step right?
+
+191
+00:23:07,849 --> 00:23:12,250
+And you need to be able to at least know a little bit about the different ways
+
+192
+00:23:12,450 --> 00:23:16,890
+in which you can analyze data and put operators into this analysis step.
+
+193
+00:23:17,250 --> 00:23:22,380
+Right. And that's what we're going to do then. Um, right before the recap lecture.
+
+194
+00:23:22,700 --> 00:23:28,779
+So interaction today. Uh, I hope many of you read the chapter from the book.
+
+195
+00:23:29,059 --> 00:23:35,420
+If you haven't, uh, I strongly recommend you do that because Christian Tyminski, uh,
+
+196
+00:23:35,779 --> 00:23:41,380
+one of the coauthors there from the book, he is actually an expert in interaction in data visualization.
+
+197
+00:23:42,099 --> 00:23:47,460
+So he does a lot of research in this area. And I consider this chapter probably the gem of the book.
+
+198
+00:23:47,980 --> 00:23:51,460
+It's really it really shines through that. He knows what he's talking about.
+
+199
+00:23:51,819 --> 00:23:58,059
+In this case, it's a very well written chapter. Uh, and I had a hard time cutting it down to a reasonable number of pages,
+
+200
+00:23:58,460 --> 00:24:01,980
+because there's just so good, and it goes on and on, and it becomes better and better.
+
+201
+00:24:02,379 --> 00:24:07,619
+So, uh, it's a strong recommendation to, to read this, this chapter.
+
+202
+00:24:08,059 --> 00:24:13,180
+You will rarely find such a good write up of, uh, interaction in visualization.
+
+203
+00:24:13,819 --> 00:24:19,829
+And this chapter is why should we talk about, uh, interaction for data visualization.
+
+204
+00:24:21,509 --> 00:24:23,349
+Well, there are a bunch of different reasons.
+
+205
+00:24:24,189 --> 00:24:32,989
+One is that, of course, you may want for your visualization to add the possibility for the reader to adjust the visualization.
+
+206
+00:24:34,509 --> 00:24:43,589
+So they go from being a passive viewer or recipient of the visualization to becoming an explorer and actually trying.
+
+207
+00:24:43,950 --> 00:24:48,630
+Okay, what if I zoom into here? What is going on there, what's with that outlier over here, etc..
+
+208
+00:24:49,109 --> 00:24:56,230
+Right. So they can kind of, uh, uh, start drilling into the data by themselves, which is of course,
+
+209
+00:24:56,549 --> 00:25:01,309
+also a nice way to convince your readers that you have nothing hidden from them.
+
+210
+00:25:01,950 --> 00:25:05,430
+Yeah, that you have not cherry picked a view on the data, right?
+
+211
+00:25:05,669 --> 00:25:09,509
+Remember the scaling issue for the scatter plot that we had?
+
+212
+00:25:09,750 --> 00:25:17,440
+Right. Depending on how much you zoom in or zoom out, you can make a correlation appear more or less, uh, tight.
+
+213
+00:25:18,159 --> 00:25:22,959
+So, uh, leave it to the user and say, here is my my view that, you know, from my.
+
+214
+00:25:23,399 --> 00:25:29,039
+And if you want to explore that for yourself, just click the link. And that comes in interactive version and have fun with it.
+
+215
+00:25:29,319 --> 00:25:40,319
+Yeah. I'm not hiding anything away from you. Um, it also allows us to potentially, um, formulate visual queries.
+
+216
+00:25:41,159 --> 00:25:48,359
+So instead from typing, uh, that filter step in the visualization pipeline and saying, okay,
+
+217
+00:25:48,639 --> 00:25:57,959
+I'm only interested in horsepower greater than 75 or whatever you can actually through making an interactive selection,
+
+218
+00:25:59,319 --> 00:26:02,359
+uh, or sometimes also sketching is allowed.
+
+219
+00:26:02,679 --> 00:26:09,759
+I'm not going into that. Um, you can refine your data in a visual, interactive manner.
+
+220
+00:26:13,559 --> 00:26:17,440
+It gives you a possibility to enhance your visualization.
+
+221
+00:26:18,639 --> 00:26:29,719
+Yeah. So, uh, instead of having just a static screenshot to, I guess, document a result or an outcome, you can have this,
+
+222
+00:26:30,279 --> 00:26:38,480
+I guess, uh, user driven animation that they can go through, uh, to just look at it and convince themselves.
+
+223
+00:26:40,159 --> 00:26:45,239
+And finally, uh, it allows you to cater to diverse users and tasks.
+
+224
+00:26:46,399 --> 00:26:53,559
+Sometimes it's very hard for us to, uh, to estimate what the users will want to do with the visualization.
+
+225
+00:26:54,319 --> 00:27:00,480
+And we need to give them options. And that options require, um, interaction.
+
+226
+00:27:02,240 --> 00:27:12,359
+Sometimes if you do visualization, you will run into the issues of people saying, but we have a corporate identity,
+
+227
+00:27:13,000 --> 00:27:17,890
+you cannot just use whatever colors you like or we have certain traditions in our field.
+
+228
+00:27:18,210 --> 00:27:23,450
+We always use the rainbow color scale, etc. you cannot win the argument against that.
+
+229
+00:27:23,689 --> 00:27:29,329
+You cannot. It doesn't matter how much you show them the papers that you know, the rainbow color scale is bullcrap.
+
+230
+00:27:30,329 --> 00:27:33,410
+Uh, it's been studied to death. They won't believe you.
+
+231
+00:27:33,529 --> 00:27:37,130
+This is how we've always done it. This is right. And you are criticizing my whole field.
+
+232
+00:27:37,490 --> 00:27:43,329
+I'm not going to stand for that. Yeah, so what you need to do is you need to, of course, fulfill your customer's wishes.
+
+233
+00:27:45,129 --> 00:27:54,409
+But knowing that they are not optimal, you might have, you know, a little toggle or like a selector for people to choose other color scales, etc..
+
+234
+00:27:55,169 --> 00:27:57,849
+Right. Just in case they are not happy with the corporate design,
+
+235
+00:27:58,369 --> 00:28:05,089
+just in case they are not happy with the rainbow color scale so that you can say, okay, you know, I did not hide away anything.
+
+236
+00:28:05,529 --> 00:28:12,819
+I did not create a visualization that is subpar knowingly. Uh, but yeah, I gave both options.
+
+237
+00:28:15,819 --> 00:28:27,220
+So we're going to talk about visual information seeking for most of the lecture overview and detail techniques and focus and context techniques.
+
+238
+00:28:28,419 --> 00:28:36,179
+We talk briefly about multiple coordinated views and brushing and linking and then very briefly about tangible interaction for data visualization.
+
+239
+00:28:37,980 --> 00:28:44,660
+So here it goes. Overview and detail is this famous mantra by Ben Schneiderman.
+
+240
+00:28:45,339 --> 00:28:53,660
+Those of you who had taken have taken the Bachelor HCI course, he and all who will have seen this before and Ben Schneiderman.
+
+241
+00:28:54,740 --> 00:28:59,980
+The mantra is overview. First zoom and filter, then details on demand.
+
+242
+00:29:00,500 --> 00:29:06,059
+And that's not something that he invented or that he said, okay, this is how we should do it.
+
+243
+00:29:06,139 --> 00:29:13,869
+It's not a dogma, but he just has gone around and mid-nineties and looked at all the different visualizations and visualization systems out there,
+
+244
+00:29:14,230 --> 00:29:17,950
+and he said, okay, is there some commonality to all of them?
+
+245
+00:29:18,309 --> 00:29:21,670
+And he said yes to like a very, very large portion.
+
+246
+00:29:22,349 --> 00:29:27,430
+They all work for some reason. Using this workflow, you could say.
+
+247
+00:29:28,230 --> 00:29:31,269
+First, they present an overview of the of the data set.
+
+248
+00:29:31,909 --> 00:29:38,509
+Then they allow to zoom and filter in to kind of isolate the parts of the data set that are of interest.
+
+249
+00:29:39,109 --> 00:29:42,109
+And then you have the chance for details on demand,
+
+250
+00:29:42,629 --> 00:29:48,309
+which is usually kind of a tooltip thing or something where you click on a particular data item and you then get,
+
+251
+00:29:49,069 --> 00:29:51,589
+uh, get more details shown about that.
+
+252
+00:29:52,669 --> 00:30:03,829
+And that appears so often that there seems to be this seems to be some kind of a UI pattern in visualization that he codified into this mantra.
+
+253
+00:30:06,629 --> 00:30:12,069
+The two important aspects here are overview and details.
+
+254
+00:30:12,869 --> 00:30:23,069
+So this is all about at the same time giving the big picture and also allowing for the for the detailed picture, the small picture to arise.
+
+255
+00:30:24,189 --> 00:30:27,349
+How do we do this. And there are two different ways of doing this.
+
+256
+00:30:27,549 --> 00:30:32,150
+The first one is where you have overview and details separated from each other.
+
+257
+00:30:33,549 --> 00:30:38,470
+So you have one visualization that is the detail and one visualization that gives you the overview.
+
+258
+00:30:39,869 --> 00:30:43,029
+Huh? Here. Here's an example.
+
+259
+00:30:44,709 --> 00:30:51,989
+The so-called mini map where you have the overview visualization, the detailed visualization there in big.
+
+260
+00:30:52,869 --> 00:30:59,230
+And then you have an overview visualization that shows you the entire scope of the data.
+
+261
+00:30:59,669 --> 00:31:02,469
+Where's my mouse here, here the entire scope of the data.
+
+262
+00:31:02,909 --> 00:31:10,559
+And it has then this red triangle that shows you where within that overview, the detail view lies.
+
+263
+00:31:15,319 --> 00:31:17,960
+That's the first way where you have them separated from each other.
+
+264
+00:31:18,279 --> 00:31:24,920
+And then there is the combined version where you put the details inside the overview.
+
+265
+00:31:26,359 --> 00:31:36,880
+And this is then called focus and context. So you have a contextual area where the data is squished and abstracted away because it's not as important.
+
+266
+00:31:37,599 --> 00:31:47,359
+And then you have the focus area where you have the um, where you have your main contents that you are interested in.
+
+267
+00:31:48,439 --> 00:31:57,439
+Here is an example. Right? Again, a map. Right here we have a focus area in which we can see all the buildings and everything in detail.
+
+268
+00:31:57,879 --> 00:32:07,729
+And then it gradually becomes more and more abstract as we go away from the focus area into the into the context area.
+
+269
+00:32:08,449 --> 00:32:12,649
+And of course, the important aspect here is that you can move that focus area.
+
+270
+00:32:13,649 --> 00:32:23,889
+Yeah, this is interactive. So if you are becoming interested in a different region of that city, then you just move that around.
+
+271
+00:32:27,849 --> 00:32:35,730
+The different ways in which you can embed, uh, the detail region or the, the focus region into the context.
+
+272
+00:32:36,250 --> 00:32:40,210
+Here are three different transfer functions that you can use in particular with
+
+273
+00:32:40,409 --> 00:32:46,649
+respect to the border where the focus region kind of meets the context region.
+
+274
+00:32:47,569 --> 00:32:51,690
+You can just cut it away as you see here on the left.
+
+275
+00:32:52,449 --> 00:32:57,569
+This would be more like a magnifying glass, right? You put this in at the border of the magnifying glass.
+
+276
+00:32:57,849 --> 00:33:04,619
+Then something else appears, right. So there is no continuity between the focus and the context area.
+
+277
+00:33:06,740 --> 00:33:16,140
+Then you have a fisheye. This is where instead of having a, I guess, a linear distortion throughout the entire focus region you have,
+
+278
+00:33:17,019 --> 00:33:23,099
+you can imagine it as if kind of a semi sphere sitting there on top of the underlying base visualization.
+
+279
+00:33:24,139 --> 00:33:30,659
+So it, it gradually, uh, it gradually merges with the context area.
+
+280
+00:33:31,139 --> 00:33:36,019
+But in the center of that focus area it gives your highest detail.
+
+281
+00:33:36,819 --> 00:33:44,339
+The issue with the fisheye, of course, is that it heavily distorts, uh, the, the underlying visualization.
+
+282
+00:33:45,259 --> 00:33:49,059
+Yeah. So it introduces this fisheye distortion that's not really there.
+
+283
+00:33:50,579 --> 00:33:59,619
+So that's why here in this particular paper, they then came up with this combination where they have a region in the center that is flat,
+
+284
+00:34:00,179 --> 00:34:05,179
+so to speak, right where we have all the same distortion, and then they have like a,
+
+285
+00:34:05,899 --> 00:34:11,500
+a region around that flat region that then kind of smoothly, uh,
+
+286
+00:34:12,699 --> 00:34:20,900
+interpolates towards the context region so that you still have this continuity, but in the center you don't have that distortion.
+
+287
+00:34:21,980 --> 00:34:25,099
+Yeah. So there are different ways of going about this.
+
+288
+00:34:25,380 --> 00:34:32,980
+And when you do a focus and context visualization, this would be one of the design decisions to think about.
+
+289
+00:34:33,819 --> 00:34:37,619
+How do you want to actually scale this focus area.
+
+290
+00:34:43,339 --> 00:34:47,699
+Good. Let's talk about overview and detail techniques first though. So we have overview in detail.
+
+291
+00:34:47,980 --> 00:34:52,340
+We have focus on context overview and detail. You remember the mini map.
+
+292
+00:34:52,860 --> 00:34:56,219
+Yeah we have overview and detail separated from each other.
+
+293
+00:34:56,460 --> 00:35:02,389
+They are not embedded into each other. And now there are two ways in which the separation can happen.
+
+294
+00:35:04,509 --> 00:35:08,869
+The first one is spatial separation. That's what I just showed you, right?
+
+295
+00:35:09,190 --> 00:35:13,070
+This is an overview in detail. Have different views, different visualizations.
+
+296
+00:35:14,190 --> 00:35:19,150
+For example that mini map. And that is a very common UI technique.
+
+297
+00:35:19,829 --> 00:35:24,710
+Here in the presentation software you'll see that I have a mini map right.
+
+298
+00:35:24,989 --> 00:35:29,670
+So I have here my overview on the side. And then I have here my detail view.
+
+299
+00:35:32,389 --> 00:35:35,750
+Yeah the same for gaming right here.
+
+300
+00:35:36,269 --> 00:35:39,869
+Strategy game. Uh you have an overview down here.
+
+301
+00:35:40,269 --> 00:35:43,750
+And you have the detail view here. Spatial separation.
+
+302
+00:35:46,069 --> 00:35:54,069
+What's important is that you do not necessarily have to use the same visualization technique for overview and detail.
+
+303
+00:35:55,309 --> 00:35:59,559
+So here you have in the detail view in network visualization, right?
+
+304
+00:35:59,920 --> 00:36:02,079
+Nodes and edges connected with each other.
+
+305
+00:36:02,839 --> 00:36:10,119
+The overview visualization is a pie chart, though, that gives you an overview of all the different things that happen here.
+
+306
+00:36:10,360 --> 00:36:17,119
+And then you can, I guess, select and click on some of these to kind of bring these nodes or clusters out or whatever it is.
+
+307
+00:36:17,400 --> 00:36:26,119
+Right. So you can be playful with this. You don't have to uh, kind of stick to the same visual metaphor even.
+
+308
+00:36:30,799 --> 00:36:36,599
+That's one that's the minimap. The other one is the temporal separation.
+
+309
+00:36:37,639 --> 00:36:44,639
+So here we also have overview and detail. But they are not separated spatially, but they are separated in time.
+
+310
+00:36:45,519 --> 00:36:51,360
+And that's what we call zooming. So you look at the big picture.
+
+311
+00:36:52,880 --> 00:36:57,730
+And then in order to get to the detail view Zoom in.
+
+312
+00:36:58,009 --> 00:37:01,289
+Zoom in. Zoom in. Zoom in. Zoom in. Zoom in. Time passes.
+
+313
+00:37:02,130 --> 00:37:06,769
+Oh, you see the details? But then the overview is gone. If you want to go back to the overview.
+
+314
+00:37:07,609 --> 00:37:10,969
+Zoom out. Zoom out. Zoom out. Zoom out. Zoom out, zoom out.
+
+315
+00:37:11,409 --> 00:37:17,809
+The overview spec. But then the detail is gone. Yeah. So you have a temporal separation between the two instead of a spatial separation.
+
+316
+00:37:20,089 --> 00:37:24,409
+These are the two different ways in which you can realize overview and detailed techniques.
+
+317
+00:37:27,009 --> 00:37:31,249
+So zooming uh, is uh, I guess not really.
+
+318
+00:37:31,690 --> 00:37:41,210
+Uh, for those who have never seen a zoom, I brought one, but, uh, it is uh, uh, I guess, uh, in this day and age, a little self-evident.
+
+319
+00:37:42,170 --> 00:37:49,250
+So this is what you do. Usually the zooming is combined with the panning I'm going to talk about this is now.
+
+320
+00:37:51,569 --> 00:37:54,689
+So in order to think about zooming and panning.
+
+321
+00:37:56,969 --> 00:38:03,849
+Uh, for now. And Peterson came up with this kind of diagram, the space scale diagrams.
+
+322
+00:38:06,009 --> 00:38:16,249
+So on the, I guess, x and Y plane, you have your view, your screen extend x and y as you would draw your visualization.
+
+323
+00:38:17,089 --> 00:38:23,369
+And then in the vertical direction the z axis here it's called the p axis or z axis.
+
+324
+00:38:23,690 --> 00:38:29,809
+I'm not really sure what what this is all about doesn't really matter. It's not about the, um, the letters there.
+
+325
+00:38:30,049 --> 00:38:33,089
+Right? That's your zoom level. Yeah.
+
+326
+00:38:33,329 --> 00:38:36,369
+So you can zoom out, zoom out, zoom out, zoom out.
+
+327
+00:38:36,889 --> 00:38:41,969
+Then you at the bottom. Yeah. Things become really small because you have zoomed out so far.
+
+328
+00:38:43,049 --> 00:38:46,729
+Or you can zoom in, zoom in, zoom in, zoom in, and things become really large.
+
+329
+00:38:47,609 --> 00:38:57,299
+Uh, that's what you have at the top. So we can use these diagrams now to position our zooming and panning operations.
+
+330
+00:38:58,299 --> 00:39:04,859
+So let's say this is our view frustum. This is our screen space that we are currently seeing.
+
+331
+00:39:05,139 --> 00:39:14,059
+So we're seeing this portion of the visualization there of this view I can zoom out to see more.
+
+332
+00:39:15,139 --> 00:39:24,539
+Yeah. So you see that the view can then capture more of the underlying visualization because it becomes smaller and we can fit more into the screen.
+
+333
+00:39:24,900 --> 00:39:30,699
+So zoom is a translation of the viewing window along the v axis.
+
+334
+00:39:34,539 --> 00:39:44,139
+And a pen is a translation of the viewing window along some vector along this u1 u2 viewing space.
+
+335
+00:39:48,779 --> 00:39:52,629
+When I guess. Working with zooming and panning.
+
+336
+00:39:53,670 --> 00:40:05,989
+We don't really like to draw these 3D diagrams, which is why there are these, I guess, very common simplifications in 2D.
+
+337
+00:40:06,789 --> 00:40:10,269
+So the x axis is your old u1 u2, right?
+
+338
+00:40:10,549 --> 00:40:18,549
+This is your drawing space. And then the axis that goes uh, the y axis you could say is then your zoom level.
+
+339
+00:40:19,469 --> 00:40:25,190
+So a pen would stay on the same zoom level, and you are just moving the view from one side to the other.
+
+340
+00:40:25,909 --> 00:40:35,389
+A zoom would, uh, translate the viewing window along one of these rays there that comes, that shoots out of the origin.
+
+341
+00:40:39,949 --> 00:40:45,309
+Now, why am I telling you all this? Because now you have the building blocks to build something really phenomenal.
+
+342
+00:40:46,349 --> 00:40:49,630
+And that is called smooth navigation.
+
+343
+00:40:52,319 --> 00:41:01,119
+And what smooth navigation does is now that we have the way to reason about zooming and panning, we can do cool stuff.
+
+344
+00:41:01,559 --> 00:41:08,400
+For example, we can combine the two into one and that's what they do here.
+
+345
+00:41:09,239 --> 00:41:16,239
+So one issue that they came up with and that's kind of highlighted here is so they want to go
+
+346
+00:41:16,440 --> 00:41:24,960
+from this this view space here or this this this sub space of the view space here to this one.
+
+347
+00:41:26,719 --> 00:41:33,679
+Usually what you would do is you would pen, you would pen and pen and pen and pen and pen until you're there.
+
+348
+00:41:34,400 --> 00:41:38,119
+The issue with this penning is there are two issues with this penning. One is.
+
+349
+00:41:41,199 --> 00:41:47,400
+It's super boring because I'm going to look at stuff that I'm absolutely not interested in.
+
+350
+00:41:47,599 --> 00:41:54,199
+Right. In order to pan. From here to here, I have to go through here and here and here.
+
+351
+00:41:54,519 --> 00:41:57,599
+And I don't care about this. Right. This is flyover country.
+
+352
+00:41:57,960 --> 00:42:02,000
+This is. I want to go from here to there. I don't want to see what's in between, I don't care.
+
+353
+00:42:02,960 --> 00:42:13,920
+Yeah, but you can also not just take the user and kind of, uh, beam or transport them over to the other because then they lose their context.
+
+354
+00:42:14,679 --> 00:42:18,519
+They don't know how. How far did I go? Which direction did I go?
+
+355
+00:42:18,719 --> 00:42:22,280
+How did I end up here? How is the new view related to the old view?
+
+356
+00:42:23,039 --> 00:42:29,400
+No idea. So you can't do that either. So what Fenwick and Louis came up with here is.
+
+357
+00:42:30,239 --> 00:42:42,320
+Well, instead of panning from here over to here, let's at the same time zoom out until we are here at the middle,
+
+358
+00:42:43,000 --> 00:42:46,929
+right between the two, and then zoom back in again.
+
+359
+00:42:48,329 --> 00:42:55,090
+And you can see this here. So we start here and they start already panning.
+
+360
+00:42:55,529 --> 00:43:01,329
+They pan pan. Pan pan pan. But while they are panning they also enlarge the viewing region.
+
+361
+00:43:01,969 --> 00:43:06,289
+Yeah they are zooming out and they zoom out until the point.
+
+362
+00:43:06,609 --> 00:43:14,009
+And this is important. This is the point of return when both the origin and the destination are in view.
+
+363
+00:43:14,929 --> 00:43:25,329
+So you have this one rectangle here, the last black one that still shows the origin, but for the first time also shows the destination.
+
+364
+00:43:26,529 --> 00:43:35,929
+And that's the point where they then start zooming in again, reducing the size of that rectangle all the way to only show that destination.
+
+365
+00:43:38,129 --> 00:43:42,049
+The beauty is, I'm not looking at stuff that's boring.
+
+366
+00:43:42,449 --> 00:43:48,780
+I'm always seeing something that's interesting, either the origin or the destination, but I know exactly how they relate, I know.
+
+367
+00:43:49,219 --> 00:43:54,900
+Yeah, it's kind of a fly out and fly back in again. So this is all very theoretical.
+
+368
+00:43:55,500 --> 00:44:00,539
+Let me show you a video here. So this is a graph visualization.
+
+369
+00:44:01,500 --> 00:44:08,659
+What you will see in a moment is that they zoom into one part of this graph, and then they do the smooth navigation to another part of that graph.
+
+370
+00:44:09,619 --> 00:44:18,820
+Yeah. So let's start this. So they zoom in.
+
+371
+00:44:20,339 --> 00:44:25,659
+Okay. Now we see some details here. Now we want to zoom. We want to go to some other place in the graph.
+
+372
+00:44:26,139 --> 00:44:32,619
+So they choose this in this magic eye view there at the top you click that and zoom out and back in again.
+
+373
+00:44:33,980 --> 00:44:44,829
+Yeah very slick. And again zoom out and back in again Yeah.
+
+374
+00:44:46,750 --> 00:44:48,190
+You see that in this particular case,
+
+375
+00:44:48,469 --> 00:44:56,269
+they chose not to zoom out all the way until both destination and origin are visible, but just to a certain degree.
+
+376
+00:44:56,589 --> 00:45:00,269
+Which makes sense because this is a graph. Everything is connected to everything else.
+
+377
+00:45:00,710 --> 00:45:08,510
+You still get kind of how things belong to each other. Right. But it gives you a very nice way of navigating this large information space.
+
+378
+00:45:09,710 --> 00:45:18,750
+And that's only possible because we now have these space scale diagrams that we can kind of reason and construct these ways of navigating the space,
+
+379
+00:45:19,190 --> 00:45:23,869
+which was not possible before. Good.
+
+380
+00:45:25,150 --> 00:45:30,110
+And I think, yes, we'll take our break now until 10:17.
+
+381
+00:45:31,309 --> 00:45:36,429
+And then we start with navigational cues and let's get started again.
+
+382
+00:45:38,389 --> 00:45:42,389
+So one quick comment about this here.
+
+383
+00:45:43,269 --> 00:45:48,389
+Just to kind of reiterate, you see here that yes, we had zoom and pen,
+
+384
+00:45:48,829 --> 00:45:54,550
+but that does not mean that you cannot offer overview and detail also in a spatially separated form.
+
+385
+00:45:55,269 --> 00:46:04,750
+On top of that, and you can also see here an example for how the overview uses a different visualization technique than the detail view users.
+
+386
+00:46:05,589 --> 00:46:10,309
+Yeah. So just to kind of get back to these points from the beginning.
+
+387
+00:46:11,589 --> 00:46:24,909
+Now one issue that you know what's going on here, one issue that you will run into is that when you are panning, you are lacking navigational cues.
+
+388
+00:46:25,349 --> 00:46:28,150
+If there is no overview to show you where you currently are.
+
+389
+00:46:28,589 --> 00:46:35,149
+How would you know in which direction to pen so that you can actually bring out something interesting about the data?
+
+390
+00:46:36,750 --> 00:46:44,800
+And this is where this radar view comes in a four sided panning.
+
+391
+00:46:45,359 --> 00:46:53,719
+As a Christian, Tyminski calls it here. Basically, what they do is so this is the visualization you're currently looking at.
+
+392
+00:46:53,799 --> 00:46:58,719
+And you see there is a lot of meat lying around here, but you don't see that that's off screen.
+
+393
+00:47:00,279 --> 00:47:05,719
+How do you know that this direction is worthwhile to pan into? Well, you start panning in one direction.
+
+394
+00:47:06,400 --> 00:47:12,800
+And then what this visualization is for sighted panning does is it projects the
+
+395
+00:47:13,039 --> 00:47:18,760
+nodes that are about to come into view already onto the border of the view,
+
+396
+00:47:19,199 --> 00:47:22,960
+so that you get a preview of oh, this is going to happen there.
+
+397
+00:47:23,279 --> 00:47:29,999
+So you would notice if you pan in this downward direction here, there is nothing being projected here because there is nothing lying there.
+
+398
+00:47:31,079 --> 00:47:36,000
+Yeah. But here there's a lot being projected. So you know, okay, there is, there is some meat.
+
+399
+00:47:36,239 --> 00:47:39,409
+There is more data in this direction. It makes sense to pen in this direction.
+
+400
+00:47:40,009 --> 00:47:49,929
+And to take a look at this four sided panning as a cue to help the, I guess,
+
+401
+00:47:50,170 --> 00:47:56,289
+the person interacting with the visualization to know whether it's worthwhile and in which direction it is worthwhile to pen.
+
+402
+00:47:57,889 --> 00:48:01,809
+We run into a similar issue with zooming.
+
+403
+00:48:03,690 --> 00:48:12,090
+Here is a time series, and this time series looks, well, rather unspectacular.
+
+404
+00:48:13,569 --> 00:48:17,689
+Only thing is that what you see here are about a million time points.
+
+405
+00:48:20,489 --> 00:48:30,090
+Yeah. Let's just, I guess for the sake of simplicity, say that we have here maybe a resolution of a thousand pixels across.
+
+406
+00:48:31,250 --> 00:48:38,019
+That would mean that you have roughly 1000 time points per pixel.
+
+407
+00:48:41,179 --> 00:48:44,739
+So the solution is of course, zooming in.
+
+408
+00:48:45,460 --> 00:48:49,139
+But where does it make sense to zoom in? Where should we zoom in?
+
+409
+00:48:51,099 --> 00:48:56,820
+You can't zoom into each individual pixel and bring out its 1000 pixels underneath the sub pixels.
+
+410
+00:48:57,259 --> 00:49:01,499
+The time points there just to see if there's anything there. Oh no, there is no next pixel.
+
+411
+00:49:01,900 --> 00:49:13,099
+Oh no, there is next pixel. So you will again need some navigational cue to help you to figure out where is it actually worthwhile to zoom in to.
+
+412
+00:49:14,980 --> 00:49:20,820
+And what LulzSec and colleagues suggest here is to do the following.
+
+413
+00:49:22,659 --> 00:49:29,900
+You take the overview. So your time series, in this case at the coarsest scale.
+
+414
+00:49:31,259 --> 00:49:42,749
+And then you take your overview or you take your data In the zoom end version, the finer scale, and then you compute their differences.
+
+415
+00:49:45,029 --> 00:49:53,389
+And when there are differences, you annotate them in the coarser scale to say, hey user, look at this part here.
+
+416
+00:49:54,150 --> 00:50:01,150
+There. It makes a lot of sense to zoom into, because you will discover something that is currently not visible in this coarser scale,
+
+417
+00:50:01,389 --> 00:50:09,989
+but will become visible once you go into this finer scale. So they look at the difference between the zoomed in version and the current version,
+
+418
+00:50:10,509 --> 00:50:17,989
+and if that difference is big, they put some annotation onto the visualization to say zoom in here, zoom in there.
+
+419
+00:50:18,149 --> 00:50:21,749
+It's really worthwhile. You will discover something that's currently, you know, not there.
+
+420
+00:50:22,949 --> 00:50:27,989
+So how does that work in practice? Here are two time series.
+
+421
+00:50:29,989 --> 00:50:33,909
+And first we compute characteristic points.
+
+422
+00:50:34,269 --> 00:50:39,469
+Characteristic points in this case are just points where. Whenever there is a change in slope.
+
+423
+00:50:40,469 --> 00:50:43,110
+In this particular case, you can have other ways of doing that.
+
+424
+00:50:44,789 --> 00:50:51,710
+And then these characteristic points in particular one from the finer scale are mapped onto the coarser scale,
+
+425
+00:50:53,389 --> 00:51:01,150
+subdividing our time series there in the same intervals that they are subdivided in the finer scale.
+
+426
+00:51:03,230 --> 00:51:08,469
+And then you use a symbolic representation of the slope.
+
+427
+00:51:09,389 --> 00:51:12,510
+So when the slope is positive, we use a one.
+
+428
+00:51:13,109 --> 00:51:20,509
+When the slope is negative, we use a minus one. And then we compare the difference in signs between them.
+
+429
+00:51:21,670 --> 00:51:25,630
+So whenever the finer scale and the coarser scale are both upwards slope.
+
+430
+00:51:26,149 --> 00:51:32,239
+Fine. Same sign. Nothing to see here if they are both downward sloped.
+
+431
+00:51:32,879 --> 00:51:35,039
+Same sign. Nothing to see here. No big difference.
+
+432
+00:51:35,519 --> 00:51:43,760
+But if one going is up and the other one is going down or vice versa, then we have a difference in sign and this is where we then put this one there.
+
+433
+00:51:44,839 --> 00:51:53,999
+So coming back to our example here, in this case it's easy because our course slope is always going up.
+
+434
+00:51:54,279 --> 00:52:01,199
+Which basically means that any little interval at the finer scale that also goes up gets a zero.
+
+435
+00:52:01,799 --> 00:52:04,999
+And any interval that goes down gets a one.
+
+436
+00:52:08,199 --> 00:52:17,320
+All right. Now the issue is of course, that we cannot show this at this granularity because we are looking at this.
+
+437
+00:52:17,519 --> 00:52:22,800
+This is maybe just one pixel here right. This is this is the zoomed in version where we have all the full details here.
+
+438
+00:52:22,960 --> 00:52:26,119
+But at the current scale we are looking at this might just be one pixel.
+
+439
+00:52:26,480 --> 00:52:27,480
+So how do we deal with that?
+
+440
+00:52:27,960 --> 00:52:42,289
+Well, we add up all the ones, all the differences in sign and get a little histogram over the entire time series at the coarser scale.
+
+441
+00:52:45,769 --> 00:52:52,530
+And instead of showing this as a bar graph, we use this a one dimensional heatmap where we have.
+
+442
+00:52:52,769 --> 00:53:01,010
+Then just two, each pixel becomes one color, and the more intense the color, the more differences are underneath.
+
+443
+00:53:04,289 --> 00:53:09,570
+And we don't do this just just a moment. We don't just do this for one zoom level.
+
+444
+00:53:09,969 --> 00:53:11,329
+So for going in one level.
+
+445
+00:53:11,569 --> 00:53:18,369
+But we actually do this then for the next zoom level and for the next zoom level and for the next zoom level, so that we get this stack of,
+
+446
+00:53:19,690 --> 00:53:31,780
+uh, of colored regions that shows us also at which depth within that scaled space at which zoom level can we expect something to pop out?
+
+447
+00:53:33,659 --> 00:53:36,699
+Whatever these differences may be? Yeah, that's what it is.
+
+448
+00:53:36,899 --> 00:53:41,139
+Not shown here. We still have to go in and explore, but we know that there is something happening there.
+
+449
+00:53:41,779 --> 00:53:48,379
+Now, what's the question? Um, yeah. So these heatmaps measure the absolute number of divergences.
+
+450
+00:53:49,219 --> 00:53:53,219
+Yes. The original pair of -30 direction or just the frequency?
+
+451
+00:53:54,059 --> 00:54:02,539
+Yes. The number. Uh, you can spice that up and look at the actual difference in slope and whatnot.
+
+452
+00:54:02,980 --> 00:54:08,139
+It's all possible in our experiments. It hasn't really made a huge difference.
+
+453
+00:54:09,099 --> 00:54:14,460
+Uh, so this simple metric is usually enough, but at least in the software that we had.
+
+454
+00:54:14,659 --> 00:54:19,699
+You could switch that out for more complicated things, but, uh, you don't need to overcomplicate it.
+
+455
+00:54:22,659 --> 00:54:33,980
+So this is how the result looks like. So you have time series there a line chart up top, and then you have this, uh, what is it?
+
+456
+00:54:34,099 --> 00:54:39,019
+This, uh, display down here, you can see what your current zoom level is.
+
+457
+00:54:39,579 --> 00:54:47,019
+That's kind of indicated here with this little arrow and the line that might not be as visible as it could be.
+
+458
+00:54:47,859 --> 00:54:51,259
+And you can also see here red and green colored. Yeah.
+
+459
+00:54:51,699 --> 00:54:59,539
+I'm sorry. Colorblind people. Uh, red and green colored, green zoom levels means that no data is lost.
+
+460
+00:55:00,980 --> 00:55:06,019
+Yeah, we can still see everything. Red means this is in subpixel range.
+
+461
+00:55:06,339 --> 00:55:10,459
+This is basically so far down that we cannot see that anymore.
+
+462
+00:55:10,859 --> 00:55:15,619
+We really have to make the, uh, make way to, to get this out.
+
+463
+00:55:17,139 --> 00:55:23,019
+So when you look at this display down there, is there anything that strikes your fancy?
+
+464
+00:55:23,859 --> 00:55:29,029
+Where would you zoom in when you look at this display at these colored bands.
+
+465
+00:55:29,670 --> 00:55:36,909
+What would you say? Maybe right before the spikes. Do you see how this is the area that is most dancing genius?
+
+466
+00:55:38,069 --> 00:55:49,229
+Yeah. There is, uh. If you look closely, whenever there is a spike in the time series, there's also a spike down there in these colored bands.
+
+467
+00:55:52,589 --> 00:55:56,469
+This is the anticipation for the spike. It's not really.
+
+468
+00:55:56,710 --> 00:56:00,469
+No, they actually coincide. It's at the same point where the spike is up top.
+
+469
+00:56:00,670 --> 00:56:08,789
+There's also the spike at the bottom, which means there's something going on on these spikes that we currently are not seeing.
+
+470
+00:56:10,750 --> 00:56:24,360
+So what we are seeing here actually is a, uh, for the bioinformatics among you, this is some kind of a, uh, chemical reaction that's being simulated.
+
+471
+00:56:25,159 --> 00:56:30,400
+And we have two reactions here. We have a formation of a certain chemical compound.
+
+472
+00:56:31,039 --> 00:56:36,840
+And we have a dissociation of that chemical compound. So when what you see here is this line is the concentration.
+
+473
+00:56:37,879 --> 00:56:43,999
+And you see how the chemical compound, the concentration is building up up, up, up, up all the way to the spike.
+
+474
+00:56:44,399 --> 00:56:52,479
+It's really getting high, the concentration. And then at some point the dissociation reaction takes over and is kind of dissolving the compound again.
+
+475
+00:56:52,759 --> 00:56:55,799
+And then the whole thing starts in you and then it's building up, up, up.
+
+476
+00:56:56,039 --> 00:57:04,960
+And then the dissociation takes over and yeah, until it's down in this, uh, valley here.
+
+477
+00:57:05,279 --> 00:57:09,439
+And then, uh, the formation starts again. So this is what we are seeing.
+
+478
+00:57:10,079 --> 00:57:17,639
+And usually at least the people we were working with, they were just taking this at face value and saying, okay, this is how it is.
+
+479
+00:57:18,199 --> 00:57:21,280
+Uh, yeah. We said, no, there is more to the picture, right?
+
+480
+00:57:21,559 --> 00:57:28,809
+They never bothered to zoom in because they didn't know where to zoom in. But if we actually zoom into one of these peaks,
+
+481
+00:57:29,809 --> 00:57:38,130
+we can see that these peaks are not clear cut tipping points at which they appear in the overview in the zoomed out view.
+
+482
+00:57:38,849 --> 00:57:43,489
+But we see that there's actually this wall raging there at the top of these peaks,
+
+483
+00:57:43,849 --> 00:57:52,090
+where the association and the dissociation are still fighting with each other until at some point the dissociation wins and then it goes down again.
+
+484
+00:57:52,889 --> 00:58:02,409
+And this behavior they didn't know about, they didn't spot because they didn't know where to zoom in and actually look for or what to look for.
+
+485
+00:58:02,649 --> 00:58:09,209
+Right. It looked clear cut on the overview. So what's more to ask? So this is where these navigational cues come in.
+
+486
+00:58:10,250 --> 00:58:25,969
+They can pinpoint to regions in the data that are useful for zooming in Another possible master thesis project, by the way, or ten ECTs project.
+
+487
+00:58:26,690 --> 00:58:31,650
+No one has ever taken this technique and generalized it to 2D visualizations.
+
+488
+00:58:34,489 --> 00:58:44,730
+Yeah, so it would be really interesting to go from line graphs to scatter plots or bin scatter plots, or to go to tree maps or something like that.
+
+489
+00:58:44,969 --> 00:58:50,889
+Right. No one has ever done that. So, uh, if you feel like this is your calling, then, uh, let me know.
+
+490
+00:58:53,569 --> 00:58:59,329
+All right, so much for overview and detail. Now focus on context.
+
+491
+00:58:59,649 --> 00:59:10,689
+There's a question about, uh, when we go from the smoother graph with higher peaks to the one with more jagged peaks.
+
+492
+00:59:11,449 --> 00:59:16,449
+Yeah. The point that we're trying to drive home. What do we mean, drive home?
+
+493
+00:59:17,730 --> 00:59:27,659
+What? What are we trying to like? It's just the scale that we're focusing on that at the lower resolution we have.
+
+494
+00:59:28,419 --> 00:59:35,819
+Yes, at a lower resolution there. You cannot observe certain behaviors of this simulated reaction,
+
+495
+00:59:36,659 --> 00:59:44,019
+chemical reaction that only become visible at finer levels of the, uh, of the scale space.
+
+496
+00:59:44,659 --> 00:59:52,579
+Yeah. Mhm. So focus on context.
+
+497
+00:59:53,899 --> 00:59:57,979
+We recall overview in detail was about having things separated.
+
+498
+00:59:59,099 --> 01:00:06,099
+Focus and context is about having them combined with each other and common ways of combining.
+
+499
+01:00:07,339 --> 01:00:12,299
+Yeah. Here for example in one direction for a for a matrix display.
+
+500
+01:00:13,779 --> 01:00:18,429
+Uh, that's the table lens. Here's another one.
+
+501
+01:00:18,789 --> 01:00:27,750
+Two directions. Here's another one. What you will find usually for these focus and context techniques is in order to make room for the focus region,
+
+502
+01:00:28,469 --> 01:00:32,030
+we somehow need to squish the context region.
+
+503
+01:00:32,710 --> 01:00:38,190
+We need to make space for the focus region to actually show what we want to show in full detail.
+
+504
+01:00:39,269 --> 01:00:44,190
+And you can see that down here where I guess it looks I mean,
+
+505
+01:00:44,349 --> 01:00:49,309
+it could look like almost like a regular spreadsheet application only you only
+
+506
+01:00:49,669 --> 01:00:54,629
+get the spreadsheet cells with the actual values shown for the focus region.
+
+507
+01:00:55,789 --> 01:01:12,550
+And then in the context region, we only have a one pixel line per row, and we color code the value in each cell using two tone pseudo coloring.
+
+508
+01:01:15,919 --> 01:01:18,719
+Yeah. So you can see he has no color legend given.
+
+509
+01:01:19,159 --> 01:01:27,360
+But you can then determine from how much orange or yellow or how much red and orange, etc. there is in one, uh,
+
+510
+01:01:28,000 --> 01:01:38,280
+in one cell, you can kind of pinpoint how high or low that, um, uh, that value is that that's underneath there.
+
+511
+01:01:38,599 --> 01:01:44,400
+If you want to inspect it, you can of course, move the focus region up to bring the values out immediately,
+
+512
+01:01:44,919 --> 01:01:52,239
+which would then turn these values that are currently shown here in focus again back into this one pixel line.
+
+513
+01:01:53,359 --> 01:02:05,239
+So we squish all the rows of the spreadsheet into one pixel so that we can have space here for this focus region to show all the details we need.
+
+514
+01:02:06,000 --> 01:02:11,039
+So that's a one dimensional, uh, focus and context here is a two dimensional focus and context.
+
+515
+01:02:11,480 --> 01:02:19,159
+The rectangular fisheye view Which is not necessarily a good idea for maps.
+
+516
+01:02:20,399 --> 01:02:27,119
+Uh, because maps don't tend to have very regular, uh, structures, except maybe for,
+
+517
+01:02:28,079 --> 01:02:33,440
+uh, street maps in the, in the US, where you would have a very regular grid like, uh,
+
+518
+01:02:33,599 --> 01:02:38,800
+street layouts, but otherwise it introduces a lot of distortion to make these strange,
+
+519
+01:02:40,000 --> 01:02:45,840
+um, these strange distortions there with a, with, with these rectangular regions.
+
+520
+01:02:47,159 --> 01:02:51,440
+But it can also go the other way around. Here is a fishing map or a fisheye view.
+
+521
+01:02:51,919 --> 01:02:51,919
+Yeah.
+
+522
+01:02:52,159 --> 01:03:00,599
+Fisheye distortion with the, uh, focus region here in the middle being being blown up, so to speak, enlarged and then everything else being squished.
+
+523
+01:03:01,440 --> 01:03:09,480
+But of course, for this metro map that they have here, it doesn't make sense because the otherwise nicely designed straight lines become suddenly,
+
+524
+01:03:10,480 --> 01:03:14,090
+uh, awkwardly curved, etc., which makes it extremely hard to read off.
+
+525
+01:03:14,690 --> 01:03:20,409
+Yeah, so for Metro maps it would actually make sense to use something like the rectangular fisheye view instead,
+
+526
+01:03:22,649 --> 01:03:28,449
+but all have the same principle, right? They squish the context so that they make room for the focus region.
+
+527
+01:03:30,529 --> 01:03:37,369
+Again, the difference here. Side by side we have overview in detail on the left spatial separation.
+
+528
+01:03:38,169 --> 01:03:43,049
+We have the mini map here. Right. So we have the overview in the small inset there.
+
+529
+01:03:43,250 --> 01:03:49,690
+And then we have the detail in the larger view whereas focus and context is shown here.
+
+530
+01:03:49,969 --> 01:03:54,530
+So here what they have done is what we have seen before in this,
+
+531
+01:03:54,969 --> 01:04:03,329
+this I guess magnifying glass like way of putting the focus inside the context by just cutting it off at the border.
+
+532
+01:04:03,649 --> 01:04:10,899
+There's no continuity here. Yeah. And then you can move this around this region to kind of look at other places.
+
+533
+01:04:15,259 --> 01:04:20,499
+Here. Another example of Christian Tyminski using it for a tree view.
+
+534
+01:04:20,939 --> 01:04:30,339
+Yeah. So a standard, uh, interface element in UI design, uh, where you have a long tree view with a lot of entries.
+
+535
+01:04:30,899 --> 01:04:39,779
+And in order to browse the tree view, he uses a one dimensional fisheye distortion so that those parts of the tree that are currently in focus,
+
+536
+01:04:40,819 --> 01:04:47,499
+um, are highlighted or enlarged, and the other ones are kind of squished because they are so far away that you don't care anyway.
+
+537
+01:04:47,899 --> 01:04:56,739
+If you want to bring them up, you just move that focus region up there. Here is the table lens again in big this time.
+
+538
+01:04:57,939 --> 01:05:01,539
+And here you see also the two tone pseudo coloring coming out quite nicely.
+
+539
+01:05:07,139 --> 01:05:15,949
+One Realization of focus on context techniques that is probably the most common one are interactive lenses.
+
+540
+01:05:17,069 --> 01:05:27,909
+So. Interactive lenses are focus regions that you put on top of a base visualization that you can then move around and within that lens.
+
+541
+01:05:28,710 --> 01:05:34,949
+So the base visualization is your focus, your context. And whatever happens in that lens is then your focus region.
+
+542
+01:05:37,509 --> 01:05:45,149
+And uh, lens consists of I mean, a lens can have different shapes.
+
+543
+01:05:45,869 --> 01:05:49,590
+It doesn't have to be round. It can be basically arbitrarily shaped.
+
+544
+01:05:50,069 --> 01:06:00,229
+Usually it is round or rectangular. Uh, it does not necessarily have to contain the base visualization in that lens.
+
+545
+01:06:00,629 --> 01:06:03,829
+You can also show an entirely different visualization. Yeah.
+
+546
+01:06:04,230 --> 01:06:09,469
+Remember the overview and detail where I told you that in the overview you can have a different visualization as in the detail.
+
+547
+01:06:09,989 --> 01:06:15,750
+The same is true for focus and context. The focus visualization does not have to be the same as the context visualization.
+
+548
+01:06:17,109 --> 01:06:26,189
+Now you can embed a completely different visualization there. You can define what's going to happen at the border of that lens.
+
+549
+01:06:27,309 --> 01:06:31,070
+Should it be. We already discussed this. Should it be a smooth transition towards the context?
+
+550
+01:06:31,549 --> 01:06:33,669
+Or should there be a hard cutoff or what's going on there?
+
+551
+01:06:35,230 --> 01:06:44,070
+And what's also possible is not just to have a different visualization in here, but also to have completely different processing in here.
+
+552
+01:06:45,429 --> 01:06:52,909
+Let's say you have maybe a clustering algorithm, a local clustering algorithm that runs in that lens.
+
+553
+01:06:53,710 --> 01:07:00,349
+So you move that lens over scatter plot and whatever sits inside that lens, whatever points it inside that lens,
+
+554
+01:07:00,869 --> 01:07:04,550
+they get clustered and you get them kind of show them what's going on there.
+
+555
+01:07:05,309 --> 01:07:12,079
+So you can even have these computational lenses that are not just different visualizations at different,
+
+556
+01:07:13,119 --> 01:07:18,960
+uh, at different, um, I guess orders of magnitude in terms of how big or large you show something.
+
+557
+01:07:19,399 --> 01:07:25,879
+But, uh, it can be something entirely different, like an added processing step that happens inside that lens.
+
+558
+01:07:29,039 --> 01:07:32,239
+Here are a couple of lenses that you will find in the wild.
+
+559
+01:07:33,239 --> 01:07:37,079
+Um, this one here is, uh,
+
+560
+01:07:37,199 --> 01:07:45,199
+the classic where you have a timeline and you squish basically everything that's not inside that focus region to the left and to the right.
+
+561
+01:07:46,359 --> 01:07:50,159
+Uh, here we have a lens. We're going to look at something like this in just a moment.
+
+562
+01:07:51,239 --> 01:07:56,679
+This is a different lens here. What this lens does is, as you can see here in this network visualization,
+
+563
+01:07:57,599 --> 01:08:05,130
+it kind of bends around all the edges that have nothing to do with the nodes inside that lens.
+
+564
+01:08:06,009 --> 01:08:09,769
+Yeah, because they will just clutter the view inside the lens.
+
+565
+01:08:10,969 --> 01:08:14,969
+Uh, so why not kind of route them around the lens?
+
+566
+01:08:16,849 --> 01:08:19,769
+Uh, here's one of these computational lenses. We will.
+
+567
+01:08:20,050 --> 01:08:29,329
+I will show you an example of this in the, uh, I believe in the, uh, time series or time visualization lecture after the break.
+
+568
+01:08:30,329 --> 01:08:33,170
+This here is a sampling lens. Yeah.
+
+569
+01:08:33,489 --> 01:08:40,529
+So imagine you have a highly over plotted, highly cluttered visualization, as here with all these lines where you basically don't see anything.
+
+570
+01:08:42,050 --> 01:08:47,289
+What the authors here propose is to have this lens that you can adjust.
+
+571
+01:08:47,809 --> 01:08:52,769
+I only want to see 3% of the data inside of the lens, or 5% or 10%, whatever it is.
+
+572
+01:08:53,449 --> 01:08:58,609
+Uh, to kind of get a better idea of what's happening. So that's not so much data in there.
+
+573
+01:09:00,010 --> 01:09:02,739
+Here is an eccentric labeling lens.
+
+574
+01:09:03,139 --> 01:09:12,299
+So you move that lens around and then the points inside that lens get these eccentric labels here being shown on the side.
+
+575
+01:09:13,539 --> 01:09:19,340
+So that's another interesting idea because in the end this is just the context region, right.
+
+576
+01:09:19,619 --> 01:09:20,939
+The context region is not that important.
+
+577
+01:09:21,340 --> 01:09:27,899
+It's just there to provide context and to know when I move the lens, what you know, which direction to move it in and what will happen.
+
+578
+01:09:28,300 --> 01:09:33,579
+So I might also use it to place labels without cluttering what's inside the lens.
+
+579
+01:09:34,260 --> 01:09:38,300
+So just a couple of different ideas of what lenses can do.
+
+580
+01:09:40,059 --> 01:09:44,819
+Yeah. In the lower left one even being overlaid on top of the.
+
+581
+01:09:45,139 --> 01:09:50,619
+Yes, yes. So you see, the spaghetti plot is running in the background very faintly here.
+
+582
+01:09:51,260 --> 01:09:58,739
+And then there is some normalization or, uh, correlation coefficients or whatever it is that they compute here for this underlying.
+
+583
+01:09:59,420 --> 01:10:03,180
+Yeah. Uh, data and show this then in this lens.
+
+584
+01:10:08,659 --> 01:10:17,180
+How to think about lenses. We like to think about lenses as parallel visualization pipelines.
+
+585
+01:10:18,380 --> 01:10:23,100
+So we have our visualization pipeline for the base visualization that you see here in gray.
+
+586
+01:10:23,979 --> 01:10:33,939
+And then we can have lens pipeline that takes data from any of the stages of the base visualization,
+
+587
+01:10:34,779 --> 01:10:40,260
+and feeds back its output to any of the stages of the base pipeline.
+
+588
+01:10:42,019 --> 01:10:50,139
+And that lens pipeline is a little visualization pipeline in itself, because we have a little visualization inside of that lens as well.
+
+589
+01:10:53,099 --> 01:11:00,269
+What's the upside of modeling it in this way that our lenses are visualization pipelines by themselves.
+
+590
+01:11:07,149 --> 01:11:10,989
+Like in terms of software architecture, software engineering, what would you say?
+
+591
+01:11:13,670 --> 01:11:17,270
+Well, I was thinking it helps with visual analysis and task selection.
+
+592
+01:11:19,949 --> 01:11:26,029
+From a software engineering perspective, I guess it's almost like two separate projects to help each other.
+
+593
+01:11:28,989 --> 01:11:37,229
+Why does it make sense to have the lens pipeline or to to model the lens as just another visualization pipeline?
+
+594
+01:11:45,670 --> 01:11:52,869
+The reason is that it allows us to stack lenses. If a lens is just a visualization pipeline by itself.
+
+595
+01:11:53,949 --> 01:11:59,720
+I can just add another lens on top of that because the a lens always plugs into a visualization pipeline,
+
+596
+01:12:00,279 --> 01:12:06,039
+but it is a visualization pipeline by itself, so I can stack another lens. And Netherlands I can combine lenses with each other.
+
+597
+01:12:08,279 --> 01:12:14,359
+And here is an example of that. Two lenses that you will see in the following video.
+
+598
+01:12:15,039 --> 01:12:18,039
+One is a what's called a local edge lens.
+
+599
+01:12:19,279 --> 01:12:32,439
+So here within that lens body, only the edges leading up to nodes within that lens body, that lens region are being led through.
+
+600
+01:12:32,760 --> 01:12:36,960
+Every other edge is being cut on the border. It's not being shown here.
+
+601
+01:12:39,319 --> 01:12:43,439
+Here is another edge. That's the lens. That's the so-called bring in neighbors lens.
+
+602
+01:12:43,720 --> 01:12:51,880
+What that does is the moment you hover over a node, it will bring in the nodes of these neighbors,
+
+603
+01:12:52,319 --> 01:13:03,569
+even if they are off screen and place them proportional with the furthest away on the border of the lens, and then the others somewhere in between.
+
+604
+01:13:05,369 --> 01:13:08,489
+And that's what you will see in this beautiful video here.
+
+605
+01:13:08,729 --> 01:13:11,930
+Give me a second. So it's a little older.
+
+606
+01:13:13,449 --> 01:13:19,210
+So we have what are the edges of this vertex. So we can do the local edge lens.
+
+607
+01:13:19,849 --> 01:13:27,969
+We hover over here and we only see the edges relating to the nodes in the lens region.
+
+608
+01:13:34,409 --> 01:13:43,890
+Okay. So far so good. No that's it.
+
+609
+01:13:45,010 --> 01:13:48,489
+No. There we go. What are the neighbors of this vertex.
+
+610
+01:13:48,929 --> 01:13:52,529
+So now comes in the bring in neighbors lens.
+
+611
+01:13:53,050 --> 01:13:58,649
+So initiating the lens here and then moving it over the node and you see how it attracts the neighbors.
+
+612
+01:13:59,090 --> 01:14:04,890
+Even if they are off screen, they come into the view. And then Christian is moving the.
+
+613
+01:14:07,449 --> 01:14:12,930
+The lens. And you see how it then brings in other neighbors, uh, into the view.
+
+614
+01:14:13,369 --> 01:14:17,250
+So you can explore these without having to pen and scroll all the way.
+
+615
+01:14:18,449 --> 01:14:23,890
+Yeah. So you see there, in some cases, as he writes here, the neighbors are attracted too much.
+
+616
+01:14:24,130 --> 01:14:31,090
+So you have this cluster of nodes in between. So what he now does is he combines the local edge lens,
+
+617
+01:14:31,529 --> 01:14:39,569
+the bring neighbors lens and also fisheye lens to kind of distort the view a little so that they are not all cluttering in the center.
+
+618
+01:14:40,250 --> 01:14:49,529
+And this is the lens you're seeing here now is a composite of three lenses that all kind of, uh, stack into each other or stack on top of each other.
+
+619
+01:14:50,569 --> 01:14:54,220
+Uh, and their lens functions are being combined. Yeah.
+
+620
+01:14:54,460 --> 01:14:58,539
+And that's why we model lenses as visualization pipelines by itself.
+
+621
+01:14:58,979 --> 01:15:03,420
+It seems a bit like overkill, but it allows us to do this.
+
+622
+01:15:03,939 --> 01:15:09,500
+Stacking of lenses. Good.
+
+623
+01:15:11,260 --> 01:15:19,260
+Multiple coordinated views. Multiple coordinated views is what some people might call a dashboard.
+
+624
+01:15:20,939 --> 01:15:28,819
+Uh, so you have the same data being shown in different ways in this, in this visualization.
+
+625
+01:15:29,619 --> 01:15:31,859
+So here there are nine different ways.
+
+626
+01:15:32,139 --> 01:15:38,259
+If you count the, um, the data table at the bottom, if you don't count it, it would be eight different visualizations.
+
+627
+01:15:39,899 --> 01:15:47,819
+And it's all the same data. And these are not just multiple views, but these are multiple coordinated views.
+
+628
+01:15:48,179 --> 01:15:54,109
+Because in interaction in one of these views will also affect changes in all of the other views.
+
+629
+01:15:55,269 --> 01:16:04,749
+So when they select, as you can see here in this histogram, if they select these three histogram bins and make them read the data,
+
+630
+01:16:05,229 --> 01:16:09,430
+items that fall into these three histogram bins will also be highlighted in
+
+631
+01:16:09,630 --> 01:16:13,069
+the scatter plot in this parallel coordinates plot in these two line charts.
+
+632
+01:16:15,429 --> 01:16:19,109
+Yeah. So you can see immediately where these data items lie.
+
+633
+01:16:19,349 --> 01:16:22,829
+And that works across all the different views. That's why coordinated.
+
+634
+01:16:26,710 --> 01:16:29,390
+When and how to use multiple coordinated views.
+
+635
+01:16:31,109 --> 01:16:39,350
+The first rule is the rule of diversity in you use multiple coordinated views in case you have many attributes.
+
+636
+01:16:40,590 --> 01:16:45,229
+Yeah, you have maybe a data set with a dozen different attributes that you can all squish into one view,
+
+637
+01:16:45,630 --> 01:16:50,039
+but you need different views to bring these all out different purposes?
+
+638
+01:16:51,000 --> 01:16:56,600
+Yeah. One is for finding outliers, one is for finding correlations, etc. or even different users.
+
+639
+01:16:57,439 --> 01:17:05,800
+Yeah, you may have different users here. The manager may look at a different view in the same dashboard then the engineer is looking at.
+
+640
+01:17:06,239 --> 01:17:10,520
+So you provide multiple views for your different types of users.
+
+641
+01:17:13,559 --> 01:17:22,119
+You have the rule of complementarity. So you want your multiple coordinated views to show different aspects of the data.
+
+642
+01:17:23,119 --> 01:17:27,079
+Yeah. You don't want just to repeat the same information in a different visualization.
+
+643
+01:17:28,439 --> 01:17:35,359
+That's just a waste of space, right? I mean, ideally you already have designed the perfect visualization for a particular combination of attributes.
+
+644
+01:17:36,159 --> 01:17:39,159
+So why do it again and again. Right.
+
+645
+01:17:39,599 --> 01:17:45,359
+No. You show something else. Rule of decomposition.
+
+646
+01:17:46,639 --> 01:17:55,879
+You use multiple coordinated views where you break down complex data into manageable, smaller, understandable parts.
+
+647
+01:17:56,880 --> 01:18:01,840
+In particular, if you have a lot of cross correlations between the different attributes,
+
+648
+01:18:02,599 --> 01:18:06,679
+understanding all of this in like 1 or 2 charts is extremely complicated.
+
+649
+01:18:07,359 --> 01:18:11,319
+Yeah, you would have to put a lot of. So let's say you have a scatter plot.
+
+650
+01:18:11,599 --> 01:18:14,399
+And in that scatter plot you also adjust the size of the points.
+
+651
+01:18:14,800 --> 01:18:19,479
+And then you put color on it and then you put different shapes on it, and then you have labels and whatnot.
+
+652
+01:18:19,840 --> 01:18:21,199
+It becomes really, really unwieldy.
+
+653
+01:18:21,880 --> 01:18:30,239
+But instead you just break it up into smaller, manageable parts and let the user inspect them individually, but in a linked fashion.
+
+654
+01:18:30,800 --> 01:18:35,960
+Right. So when they make an interaction in one, it translates over to the others.
+
+655
+01:18:38,639 --> 01:18:46,649
+Rule of parsimony. You of course, don't want to use multiple coordinated views when a single view suffices, right?
+
+656
+01:18:46,889 --> 01:18:53,889
+So you don't want to use this to make your data look unnecessarily complex or complicated.
+
+657
+01:18:56,050 --> 01:19:03,810
+So if one view is good enough, then it's good enough. Rule of space time resource optimization.
+
+658
+01:19:05,849 --> 01:19:11,729
+The resource is saved by multiple coordinated views should outweigh their costs because they come at a cost, right?
+
+659
+01:19:12,369 --> 01:19:16,529
+Because the more views you put onto your screen, the smaller they become,
+
+660
+01:19:17,769 --> 01:19:22,889
+which means that the user has to do more zooming, more panning, more, you know.
+
+661
+01:19:23,409 --> 01:19:27,369
+So you need to kind of way this.
+
+662
+01:19:28,010 --> 01:19:36,090
+Right. Uh, is it really worth adding two more views and squishing all the other views that are already there into even smaller spaces?
+
+663
+01:19:36,689 --> 01:19:42,529
+Or is it good enough as it is? Rule of self evidence.
+
+664
+01:19:44,139 --> 01:19:49,659
+the relations between the views should be clear. That's not always easy.
+
+665
+01:19:50,500 --> 01:19:59,460
+People have gone so far as that. They have actually made these relations explicit by using these links between views.
+
+666
+01:20:00,139 --> 01:20:09,499
+So if I select a data item in one view, it will not just be highlighted in the other views, but there will be links connecting them so that I see.
+
+667
+01:20:09,859 --> 01:20:13,260
+Ah okay. This is the change I just effect. This is what happened here.
+
+668
+01:20:18,460 --> 01:20:26,260
+Rule of consistency. That's a tough one. Yeah. You want a consistent interfaces and encodings across multiple coordinated views.
+
+669
+01:20:26,899 --> 01:20:26,899
+Yeah.
+
+670
+01:20:27,179 --> 01:20:36,259
+So if you use for one variable, one color in one of these views, you should use the same color in all the other views for that particular variable.
+
+671
+01:20:37,739 --> 01:20:45,510
+If one of these views does the zooming in by taking the scroll wheel of the mouse and turning it this way.
+
+672
+01:20:46,710 --> 01:20:50,750
+You don't want another view. Where this is zooming in is exactly that way.
+
+673
+01:20:51,670 --> 01:20:56,310
+Yeah, but that could happen if you use different libraries for creating these different views.
+
+674
+01:20:56,750 --> 01:21:05,029
+So that's something to be mindful about. And finally, the rule of attention management.
+
+675
+01:21:05,829 --> 01:21:10,310
+That's a hard one to guide the users focus to the right view at the right time.
+
+676
+01:21:12,590 --> 01:21:16,149
+So that means there should be a workflow to follow.
+
+677
+01:21:16,590 --> 01:21:22,989
+And based on that workflow you kind of show the user, okay, now this might be the right view for you at this particular time.
+
+678
+01:21:23,789 --> 01:21:30,229
+Yeah. Here is the overview. You might want to have a larger overview and then smaller side views in the beginning.
+
+679
+01:21:30,750 --> 01:21:39,750
+And then as the user progresses through the visual information seeking, then the detail view becomes large and the overview becomes small on the side.
+
+680
+01:21:42,109 --> 01:21:49,630
+So these are kind of give you a bit of a, uh, I guess a guideline of when to use multiple coordinated views.
+
+681
+01:21:52,349 --> 01:21:56,909
+What you need to do often is to reduce the data complexity a bit.
+
+682
+01:21:57,869 --> 01:22:02,229
+And there are different ways of, of of of doing this.
+
+683
+01:22:02,789 --> 01:22:09,149
+Yeah. Not just to guide the user's attention, but also to make the large data set fit these smaller views.
+
+684
+01:22:09,630 --> 01:22:16,029
+Highlighting would, of course, be a clear guidance mechanism to to say to the user, okay, this is what's important.
+
+685
+01:22:16,510 --> 01:22:21,310
+Now, this is what has been selected in one view, now is being highlighted in the other.
+
+686
+01:22:22,309 --> 01:22:30,309
+You can also accentuate or dim uh, the nodes that have not been selected or you can just filter them out.
+
+687
+01:22:30,550 --> 01:22:38,800
+Information hiding is, uh, a very strong concept that in the same way as we cut away the edges in the local edge.
+
+688
+01:22:39,679 --> 01:22:44,039
+Uh, lens? Yeah. There was also information hiding.
+
+689
+01:22:44,679 --> 01:22:53,359
+We do the same here. If I select a certain data items in one view, that could mean that I'm not interested in all the others.
+
+690
+01:22:53,760 --> 01:22:57,840
+So let's just remove them from all the other views and only show these selected ones.
+
+691
+01:22:59,359 --> 01:23:11,359
+So different options. Uh, depending on, I guess, how much you want to to remove or accentuate the non selected items.
+
+692
+01:23:15,239 --> 01:23:18,760
+An important concept in multiple coordinated views is brushing and linking.
+
+693
+01:23:19,479 --> 01:23:25,640
+Brushing and linking means I select something in one view and it will also then be popped up in the other views.
+
+694
+01:23:26,119 --> 01:23:34,479
+And here you will see a short sequence from a video from a tool that's called my brush and what my brush does.
+
+695
+01:23:34,800 --> 01:23:42,489
+It's a very powerful, I guess selection tool because it does not only allow one selection, but it allows to define multiple selections.
+
+696
+01:23:43,010 --> 01:23:49,409
+So you can, if you are interested in one subset of the data, you can say, okay, I select that and I give that the color green.
+
+697
+01:23:50,529 --> 01:23:54,569
+And then you're interested in another subset of the data. You say, okay, I select that as well.
+
+698
+01:23:54,849 --> 01:24:02,249
+And I give that the color yellow. And then you can see how these selections align with each other or whether they are side by side or what's going on.
+
+699
+01:24:02,369 --> 01:24:08,170
+So you don't just have one possibility of bringing something out, but you can define your own selections.
+
+700
+01:24:08,769 --> 01:24:14,049
+And here is a quick example that shows that. Let's see.
+
+701
+01:24:15,210 --> 01:24:22,850
+Yes. Finally, to show the complexity of queries possible with my brush, we show an example from a my brush session with sports enthusiasts.
+
+702
+01:24:24,130 --> 01:24:28,369
+The six views here show data on the 50 most valuable players in the FIFA video game series.
+
+703
+01:24:29,170 --> 01:24:35,539
+Here, the participants were trying to decide who could replace Fabregas if he would leave his current club, Chelsea.
+
+704
+01:24:37,819 --> 01:24:39,460
+After highlighting all Chelsea players,
+
+705
+01:24:40,179 --> 01:24:46,939
+they decided to create a brush in view six to highlight all central midfielders and link that brush to views two and five.
+
+706
+01:24:48,420 --> 01:24:54,300
+They then created another brush in view, two that highlighted all players with similar or higher attacking skills than Fabregas.
+
+707
+01:24:55,539 --> 01:24:59,500
+They used an orange outline so that they could see the intersection with the green brush in view.
+
+708
+01:24:59,779 --> 01:25:06,979
+Five that highlights the central midfielders. Only two players are highlighted by both brushes, Fabregas and Rodriguez.
+
+709
+01:25:09,019 --> 01:25:15,459
+The participants then decided to create two brushes, one for Fabregas and Brown and one for Rodriguez in purple,
+
+710
+01:25:15,979 --> 01:25:19,579
+and connect both brushes to all views so they could easily compare the players.
+
+711
+01:25:20,659 --> 01:25:27,739
+They finally decided that Rodriguez was the most suitable replacement, as he is faster than Fabregas and receives a similar wage.
+
+712
+01:25:29,179 --> 01:25:33,779
+All right, so just to give you a bit of an idea of what you can do with this linking and brushing.
+
+713
+01:25:34,619 --> 01:25:41,699
+I can use that as a as an analytic tool, even, uh, just having these different selections.
+
+714
+01:25:44,019 --> 01:25:49,019
+Good. Then finally, for the last, I guess a few minutes.
+
+715
+01:25:49,979 --> 01:25:53,659
+Tangible interaction. And that's a little out there.
+
+716
+01:25:54,179 --> 01:26:04,699
+Tangible interaction. Uh, just to connect it with what you already saw here is a very nice project where they have tangible lenses.
+
+717
+01:26:05,979 --> 01:26:15,180
+So everything you just saw about lenses, only that they actually 3D printed little, uh, circles, so to speak,
+
+718
+01:26:16,099 --> 01:26:21,379
+from conductive materials so they can put it on a tabletop display and move these lenses around.
+
+719
+01:26:21,899 --> 01:26:26,020
+And the beauty of these is you will again see the stacking of the lenses, right?
+
+720
+01:26:26,179 --> 01:26:32,869
+So they have lenses of different size, and they can stack one lens inside the other to combine their lens functions, as you had seen this before.
+
+721
+01:26:33,630 --> 01:26:39,470
+For the network visualization. So without further ado, let me just get this started here.
+
+722
+01:26:40,349 --> 01:26:44,549
+I don't think there is a sound to that. So here they have these lenses.
+
+723
+01:26:45,029 --> 01:26:50,670
+They have a regular, I guess, Google Earth display, and one lens displays the Google Maps underneath,
+
+724
+01:26:51,149 --> 01:26:54,310
+the other one displays the traffic and the next one. I don't know what that does.
+
+725
+01:26:55,109 --> 01:26:57,989
+They can turn the lens to adjust the lens function.
+
+726
+01:26:58,429 --> 01:27:04,469
+So here the transition between Google Earth and Google Maps can be kind of adjusted by turning them.
+
+727
+01:27:04,829 --> 01:27:08,350
+They can of course move the lenses. Well that's the whole idea of having a lens, right.
+
+728
+01:27:08,590 --> 01:27:19,630
+To look at the current traffic. Uh, and the beauty is that they can put the lenses inside of each other to combine the lens functions with each other.
+
+729
+01:27:21,670 --> 01:27:30,520
+Huh? And they even have some form of menu there.
+
+730
+01:27:30,840 --> 01:27:34,760
+They can make this into a global view if they don't want to be confined to the lens region,
+
+731
+01:27:35,279 --> 01:27:39,960
+because that's of course, one of the problems with having a 3D printed lenses.
+
+732
+01:27:40,639 --> 01:27:45,759
+You cannot adjust their size, right? If you want to see that a little larger, you're stuck with what they have there.
+
+733
+01:27:45,960 --> 01:27:51,920
+So they need this option there. So there's this tangible interaction, right?
+
+734
+01:27:52,159 --> 01:27:58,520
+I mean, my mom could use this, right? I mean, without being a visualization expert, that's a that's super intuitive and.
+
+735
+01:28:01,039 --> 01:28:05,800
+No, no. Stop it. Yes.
+
+736
+01:28:07,039 --> 01:28:16,439
+Here's another example. Just to kind of show, uh, show you how simple some of these I mean, you don't need to have a 3D printer in-house.
+
+737
+01:28:17,639 --> 01:28:27,759
+Uh, this is just a very simple, I guess, prop that they printed out with a gray code on it and a little camera that then,
+
+738
+01:28:28,849 --> 01:28:35,289
+I guess parses the image of this so that they can use this to navigate three dimensional space.
+
+739
+01:28:35,809 --> 01:28:39,729
+And I've already talked to you about how much I despise three dimensional visualization.
+
+740
+01:28:40,569 --> 01:28:45,609
+In this case, of course, the data is 3D, so the three dimensional visualization makes sense,
+
+741
+01:28:46,170 --> 01:28:56,729
+but you still run into this issue that's extremely hard to navigate this 3D space to select certain parts of the data in that 3D space.
+
+742
+01:28:57,329 --> 01:29:11,649
+So here is how they do that. We present a design study of a prop based tangible interface for 3D interactive visualization of thin fiber structures.
+
+743
+01:29:13,210 --> 01:29:16,649
+These data are commonly found in current bio imaging data sets.
+
+744
+01:29:17,210 --> 01:29:21,050
+For example, second harmonic generation microscopy of collagen fibers in tissue.
+
+745
+01:29:22,170 --> 01:29:23,130
+From a scientific standpoint,
+
+746
+01:29:23,649 --> 01:29:29,810
+the most critical aspect of these data to understand is the geometric alignment of fibers in their impact on disease assessment.
+
+747
+01:29:30,929 --> 01:29:36,209
+Our collaborating domain experts currently analyze their data using 2D histograms of fiber orientations
+
+748
+01:29:37,210 --> 01:29:41,489
+that don't provide a spatial understanding of where the angles are distributed within the image volume.
+
+749
+01:29:42,929 --> 01:29:46,929
+When discussing these data, we often found ourselves picking up cylindrical props,
+
+750
+01:29:47,529 --> 01:29:51,850
+such as a pen or rolled up piece of paper to facilitate conversation about the 3D orientations.
+
+751
+01:29:53,210 --> 01:29:58,449
+Our intuition is that tangible objects can help us better understand and discuss 3D spatial relationships.
+
+752
+01:30:00,329 --> 01:30:02,850
+In keeping with our goal of a lightweight, accessible system,
+
+753
+01:30:03,489 --> 01:30:09,369
+we use materials that are already found in an office to create interaction props that are tracked using a depth sensing camera.
+
+754
+01:30:10,409 --> 01:30:17,010
+To work accurately with this low cost sensor, we register the color and depth images and perform a 32nd user specific calibration.
+
+755
+01:30:19,009 --> 01:30:25,539
+To begin working with a new dataset, a custom algorithm first extracts 3D fiber centerline and thickness features from an image stack,
+
+756
+01:30:27,059 --> 01:30:34,499
+a 3D TV display and programable graphics shaders provide real time stereoscopic rendering, including depth enhancing halos and coloring.
+
+757
+01:30:35,579 --> 01:30:39,220
+A simple paper prop is used to perform a variety of interactions with the data,
+
+758
+01:30:39,859 --> 01:30:49,500
+including querying based on spatial orientation, adjusting thresholds, and orienting and rotating space.
+
+759
+01:30:51,659 --> 01:30:56,420
+Using our system, scientists are able to quickly identify orientation features, for example,
+
+760
+01:30:56,979 --> 01:31:02,060
+the fiber distribution and porcine sclera tissue, which consists of parallel sheets of collagen fibers.
+
+761
+01:31:03,300 --> 01:31:06,899
+Each layer possesses different orientations corresponding with multiple peaks.
+
+762
+01:31:07,340 --> 01:31:15,460
+So whatever. Right. I mean, just imagine how tedious it would be to find all the fibers that go in one direction just by kind of,
+
+763
+01:31:16,380 --> 01:31:22,300
+I guess, selecting bins in a histogram and trying to find out you're only in this direction, but not in that.
+
+764
+01:31:22,500 --> 01:31:26,789
+And what with this one, you have such a tangible problem, you can immediately you can explore this, right?
+
+765
+01:31:26,989 --> 01:31:30,829
+It's a if you have direct feedback from the view to kind of say, oh,
+
+766
+01:31:31,069 --> 01:31:35,829
+this brings out this, uh, uh, these kind of fibers, this brings out that kind of fibers.
+
+767
+01:31:36,429 --> 01:31:48,949
+It's a very intuitive way of dealing with this. So now I understand that not everyone has a Kinect camera at their office or whatnot.
+
+768
+01:31:49,429 --> 01:31:57,869
+And you may want to still, maybe even in your project, introduce a little bit of haptics, a little bit of tangibility to your visualizations.
+
+769
+01:31:58,710 --> 01:32:02,069
+And one way of doing this is to use pseudo haptics.
+
+770
+01:32:02,869 --> 01:32:09,989
+And what pseudo haptics does is it modifies mainly the mouse cursor speed.
+
+771
+01:32:11,509 --> 01:32:20,909
+So for example, you have your regular mouse cursor speed, and the moment you get closer to a particular target,
+
+772
+01:32:21,679 --> 01:32:28,599
+It starts to slow down and then it speeds up once you are getting away from it again.
+
+773
+01:32:29,279 --> 01:32:33,960
+You all know this from this Snap to grid, uh,
+
+774
+01:32:34,559 --> 01:32:44,079
+functionality that you have in some drawing software and also presentation software where the mouse moves and then it kind of jumps to the next spot,
+
+775
+01:32:44,319 --> 01:32:49,880
+and then it needs a little bit of effort to get away from that magnetic point there, so to speak.
+
+776
+01:32:50,159 --> 01:32:55,079
+Right. So it is a purely, uh, it's a pure manipulation of the mouse speed.
+
+777
+01:32:55,319 --> 01:33:00,840
+There's nothing actually haptic about it, but it still feels very natural to us.
+
+778
+01:33:01,880 --> 01:33:06,840
+And the same we can do, for example, with the mouse cursor size.
+
+779
+01:33:07,719 --> 01:33:13,199
+So we can have a large mouse cursor because, well, we're moving about in a, in a quick way.
+
+780
+01:33:13,359 --> 01:33:21,239
+And then the moment we get into the slower speeds we also make the mouse cursor smaller because to signify okay, now you are into the detail mode.
+
+781
+01:33:21,479 --> 01:33:28,119
+You can now select finer aspects of the data that was hard to select before, and then it becomes larger again.
+
+782
+01:33:28,559 --> 01:33:32,079
+So you have these possibilities of adjusting the mouse cursor.
+
+783
+01:33:32,800 --> 01:33:37,279
+And depending on how you do these adjustment you will elicit different feelings.
+
+784
+01:33:38,239 --> 01:33:48,000
+Yeah. So here are different I guess transfer functions or modification profiles as they call them, where you see, okay,
+
+785
+01:33:48,239 --> 01:33:52,960
+the closer you get to the target you can use this Gaussian profile polynomial profile
+
+786
+01:33:53,359 --> 01:33:59,159
+linear profile to kind of have your mouse cursor snap to that particular region.
+
+787
+01:33:59,639 --> 01:34:04,719
+And they will elicit a different feel for the, uh, for the user.
+
+788
+01:34:05,279 --> 01:34:13,319
+Yeah. So that is a very simple and lightweight means of, of adding a little oomph to your project if you want.
+
+789
+01:34:15,719 --> 01:34:20,329
+Good. And I think that's it uh, for next week?
+
+790
+01:34:21,449 --> 01:34:24,689
+Uh, there are these two, two subsub chapters.
+
+791
+01:34:25,210 --> 01:34:30,529
+I guess that makes sense to read before the talking about designs.
+
+792
+01:34:31,769 --> 01:34:39,929
+We will talk about some other aspects. Not just these, but data abstraction and task abstraction are very important for us.
+
+793
+01:34:40,969 --> 01:34:44,529
+Here are some literature resources. And whew.
+
+794
+01:34:44,809 --> 01:34:50,129
+That's funny. Uh, good. And that concludes today's lecture about interaction.
+
+795
+01:34:50,689 --> 01:34:55,409
+I have given you a very broad overview of different things that have thrown a lot of different ideas at you.
+
+796
+01:34:55,849 --> 01:35:03,289
+Hope that I opened up your mind about, you know, not using the same visualization in the overview in the lens region,
+
+797
+01:35:03,849 --> 01:35:09,409
+whatnot, uh, so that you have a rich pool to draw from for your course project.
+
+798
+01:35:10,529 --> 01:35:17,130
+We take our break now until 11:20, and then we meet back here for our two visualization critiques.
+
