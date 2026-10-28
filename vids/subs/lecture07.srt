@@ -1,0 +1,4077 @@
+1
+00:00:00,120 --> 00:00:03,680
+[Auto-generated transcript. Edits may have been applied for clarity.]
+All right. Good morning. Good morning everybody.
+
+2
+00:00:04,680 --> 00:00:12,720
+Let's get started with our lecture before we start, uh, a few public service announcement is group number ten in the room.
+
+3
+00:00:12,960 --> 00:00:18,960
+That's, uh, Aaron, Andrea, Anton and Timo. One of you, group number ten in the room?
+
+4
+00:00:20,960 --> 00:00:28,760
+No, that's a shame. Uh, so they were, uh, in last session.
+
+5
+00:00:29,120 --> 00:00:35,600
+There were outrageous accusations in the room that I had overlooked one of your submissions and, uh, of course, completely unfounded.
+
+6
+00:00:36,280 --> 00:00:41,000
+And I didn't have time to check at the moment. I did later, and it turns out you were actually right.
+
+7
+00:00:41,280 --> 00:00:44,520
+And I did overlook one of your submissions, so that should not have happened.
+
+8
+00:00:44,800 --> 00:00:51,760
+And I have like a little mic. Good for you. Group number ten. So, uh, unfortunately, you're not here, so I guess we have to eat your make good.
+
+9
+00:00:52,280 --> 00:00:59,220
+Or you just come to the office hour later and pick it up. Yeah. So group number ten and Aaron, Andrea, Anton and Timo, this is for you.
+
+10
+00:00:59,740 --> 00:01:07,140
+So if you're seeing this in the recording right here recording, uh, then uh, make sure to, to pick that up at some point.
+
+11
+00:01:08,900 --> 00:01:21,420
+A, another public service announcement if your name is Emma or John and I'm probably butchering the name, so I'm just, uh, so Emma and.
+
+12
+00:01:25,580 --> 00:01:31,100
+John or if Emma or John are in your team.
+
+13
+00:01:31,620 --> 00:01:37,540
+In your project team, please tell them to sign up for an exam slot.
+
+14
+00:01:39,300 --> 00:01:42,860
+Yeah. They are not answering to my emails. They have not signed up for a project team.
+
+15
+00:01:43,100 --> 00:01:49,660
+I have no means to know who they are, where to reach them. So, uh, they have a few more days left to do so.
+
+16
+00:01:49,860 --> 00:01:53,500
+Otherwise I will, uh, assign them an exam slot. Yeah.
+
+17
+00:01:53,900 --> 00:02:04,840
+So, uh, if you, Emma or John are seeing this in the recording or, uh, they are part of your team, then, uh, please let them know.
+
+18
+00:02:05,600 --> 00:02:09,520
+Yeah. Good. So that was it from my side.
+
+19
+00:02:11,960 --> 00:02:23,240
+Uh, the plan for this week is as follows. We will be, uh, doing our, uh, I guess, recap round up whatever you want to call it.
+
+20
+00:02:24,000 --> 00:02:28,080
+Uh, I've had some feedback in the past. I said, no, this is not a recap.
+
+21
+00:02:28,520 --> 00:02:32,560
+What you are doing. You are doing something completely else. Okay. So I started calling it roundup.
+
+22
+00:02:33,000 --> 00:02:42,040
+I don't know how to call it. Uh, so basically where we try to take the stuff that we have learned so far out of their isolation and
+
+23
+00:02:42,240 --> 00:02:47,240
+connect them together to kind of see how it all fits together into the bigger picture of it all.
+
+24
+00:02:47,920 --> 00:02:53,400
+Yeah. Um, so that's what we will be doing here today in the first, uh, two hours.
+
+25
+00:02:53,760 --> 00:03:03,770
+In the third hour. There will be a quiz. So, unlike, uh, how we do it usually where I just do a quiz in the beginning on the contents of last lecture,
+
+26
+00:03:04,170 --> 00:03:08,290
+we will have a big quiz in, uh, the third hour.
+
+27
+00:03:08,890 --> 00:03:16,570
+Over all the contents we've had so far. And because it's a big quiz, there's also a prize.
+
+28
+00:03:17,850 --> 00:03:21,410
+Yeah. So here it is just to motivate you a little.
+
+29
+00:03:22,930 --> 00:03:28,210
+And that will be today. And then on Wednesday we will be talking about the exam.
+
+30
+00:03:29,490 --> 00:03:33,530
+Yeah. So I have all of Wednesday with the Ta session reserved for talking about the exam.
+
+31
+00:03:34,010 --> 00:03:39,210
+We will do an exam simulation. Uh, you can ask all the questions you want to ask.
+
+32
+00:03:39,570 --> 00:03:42,570
+And we will do a similar session only in more detail.
+
+33
+00:03:43,330 --> 00:03:49,610
+Then also towards the end of the semester, again, so that you know exactly what is coming your way.
+
+34
+00:03:49,890 --> 00:03:55,710
+You know what will be in the room, how to prep, uh, what, you know, dongle you need to bring or whatever.
+
+35
+00:03:56,150 --> 00:04:00,390
+Right. So we're going to talk about all of these things. Uh, and this will be Wednesday.
+
+36
+00:04:01,590 --> 00:04:12,350
+And there is also a, uh, midcourse evaluation that, uh, I think I will ask you more formally on Wednesday to fill out,
+
+37
+00:04:12,750 --> 00:04:16,470
+but, uh, I know that some of you won't be here on Wednesday.
+
+38
+00:04:17,670 --> 00:04:21,750
+Uh, so if you, uh, can find some time during the break today.
+
+39
+00:04:22,630 --> 00:04:26,790
+Uh, the link is at the very bottom of the of this week's, uh, bright space page.
+
+40
+00:04:27,310 --> 00:04:37,110
+Yeah. Uh, just a few questions to to get the temperature, uh, of, uh, I guess the, the course and see how we are doing so far.
+
+41
+00:04:37,750 --> 00:04:41,230
+Yeah. And we will be talking about this then after the fall break. So.
+
+42
+00:04:44,070 --> 00:04:47,430
+Recap roundup, whatever you want to call it. That's what we're going to do today.
+
+43
+00:04:47,950 --> 00:04:59,050
+And the first step to doing that is that we will be collecting All of the, I guess, concepts and terms and, uh,
+
+44
+00:05:00,250 --> 00:05:07,490
+whatever you want to call it, uh, algorithms, methods that you have learned so far that you want to talk about.
+
+45
+00:05:09,210 --> 00:05:15,290
+And for that, I have opened here a little editor window.
+
+46
+00:05:15,850 --> 00:05:19,770
+Come on. Excuse me.
+
+47
+00:05:22,090 --> 00:05:36,810
+So. So it's, uh, now your job to throw terms and things at me that you want to see recapped, so to speak, in this lecture.
+
+48
+00:05:37,410 --> 00:05:42,330
+So if there is anything unclear, you're still wondering what this whole thing about?
+
+49
+00:05:42,650 --> 00:05:49,970
+I don't know, expressiveness and effectiveness is about, uh, why we even should use color or whatnot, right?
+
+50
+00:05:50,890 --> 00:05:57,830
+Uh, you just, uh, throw it in the room, and I will put it down here so that we have, uh, then a list, man.
+
+51
+00:05:58,470 --> 00:06:01,470
+It lists later to to discuss. Yeah.
+
+52
+00:06:01,830 --> 00:06:05,550
+So what? What shall it be? What do we want to put on this list?
+
+53
+00:06:08,230 --> 00:06:18,470
+Anyone? Which concepts?
+
+54
+00:06:20,590 --> 00:06:28,430
+If you had to go into the exam today, which concepts would you be most uncomfortable with to ask questions about?
+
+55
+00:06:35,030 --> 00:06:45,870
+Yeah. You mean the visualization pipeline?
+
+56
+00:06:46,870 --> 00:06:55,400
+Yes. Okay, good. So the visualization pipeline will actually be coming up as our first, uh.
+
+57
+00:06:56,480 --> 00:07:00,480
+Pipeline as our first term anyway.
+
+58
+00:07:00,800 --> 00:07:05,400
+But, uh, that's good to have it on the list. And we can also cross it off the list real quick.
+
+59
+00:07:06,280 --> 00:07:41,920
+What else? Yeah.
+
+60
+00:07:48,980 --> 00:07:53,300
+Data context and data content.
+
+61
+00:07:54,500 --> 00:07:57,540
+Okay. Thank you. More.
+
+62
+00:08:31,060 --> 00:08:34,020
+Interaction is a broad topic, right? I mean, there was a whole lecture.
+
+63
+00:08:34,980 --> 00:08:41,860
+Um, so what exactly about interaction is it that, uh, you would like to revisit?
+
+64
+00:08:46,260 --> 00:08:49,960
+Different lenses okay. Lenses.
+
+65
+00:08:50,400 --> 00:08:54,520
+Yeah. Yeah. Mhm.
+
+66
+00:08:58,880 --> 00:09:09,320
+Andrea angle and Andrea angle. Yeah.
+
+67
+00:09:42,920 --> 00:09:52,700
+Yeah. Also think of the um to sessions, right?
+
+68
+00:09:53,100 --> 00:10:04,420
+So we had to sessions about, uh, visualization, critiquing, where I introduced you to different concepts, glass slippers and whatnot.
+
+69
+00:10:05,900 --> 00:10:43,870
+Uh, so they are, of course, also on the table to be revisited. Could you have a chance to, uh, just later.
+
+70
+00:10:44,270 --> 00:10:48,070
+Throw in, I guess, more topics as we go along.
+
+71
+00:10:48,550 --> 00:10:49,990
+Yeah, so let's get started.
+
+72
+00:10:51,590 --> 00:11:01,510
+We will be, uh, laying out the big picture, the bird's eye perspective on what we have been doing so far using three models.
+
+73
+00:11:02,390 --> 00:11:14,990
+You have these models as, uh, slides. Uh, for today's, uh, I guess, lecture, but I want to bring them also up here on the, on the blackboard.
+
+74
+00:11:15,990 --> 00:11:18,710
+And we start with the model in the middle, so to speak.
+
+75
+00:11:18,950 --> 00:11:24,390
+And that is the visualization pipeline that was uh, asked about first and the visualization pipeline,
+
+76
+00:11:26,430 --> 00:11:30,230
+not very surprisingly, uh, was already mentioned starts with.
+
+77
+00:11:34,230 --> 00:11:40,990
+The data. And what do we then do with the data in the first step?
+
+78
+00:11:43,970 --> 00:11:50,650
+What do we have to do with our data? So yes, it was a stepwise procedure to turn it into a visualization.
+
+79
+00:11:51,930 --> 00:11:56,890
+And the first step in this stepwise procedure was what?
+
+80
+00:11:59,530 --> 00:12:02,810
+Yeah. No, that's the second step.
+
+81
+00:12:09,690 --> 00:12:13,090
+Yes. So we do analysis on that data.
+
+82
+00:12:18,290 --> 00:12:23,730
+So this is our whole pre-processing lecture.
+
+83
+00:12:25,690 --> 00:12:29,490
+Yeah. The analysis step. And that gives us.
+
+84
+00:12:33,010 --> 00:12:37,570
+Prepared data. So data preparation is done.
+
+85
+00:12:38,330 --> 00:12:42,310
+Then comes the filtering. So now.
+
+86
+00:12:47,790 --> 00:12:53,030
+We take our prepared data so we have no missing values in there anymore.
+
+87
+00:12:53,710 --> 00:13:04,790
+Everything is great. Everything is well defined. And now we still may have more data than we need or want.
+
+88
+00:13:05,830 --> 00:13:09,870
+Yeah, I mean it's still the full data set, but we may not be interested in the full data set.
+
+89
+00:13:10,110 --> 00:13:17,510
+We may only be interested in a certain part of the data set in a subset of that data particular columns, particular rows.
+
+90
+00:13:18,310 --> 00:13:27,910
+Yeah. If I'm doing a study on, I don't know, child mortality, I don't need the patient records from for everyone all the way up to 100 years old.
+
+91
+00:13:28,390 --> 00:13:35,910
+Right. I mean, what's child, right? I mean, that would be something, uh, between zero and, I don't know, 14,
+
+92
+00:13:36,510 --> 00:13:40,770
+maybe something like that, maybe 18, depending on which kind of definition you use.
+
+93
+00:13:40,970 --> 00:13:50,370
+So you filter that data down to only contain those rows that interest you, and only those columns that interest you.
+
+94
+00:13:50,690 --> 00:13:55,610
+Yes, there may be more in the data, but that's not relevant to the question you want to ask with it.
+
+95
+00:13:56,330 --> 00:14:01,090
+Yeah. And that's then called, uh, focus data.
+
+96
+00:14:05,850 --> 00:14:12,850
+Or focused data. Now that we have our focus data, what's the next step?
+
+97
+00:14:20,370 --> 00:14:26,690
+Yeah. The mapping. The mapping is the most important step, you could say from a visualization perspective,
+
+98
+00:14:27,570 --> 00:14:32,730
+because this is where we leave the data space and actually create something visual.
+
+99
+00:14:33,930 --> 00:14:39,510
+And the outcome of the mapping is Geometric data.
+
+100
+00:14:41,990 --> 00:14:51,230
+All right. So that would be an SVG for example some geometry.
+
+101
+00:14:52,230 --> 00:14:56,550
+Yeah we have axes. We have lines. We have uh points.
+
+102
+00:14:57,190 --> 00:15:05,070
+We have labels and whatnot. And we have to take this geometry data and do what with it.
+
+103
+00:15:10,110 --> 00:15:13,190
+What's the next step in that pipeline.
+
+104
+00:15:15,550 --> 00:15:27,150
+The rendering. And the rendering then gives us our image data.
+
+105
+00:15:36,640 --> 00:15:41,880
+What happens. I gave you an example of something that you would.
+
+106
+00:15:42,400 --> 00:15:45,840
+I guess then, uh, consider during that rendering step.
+
+107
+00:15:46,120 --> 00:15:56,200
+What was that? If you had to give me an example in the exam for why is the rendering step important in visualization?
+
+108
+00:15:56,880 --> 00:16:00,400
+What happens in the rendering step? What is going on there.
+
+109
+00:16:01,840 --> 00:16:08,080
+Yeah. Yes.
+
+110
+00:16:08,760 --> 00:16:09,760
+That could be that.
+
+111
+00:16:10,240 --> 00:16:21,040
+Uh, it is a means to take the geometric data, which is not device dependent yet and render it out into something that is actually device dependent.
+
+112
+00:16:22,840 --> 00:16:31,200
+Yeah. Another aspect I gave you was with these spaghetti plots where you were taking the geometry,
+
+113
+00:16:32,640 --> 00:16:38,660
+the different lines and the spaghetti plot, and you were ordering them so that you were rendering out.
+
+114
+00:16:39,140 --> 00:16:46,420
+You were drawing those lines that had high fluctuations first, and then those lines that were,
+
+115
+00:16:46,980 --> 00:16:52,340
+as you know, well behaved as possible last, so that they do not overdraw each other.
+
+116
+00:16:53,340 --> 00:16:58,060
+Yeah. So in the, uh, lecture on chart types, we were discussing this briefly.
+
+117
+00:16:58,460 --> 00:17:02,740
+And that's also something you do in the rendering step. Yeah. Because the geometry is always the same.
+
+118
+00:17:02,940 --> 00:17:07,700
+You have a bunch of lines that are defined. But how do you render these lines out in which order for example.
+
+119
+00:17:08,300 --> 00:17:11,300
+Yeah. So that's uh image data.
+
+120
+00:17:11,940 --> 00:17:19,220
+And then what happens with the image data. The pipeline is not quite done yet.
+
+121
+00:17:21,100 --> 00:17:25,580
+So please don't stop in the exam at this point. But I always think there's still something missing.
+
+122
+00:17:26,460 --> 00:17:36,800
+And what is missing in. This year is missing.
+
+123
+00:17:41,720 --> 00:17:50,120
+The user, the reader. The human who perceives the image data perceives.
+
+124
+00:17:54,120 --> 00:17:58,000
+And based on what that person perceives.
+
+125
+00:17:59,800 --> 00:18:10,120
+They start fiddling with these steps here ya turning little knobs saying, oh, I have to adjust.
+
+126
+00:18:12,440 --> 00:18:22,440
+Uh, what? I hear how I treat missing data because, uh, it's not it's not working the way it should.
+
+127
+00:18:23,640 --> 00:18:27,120
+I have to adjust that. Yeah. It's, uh, removing too much information.
+
+128
+00:18:28,840 --> 00:18:40,060
+I have to adjust. My definition of what a child is for my investigation of child mortality.
+
+129
+00:18:41,580 --> 00:18:46,100
+That adjustment does not necessarily have to be coding.
+
+130
+00:18:46,980 --> 00:18:53,900
+That can be a slider on the side that says, okay, what's your cut off value for, you know, the age range you consider for that analysis.
+
+131
+00:18:54,460 --> 00:19:01,100
+And you just adjust that slider a little to have more or less data points in the focus data.
+
+132
+00:19:02,540 --> 00:19:06,020
+You might adjust the mapping. Oh holy smokes.
+
+133
+00:19:06,380 --> 00:19:10,820
+I can't see a thing in this visualization because the color scale is not colorblind safe.
+
+134
+00:19:11,140 --> 00:19:17,220
+Let's make a new color scale switch to a color scale that is colorblind safe.
+
+135
+00:19:21,700 --> 00:19:27,860
+You may also adjust the rendering. Uh, that's not often needed, but you could.
+
+136
+00:19:28,100 --> 00:19:38,390
+For example, uh, if you have a lot of over plotting, you could, um, add some transparency or add some jittering or something like that,
+
+137
+00:19:38,710 --> 00:19:43,430
+right where you say, okay, there is some, some, some stuff happening that's not not useful.
+
+138
+00:19:43,950 --> 00:19:51,550
+You can also remember that sampling lens that we could put over the data if there was just a big blob of black.
+
+139
+00:19:52,430 --> 00:20:00,510
+Yeah, a hairball or just depending on what kind of data you have, there are different names for this big blob of black that's completely over plotted.
+
+140
+00:20:01,110 --> 00:20:08,710
+You can't see anything from it, so you need to find a way to still work with it and then putting this lens on it.
+
+141
+00:20:09,150 --> 00:20:13,270
+Well, we know lens is actually a parallel pipeline. We get to that once we talk about lenses.
+
+142
+00:20:13,710 --> 00:20:17,950
+But that would also be something you would then do in the in the rendering step.
+
+143
+00:20:18,790 --> 00:20:22,750
+Yeah. So that's our pipeline.
+
+144
+00:20:24,030 --> 00:20:31,050
+Yeah. So we have our steps taking the raw data in I don't like the term raw data, but you can think of it that way.
+
+145
+00:20:36,130 --> 00:20:39,250
+Perform analysis. That's our lecture on data pre-processing.
+
+146
+00:20:40,530 --> 00:20:47,410
+Get prepared data. Do some filtering. That's usually not a very complicated step.
+
+147
+00:20:47,770 --> 00:20:51,570
+It can be if needed. Yeah. Think stratified sampling.
+
+148
+00:20:52,650 --> 00:20:54,890
+I say yeah I want to filter it down to a certain.
+
+149
+00:20:55,130 --> 00:21:04,290
+I cannot handle too many data, but the data should be kind of, uh, evenly distributed proportionally to certain cohorts and whatnot.
+
+150
+00:21:04,730 --> 00:21:08,930
+Right. So, I mean, you can have some, um, complexities here.
+
+151
+00:21:09,170 --> 00:21:12,890
+Then you have your focus data, then comes everything that you usually think about as mapping.
+
+152
+00:21:13,370 --> 00:21:18,090
+Right? Think the mapping lecture marks channels. You get geometry data.
+
+153
+00:21:18,570 --> 00:21:22,450
+And then that geometry data is being rendered out into image.
+
+154
+00:21:23,370 --> 00:21:27,470
+Yeah. With the I guess, complexities I mentioned.
+
+155
+00:21:28,150 --> 00:21:30,590
+Other things we talked about sketchy rendering, for example,
+
+156
+00:21:31,030 --> 00:21:37,070
+where we take our geometry data and we kind of jitter it up a little so that it looks as if it's hand-drawn.
+
+157
+00:21:37,870 --> 00:21:50,750
+For example, you have your human user who perceives that data and uses whatever insight they gain to make adjustments to any of these stages here.
+
+158
+00:21:51,390 --> 00:21:59,990
+That's our visualization pipeline. That's the first model we'll be talking about today.
+
+159
+00:22:01,230 --> 00:22:06,430
+And we have the second model. And that is Munster's nested model.
+
+160
+00:22:08,590 --> 00:22:15,350
+And you have seen monstrous nested model already. Briefly monstrous nested model of visualization.
+
+161
+00:22:16,230 --> 00:22:20,190
+Let me try to sketch it like this here.
+
+162
+00:22:21,550 --> 00:22:25,890
+Uh, it looks something like this. So we have.
+
+163
+00:22:36,650 --> 00:22:44,290
+Looks like this. Now, you've seen this in the design lecture when we talked about evaluation.
+
+164
+00:22:46,850 --> 00:22:50,130
+So the outer shell of monstrous nested model is.
+
+165
+00:22:51,490 --> 00:22:55,690
+This is about how we design visualizations at the different layers.
+
+166
+00:22:56,090 --> 00:23:00,650
+We are kind of peeling away. And the first layer is the outer layer.
+
+167
+00:23:00,890 --> 00:23:06,850
+And that is what monster calls domain situation.
+
+168
+00:23:11,170 --> 00:23:14,490
+Yeah. And out here is the real world somewhere, right? Real world.
+
+169
+00:23:18,330 --> 00:23:25,270
+So domain situation means that, uh, we're trying to understand what is going on?
+
+170
+00:23:25,830 --> 00:23:30,150
+What does our visualization actually need to solve? What is the problem that they are having?
+
+171
+00:23:33,110 --> 00:23:44,310
+And once we have understood that, we can formalize that into a data and task abstraction.
+
+172
+00:23:52,190 --> 00:23:59,710
+Once we have that formalization, we can then find a visual encoding.
+
+173
+00:24:04,190 --> 00:24:19,190
+Encoding and interaction. Idiom that matches our data and task abstraction our problem.
+
+174
+00:24:20,950 --> 00:24:28,320
+And once we have found that only then we can actually go out and code something and put an algorithm.
+
+175
+00:24:31,600 --> 00:24:37,520
+To the to the problem. That's monstrous nested model.
+
+176
+00:24:38,800 --> 00:24:41,960
+You see that the actual coding comes at the very last step.
+
+177
+00:24:44,040 --> 00:24:49,440
+I. Tell you an anecdote.
+
+178
+00:24:50,000 --> 00:24:53,040
+I had a meeting with an industrial partner the other day.
+
+179
+00:24:53,520 --> 00:24:57,080
+We had to give a. Their name shall not be mentioned.
+
+180
+00:24:58,240 --> 00:25:03,760
+Uh, and we had a presentation for the managers there showing our visualizations here.
+
+181
+00:25:04,040 --> 00:25:05,240
+This is what we've built for you.
+
+182
+00:25:05,600 --> 00:25:15,200
+You can now look at the crazily complex data you have in entirely new ways, and everyone was happy, etc. and two days later,
+
+183
+00:25:15,800 --> 00:25:20,780
+one of these managers comes back and says, well, I took that visualization that you showed us,
+
+184
+00:25:21,100 --> 00:25:24,260
+and I got Klodzko to implement that for me in 20 minutes.
+
+185
+00:25:25,380 --> 00:25:28,540
+So why are we paying a postdoc for a year to actually do that?
+
+186
+00:25:29,580 --> 00:25:35,180
+The thing is, that person is only thinking about this last step of this.
+
+187
+00:25:36,340 --> 00:25:40,780
+They did not see how long it actually took us to come up with the idea to brainstorm,
+
+188
+00:25:41,500 --> 00:25:47,660
+to test it with different data types, to see how resilient it is, even if the data has errors to see.
+
+189
+00:25:47,900 --> 00:25:53,060
+What can we do with this particular visualization? Talk to the people who actually worked there,
+
+190
+00:25:53,340 --> 00:26:00,260
+etc. to build the interaction for that visualization so that it makes sense and you can do exploratory analysis with it.
+
+191
+00:26:00,660 --> 00:26:07,020
+Yes and yes. At some point we also coded that. But that is not that is not I mean anyone could do that, right.
+
+192
+00:26:07,580 --> 00:26:12,460
+You could also give that to someone else and say, here's our idea. Now we have tested this is all good.
+
+193
+00:26:12,700 --> 00:26:23,600
+Now go ahead and code this right. And that's the, I guess, misconception that many have about visualization, that it is a coding job, but it isn't.
+
+194
+00:26:24,960 --> 00:26:29,560
+Yeah, that only comes at the very end. And I, in this lecture, don't care about it at all.
+
+195
+00:26:30,800 --> 00:26:34,160
+Yeah. Because this is a master's course and I assume you can code.
+
+196
+00:26:34,600 --> 00:26:39,400
+So you're not here to learn how to code. Yeah, Claude, code can code for you for all I care.
+
+197
+00:26:39,840 --> 00:26:44,560
+Yeah, I care about these first steps here. This is what I want you to master.
+
+198
+00:26:48,560 --> 00:26:51,720
+So that is monstrous nested model.
+
+199
+00:26:55,920 --> 00:27:03,680
+And then we have a third model, which is a new model that you have not seen before, unless you have already looked at the slides.
+
+200
+00:27:04,040 --> 00:27:12,400
+And that is Fenwick's model of visualization. What Fenwick has is he says, okay, first of all, we have three boxes here.
+
+201
+00:27:13,560 --> 00:27:18,020
+This is our data box and we have another box here.
+
+202
+00:27:21,100 --> 00:27:26,100
+This is visualization. Now we have another box here.
+
+203
+00:27:27,620 --> 00:27:33,260
+Let's leave a little space here. And that's the user.
+
+204
+00:27:36,180 --> 00:27:40,100
+And Fenwick says okay we start out with the data.
+
+205
+00:27:44,300 --> 00:27:58,580
+That data is then being visualized. That visualization is generated according to some specification that we have.
+
+206
+00:28:01,220 --> 00:28:06,860
+Yeah. Can be some code can be some, uh, uh, constraints.
+
+207
+00:28:07,740 --> 00:28:12,980
+You have whatever it description that you are some, uh, uh, MD file,
+
+208
+00:28:13,300 --> 00:28:18,430
+some markdown file that you put into your Whatever AI that generates the visualization, I don't care.
+
+209
+00:28:18,630 --> 00:28:21,990
+You have some form of specification that says how the visualization should look like.
+
+210
+00:28:23,150 --> 00:28:27,470
+Out of this, visualization forms an image. Oh.
+
+211
+00:28:30,070 --> 00:28:41,550
+That image is then perceived by the user, which results ideally in some.
+
+212
+00:28:45,990 --> 00:28:51,590
+Increase in knowledge. So we have here some decay of a deity.
+
+213
+00:28:54,390 --> 00:29:04,510
+And based on that knowledge the user thinks, oh, I should make some changes which we call exploration, interactive exploration.
+
+214
+00:29:05,110 --> 00:29:14,290
+And that interactive exploration changes this specification to generate a new tool, run a new visualization to generate a new image, etc..
+
+215
+00:29:16,490 --> 00:29:29,490
+This is Fenwick's. Model of visualization.
+
+216
+00:29:34,970 --> 00:29:41,770
+This is the visualization pipeline that's by the way, it's the same Fenwick who together with Newey made this smooth navigation.
+
+217
+00:29:43,490 --> 00:29:46,770
+Yeah. So they're not. There's only one Fenwick in visualization.
+
+218
+00:29:47,370 --> 00:29:54,690
+That's the guy who crops up. He has also invented the square five tree maps and done a lot of other good things.
+
+219
+00:29:55,810 --> 00:29:59,570
+Uh, maybe we have time to to talk more about his work at some point.
+
+220
+00:29:59,730 --> 00:30:15,950
+So this is a visualization pipeline. And this here is Munster's nested model.
+
+221
+00:30:17,870 --> 00:30:25,350
+Man one snares nested model.
+
+222
+00:30:28,510 --> 00:30:33,790
+Yeah. From Tamara manzana from Canada. All right.
+
+223
+00:30:34,750 --> 00:30:38,230
+So that's our lay of the land. Why do we need three models.
+
+224
+00:30:41,590 --> 00:30:50,670
+Well, they all capture different aspects of visualization. The visualization pipeline captures the visualization process.
+
+225
+00:30:52,190 --> 00:30:55,790
+So how to take some data, get some image out.
+
+226
+00:30:56,870 --> 00:31:05,870
+Then the user perceives it. It adjusts whatever process we have here to get a new image out and so forth.
+
+227
+00:31:08,150 --> 00:31:13,130
+This would be what you would implement. Yeah.
+
+228
+00:31:15,250 --> 00:31:22,090
+This is kind of the the different conceptual, algorithmic steps that you have to go through,
+
+229
+00:31:23,690 --> 00:31:29,250
+including enabling the user to turn the knobs and adjust things here if it's an interactive visualization.
+
+230
+00:31:30,370 --> 00:31:33,490
+This one here is about visualization design.
+
+231
+00:31:33,850 --> 00:31:38,090
+How do we even come up with the pipeline? How do we know it's the right pipeline to start with?
+
+232
+00:31:38,530 --> 00:31:46,330
+Well, because we have to look at the domain situation first. We have to have a formal representation of our visualization problem.
+
+233
+00:31:47,170 --> 00:31:55,770
+We then need to, uh, perform visual encoding and interaction, come up with a visual encoding interaction idiom.
+
+234
+00:31:56,170 --> 00:32:01,690
+And yes, once we have that, then we can think about how can we actually realize that?
+
+235
+00:32:01,890 --> 00:32:09,900
+How can we take these ideas and cast them into a visualization pipeline that then does that thing for us.
+
+236
+00:32:12,180 --> 00:32:20,620
+Fat Mike's model. Puts a lot more emphasis on how do you actually use the resulting visualization.
+
+237
+00:32:21,380 --> 00:32:24,940
+So the pipeline is here. Where is the pipeline here.
+
+238
+00:32:26,380 --> 00:32:31,980
+Who can see the pipeline in this? In this model where would you locate the pipeline?
+
+239
+00:32:42,460 --> 00:32:49,180
+It's what. The visualization pipeline.
+
+240
+00:32:49,660 --> 00:32:52,740
+Where is it? In here. We can't have a visualization without the visualization pipeline.
+
+241
+00:32:58,780 --> 00:33:01,860
+Yeah. Yeah.
+
+242
+00:33:02,020 --> 00:33:05,060
+No, it's actually it's. Yeah, you're right, but it's actually this. So.
+
+243
+00:33:05,500 --> 00:33:11,280
+So all the, uh, All the squares in here are artifacts.
+
+244
+00:33:12,120 --> 00:33:17,000
+Yeah, they are some that either goes in or comes out. And then the round ones are processes.
+
+245
+00:33:18,120 --> 00:33:24,640
+And we as a process kind of captures this whole thing.
+
+246
+00:33:26,280 --> 00:33:30,880
+Van Wyck doesn't bother to actually pull that apart into its individual steps.
+
+247
+00:33:31,160 --> 00:33:40,240
+She could have, but he doesn't. So the visualization pipeline, uh, or running the visualization pipeline is here.
+
+248
+00:33:40,440 --> 00:33:47,480
+The actual specification of the pipeline is down here. How what is actually being done in each step, the operators in that pipeline.
+
+249
+00:33:49,360 --> 00:33:54,240
+Yeah, he puts much more emphasis on this aspect down here.
+
+250
+00:33:54,640 --> 00:34:00,240
+How do we actually use the final visualization. That's only very crudely defined here.
+
+251
+00:34:00,480 --> 00:34:07,780
+And there is no mention of it anywhere in Munster's model. So he says, well, we have to perceive something.
+
+252
+00:34:08,500 --> 00:34:10,620
+That perception generates knowledge.
+
+253
+00:34:11,100 --> 00:34:21,060
+And that is actually a, uh, error missing here, because that knowledge has an effect on how we perceive the image.
+
+254
+00:34:21,660 --> 00:34:23,860
+Yeah. So if we have prior knowledge about something,
+
+255
+00:34:24,540 --> 00:34:31,700
+we will see the image differently than if we know nothing about a certain data set or, uh, background or domain.
+
+256
+00:34:32,540 --> 00:34:41,780
+Yeah. And then when we have something interesting that we want to explore, then we go out and adjust the specification, right.
+
+257
+00:34:42,340 --> 00:34:46,540
+Adjust the specification as it's done here in four different arrows.
+
+258
+00:34:48,820 --> 00:34:52,260
+So visualization design at the far left.
+
+259
+00:34:53,460 --> 00:34:56,660
+Visualization creation. How do we actually get to the image.
+
+260
+00:34:57,500 --> 00:35:01,740
+Yeah. Algorithmically different steps. Visualization pipeline in the middle.
+
+261
+00:35:02,100 --> 00:35:05,560
+And then how we do we actually use the visualization in this loop.
+
+262
+00:35:08,400 --> 00:35:22,280
+Being modeled here by Fenwick. So we have three different models capturing three different stages of visualization designing, running it, using it.
+
+263
+00:35:25,120 --> 00:35:29,760
+Questions about this. At first that's important that you get this big lay of the land, right?
+
+264
+00:35:31,200 --> 00:35:36,800
+And don't be shocked I asked for this in the in the exam. Right. So it's good to to have a bit of an idea.
+
+265
+00:35:37,240 --> 00:35:40,840
+Right. Yeah.
+
+266
+00:35:48,080 --> 00:35:57,840
+Yeah. So we have the domain situation.
+
+267
+00:35:58,760 --> 00:36:03,620
+That's basically what we find in in the company or in the situation.
+
+268
+00:36:04,420 --> 00:36:10,620
+Right. Well, if you're doing your project with some actual, I guess, project partners, a company,
+
+269
+00:36:11,740 --> 00:36:17,180
+some NGO or whatever, you go there, you say, okay, you know, what's your visualization problem?
+
+270
+00:36:17,620 --> 00:36:19,420
+And they will tell you something. Oh, I don't know.
+
+271
+00:36:19,660 --> 00:36:25,020
+Yeah, I'm Jimmy, I have trouble selling my ice cream, having a good overview of where to go and whatnot.
+
+272
+00:36:25,620 --> 00:36:32,100
+There's this domain situation that doesn't tell you yet what his visualization problem is.
+
+273
+00:36:32,260 --> 00:36:40,220
+So to actually carve out and specify that visualization problem, that's where you do.
+
+274
+00:36:40,460 --> 00:36:45,340
+And I take, uh, this is where the, uh, design activity framework comes in.
+
+275
+00:36:46,020 --> 00:36:50,740
+This is where you would then first do this. Understand step.
+
+276
+00:36:51,540 --> 00:36:57,940
+Yeah. You try to understand the domain situation and to parse out what is the visualization problem in it.
+
+277
+00:36:58,420 --> 00:37:04,070
+And that visualization problem you capture as a data and task abstraction.
+
+278
+00:37:05,550 --> 00:37:13,790
+What is the data the customer has and needs visualized? What is the task that they need to carry out on the resulting visualization?
+
+279
+00:37:16,790 --> 00:37:22,190
+Once you have understood that and you have your formalization in whichever form right,
+
+280
+00:37:22,790 --> 00:37:32,230
+be it a list of tasks from a task taxonomy, be it a specified, an Andrea potato notation, whatever, I don't care, right?
+
+281
+00:37:32,430 --> 00:37:36,790
+Or you have some formal way of of talking about this.
+
+282
+00:37:37,470 --> 00:37:40,270
+It's no longer about how how can I sell more ice cream?
+
+283
+00:37:40,510 --> 00:37:49,830
+But you talk about overview, comparison to historic precedents, uh, maybe prediction, uh, whatever different tasks you may have.
+
+284
+00:37:50,590 --> 00:37:57,910
+And then once you understand them, then you can do the ideate step.
+
+285
+00:37:58,550 --> 00:38:00,190
+Yeah. Think five design sheets method.
+
+286
+00:38:00,670 --> 00:38:11,450
+and you can come up with a visual encoding and interaction idiom that will ideally solve this visualization problem.
+
+287
+00:38:16,010 --> 00:38:21,570
+And only once you have done that, then you start to make.
+
+288
+00:38:26,130 --> 00:38:30,450
+And finally to deploy. Yeah.
+
+289
+00:38:30,730 --> 00:38:35,170
+So it's basically turning this idea into an algorithm in two steps.
+
+290
+00:38:36,050 --> 00:38:38,450
+First using a hi fi prototype.
+
+291
+00:38:39,530 --> 00:38:49,290
+Yeah, just some simple mock up that still kind of feels similar to the final visualization software that you are going to build.
+
+292
+00:38:49,930 --> 00:38:54,210
+You can click it has interactivity. It has a certain portion of the data already in it.
+
+293
+00:38:54,730 --> 00:38:59,010
+You can throw that against the users and say, okay, try this out, you know.
+
+294
+00:38:59,190 --> 00:39:05,790
+Does that feel natural to you? Would you kind of prefer the views to be in a different order, or see something else at different points?
+
+295
+00:39:06,310 --> 00:39:10,230
+And once you have found a solution where they say, yeah, that that actually would work for me,
+
+296
+00:39:10,670 --> 00:39:19,470
+then you can start deploying it and tying it in with the actual data, uh, real time data, whatever it is, they maybe haven't.
+
+297
+00:39:19,870 --> 00:39:23,470
+Yes. And also tighten it up against. Of course you will. In a prototype.
+
+298
+00:39:24,470 --> 00:39:30,270
+You will not if they enter a crooked value or something like that, that your software is not built to.
+
+299
+00:39:30,550 --> 00:39:36,550
+Well, then it will just crash, right? It's a prototype. It's not. Yeah, but of course, the final software should not do that.
+
+300
+00:39:36,750 --> 00:39:44,070
+So this is where you then put in all the bells and whistles and the undo and redo and whatever you may think is needed.
+
+301
+00:39:44,910 --> 00:39:49,310
+Yeah. So that's how the design activity framework.
+
+302
+00:39:52,350 --> 00:39:57,270
+Ties into monstrous nested model. Yeah.
+
+303
+00:39:57,610 --> 00:40:02,370
+does that answer your question? Good. More questions about this big lay of the land.
+
+304
+00:40:13,010 --> 00:40:20,970
+And let me ask you a question. Where is expressiveness in this big picture?
+
+305
+00:40:21,410 --> 00:40:34,410
+Where would you position it? Where would you put it? Which parts of these models does it concern or relate to?
+
+306
+00:40:34,930 --> 00:40:53,210
+And let me find a good color to do this. Let's take orange. Yes. Okay.
+
+307
+00:40:53,570 --> 00:40:58,260
+Let's let's revisit. What is expressiveness? What's the definition of expressiveness?
+
+308
+00:41:01,460 --> 00:41:07,220
+If visualization is expressive? If. Yes, it is true.
+
+309
+00:41:07,700 --> 00:41:11,300
+Yes, it's certainly true. It shows the data and only the data. Yes, exactly.
+
+310
+00:41:12,020 --> 00:41:15,740
+So I told you, you can roughly think of expressiveness as truthfulness.
+
+311
+00:41:16,980 --> 00:41:20,700
+Yeah. So that our visualization does not show you something that's not there.
+
+312
+00:41:21,220 --> 00:41:24,540
+It's also not hiding anything away necessarily. So expressiveness.
+
+313
+00:41:25,460 --> 00:41:28,500
+Where do we have this notion.
+
+314
+00:41:29,060 --> 00:41:34,260
+Which notion? Uh, which aspects of these models does the notion of expressiveness touch?
+
+315
+00:41:34,620 --> 00:41:41,100
+What does it relate to? Yes. Definitely the mapping.
+
+316
+00:41:41,660 --> 00:41:48,060
+Yes. So that's, uh, that's of course, a expressiveness.
+
+317
+00:41:49,140 --> 00:41:57,440
+Right. That's of course, the key aspect. Right. That, uh, because this is where we take our data and turn it into a visual.
+
+318
+00:41:58,800 --> 00:42:01,880
+And we need to ensure that it's a good match.
+
+319
+00:42:03,720 --> 00:42:08,400
+Yeah, that the visual does not show something that's not in the data. Uh, yeah.
+
+320
+00:42:08,760 --> 00:42:12,120
+So here this is, of course, the key concern. Absolutely.
+
+321
+00:42:12,720 --> 00:42:37,000
+Right. Where else? Yeah.
+
+322
+00:42:42,680 --> 00:42:46,360
+Well, image is not a step. Image is an artifact, right? Visualization is a step.
+
+323
+00:42:46,600 --> 00:42:50,760
+This is a process that takes in the data and the specification and produces the image.
+
+324
+00:42:51,680 --> 00:42:56,460
+Yeah. So And this only carries out what's being defined here.
+
+325
+00:42:57,580 --> 00:43:02,580
+Right. So it is the specification must make sure that.
+
+326
+00:43:05,620 --> 00:43:09,820
+That the output is expressive. Yeah.
+
+327
+00:43:13,140 --> 00:43:31,780
+And the monster. Yeah.
+
+328
+00:43:35,860 --> 00:43:43,620
+Yeah. Yes. It's the visual encoding step, but it's also the data abstraction.
+
+329
+00:43:46,060 --> 00:43:52,480
+Yeah. Without a proper data abstraction, we cannot build anything that's expressive because we don't know what our data is.
+
+330
+00:43:52,680 --> 00:43:56,560
+Is it categorical? Is it a, uh is it a numerical?
+
+331
+00:43:57,560 --> 00:44:00,720
+Is it a scalar, or is it a vector, or is it whatever it is? Right.
+
+332
+00:44:00,960 --> 00:44:09,600
+We need to first have that concrete ized and know exactly what our data is, and only then we can build a truthful representation of it.
+
+333
+00:44:11,480 --> 00:44:14,840
+So yes, these two come together or belong together.
+
+334
+00:44:17,400 --> 00:44:27,000
+Expressiveness. Effectiveness.
+
+335
+00:44:30,400 --> 00:44:34,600
+Where does effectiveness come in? What was effectiveness? What's the definition of effectiveness.
+
+336
+00:44:37,440 --> 00:44:42,160
+Yeah. Yes. So it is it is a useful visualization.
+
+337
+00:44:42,880 --> 00:44:52,330
+It must be useful in the sense of that it's well attuned to our human perceptual system and also to the task that we want to perform.
+
+338
+00:44:53,050 --> 00:44:57,690
+Yeah, it doesn't make sense to put out a visualization that is well suited to find outliers.
+
+339
+00:44:58,690 --> 00:45:03,690
+If the user actually wants to compare instead of finding outliers, they're not interested in outliers.
+
+340
+00:45:04,130 --> 00:45:09,050
+They want to compare things to each other. Right. So it might be the wrong visualization after all.
+
+341
+00:45:09,370 --> 00:45:17,610
+So this is what effectiveness is about. Where does effectiveness come into play in these three models.
+
+342
+00:45:20,690 --> 00:45:24,410
+Yeah. Yeah.
+
+343
+00:45:26,410 --> 00:45:30,210
+Yes. So it has this perceptual aspect. Yeah.
+
+344
+00:45:31,010 --> 00:45:36,170
+So that's uh effectiveness. And where else?
+
+345
+00:45:38,810 --> 00:45:43,850
+No, this is I'm still with the visualization pipeline. Where else in the visualization does effectiveness come in?
+
+346
+00:45:50,870 --> 00:45:59,430
+No. Here in the pipeline. Yeah. No, I mean, yes to a certain degree, but it it it all boils.
+
+347
+00:45:59,710 --> 00:46:04,910
+That boils down to perception again, that you, of course, want to render in a way that, uh, it enables the perception.
+
+348
+00:46:06,550 --> 00:46:10,070
+But what else do we need to enable? Yes, exactly.
+
+349
+00:46:10,830 --> 00:46:13,790
+Here the interaction. Yeah. Interaction.
+
+350
+00:46:20,950 --> 00:46:28,950
+If I don't provide the right interaction facilities for the user, they may not be able to perform the task that they want to perform.
+
+351
+00:46:33,630 --> 00:46:37,030
+Maybe they want to do a perturbation analysis. Yeah.
+
+352
+00:46:37,470 --> 00:46:41,430
+And just let's see I have this uh, you will see in the visual analytics lecture,
+
+353
+00:46:41,790 --> 00:46:45,230
+I have this wonderful video where they have this clustering and then say,
+
+354
+00:46:45,390 --> 00:46:49,890
+okay, what if I take this element out of this cluster, how would that change the entire clustering?
+
+355
+00:46:50,410 --> 00:46:55,650
+So they can kind of interactively play around with these steps.
+
+356
+00:46:55,970 --> 00:46:59,290
+And that only makes sense if you have that interaction capabilities.
+
+357
+00:47:02,050 --> 00:47:06,810
+Yeah. So that's where effectiveness comes in here as well.
+
+358
+00:47:07,090 --> 00:47:14,170
+So effectiveness where does effectiveness come into the play in Munster's nested model.
+
+359
+00:47:27,690 --> 00:47:32,050
+It almost logically follows from what I just said for the visualization pipeline.
+
+360
+00:47:32,490 --> 00:47:35,690
+Yeah. After we.
+
+361
+00:47:44,990 --> 00:47:48,990
+No, I'm honestly not sure what you're referring to here.
+
+362
+00:47:50,430 --> 00:47:53,790
+Yeah. What would you say? The interaction idiom.
+
+363
+00:47:54,190 --> 00:47:58,790
+Exactly. So it's exactly that, that point that I just made down there.
+
+364
+00:47:58,990 --> 00:48:03,870
+If I don't provide the user with the right knobs to do whatever they want to do, the task that they want to perform,
+
+365
+00:48:04,550 --> 00:48:09,990
+then, well, they can just stare at the static image, but it's not going to to do anything for them.
+
+366
+00:48:10,670 --> 00:48:15,270
+And which other aspect? Of.
+
+367
+00:48:17,430 --> 00:48:24,110
+The task abstraction of course, without knowing what the task actually is, how can I support it?
+
+368
+00:48:24,270 --> 00:48:27,870
+How can I make it useful if I don't know what the user actually wants to do with the visualization?
+
+369
+00:48:31,830 --> 00:48:39,150
+And then there is an aspect we will again be talking more about in the visual analytics lecture.
+
+370
+00:48:39,750 --> 00:48:42,790
+And that is the algorithm part.
+
+371
+00:48:45,090 --> 00:48:56,490
+Yes. My visualization is perfect. It has it's it's it's useful in the sense that it fulfills exactly what the task abstraction asks me to do.
+
+372
+00:48:56,770 --> 00:49:02,490
+I can do everything. Only that. Every time I turn that knob in the visualization, I change a slider.
+
+373
+00:49:03,090 --> 00:49:06,370
+It takes ten minutes to update because the algorithm is too slow.
+
+374
+00:49:08,090 --> 00:49:15,450
+Also not useful. Yeah, so the algorithm plays actually a huge role in making something useful,
+
+375
+00:49:16,130 --> 00:49:22,850
+because it needs to be performant enough to actually allow to be used in that interactive manner.
+
+376
+00:49:24,370 --> 00:49:27,810
+I will tell you much more about this in the visual analytics lecture,
+
+377
+00:49:28,410 --> 00:49:35,850
+where when we combine long running pre-processing like a clustering algorithms and whatnot with interactive exploration,
+
+378
+00:49:36,570 --> 00:49:40,250
+we run automatically into this problem and I will show you a solution to that.
+
+379
+00:49:41,730 --> 00:49:44,740
+So that's effectiveness. Now before we go into the break.
+
+380
+00:49:45,860 --> 00:49:50,260
+How does that particular with the visualization pipeline.
+
+381
+00:49:50,780 --> 00:49:52,500
+How can you think about these two aspects.
+
+382
+00:49:53,980 --> 00:50:05,980
+You can think about expressiveness is about showing the data being truthful being truthful to the underlying data.
+
+383
+00:50:08,300 --> 00:50:17,700
+That's expressiveness. So you, uh, you basically you take the resulting image.
+
+384
+00:50:24,700 --> 00:50:28,460
+And you look backwards. Okay. What was my actual.
+
+385
+00:50:31,300 --> 00:50:34,660
+Data. She does it.
+
+386
+00:50:36,140 --> 00:50:44,000
+Does it, uh, truthfully show that data or have all these intermediate steps that I have done, introduced artifacts,
+
+387
+00:50:44,720 --> 00:50:52,400
+done something to the data that now whatever I see here is not really anything to do anymore with, with, with that over there.
+
+388
+00:50:53,680 --> 00:51:02,320
+And that can be a tiny thing. Remember again, that map of the US with that, uh, luminance, the botched luminance with the evapotranspiration,
+
+389
+00:51:03,360 --> 00:51:07,160
+which looked like there was a clear divide in the middle of the US,
+
+390
+00:51:07,440 --> 00:51:13,760
+even though there was no such divide in the data, it was just poorly chosen color scale that made that divide appear.
+
+391
+00:51:14,280 --> 00:51:15,760
+Right. So that would not be expressive.
+
+392
+00:51:16,680 --> 00:51:23,320
+There is something shown in the data that's not in the in the visual visualization, that's not in the underlying data.
+
+393
+00:51:24,360 --> 00:51:33,640
+So you take your visualization and you look backwards towards the original data and compare the two and see, okay, does that actually hold up.
+
+394
+00:51:35,160 --> 00:51:46,580
+And that's what we do when we do visualization, critiquing, the effectiveness goes the other way around.
+
+395
+00:51:47,980 --> 00:51:59,620
+Effectiveness is really about, uh, that I, I am at this point and I said, okay, what does the user need at the end?
+
+396
+00:52:01,220 --> 00:52:06,740
+Not what my data does show, but what does the user need to do with my visualization at the end?
+
+397
+00:52:07,300 --> 00:52:14,140
+What's the task? What are his perceptual prerogatives? Is that user colorblind or not, or whatever it is, right.
+
+398
+00:52:14,980 --> 00:52:22,660
+And that governs your, uh, choices in that pipeline.
+
+399
+00:52:24,540 --> 00:52:29,900
+So here we take a look from that angle and see, okay, does that actually match up.
+
+400
+00:52:30,100 --> 00:52:37,720
+Is that truthful for usefulness. We, when designing this pipeline have to have our eye on the user, say, okay,
+
+401
+00:52:37,920 --> 00:52:42,120
+what does the user actually want to do with this visualization at the end? Yeah.
+
+402
+00:52:42,440 --> 00:52:45,880
+So that we are not building something that is only data driven.
+
+403
+00:52:46,720 --> 00:52:49,000
+Here we have a nice visualization of your data. Yeah.
+
+404
+00:52:49,200 --> 00:52:54,400
+But it doesn't answer my question because it shows shows a completely different aspect of the data.
+
+405
+00:52:54,720 --> 00:52:58,520
+It has a completely different wrong level of detail at which it shows.
+
+406
+00:52:58,920 --> 00:53:04,640
+It does maybe some aggregation. Yeah. Across I don't know, ice cream types or whatnot.
+
+407
+00:53:05,040 --> 00:53:13,520
+Right. And Jimmy says I can't do anything with that. Right. So you need when designing this to look also at what the user needs.
+
+408
+00:53:13,760 --> 00:53:20,760
+So it's the the other way around. And there is not just a single arrow really that I could put there, maybe from here to here.
+
+409
+00:53:21,160 --> 00:53:32,120
+If you say interaction is maybe the most important aspect of it. Uh, it's really what does our user, what does our user need in the end?
+
+410
+00:53:32,920 --> 00:53:39,650
+Yeah. Good. That's the big picture we take now.
+
+411
+00:53:39,850 --> 00:53:45,930
+15 minutes break and then we start putting in these terms and concepts that you had there.
+
+412
+00:53:46,090 --> 00:53:50,010
+Yes. There's a question. Again can you.
+
+413
+00:53:55,290 --> 00:54:02,210
+Effectiveness. Have we not.
+
+414
+00:54:04,090 --> 00:54:08,530
+No. Thank you. Doctor Sandeep to the rescue.
+
+415
+00:54:09,610 --> 00:54:12,730
+So we have, uh. Yes.
+
+416
+00:54:13,890 --> 00:54:18,090
+You are absolutely right. For some reason, I skipped that. I was just, uh, I guess.
+
+417
+00:54:18,730 --> 00:54:21,810
+So. Where is effectiveness in here? What would you say?
+
+418
+00:54:22,730 --> 00:54:32,650
+Any good guesses? How can we make our visualization, which is kind of this process governed by this specification.
+
+419
+00:54:34,950 --> 00:54:41,990
+Effective for the user. Which aspects does it touch it here?
+
+420
+00:54:43,510 --> 00:54:49,830
+Some of it just is the same as over there. So we can just say it's the perception.
+
+421
+00:54:50,510 --> 00:54:54,670
+Exactly. So with respect to the perception. Yeah.
+
+422
+00:54:58,070 --> 00:55:02,430
+Yes. So I guess it also touches this. It's most effective if it maximizes.
+
+423
+00:55:09,230 --> 00:55:12,950
+This and we put interaction here.
+
+424
+00:55:13,230 --> 00:55:16,310
+And that is basically what we have here with exploration right.
+
+425
+00:55:16,550 --> 00:55:22,350
+If we don't put the right knobs we do not allow to change the specification in a particular way,
+
+426
+00:55:22,830 --> 00:55:28,190
+even though the user would need to do so to fulfill the task, then we are hampering effectiveness.
+
+427
+00:55:30,150 --> 00:55:35,290
+Yeah. So yes. So that is effective.
+
+428
+00:55:36,330 --> 00:55:40,690
+That is effective effect. And here we have effective.
+
+429
+00:55:43,970 --> 00:55:48,450
+And you could in the same way as we also pointed to the algorithm before,
+
+430
+00:55:49,330 --> 00:55:58,290
+say that this process here needs to run in a certain time frame for the whole loop to not break down, right.
+
+431
+00:55:58,690 --> 00:56:01,890
+Otherwise the loop is no longer a loop. It just breaks down. And I've.
+
+432
+00:56:03,130 --> 00:56:08,290
+Yeah. But that goes also, I guess, for the visualization pipeline for each individual operator there.
+
+433
+00:56:08,490 --> 00:56:15,170
+If I make a change to the underlying data preparation and it takes 15 minutes to process these changes.
+
+434
+00:56:17,290 --> 00:56:22,810
+Right. It's not not a good experience. Thank you very much.
+
+435
+00:56:23,170 --> 00:56:28,730
+Yes. But now we go into the break and we take our break until 1025.
+
+436
+00:56:30,010 --> 00:56:37,350
+And then we put in the, uh. Uh, we put in the, the terms that we have gathered.
+
+437
+00:56:37,670 --> 00:56:41,230
+So find if you find more terms that you want to see on the blackboard here.
+
+438
+00:56:41,470 --> 00:56:44,590
+Be employed. Think about it in the break and we can add them to the list.
+
+439
+00:56:45,110 --> 00:56:51,710
+Yeah. Good. Thank you. Okay. Then let's continue.
+
+440
+00:56:55,830 --> 00:57:07,430
+So. Visualization pipeline was the first topic brought up by you.
+
+441
+00:57:08,110 --> 00:57:15,870
+We've already discussed the visualization pipeline. Are there any questions about the visualization pipeline left that I have not addressed so far?
+
+442
+00:57:17,590 --> 00:57:21,710
+Or is the visualization pipeline now clearer than it was before?
+
+443
+00:57:24,310 --> 00:57:31,610
+Looks like that. Okay, the next point here is data context and data content.
+
+444
+00:57:33,410 --> 00:57:37,530
+So first of all, what was data context and data content.
+
+445
+00:57:40,530 --> 00:57:44,050
+Who has kind of a handy definition for that.
+
+446
+00:57:44,290 --> 00:57:50,970
+Or an example. If I asked you that question in the exam how would you answer that.
+
+447
+00:57:56,930 --> 00:58:11,130
+Yeah. Yeah.
+
+448
+00:58:17,930 --> 00:58:26,850
+In Brazil. Yes. So you can either just define it with other terms.
+
+449
+00:58:27,570 --> 00:58:36,700
+Say well data context are our independent variables and our data content are dependent variables, right?
+
+450
+00:58:36,980 --> 00:58:42,340
+They depend on the independent variables at this point in time.
+
+451
+00:58:42,700 --> 00:58:48,100
+At this point in space, which temperature was measured, the temperature is the dependent variable.
+
+452
+00:58:49,100 --> 00:58:54,900
+The latitude, longitude and timestamp would be the independent variables.
+
+453
+00:58:56,860 --> 00:59:03,100
+Huh. The data context is.
+
+454
+00:59:05,260 --> 00:59:13,060
+I'd like to think of it is is important to allow you to relate the observations to each other.
+
+455
+00:59:14,780 --> 00:59:19,140
+If you only had temperatures, here's a bunch hundred temperatures.
+
+456
+00:59:20,620 --> 00:59:24,300
+So what am I supposed to do with that? I wouldn't know.
+
+457
+00:59:24,980 --> 00:59:32,000
+Are they from all at the same time, but different places. Are they all from the same place but the different days or.
+
+458
+00:59:32,720 --> 00:59:41,720
+Yeah, only when you have the data context together with these data content then you can actually relate them,
+
+459
+00:59:41,920 --> 00:59:49,400
+and only then you can make a useful and truthful visualization of them.
+
+460
+00:59:52,040 --> 00:59:58,360
+Yeah. So you need this separation into data context and content to know okay,
+
+461
+00:59:58,680 --> 01:00:05,560
+what is kind of my frame of reference into which I'm embedding my data and showing the data and what is the actual data?
+
+462
+01:00:08,240 --> 01:00:18,400
+Um, and the same attribute under different circumstances can be either context or content for the temperature value.
+
+463
+01:00:19,000 --> 01:00:32,780
+Latitude. Longitude is data context and I measure the temperature there If I take a GPS trace of where I did my run this morning, then latitude.
+
+464
+01:00:33,500 --> 01:00:36,620
+Longitude becomes data content. Yeah.
+
+465
+01:00:36,980 --> 01:00:40,700
+Then it's suddenly the measured values over time.
+
+466
+01:00:41,700 --> 01:00:41,700
+Yeah.
+
+467
+01:00:42,820 --> 01:00:54,340
+So there is no inherent, uh, characteristic that says, okay, this particular kind of variable is always data content or it's always data context.
+
+468
+01:00:55,260 --> 01:01:03,940
+But it depends very much on the scenario in which you're operating. So does that make sense?
+
+469
+01:01:04,140 --> 01:01:10,540
+First of all, you asked the question, I believe, right. Yeah. Is it clearer now in your head or still question marks?
+
+470
+01:01:12,300 --> 01:01:17,460
+Okay. So now that brings us here. So where is data context and content in our big picture?
+
+471
+01:01:22,340 --> 01:01:27,960
+It's actually quite easy. Where would you place it? Yes. If.
+
+472
+01:01:38,440 --> 01:01:41,880
+You are so. It's certainly here on the data side.
+
+473
+01:01:43,160 --> 01:01:46,880
+Yeah. That's that's that's true. Um.
+
+474
+01:01:49,920 --> 01:01:53,800
+Where else would you place it? So data context.
+
+475
+01:01:54,760 --> 01:02:01,520
+Data content. Let's stick with the visualization.
+
+476
+01:02:02,120 --> 01:02:09,480
+Are there other places in the visualization where you would. Place this distinction?
+
+477
+01:02:18,400 --> 01:02:33,050
+Yeah. I'm.
+
+478
+01:02:34,570 --> 01:02:45,330
+I mean, of course, I mean, if we have a truthful representation that should somehow mirror this distinction between data context and data content.
+
+479
+01:03:01,930 --> 01:03:07,850
+Why? I mean, let's let's come back to our to our temperatures.
+
+480
+01:03:08,730 --> 01:03:15,210
+Right. So I measure temperatures across Denmark at the same time.
+
+481
+01:03:15,690 --> 01:03:18,730
+And I get I don't know how many meteorological stations there are.
+
+482
+01:03:18,930 --> 01:03:29,470
+Let's say it's 100 stations. I get 100 different temperatures, and then I throw away all the data context and I just show,
+
+483
+01:03:30,190 --> 01:03:34,870
+I guess, the mean temperature and the spread around it from all the different.
+
+484
+01:03:35,270 --> 01:03:47,750
+So basically a statistical, uh, aggregate of these hundred temperatures, without any regard of the data context, that would be a useful visualization.
+
+485
+01:03:48,510 --> 01:03:58,150
+I could see me doing that. So. Yeah.
+
+486
+01:03:58,510 --> 01:04:07,750
+Of course. Yeah. It doesn't make much sense. It, it and that brings us back to which concept from the data specification, the data abstraction.
+
+487
+01:04:08,790 --> 01:04:18,530
+It's actually a very good point. Know the extent.
+
+488
+01:04:20,690 --> 01:04:23,770
+So for how, uh.
+
+489
+01:04:24,490 --> 01:04:29,090
+How wide a range is that value actually valid?
+
+490
+01:04:30,890 --> 01:04:35,010
+Yeah, if I did I cannot do this for a global extent.
+
+491
+01:04:35,570 --> 01:04:41,090
+It would be kind of. Yeah. The global average temperature today was, um, bogus, right?
+
+492
+01:04:41,610 --> 01:04:49,290
+Doesn't really. Uh, but for something like Denmark or maybe even if you take, uh, yeah, only Jutland or something like this.
+
+493
+01:04:49,610 --> 01:04:55,890
+So you have a regional kind of extent it can make sense.
+
+494
+01:04:56,530 --> 01:05:04,130
+So that brings us to this notion of the extent of the data, which we have not, uh, covered so much.
+
+495
+01:05:04,330 --> 01:05:11,610
+And that extent is also part of the data context, of course, because it allows you to say, okay, now I'm comparing apples with oranges, right?
+
+496
+01:05:12,090 --> 01:05:18,750
+The daily temperature in Copenhagen and the daily temperature in Nairobi is apples and oranges, right?
+
+497
+01:05:19,070 --> 01:05:28,390
+I cannot really put them on par with each other. But the daily temperature in Ohaus and Copenhagen, that's close enough to actually, you know,
+
+498
+01:05:28,630 --> 01:05:34,750
+make them relatable and put them into the same picture and aggregate them statistically and whatnot.
+
+499
+01:05:35,470 --> 01:05:35,470
+Yeah.
+
+500
+01:05:36,350 --> 01:05:47,110
+So so that is a that's actually a very good consideration to, to, to put on top of, I guess, the base just distinction between context and content.
+
+501
+01:05:50,430 --> 01:05:54,990
+Uh, now I was also thinking about something and that.
+
+502
+01:05:57,590 --> 01:06:00,670
+Yeah, I remember now uh, maybe we discuss it here.
+
+503
+01:06:00,950 --> 01:06:09,870
+So data context and data content. Comes of course in here for the data abstraction.
+
+504
+01:06:12,350 --> 01:06:20,120
+Yeah. But if you use and that already brings us to Andrean goes framework.
+
+505
+01:06:20,600 --> 01:06:31,520
+If you use Andrean goes framework which relies to define the task on that abstraction, then it's also important there.
+
+506
+01:06:34,320 --> 01:06:42,520
+Yeah. Because if you misclassified a variable as data content, even though it would have been data context,
+
+507
+01:06:43,400 --> 01:06:51,240
+then suddenly you can no longer define certain tasks like in inverse lookup, lookup, etc. because it's in the wrong potato.
+
+508
+01:06:52,320 --> 01:06:58,040
+You know, we get to that in a moment so it can have repercussions also for the task abstraction.
+
+509
+01:06:58,840 --> 01:07:02,080
+If the task abstraction relies on this distinction.
+
+510
+01:07:02,720 --> 01:07:10,000
+And that of course can then once you implement it, also have repercussions here for the interaction,
+
+511
+01:07:10,640 --> 01:07:12,680
+because suddenly certain interactions aren't possible,
+
+512
+01:07:13,160 --> 01:07:19,140
+even though they should be Just because you misclassified one of these variables as a content or context.
+
+513
+01:07:19,580 --> 01:07:28,300
+Even though they were the other way around. And here I don't think it has, uh, any.
+
+514
+01:07:32,740 --> 01:07:40,340
+I mean, it would of course, be here, but it it's it's not it's at such a high level, this model that it doesn't really care about,
+
+515
+01:07:41,420 --> 01:07:46,540
+uh, or allows us to reason much about this, uh, distinction of data context and data content at all.
+
+516
+01:07:46,780 --> 01:07:54,980
+That doesn't care about that. Questions about data context and data content.
+
+517
+01:07:58,740 --> 01:08:03,740
+Is that clear now or still anything left over that puzzles you?
+
+518
+01:08:08,700 --> 01:08:13,240
+Good. Now let's switch directly to Andrea Angle and come back to the lenses in a bit.
+
+519
+01:08:13,480 --> 01:08:16,680
+Since we already started talking briefly about Andrei Yanko.
+
+520
+01:08:17,600 --> 01:08:29,800
+So what was the Andrei framework? Andrei and Andrei Engels task abstraction.
+
+521
+01:08:32,440 --> 01:08:57,040
+How would you describe that? In two sentences. A formal way to say semi-formal.
+
+522
+01:08:57,880 --> 01:09:02,520
+But it's more formal than others. I agree. Yeah. So we have a formal way of defining tasks.
+
+523
+01:09:02,840 --> 01:09:07,280
+And in which ways do. Does the Andrei ankle framework allow you to define these tasks?
+
+524
+01:09:17,940 --> 01:09:22,100
+It's the potato one. Yes, exactly. Yeah, yeah.
+
+525
+01:09:22,700 --> 01:09:29,260
+That's, by the way, something I have been criticized about this a lot that, uh, I'm such a stickler for the names.
+
+526
+01:09:29,860 --> 01:09:35,860
+The issue with the names is in five years from now, you will have forgotten all of this.
+
+527
+01:09:37,660 --> 01:09:42,380
+But you need to remember these names. Otherwise you have nothing to Google for, right?
+
+528
+01:09:42,980 --> 01:09:46,900
+So, uh, that's why I'm hammering these names.
+
+529
+01:09:47,260 --> 01:09:47,660
+So much fun.
+
+530
+01:09:47,940 --> 01:09:56,060
+Vegan monster and visualization pipeline and Andrea Angle's framework and design activity framework and five design sheets method, etc., etc..
+
+531
+01:09:56,500 --> 01:10:00,540
+Right? Even if you forgot the details and the inner workings of that, you still know,
+
+532
+01:10:00,700 --> 01:10:05,180
+okay, yeah, this and then you can get right back into the knowledge again.
+
+533
+01:10:05,700 --> 01:10:09,100
+Yeah. So that's why it's so important to know these names. Yeah. But yes.
+
+534
+01:10:28,800 --> 01:10:32,520
+Yeah. That's actually a that's that that's a very nice train of thought there.
+
+535
+01:10:32,680 --> 01:10:37,360
+Yes. So Andrew of course does not say anything about the mapping.
+
+536
+01:10:38,000 --> 01:10:41,840
+So Andrea Engels framework, we have the two potatoes. Let's move this out of the way for the moment.
+
+537
+01:10:45,360 --> 01:10:50,760
+So we have our two potatoes one potato and the second potato.
+
+538
+01:10:54,200 --> 01:11:04,080
+And uh this potato is the data context in our terms.
+
+539
+01:11:05,880 --> 01:11:09,650
+Yeah. They called it references or something like that.
+
+540
+01:11:10,410 --> 01:11:17,290
+And this is the data content. I forgot how they called that observations values.
+
+541
+01:11:18,290 --> 01:11:34,370
+Something like that doesn't really matter. And then they define the tasks as functional dependencies between these two spaces.
+
+542
+01:11:35,330 --> 01:11:38,610
+So they basically say that data is nothing else.
+
+543
+01:11:39,170 --> 01:11:49,770
+Then you have. A function given that maps any form of x here to.
+
+544
+01:11:54,690 --> 01:12:03,090
+Some y there. So this could be a place in space and time.
+
+545
+01:12:03,490 --> 01:12:07,190
+And then this would give you the measurement for it.
+
+546
+01:12:08,190 --> 01:12:15,070
+If there exists one, if there doesn't exist one, then well, it's up for us to define how that function should behave.
+
+547
+01:12:16,190 --> 01:12:19,910
+Should that function give you back just null?
+
+548
+01:12:21,270 --> 01:12:28,230
+Should that function perform something like a, uh, shepherds interpolation?
+
+549
+01:12:29,870 --> 01:12:36,750
+So if you are asking for a time, for a point in space where there is no meteorological station,
+
+550
+01:12:37,230 --> 01:12:41,710
+but you still want the temperature from there, then maybe that function is a little more complex,
+
+551
+01:12:42,190 --> 01:12:47,790
+and it pulls in the k nearest meteorological stations and computes the inverse
+
+552
+01:12:48,390 --> 01:12:56,070
+distance weighted value for that particular uh x and y or latitude longitude.
+
+553
+01:12:56,870 --> 01:13:04,110
+Yeah. And then they say, well any kind of task can actually be defined on top of this.
+
+554
+01:13:07,250 --> 01:13:11,050
+So this would be a lookup task A given an x.
+
+555
+01:13:13,570 --> 01:13:21,890
+I'm interested in the y. It can also be the other way around given a temperature.
+
+556
+01:13:23,250 --> 01:13:33,970
+Yeah. So I have given a temperature. Uh, give me all the times and places here.
+
+557
+01:13:38,610 --> 01:13:43,370
+When this temperature was measured, there would be an inverse lookup task.
+
+558
+01:13:47,770 --> 01:13:54,970
+And then there were the more complicated issues of having done a comparison task where you look up an X and the Y,
+
+559
+01:13:55,450 --> 01:13:59,650
+you get their corresponding values, and then you compare their values to each other.
+
+560
+01:14:00,250 --> 01:14:03,390
+And inverse comparison task where you have given two values.
+
+561
+01:14:03,950 --> 01:14:09,990
+You look up their respective points in the data context, and then you compare these points to each other.
+
+562
+01:14:10,310 --> 01:14:18,910
+For example, if the data context is temporal, yeah, you can say, okay, one of them came a week before the other or something like that.
+
+563
+01:14:19,510 --> 01:14:22,390
+Yeah, that would be then the inverse comparison and so forth.
+
+564
+01:14:24,910 --> 01:14:38,430
+And when you no longer define tasks over individual data items which we call elementary tasks, but over groups of data items.
+
+565
+01:14:39,150 --> 01:14:42,390
+Yeah. So you want no longer it's no longer about the actual observations.
+
+566
+01:14:43,070 --> 01:14:49,630
+But you are then looking okay. If I have a bunch of references here and yeah, and another bunch of references,
+
+567
+01:14:50,230 --> 01:14:58,390
+I want to see whether their trends are equal or the same or whether one is more trending than the other or something like that.
+
+568
+01:14:59,190 --> 01:15:07,040
+That's then called synoptic task. And for all of the elementary tasks.
+
+569
+01:15:07,360 --> 01:15:14,600
+That is basically a synoptic, uh, counterpart to it, only that in the original book they don't call it like that.
+
+570
+01:15:14,800 --> 01:15:19,560
+They make that not very obvious, but it's actually once you look closely, you see that it's actually the same thing.
+
+571
+01:15:19,760 --> 01:15:29,760
+So that's what I in the slides, if you revisit the slides, you will see there that I have used the name the task should actually have if they
+
+572
+01:15:29,920 --> 01:15:34,840
+would follow the same I guess nomenclature as they are using for the elementary tasks.
+
+573
+01:15:39,480 --> 01:15:42,640
+Was that good enough? In explanation, I forgot who asked the question.
+
+574
+01:15:43,640 --> 01:15:46,800
+Otherwise. We need to bring up the slides again and do it again. Yes. Yeah.
+
+575
+01:15:47,040 --> 01:15:50,560
+Was good. Okay, so that's Andrea Eco's framework.
+
+576
+01:15:51,240 --> 01:15:54,760
+I just call it Andrea Angles. But again it's two right? It's a married couple.
+
+577
+01:15:55,320 --> 01:15:58,920
+So it's a Natalia and Gennady. Andrea go.
+
+578
+01:16:02,180 --> 01:16:06,860
+All right. Task?
+
+579
+01:16:07,820 --> 01:16:11,500
+Yeah. And task abstraction. We already mentioned it here. So this, of course, comes in here.
+
+580
+01:16:12,580 --> 01:16:19,100
+Uh, it's no big surprise. And, uh, the task abstraction comes in implicitly.
+
+581
+01:16:20,060 --> 01:16:24,100
+We have already talked about this a bit here for creating something that is effective.
+
+582
+01:16:24,900 --> 01:16:28,620
+Yeah. Without a task abstraction, we cannot create something that is effective.
+
+583
+01:16:29,340 --> 01:16:39,460
+Without a data abstraction, we cannot create something that is expressive. Good lenses.
+
+584
+01:16:42,780 --> 01:16:48,260
+What are lenses? We like to call them interactive lenses.
+
+585
+01:16:48,740 --> 01:17:00,760
+Usually because. Yeah. What would you say? Ken.
+
+586
+01:17:01,360 --> 01:17:02,920
+It doesn't have to alter the rendering.
+
+587
+01:17:04,080 --> 01:17:14,520
+Uh, so a lens is, first of all, belongs to which overall class of interactions from the interactions that I told you about.
+
+588
+01:17:22,800 --> 01:17:28,440
+There were two principal classes of interaction. There was overview and detail, and that was focus on context.
+
+589
+01:17:31,160 --> 01:17:37,640
+Which of these two classes do lenses belong? Focus and context.
+
+590
+01:17:38,200 --> 01:17:45,960
+Exactly. Because there is no separation between the lens and what it shows and the underlying.
+
+591
+01:17:46,760 --> 01:17:53,080
+You could say a base visualization. So the lens is embedded right there on top of the base visualization.
+
+592
+01:17:54,200 --> 01:18:04,460
+And if you do it right, there might even be some kind of a boundary region to smoothen the transition from the lens to the base region.
+
+593
+01:18:04,820 --> 01:18:13,300
+Yeah, I showed you the the different the fisheye and the plateau and these different, um, ways of transitioning there in the boundary region.
+
+594
+01:18:14,300 --> 01:18:26,540
+So technically speaking, uh, a lens, ya can be anything you can put inside of the lens.
+
+595
+01:18:27,420 --> 01:18:30,620
+You can have different levels of detail.
+
+596
+01:18:31,420 --> 01:18:41,540
+So you can have more detail inside of the lens, uh, maybe showing labels inside of the lens or whatnot, bringing in neighbors, stuff like this.
+
+597
+01:18:42,140 --> 01:18:46,940
+You can have less detail inside of the lens. You can aggregate inside of the sample inside the lens.
+
+598
+01:18:47,420 --> 01:18:52,820
+Right. So a lens can be used in a multitude of different ways.
+
+599
+01:18:53,500 --> 01:19:01,550
+It's not just about Enlarging something, as you, I guess colloquially, would think about a lens.
+
+600
+01:19:02,230 --> 01:19:06,030
+Yeah, it's a magnifying glass kind of thing. No, it can be anything.
+
+601
+01:19:07,790 --> 01:19:12,950
+A lens can also be, um, a computational device.
+
+602
+01:19:13,870 --> 01:19:17,990
+Yeah. So you can take the lens and you can move it about.
+
+603
+01:19:18,430 --> 01:19:27,390
+And inside the lens, it shows you some kind of, uh, processing it has done for the objects that are inside of the lens body.
+
+604
+01:19:28,230 --> 01:19:32,030
+Yeah. That can be simple descriptive statistics that can be clustering.
+
+605
+01:19:32,710 --> 01:19:39,790
+There can be all kinds of, um, processing that you do for the parts that are inside of the lens.
+
+606
+01:19:42,550 --> 01:19:47,510
+Um, the important aspect of a lens is of course, and that's why it's called Interactive Lens,
+
+607
+01:19:47,790 --> 01:19:56,650
+that you can actually move it about the base visualization. It's not stuck in one place, uh, but you can move it to wherever you want it to be.
+
+608
+01:19:57,010 --> 01:20:03,690
+And some more sophisticated lenses. They also allow you, for example, to adjust the size of the lens body.
+
+609
+01:20:04,410 --> 01:20:14,210
+Yeah. So that you can, uh, in the same way as you would adjust the size of a brush stroke in a, in a, in a painting, software or whatnot.
+
+610
+01:20:14,810 --> 01:20:24,450
+You can also adjust the size of that lens body, depending on whether you want to capture a wider area or a smaller area in that lens body.
+
+611
+01:20:26,050 --> 01:20:31,250
+Maybe the lens body is not then, uh, large enough to actually show all that information.
+
+612
+01:20:32,050 --> 01:20:32,370
+No problem.
+
+613
+01:20:33,050 --> 01:20:41,050
+Yeah, you can actually outsource think eccentric labeling and other techniques things into the circumference of the lens and show things there,
+
+614
+01:20:42,530 --> 01:20:48,890
+which makes a lot of sense because that's only the context anyway that you are then plastering with additional information.
+
+615
+01:20:49,970 --> 01:20:56,990
+Yeah, you are Building on the assumption that the lens captures the focus region.
+
+616
+01:20:57,390 --> 01:21:03,230
+So that is what the user is interested in and the context is there for orientation purposes,
+
+617
+01:21:03,910 --> 01:21:09,710
+and of course, for moving the lens in an informed manner into other regions.
+
+618
+01:21:10,470 --> 01:21:14,390
+But that doesn't mean that you cannot superimpose some information over there.
+
+619
+01:21:14,550 --> 01:21:24,670
+It's just contextual information anyway that you show there. So a lens, again, a multitude of different things you can do with the lens.
+
+620
+01:21:26,310 --> 01:21:29,910
+Uh, it gets really interesting when you do lensing.
+
+621
+01:21:30,550 --> 01:21:36,870
+Not on top of something simple like a scatter plot or so, but if you do lensing, let's say on a,
+
+622
+01:21:37,470 --> 01:21:40,990
+on a text visualization, let's say you have a word cloud or something like that, right.
+
+623
+01:21:41,230 --> 01:21:43,270
+What would a lens do then? I mean, I can read the words.
+
+624
+01:21:43,550 --> 01:21:48,790
+It doesn't need to enlarge anything, but what in terms of additional information could the lens bring out?
+
+625
+01:21:50,590 --> 01:21:57,930
+Would it be relations between the different terms? Would it be actual text snippets in which the term that's shown there is, is used, etc.?
+
+626
+01:21:58,370 --> 01:22:04,330
+So you can think of different ways of um, of utilizing a lens and.
+
+627
+01:22:07,130 --> 01:22:11,730
+That is, first of all, what a lens is. Who asked the question I forgot you.
+
+628
+01:22:12,610 --> 01:22:22,010
+Does that kind of describe the the concept? Yeah, but the most important aspect for the, um, for the exam is to know that it's a focus on context,
+
+629
+01:22:22,410 --> 01:22:25,130
+technique and what we have not talked about yet,
+
+630
+01:22:25,410 --> 01:22:32,290
+or only briefly mentioned, is that when you implement a lens, you want to implement it as a parallel visualization pipeline.
+
+631
+01:22:33,170 --> 01:22:37,090
+And who remembers the reason why we want to implement it as a parallel visualization
+
+632
+01:22:37,730 --> 01:22:43,010
+pipeline that can take information from any stages of the underlying pipeline,
+
+633
+01:22:43,610 --> 01:22:50,910
+and feed back information into any stages of the underlying pipeline, not just the rendering as was mentioned earlier.
+
+634
+01:22:52,310 --> 01:22:56,550
+Why do we want to do that? Yeah. Yes.
+
+635
+01:22:57,030 --> 01:23:00,030
+So that we can stack them. Right. So it's the same interface always.
+
+636
+01:23:00,670 --> 01:23:06,030
+And if we want to put another lens on top of a lens, will it just expect a pipeline underneath.
+
+637
+01:23:06,510 --> 01:23:12,750
+And that other lens is a pipeline. Yeah. It doesn't care whether that's the base visualization or whether that's another lens.
+
+638
+01:23:12,990 --> 01:23:18,190
+So we can actually have these stacks of lenses to combine different lens functions with each other.
+
+639
+01:23:22,550 --> 01:23:30,150
+Questions about lenses. Good.
+
+640
+01:23:32,390 --> 01:23:41,990
+And then we have multiple coordinated views. What are multiple coordinated views?
+
+641
+01:23:52,000 --> 01:24:00,040
+What are multiple coordinate views? Yeah.
+
+642
+01:24:06,160 --> 01:24:09,600
+Yeah. Yes. Usually it's the same data that we show.
+
+643
+01:24:10,080 --> 01:24:13,360
+It does not necessarily always have to be.
+
+644
+01:24:13,800 --> 01:24:20,960
+But, uh, that's I guess in, in 95% or so, we have a data set that is often really complex.
+
+645
+01:24:22,880 --> 01:24:34,560
+And then we basically come to the realization that we cannot show everything we want to see of that data set in one visualization.
+
+646
+01:24:35,440 --> 01:24:47,340
+There's just no way it would be completely overloaded. So we are then teasing apart the data set into individual aspects and say,
+
+647
+01:24:47,500 --> 01:24:52,780
+okay, let's show, for example, the data in its geospatial frame of reference.
+
+648
+01:24:53,340 --> 01:24:58,820
+So you have a little view that shows a map, and then you put dots on the map or whatever kind of data you have,
+
+649
+01:24:59,060 --> 01:25:07,180
+and then you see how the data distributes in geo space. Then you may have another view that shows the data in its temporal context.
+
+650
+01:25:08,300 --> 01:25:12,100
+Maybe you have a calendar view there, that hair looks calendar.
+
+651
+01:25:12,620 --> 01:25:16,700
+You have years and months and weeks and whatnot. And then you have a like a heat map.
+
+652
+01:25:17,100 --> 01:25:26,660
+Yeah. You you just color code the, the cells inside of the, uh, calendar view, uh, to show the data in its temporal context.
+
+653
+01:25:28,460 --> 01:25:35,860
+And then you may have another view. You know, I'm very fond of a scatter plot, so maybe you put a scatter plot there because you want to please me,
+
+654
+01:25:36,140 --> 01:25:43,300
+and then you have the data shown, you know, one attribute, another against another attribute where it makes sense.
+
+655
+01:25:44,060 --> 01:25:46,480
+Yeah. I don't know the Spotify folks here.
+
+656
+01:25:46,640 --> 01:25:54,440
+Yeah, you put the dance ability and the acoustics or whatever it is, and you can see where the songs lie within that space.
+
+657
+01:25:55,600 --> 01:26:01,800
+Yeah. So you use you kind of break down the complex data set into,
+
+658
+01:26:02,680 --> 01:26:10,400
+into smaller parts that each capture an individual concern and that allow you to answer different questions,
+
+659
+01:26:11,080 --> 01:26:13,720
+look it up in a different frame of reference. Right.
+
+660
+01:26:14,080 --> 01:26:21,560
+So coming back to Andrew Angle, the map would allow you to make these tasks with respect to geo positions.
+
+661
+01:26:22,160 --> 01:26:25,440
+Where in geo space. Yeah. And then you read off the value.
+
+662
+01:26:26,480 --> 01:26:34,320
+The calendar view would allow you to perform tasks with respect to the temporal data context, temporal references when in time.
+
+663
+01:26:35,600 --> 01:26:38,320
+And then you can read up. Yeah.
+
+664
+01:26:39,200 --> 01:26:50,980
+And then you have these uh, uh, Plots that that use purely the, uh, the data content where you can then relate one to the other.
+
+665
+01:26:51,820 --> 01:26:57,180
+Uh, depending on what kind of lookup you want to facilitate, if you want to facilitate the lookup at all,
+
+666
+01:26:57,460 --> 01:27:04,460
+usually you use them for synoptic tasks, trying to see if clusters emerge or there are certain trends or correlations.
+
+667
+01:27:06,180 --> 01:27:12,420
+Right. High acoustic ness goes along with a high density or whatever it is.
+
+668
+01:27:13,220 --> 01:27:27,260
+Yeah. So that, uh, that's about multiple coordinated views and multiple coordinated views are not just a way to, I guess,
+
+669
+01:27:27,700 --> 01:27:36,420
+simplify an otherwise complex and overloaded visualization is also a way to cater towards different needs of different users.
+
+670
+01:27:37,700 --> 01:27:42,950
+Yeah. You may have users of your visualization that really want to go into the nitty gritty.
+
+671
+01:27:43,710 --> 01:27:46,470
+Well, then you provide them a view that allows them to do that,
+
+672
+01:27:46,670 --> 01:27:52,790
+where they can zoom in and get details on demand and look at the data and all its gory details.
+
+673
+01:27:53,990 --> 01:28:00,030
+Click on things, but you also have another view that is more like the executive summary of the data.
+
+674
+01:28:00,910 --> 01:28:06,030
+Uh, for the managers who take a look at this, and then you have yet another view that allows to compare.
+
+675
+01:28:06,710 --> 01:28:15,070
+Right. For the, uh, I don't know, uh, people who look at compliance or whatever, and they need to compare certain things against each other.
+
+676
+01:28:15,550 --> 01:28:25,070
+Well, then you have another view in there for them. Right. So it's also a possibility to cater to what's different needs and user groups.
+
+677
+01:28:27,150 --> 01:28:32,910
+There were a couple of rules. Maldonado's rules for multiple coordinated views that I gave you.
+
+678
+01:28:35,710 --> 01:28:39,870
+I guess you don't have to know all of them, but it would be good if you know a handful of them, right?
+
+679
+01:28:40,110 --> 01:28:45,570
+Say, okay, You know, it's a rule of parsimony. There shouldn't be more views than necessary.
+
+680
+01:28:47,010 --> 01:28:54,290
+Uh, rule of complementarity. You don't need two views effectively showing the same thing, only in different visualizations.
+
+681
+01:28:55,570 --> 01:28:59,050
+Yeah, but you want, of course, to bring out different aspects of the data.
+
+682
+01:28:59,690 --> 01:29:04,850
+They should complement each other. Uh, rule of attention management, uh, etc..
+
+683
+01:29:05,370 --> 01:29:09,730
+There were all these rules, right? You don't again, I think there were 8 or 10 or even 12 of these rules.
+
+684
+01:29:10,490 --> 01:29:16,970
+Uh, don't bother with all of them, but you should have kind of a good feel of when to use multiple coordinated views and when not.
+
+685
+01:29:18,770 --> 01:29:23,930
+And there was an interaction technique that went along with multiple coordinated views, which was that.
+
+686
+01:29:27,930 --> 01:29:38,450
+Yeah. Yes.
+
+687
+01:29:38,750 --> 01:29:44,230
+Brushing and linking it was called. Right. So and that idea here was that you could basically.
+
+688
+01:29:45,870 --> 01:29:52,110
+Yeah. Select brush items in one of the different views of the multiple coordinated view set up.
+
+689
+01:29:52,510 --> 01:29:56,230
+And then it would highlight the same items in all the other views.
+
+690
+01:29:56,750 --> 01:30:04,350
+Right. So if I highlight a particular week in the calendar view, it would also light up on the map to kind of show me,
+
+691
+01:30:04,510 --> 01:30:08,070
+okay, where did these transactions actually take place or whatever was there.
+
+692
+01:30:08,350 --> 01:30:14,190
+Right. So in all the other views, likewise, if I highlight all the transactions made in Europe,
+
+693
+01:30:14,670 --> 01:30:19,790
+I would then see in the calendar view where they light up and when they have actually been made, etc..
+
+694
+01:30:20,270 --> 01:30:29,350
+So you can through this brushing and linking an issue kind of composite queries, you could say right where you can, uh,
+
+695
+01:30:29,750 --> 01:30:36,030
+select something in one view and then you see a subset appearing in another, and then you can further fine tune that there, etc..
+
+696
+01:30:38,290 --> 01:30:45,170
+So that's multiple coordinated views. Who asked the question?
+
+697
+01:30:45,530 --> 01:30:48,850
+I forgot as well. Okay. Does that answer? Yeah. Okay.
+
+698
+01:30:49,410 --> 01:30:55,050
+So in terms of multiple coordinated views are interesting in terms of visualization design.
+
+699
+01:30:55,570 --> 01:31:08,370
+Right. At which point do you decide okay, my visualization problem is too complex to be solvable by a single visualization.
+
+700
+01:31:11,330 --> 01:31:17,530
+I guess with a little bit of experience, you will kind of have a gut feeling about that up front.
+
+701
+01:31:17,850 --> 01:31:19,170
+Otherwise you will at the latest.
+
+702
+01:31:19,690 --> 01:31:29,450
+No, the idiot step when you do your five design sheets and you cannot come up with a solution that, you know, just puts it all in one.
+
+703
+01:31:31,890 --> 01:31:43,060
+So that would then of course mean to go back to the data and task abstraction and see, okay, maybe I can parse out 2 or 3 different user roles,
+
+704
+01:31:43,940 --> 01:31:52,380
+different tasks that I can then design for individually for one view in a multiple coordinated view setup.
+
+705
+01:31:55,660 --> 01:31:58,020
+Many of you already instinctively did that.
+
+706
+01:31:58,660 --> 01:32:06,100
+In our first week when designing the solution for Jimmy, you had no idea what multiple coordinated views were yet.
+
+707
+01:32:06,380 --> 01:32:13,220
+Maybe about dashboards or something like that. But many of you already came up with a setup that actually contained a little map,
+
+708
+01:32:13,620 --> 01:32:18,540
+and that contained a little, I don't know, ice cream indicator and whatnot.
+
+709
+01:32:18,940 --> 01:32:21,500
+So you had different views on the same kind of data.
+
+710
+01:32:23,940 --> 01:32:31,540
+And then once you have that designed and test it, then of course, each of these views has its own little visualization pipeline.
+
+711
+01:32:35,400 --> 01:32:40,680
+Only that the interaction is then through the linking and brushing matched with each other.
+
+712
+01:32:41,080 --> 01:32:44,480
+Yeah. So if you adjust something in one view it also adjusts the other view.
+
+713
+01:32:44,880 --> 01:32:49,680
+And that is not necessarily just about the linking and brush and brushing and linking.
+
+714
+01:32:50,280 --> 01:32:55,800
+That can also uh be about uh adjustments to the filtering step.
+
+715
+01:32:58,760 --> 01:33:06,720
+Very important. Yeah. Remember in a multiple coordinated view setup we usually want to see the same data in all views.
+
+716
+01:33:07,200 --> 01:33:15,120
+Meaning if I filter the data down in one view, it should also be filtered down in the other views because otherwise they become out of sync.
+
+717
+01:33:15,600 --> 01:33:19,960
+I see a different data set in one view than I see in the other view.
+
+718
+01:33:22,480 --> 01:33:27,080
+The same, possibly for the mapping. Yeah, I think I don't know.
+
+719
+01:33:27,520 --> 01:33:30,680
+Titanic data set. Who perished? Who survived? Yeah.
+
+720
+01:33:31,480 --> 01:33:37,300
+You have a certain color coding for who perished. Who survived. You changed that color coding in one view.
+
+721
+01:33:37,700 --> 01:33:41,340
+Then that color coding should also be changed in all of the other views.
+
+722
+01:33:42,100 --> 01:33:50,780
+Yeah, so that the views are consistent. That was also one of the rules of Maldonado, their, uh, the rule of consistency that you, you know,
+
+723
+01:33:51,060 --> 01:33:58,300
+you don't use one form of color coding here and a different form of color coding there for the same aspect of the data.
+
+724
+01:34:02,860 --> 01:34:09,020
+Good and multiple coordinate views, again, is uh, is a level of detail that does not play into, into Fenwick's,
+
+725
+01:34:10,100 --> 01:34:16,700
+uh, model here, except that you would then of course have multiple specifications, one per view.
+
+726
+01:34:17,060 --> 01:34:23,020
+Yeah, because each specification is one pipeline. And your exploration relates to one of these specifications.
+
+727
+01:34:23,900 --> 01:34:26,940
+So your brush may be in one of the views and adjust something.
+
+728
+01:34:27,580 --> 01:34:33,600
+That means that these specifications somehow need to kind of be linked up with each other so
+
+729
+01:34:33,760 --> 01:34:38,800
+that a change in one specification automatically also changes other specifications if needed.
+
+730
+01:34:41,160 --> 01:34:47,320
+Questions? Anything left over at this point?
+
+731
+01:34:51,720 --> 01:34:56,320
+So that's the idea to kind of connect the different topics that we have talked
+
+732
+01:34:56,560 --> 01:35:00,520
+about here and there and in the different lectures into this big picture,
+
+733
+01:35:00,960 --> 01:35:06,120
+so that you see how they all mesh with each other and one leads to the other,
+
+734
+01:35:06,360 --> 01:35:12,560
+and you cannot think about one of these, uh, concepts without also thinking about the other.
+
+735
+01:35:14,440 --> 01:35:22,840
+Now, you cannot think about data pre-processing without also thinking about the repercussions it may have for expressiveness.
+
+736
+01:35:27,040 --> 01:35:33,900
+And so forth. Good. Then let's take another break until 11:20.
+
+737
+01:35:35,140 --> 01:35:42,100
+And then we do our big quiz. I have prepared 15 questions and just remember there is a prize.
+
+738
+01:35:43,340 --> 01:35:48,260
+Uh, so stay tuned and I will put the menti meter thingy on here.
+
+739
+01:35:48,540 --> 01:35:55,460
+And I will also, uh, take photograph of the blackboard and put it on bright space so that you have a copy of this as well.
+
+740
+01:35:55,980 --> 01:36:04,180
+Thank you. Good. All right, then, let's start the battle for the Toblerone.
+
+741
+01:36:05,700 --> 01:36:09,340
+And, uh, so the code is on the blackboard.
+
+742
+01:36:09,980 --> 01:36:19,580
+It's also on the bright space. Uh, the link, if you want to join through that, I give you, as usual, a few moments to do so.
+
+743
+01:36:38,270 --> 01:36:42,150
+All right. Anyone who wants to join.
+
+744
+01:36:43,590 --> 01:36:48,710
+Still not there yet. Okay, then let's get started.
+
+745
+01:36:49,230 --> 01:36:53,350
+Question number one. 34.
+
+746
+01:36:54,270 --> 01:36:58,550
+There we go. 36. 37. Okay.
+
+747
+01:37:01,750 --> 01:37:05,950
+What is the outcome of the understand step of the design activity framework?
+
+748
+01:37:06,870 --> 01:37:11,350
+The brainstorm sheet. The data to be visualized. Lo fi prototype or visualization requirements?
+
+749
+01:37:27,250 --> 01:37:31,690
+Yes. So understand.
+
+750
+01:37:32,570 --> 01:37:42,850
+We just had it on the blackboard over here is the connection from the, uh, domain situation to the data and task abstraction.
+
+751
+01:37:44,930 --> 01:37:49,810
+Yeah. So you try to understand the domain situation, and as an outcome of that,
+
+752
+01:37:50,450 --> 01:38:00,370
+you have your formalized visualization requirements, your visualization problem in the form of data and task abstraction.
+
+753
+01:38:02,210 --> 01:38:05,850
+The brainstorm sheet is part of the five design sheet method.
+
+754
+01:38:06,170 --> 01:38:08,930
+And that is part of the ideate step that comes afterwards.
+
+755
+01:38:09,570 --> 01:38:20,170
+So once you have your data and task abstraction, then you want to generate the visualization, uh, the visual encoding and interaction idiom.
+
+756
+01:38:20,650 --> 01:38:26,870
+And you do this coming up with good ideas for how to do this through the five design sheet method.
+
+757
+01:38:28,310 --> 01:38:37,590
+The same goes for the lo fi prototype, right? The lo fi prototype is the outcome of the eight step so of that design sheet method for the sketch.
+
+758
+01:38:38,070 --> 01:38:43,190
+The final sketch on your final sheet that says this is what I envision the solution should look like,
+
+759
+01:38:45,230 --> 01:38:49,390
+and the data to be visualized is hopefully already there before you even get in, right?
+
+760
+01:38:49,590 --> 01:38:52,950
+That's not of your concern to get the data. Yeah.
+
+761
+01:38:53,350 --> 01:38:59,190
+So if you go to a customer, they ideally they should provide you with the data, right.
+
+762
+01:38:59,430 --> 01:39:05,470
+It's not part of the design process or anything that you have to come up with the data yourself.
+
+763
+01:39:08,470 --> 01:39:11,710
+Questions about this. Most of you knew that. That's great.
+
+764
+01:39:13,030 --> 01:39:17,150
+But then again we just spoken about it. Right. Okay.
+
+765
+01:39:18,350 --> 01:39:29,250
+Now let's see. Okay, I'll close up there.
+
+766
+01:39:30,970 --> 01:39:38,890
+Question number two. Color you.
+
+767
+01:39:39,890 --> 01:39:46,890
+What is color you? Color you is a magnitude channel a visual mark, an identity channel or contrast channel.
+
+768
+01:40:03,770 --> 01:40:09,610
+Okay. Interesting. So color you is obviously an identity channel.
+
+769
+01:40:10,690 --> 01:40:15,890
+Yeah. Red. Blue. There's nothing better or worse.
+
+770
+01:40:16,210 --> 01:40:19,530
+There is. No. Yeah. You can only match them. Yeah.
+
+771
+01:40:21,370 --> 01:40:30,420
+That's. That's all you can do in identity channel. And the same form as the shape would also be triangle, circle, cross.
+
+772
+01:40:31,220 --> 01:40:39,700
+There is no better or worse among them. Yeah. So also another identity channel magnitude channel would be the opposite to that.
+
+773
+01:40:40,100 --> 01:40:47,500
+Yeah. So that would be a channel where you actually have from which you can infer an order between the expressed values.
+
+774
+01:40:48,100 --> 01:40:52,260
+One is higher and the other one is lower. There is a magnitude encoded in this.
+
+775
+01:40:52,660 --> 01:40:57,820
+Yeah. So for example the brightness of the color that would be a magnitude channel.
+
+776
+01:40:59,460 --> 01:41:07,780
+It's definitely not a visual mark. Visual marks if you recall, are the geometric objects onto which we encode data.
+
+777
+01:41:08,340 --> 01:41:11,500
+We can have zero dimensional objects which are points.
+
+778
+01:41:12,020 --> 01:41:17,980
+Yeah. Things scatterplots. We can have one dimensional objects lines things line charts.
+
+779
+01:41:19,020 --> 01:41:25,400
+We can have two dimensional objects. Areas. Think area charts or tree maps.
+
+780
+01:41:26,080 --> 01:41:35,160
+And if you are into virtual reality and whatnot, we can also have three dimensional objects, volumes that kind of float in front of us.
+
+781
+01:41:36,720 --> 01:41:40,480
+That would be visual marks. Yeah. Color is a channel, not a mark.
+
+782
+01:41:42,320 --> 01:41:50,080
+Yes. Yes, yes.
+
+783
+01:41:50,400 --> 01:41:58,960
+That would. That would also be a channel. Yeah yeah, yeah. It's the change of the mark.
+
+784
+01:41:59,240 --> 01:42:02,520
+Right. Which again is a channel. Uh yeah. Mhm.
+
+785
+01:42:04,160 --> 01:42:09,520
+So in contrast channel I'm very happy. That's something I made up. There is no term like this.
+
+786
+01:42:10,160 --> 01:42:13,240
+Uh I'm glad I hit a sweet spot here.
+
+787
+01:42:13,960 --> 01:42:19,340
+So questions about this about color use.
+
+788
+01:42:20,420 --> 01:42:25,300
+Good. Oh! Come on. Here we go.
+
+789
+01:42:34,700 --> 01:42:40,380
+All right, Timo, since I say Timo here, I'm still looking for Timo from group number ten.
+
+790
+01:42:40,620 --> 01:42:44,540
+So if that Timo should be the same team will come back up here. I have some for you.
+
+791
+01:42:45,700 --> 01:42:49,900
+All right. All right then, let's move on.
+
+792
+01:42:52,060 --> 01:42:57,660
+Uh, yes. Question number three. You see, there is a word missing in the pyramid.
+
+793
+01:42:58,860 --> 01:43:03,020
+What is the missing term? Is it? Let's see.
+
+794
+01:43:03,580 --> 01:43:25,280
+Insight or pattern or observation or knowledge? Okay, that was too easy.
+
+795
+01:43:26,080 --> 01:43:31,720
+So yes, of course, that pyramid is famously called the d I k w pyramid.
+
+796
+01:43:32,240 --> 01:43:37,320
+So I guess I should have chosen more words with k uh. And that can only be knowledge.
+
+797
+01:43:38,240 --> 01:43:43,760
+Yeah. So data is the underlying data that we observe the values.
+
+798
+01:43:44,240 --> 01:43:48,280
+Nothing more information would then be the patterns we extract from that.
+
+799
+01:43:48,640 --> 01:43:54,960
+If we see clusters, if we see correlations, trends whatnot, that would be the information inside that data.
+
+800
+01:43:55,920 --> 01:44:03,520
+Knowledge would then be a model that explains us why these patterns are there, where they come from, what are the effects?
+
+801
+01:44:04,280 --> 01:44:17,540
+Yeah. Uh, so basically a digital twin, you could say, of the data that allows you to to kind of, uh, Interactively play around with the data.
+
+802
+01:44:17,780 --> 01:44:21,900
+What if the data wasn't as it is? What if you know the data would be different here?
+
+803
+01:44:22,180 --> 01:44:25,180
+What if I shaved off all these low values here?
+
+804
+01:44:25,420 --> 01:44:28,980
+What would that do to the clusters? What would that do to the.
+
+805
+01:44:29,580 --> 01:44:34,940
+So if the observations had been different, would I still arrive at the same information or not.
+
+806
+01:44:35,220 --> 01:44:45,740
+So you have a model of that. And then wisdom is where you have some actual knowledge say, okay, because of the ways I played around with that model,
+
+807
+01:44:46,340 --> 01:44:56,020
+I now am reasonably informed to make the following decision with respect to the real world system that the data was measuring in the beginning.
+
+808
+01:44:56,660 --> 01:45:00,500
+Yeah. So because data is just an abstraction for some real world system that we are measuring.
+
+809
+01:45:01,300 --> 01:45:07,980
+Yeah, in the same way as your grade that you will receive is just an abstraction of the actual knowledge of visualization that you have.
+
+810
+01:45:08,380 --> 01:45:11,740
+Yeah, it's imperfect, but it's the best.
+
+811
+01:45:12,020 --> 01:45:17,030
+We have good questions about this. Most of you knew that.
+
+812
+01:45:17,830 --> 01:45:21,470
+Good. All right. So that was an easy one.
+
+813
+01:45:28,270 --> 01:45:46,510
+Next one. Data wrangling is the pre-processing step for reducing the data, cleaning the data, formatting the data or accessing the data.
+
+814
+01:46:05,590 --> 01:46:09,230
+Yes. So data wrangling is mainly about cleaning the data right.
+
+815
+01:46:09,550 --> 01:46:15,850
+So in the data profiling we are looking at how to access the data.
+
+816
+01:46:16,250 --> 01:46:17,170
+How is the data formatted?
+
+817
+01:46:18,090 --> 01:46:27,170
+Which kind of, uh, I guess character encoding is being used, which kind of a number formats are used, which units are used, etc..
+
+818
+01:46:27,930 --> 01:46:34,090
+And from that, once we have understood the access modalities and how the data is formatted, then we can find out.
+
+819
+01:46:34,490 --> 01:46:39,450
+Hold on a second. Right. Based on that formatting these values don't make sense, right?
+
+820
+01:46:40,010 --> 01:46:43,010
+They should probably be missing values. And we have these missing values.
+
+821
+01:46:43,330 --> 01:46:48,650
+And then we can go into the data wrangling stage and can try to fix these missing values or
+
+822
+01:46:48,850 --> 01:46:53,650
+remove them or do something about them so that we get a data set that is as clean as possible.
+
+823
+01:46:54,330 --> 01:47:01,010
+And once we have that clean data set, we still may be left with data that is just too much to visualize.
+
+824
+01:47:02,130 --> 01:47:05,330
+If you have more data entries, then you have pixels on your screen.
+
+825
+01:47:05,970 --> 01:47:13,990
+You have an issue. So that's then where we go into the data transformation where we reduce the data, where we normalize the data.
+
+826
+01:47:14,630 --> 01:47:20,550
+Yeah. Questions about this. Okay.
+
+827
+01:47:34,910 --> 01:47:45,230
+Question number five. A good color scale is what a good color scale is.
+
+828
+01:47:45,830 --> 01:47:50,710
+Perceptual illuminant. Perceptually divergent perceptually equidistant or perceptually achromatic.
+
+829
+01:48:07,790 --> 01:48:12,450
+All right. Yes. Someone thought so.
+
+830
+01:48:12,770 --> 01:48:22,570
+Yes. Perceptually equidistant. Very good. So that was one of our main concerns that the same change in the underlying data, no matter where in.
+
+831
+01:48:22,730 --> 01:48:27,490
+That color scale will also result in the same change in terms of color.
+
+832
+01:48:28,410 --> 01:48:35,050
+Yeah. So if it changes from one color you to a different color you, then that should be the case everywhere for the same delta.
+
+833
+01:48:36,370 --> 01:48:45,170
+And if it doesn't, if it just changes from one shade of something to another shade of something, then that should also be the case everywhere.
+
+834
+01:48:45,970 --> 01:48:52,250
+So that's perceptual equidistant. And uh, the others are just made up.
+
+835
+01:48:53,130 --> 01:48:56,930
+There is, uh, nothing really to explain about them.
+
+836
+01:48:57,730 --> 01:49:03,610
+Questions. All right.
+
+837
+01:49:11,260 --> 01:49:17,860
+Good. Question.
+
+838
+01:49:18,380 --> 01:49:26,620
+Number six. Adjusting the chart to better support the task increases its expressiveness.
+
+839
+01:49:27,860 --> 01:49:30,940
+Is effusive ness, its effectiveness or perceptiveness?
+
+840
+01:49:46,580 --> 01:49:54,460
+All right. Yes. So effectiveness is the usefulness of the chart right.
+
+841
+01:49:54,820 --> 01:50:01,820
+And if you better support the task, if you have a visualization that is like really well geared towards comparison,
+
+842
+01:50:02,740 --> 01:50:10,320
+because that's what your reader wants to do or that's what you want them to do with the data in this chart, then that increases its effectiveness.
+
+843
+01:50:12,480 --> 01:50:16,480
+Expressiveness is how truthful to the underlying data it is.
+
+844
+01:50:16,800 --> 01:50:26,520
+It has nothing to do with the task, and effusive ness and perspective ness are just words I threw in their questions.
+
+845
+01:50:27,720 --> 01:50:31,320
+We've been talking about this on the blackboard before, so it's not a huge surprise.
+
+846
+01:50:32,000 --> 01:50:40,560
+Hopefully. All right, so whenever you see task, you should immediately think effectiveness.
+
+847
+01:50:41,840 --> 01:50:50,040
+Whenever you see data you should immediately think expressiveness. Yeah that's kind of the connection to have there.
+
+848
+01:50:52,640 --> 01:51:10,660
+Good. How did the Apple stock price change from ten years ago to today?
+
+849
+01:51:11,420 --> 01:51:16,820
+Is that a comparison task, a synoptic task, an inverse comparison task, or an inverse lookup task?
+
+850
+01:51:33,100 --> 01:51:37,180
+Oh well done. Really well done. Good. Yes.
+
+851
+01:51:37,620 --> 01:51:47,260
+Of course. So why is it a comparison task? Because it goes from the data context potato into the data content potato.
+
+852
+01:51:47,820 --> 01:51:51,580
+So in the data context we have today as one reference.
+
+853
+01:51:53,500 --> 01:51:59,540
+And we have ten years ago from today, whatever date that was as another reference for both of these.
+
+854
+01:52:00,220 --> 01:52:04,320
+We then look up the values the stock prices in the data content.
+
+855
+01:52:05,120 --> 01:52:10,120
+And once we have these stock prices, then we compare the two to see how do they relate to each other.
+
+856
+01:52:12,560 --> 01:52:16,280
+So comparison task inverse comparison task would be the other way around.
+
+857
+01:52:17,240 --> 01:52:24,040
+Yeah. Where I look up to stock prices and I ask myself, okay, from this stock price to this stock price,
+
+858
+01:52:26,280 --> 01:52:30,280
+how do the dates relate to each other when they were observed? Yeah.
+
+859
+01:52:30,560 --> 01:52:35,240
+So I look from the potato of the data content into the potato of the data context.
+
+860
+01:52:36,160 --> 01:52:37,720
+It is definitely not a synoptic task.
+
+861
+01:52:38,520 --> 01:52:44,440
+Synoptic task, as you recall, is about subsets of data, not about individual data items or individual observations.
+
+862
+01:52:45,520 --> 01:52:51,200
+And it's not an inverse lookup task. Inverse lookup task would be just for one stock value.
+
+863
+01:52:51,880 --> 01:52:55,200
+We look what was the date when this stock value was observed.
+
+864
+01:52:56,640 --> 01:53:00,800
+That would be the inverse lookup task. Questions about this.
+
+865
+01:53:03,320 --> 01:53:07,960
+I'm very happy with this result. 25. That's good. That's great. Really good.
+
+866
+01:53:08,160 --> 01:53:13,360
+Yes. Why is that?
+
+867
+01:53:13,640 --> 01:53:18,040
+No it is. Yes it is.
+
+868
+01:53:19,920 --> 01:53:22,240
+Yes. So the. Yes. Exactly.
+
+869
+01:53:22,800 --> 01:53:33,560
+So that's that's I think the example in the lecture that I gave for the inverse comparison task would be if, uh, uh, take the uh,
+
+870
+01:53:34,040 --> 01:53:46,880
+when Apple stock price first hit $100 and when it then first hit double that, how much time, uh, kind of passed between these two points.
+
+871
+01:53:47,200 --> 01:53:51,360
+So you have to look up 100 and double that 200.
+
+872
+01:53:52,160 --> 01:53:55,480
+You look into the reference. Okay. First time it happened, that was this date.
+
+873
+01:53:55,840 --> 01:54:00,240
+First time this happened was that date. And then you compare the two to kind of see how they relate to each other.
+
+874
+01:54:01,080 --> 01:54:04,400
+Yeah I know. Absolutely. You can do that.
+
+875
+01:54:06,240 --> 01:54:09,960
+More questions. Good.
+
+876
+01:54:17,840 --> 01:54:23,800
+All right. You'll see a shot there on the side.
+
+877
+01:54:24,240 --> 01:54:28,760
+And the question is. What short is this?
+
+878
+01:54:32,200 --> 01:54:36,680
+Is this a heat map? A missingness map. A matrix plot or tabular plot?
+
+879
+01:54:54,600 --> 01:55:04,200
+Okay, yes. So that's a missingness map, right? So in the pre-processing lecture, I showed you this map where we basically color code, uh,
+
+880
+01:55:04,560 --> 01:55:12,000
+all the items that are missing, and then you can make, uh, an easy distinction, say, okay, these whatever.
+
+881
+01:55:12,400 --> 01:55:17,040
+This is there, uh, what is that? Six, six different attributes.
+
+882
+01:55:17,720 --> 01:55:24,480
+I can't really see it even with my glasses, uh, that have like the rows where they are almost colored in almost all red.
+
+883
+01:55:24,800 --> 01:55:31,040
+Right. That means we have barely any observations there, so we might as well just drop these rows.
+
+884
+01:55:31,840 --> 01:55:37,520
+And then you have a couple of columns where you also have a lot of observations missing.
+
+885
+01:55:37,880 --> 01:55:43,880
+So you see here these orange stripes. Uh and you would probably also want to remove these records.
+
+886
+01:55:44,760 --> 01:55:50,680
+Yeah. In the version that I showed you, it was a little better organized because they did the sorting right.
+
+887
+01:55:50,920 --> 01:55:56,720
+They sorted all the data records with, uh, high numbers of missing values to one end and all the,
+
+888
+01:55:57,360 --> 01:56:01,440
+uh, attributes with, uh, a lot of value is missing to the other end.
+
+889
+01:56:01,720 --> 01:56:07,080
+And then you had these, uh, regions into which the missingness plot was kind of divided.
+
+890
+01:56:08,040 --> 01:56:13,760
+Yeah, but nevertheless, a missingness map. Uh, yeah.
+
+891
+01:56:14,320 --> 01:56:18,960
+Questions about this. Good.
+
+892
+01:56:30,880 --> 01:56:34,320
+All right. Question number nine.
+
+893
+01:56:40,200 --> 01:56:49,840
+To sample 1000 EU students proportionally across faculties, you use stratified sampling, uniform sampling, random sampling or quota sampling.
+
+894
+01:57:02,240 --> 01:57:06,760
+Yes. So stratified sampling is the right answer here.
+
+895
+01:57:07,320 --> 01:57:10,600
+And the key term is here proportionally. Right.
+
+896
+01:57:10,960 --> 01:57:14,200
+So, uh, we have the different faculties.
+
+897
+01:57:15,280 --> 01:57:21,360
+We know, like the percentage of the student body that each faculty makes up.
+
+898
+01:57:21,560 --> 01:57:27,760
+And we want within our sample of a thousand students to have the exact same makeup, the exact same percentages.
+
+899
+01:57:29,640 --> 01:57:41,080
+So what we do is we then take our thousand students and we stratify them up ahead and say, okay, we need whatever it is, 250 students from that,
+
+900
+01:57:41,280 --> 01:57:49,440
+and we need 150 students from tech, and we need 300 students from health, and we need another 300 students from BS or whatnot.
+
+901
+01:57:49,840 --> 01:57:53,920
+Right. And then you go out and you sample these 300, 150,
+
+902
+01:57:54,760 --> 01:58:04,040
+250 students individually so that in some they make up the 1000 and they are exactly proportional to the underlying distribution of these faculties.
+
+903
+01:58:05,680 --> 01:58:13,640
+When you use random uniform sampling, you would also get there, but only kind of in a roundabout way.
+
+904
+01:58:14,400 --> 01:58:19,960
+Yeah. So if you sample from the whole student population, a thousand students,
+
+905
+01:58:20,840 --> 01:58:28,200
+you would probably also get a number of students that is close to being proportional but not exactly proportional.
+
+906
+01:58:29,760 --> 01:58:38,080
+Yeah. And quota sampling is where you no longer want necessarily proportionality, but where you look at fulfilling a particular quota,
+
+907
+01:58:38,880 --> 01:58:46,120
+say, okay, out of these 1000 students, I want 500 to be male, 500 to be female for whatever reasons.
+
+908
+01:58:47,840 --> 01:58:54,520
+Yeah. And I gave you one, um, example for the use of quota sampling.
+
+909
+01:58:55,040 --> 01:59:00,120
+And that is if you want to do statistical analysis also over minorities.
+
+910
+01:59:01,840 --> 01:59:11,400
+And if you would sample, uh, proportionally, then you would only have 1 or 2 of, uh, certain minorities in your sample.
+
+911
+01:59:11,760 --> 01:59:17,560
+And that's not good enough to make any statistically significant observation over them.
+
+912
+01:59:18,040 --> 01:59:28,430
+So to say, okay, I want to sample proportionally, but in each sub cohort there should be at least I don't know, 10 or 15.
+
+913
+01:59:29,080 --> 01:59:34,480
+Yeah. There's kind of a minimum that needs to be there, a quota that needs to be fulfilled.
+
+914
+01:59:36,000 --> 01:59:41,600
+Questions about this. All right.
+
+915
+01:59:55,880 --> 02:00:06,120
+Question number ten. Which stage of the design activity framework yields hi fi mockups or prototypes that deploy stage,
+
+916
+02:00:06,520 --> 02:00:26,880
+the ideate stage, the implement stage, or the mic stage? Very good.
+
+917
+02:00:27,080 --> 02:00:32,560
+Yes. So the idea stage.
+
+918
+02:00:33,520 --> 02:00:36,920
+This is where we get low fi mockups from. Yeah.
+
+919
+02:00:37,360 --> 02:00:45,600
+Think five design sheets method. Out of the five design sheets comes a sketch that is a low fi mock up of your visualization.
+
+920
+02:00:47,560 --> 02:00:52,400
+Then comes the make stage. This is where you implement a little prototype without a lot of effort,
+
+921
+02:00:52,920 --> 02:00:59,840
+just to kind of have something interactive that you can already throw at the user to kind of see what comes back and whether they like it.
+
+922
+02:01:00,440 --> 02:01:04,480
+That's the main stage. And then comes the deploy stage.
+
+923
+02:01:05,200 --> 02:01:08,840
+Out of the deploy stage comes the finished visualization.
+
+924
+02:01:09,440 --> 02:01:17,160
+It's no longer a prototype. Now that's the finished software. And there is no implement stage in the design activity framework.
+
+925
+02:01:19,520 --> 02:01:25,760
+Questions. Good.
+
+926
+02:01:33,120 --> 02:01:37,680
+Good. Shaking things up there. Little. That's good. All right.
+
+927
+02:01:38,480 --> 02:01:46,040
+Question number 11. Last observation carried forward.
+
+928
+02:01:48,200 --> 02:01:53,240
+That is a clustering method. Sampling method an imputation method or an interpolation method.
+
+929
+02:02:10,600 --> 02:02:16,760
+Okay, so last observation carried forward does not interpolate anything.
+
+930
+02:02:17,600 --> 02:02:18,280
+It just takes.
+
+931
+02:02:19,880 --> 02:02:28,840
+If I'm if I'm missing a sensor reading at a particular point, it just carries forward the last sensor reading I have and uses that instead.
+
+932
+02:02:29,920 --> 02:02:33,640
+The next one. Oh still no new value. Oh well, I still use the old one.
+
+933
+02:02:33,960 --> 02:02:38,240
+Oh, still no new value. I still use the old one. Oh. Finally a new value came and then I used that new value.
+
+934
+02:02:38,880 --> 02:02:45,240
+Yeah. So last observation carried forward. Yeah. Think again about the extent the validity of the data.
+
+935
+02:02:45,600 --> 02:02:53,040
+They say the data value the the reading is valid until the next valid measurement comes in.
+
+936
+02:02:55,360 --> 02:02:59,570
+Yeah. That's last observation carried forward. And that's an imputation method.
+
+937
+02:03:00,010 --> 02:03:04,730
+So whenever you're missing a value, you're just using the last value that you had.
+
+938
+02:03:06,250 --> 02:03:14,530
+Interpolation would mean that you are taking the last value you had and the next value that you get, and then you interpolate between them.
+
+939
+02:03:15,370 --> 02:03:18,370
+Kind of formatting average or something like this, and then use that instead.
+
+940
+02:03:19,250 --> 02:03:26,250
+Yeah, but that's not what we're doing here. We're not interpolating. It's not a sampling method and it's not a clustering method.
+
+941
+02:03:27,890 --> 02:03:35,890
+Questions about this. Already.
+
+942
+02:03:46,330 --> 02:03:59,170
+Next one. Question number 12. What is contrast by the way is contrast a Gestalt principle a difference in color.
+
+943
+02:03:59,490 --> 02:04:19,570
+You a difference in luminance or difference in saturation. Yeah, exactly.
+
+944
+02:04:21,410 --> 02:04:28,930
+So it's definitely not a gestalt principle, right? Style principles are about showing that things belong together, that they are grouped.
+
+945
+02:04:30,170 --> 02:04:33,410
+Yeah. And contrast. It's already in the term. Right.
+
+946
+02:04:33,610 --> 02:04:40,570
+It's about setting things apart from each other. So difference in color you also not contrast.
+
+947
+02:04:41,970 --> 02:04:46,050
+Difference in saturation. Alternate contrast. Contrast is the difference in luminance.
+
+948
+02:04:46,610 --> 02:04:50,490
+So you have a color with a high luminance and a color with a low luminance.
+
+949
+02:04:51,170 --> 02:04:56,890
+Yeah. Meaning one that appears to us as bright and one that appears to us as dark.
+
+950
+02:04:57,530 --> 02:05:03,250
+They would then be contrasting colors. Questions about this.
+
+951
+02:05:03,530 --> 02:05:07,210
+Most of you knew that. Yeah.
+
+952
+02:05:15,650 --> 02:05:19,090
+No, there is a it's a definition. Contrast is defined as a different illuminance.
+
+953
+02:05:20,610 --> 02:05:27,450
+There is, uh, no other way around it. Yes, there may be the colloquial use of the term contrast, but that's not how we use it here.
+
+954
+02:05:27,730 --> 02:05:31,170
+Right. Contrast means one very specific thing. Yeah.
+
+955
+02:05:31,650 --> 02:05:40,810
+And that is difference in luminance. If you look at the slides again also about the background foreground contrast and how to actually measure that.
+
+956
+02:05:41,370 --> 02:05:44,570
+That's always about the luminance of these colors huh.
+
+957
+02:05:45,450 --> 02:05:49,650
+Yeah. So that is I mean that's why we're doing this here.
+
+958
+02:05:49,810 --> 02:05:53,130
+Right. This would be the expected answer at the exam. Boom.
+
+959
+02:05:53,530 --> 02:05:57,650
+Done. Next question. Right. Uh, yes.
+
+960
+02:06:01,090 --> 02:06:05,570
+More questions. All right.
+
+961
+02:06:13,250 --> 02:06:18,930
+What is luminance, by the way? Yeah.
+
+962
+02:06:23,730 --> 02:06:26,850
+No. No, almost.
+
+963
+02:06:27,450 --> 02:06:34,290
+But no. Lumens is the perceived brightness of a color.
+
+964
+02:06:35,450 --> 02:06:43,370
+Yeah. So I gave you these examples that we have two colors that have exactly the same brightness values, yellow and blue.
+
+965
+02:06:43,810 --> 02:06:47,330
+But still the blue appears to our eye as darker as the yellow.
+
+966
+02:06:48,690 --> 02:07:03,890
+Yeah, that's the perceived brightness. I would also count it if you said if I put the color image on a photocopier and turned it into grayscale.
+
+967
+02:07:05,250 --> 02:07:12,730
+Then that's luminance, right? That grayscale is the amount of luminance in each color.
+
+968
+02:07:15,490 --> 02:07:22,610
+Good. Then. Question number 13.
+
+969
+02:07:26,570 --> 02:07:31,890
+Which of these is not an imputation method? Linear interpolation.
+
+970
+02:07:33,010 --> 02:07:36,850
+Use of mean value. Pairwise substitution or linear regression.
+
+971
+02:07:58,090 --> 02:08:09,130
+So Imputation means that we have a missing value, and we somehow want to fill in another value for it.
+
+972
+02:08:10,170 --> 02:08:19,890
+Linear interpolation is one way to impute it. Now we take we take the value to the left of it and the value to the right of it.
+
+973
+02:08:20,130 --> 02:08:26,050
+We average them and then we use that average right. It's the same as use of mean value by the way.
+
+974
+02:08:28,810 --> 02:08:32,410
+If you take the mean value as the mean value between the two neighboring ones.
+
+975
+02:08:32,730 --> 02:08:38,170
+Right. You could also use the mean value of the overall data set and use that to impute linear regression.
+
+976
+02:08:39,690 --> 02:08:44,930
+Another imputation method I showed you here, you compute the regression line for the data.
+
+977
+02:08:45,610 --> 02:08:50,610
+And then whenever an observation is missing, you just use the value from the regression line.
+
+978
+02:08:52,090 --> 02:08:55,490
+Yeah. So that's for pairwise you have you have x and you have y.
+
+979
+02:08:56,010 --> 02:09:02,970
+If you are missing x then you just look for the same Y and fill in the x on the regression line.
+
+980
+02:09:03,570 --> 02:09:10,090
+If you have the missing y but you have x given, then you look for the x and you'll read off the y and you use that.
+
+981
+02:09:10,290 --> 02:09:14,810
+Yeah. So you kind of use one variable to kind of compute what the other should be.
+
+982
+02:09:16,970 --> 02:09:22,290
+You make a. Does that make sense. Yeah. Good. So that's the linear regression.
+
+983
+02:09:23,450 --> 02:09:28,810
+And there is no such thing as pairwise substitution. There is only pairwise deletion.
+
+984
+02:09:30,050 --> 02:09:35,210
+And pairwise deletion is an amputation method, not an imputation method.
+
+985
+02:09:35,490 --> 02:09:43,290
+So that's about removing data items. So those 11 of you you were really on top of your game here.
+
+986
+02:09:43,690 --> 02:09:54,490
+All really lucky questions. All right let's see where am I here.
+
+987
+02:10:02,330 --> 02:10:05,410
+Good, I think. Two more questions. Question number 14.
+
+988
+02:10:10,530 --> 02:10:14,010
+Completion items. Mantra over. First something something.
+
+989
+02:10:14,370 --> 02:10:17,650
+And then details on demand. Zoom and pan. Zoom and filter.
+
+990
+02:10:18,210 --> 02:10:41,850
+Drill down or explore further. Over your first zoom and filter details on demand.
+
+991
+02:10:43,210 --> 02:10:46,690
+You need to know that in your sleep, right when I wake you up at night.
+
+992
+02:10:47,290 --> 02:10:50,970
+Schneiderman mantra. You're like. Overview. First, zoom and filter details on demand.
+
+993
+02:10:51,290 --> 02:10:56,250
+Right? And then we can start discussing what does that actually mean and focus on context and overview in detail.
+
+994
+02:10:56,730 --> 02:11:01,610
+Right. But this is like I mean there's a reason why it's called a mantra, right?
+
+995
+02:11:02,050 --> 02:11:10,210
+It's a it's like at the, at the foundation of almost all visualization systems out there.
+
+996
+02:11:11,370 --> 02:11:14,370
+And as I've shown you also other UIs.
+
+997
+02:11:15,210 --> 02:11:20,090
+Yeah. Like the, uh, PowerPoint there with the overview and the details and so forth.
+
+998
+02:11:21,050 --> 02:11:25,370
+Questions about this. Mhm.
+
+999
+02:11:33,290 --> 02:11:44,610
+And final question. Not sure if metal can still be beaten there in histograms.
+
+1000
+02:11:46,450 --> 02:11:49,810
+The bars can be reordered.
+
+1001
+02:11:50,730 --> 02:11:57,810
+Should be spaced 50 to 75% of the bandwidth, can be cut on the y axis, or should correspond to the same bin sizes.
+
+1002
+02:12:09,730 --> 02:12:17,530
+Yes of course. So of course in histogram you cannot reorder the bars because uh,
+
+1003
+02:12:18,010 --> 02:12:23,770
+the x axis is actually a quantitative axis and the bars have an inherent order to them.
+
+1004
+02:12:23,970 --> 02:12:34,890
+You cannot take them out of order because it is a quantitative axis that you have only cut into slices where one of these bins end,
+
+1005
+02:12:35,370 --> 02:12:40,690
+the next one starts. So there should also be no space in between the bars.
+
+1006
+02:12:41,690 --> 02:12:47,450
+You only do this for bar graphs, not for histograms. You can definitely not cut the y axis.
+
+1007
+02:12:48,050 --> 02:12:51,810
+Whoever put this there please, you know, seek help. Come. Come to the office.
+
+1008
+02:12:52,130 --> 02:12:58,410
+Our we need to discuss this, uh, and should correspond to the same bin sizes, of course.
+
+1009
+02:12:58,970 --> 02:13:02,210
+Right. So otherwise you're comparing apples with oranges. Yeah.
+
+1010
+02:13:04,530 --> 02:13:09,330
+All right. So let's see where we are here.
+
+1011
+02:13:10,210 --> 02:13:13,930
+Oh, look at that. Oh, medal.
+
+1012
+02:13:14,330 --> 02:13:21,010
+Who's medal? Over there. Congratulations. So I'll, uh.
+
+1013
+02:13:21,290 --> 02:13:26,210
+I'll give it to you. Otherwise, I have to cut and blur the faces. And it's always a, uh, with the GDPR.
+
+1014
+02:13:26,850 --> 02:13:31,010
+Things on these video recordings are ridiculous. Uh, but, yeah, I will get up to you.
+
+1015
+02:13:31,170 --> 02:13:37,410
+So thank you very much. I hope you have now a good idea over the first half of the semester.
+
+1016
+02:13:38,930 --> 02:13:44,050
+Um, and then we're going to talk about the exam a little more on Wednesday.
+
+1017
+02:13:45,050 --> 02:13:52,090
+And if you have time already before Wednesday, uh, click that link for the mid-course evaluation and put in a bit of feedback.
+
+1018
+02:13:52,930 --> 02:13:58,370
+That would be really helpful. Thank you very much. And of course, office hours are open later once I'm back in the office.
+
+1019
+02:13:58,930 --> 02:13:59,210
+Bye bye.
+

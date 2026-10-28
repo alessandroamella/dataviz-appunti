@@ -1,0 +1,2437 @@
+1
+00:00:00,400 --> 00:00:03,640
+[Auto-generated transcript. Edits may have been applied for clarity.]
+All right. So welcome to today's today's session.
+
+2
+00:00:04,960 --> 00:00:17,680
+Uh, 15 minutes later, uh, the plan for today, as I mentioned on Monday, will be that we are briefly talking about the mid-course evaluation.
+
+3
+00:00:19,800 --> 00:00:22,960
+We have some chance to give some additional input, if you like, to.
+
+4
+00:00:23,520 --> 00:00:28,400
+And then we are going to talk about Jimmy again. So Jimmy is going to haunt us for the rest of the semester.
+
+5
+00:00:29,520 --> 00:00:32,080
+Uh, and his ice cream trucks. Uh, no.
+
+6
+00:00:32,360 --> 00:00:42,400
+But, uh, we are going to, uh, look at the models that I've put on the blackboards in lecture number seven right before the fall break,
+
+7
+00:00:42,800 --> 00:00:48,640
+and revisit them and see how they would have helped us if we had them at our disposal already.
+
+8
+00:00:49,720 --> 00:00:53,040
+Uh, in the first session when we were trying to help out.
+
+9
+00:00:53,280 --> 00:00:56,760
+Three. So that's the plan for today.
+
+10
+00:00:58,480 --> 00:01:02,140
+Then, uh, let's get started again. Of course.
+
+11
+00:01:02,380 --> 00:01:13,660
+Evaluation first. So just to give you a little bit of the statistics, um, we had over all 111 students in this course.
+
+12
+00:01:14,580 --> 00:01:17,740
+Out of these students, 13 have withdrawn from this course.
+
+13
+00:01:18,700 --> 00:01:26,100
+Uh, to each and every individual, I have written an email asking, you know, is everything okay?
+
+14
+00:01:26,900 --> 00:01:30,100
+Uh, did I say anything wrong? Uh, whatever.
+
+15
+00:01:30,620 --> 00:01:34,620
+Right. I mean, just to to kind of get the feel, uh, three of them have responded.
+
+16
+00:01:35,940 --> 00:01:42,260
+Uh, two of them have visa issues, and I will not be able to continue their studies here in Denmark.
+
+17
+00:01:42,860 --> 00:01:50,020
+And one of them thought that this course was more of a life science course, and was somehow surprised that it was so.
+
+18
+00:01:50,780 --> 00:01:55,780
+Okay. And for the other ten, I don't know. So we are currently at 98 students.
+
+19
+00:01:56,420 --> 00:02:00,040
+That is Also the number of students that have signed up for the exams.
+
+20
+00:02:00,520 --> 00:02:04,120
+So there is no student missing, which is a first this year.
+
+21
+00:02:04,880 --> 00:02:07,880
+Usually that's digits of students who I have no idea.
+
+22
+00:02:08,280 --> 00:02:14,000
+They don't respond to emails. They are not in class this year are 98 students are accounted for.
+
+23
+00:02:14,880 --> 00:02:24,480
+Uh that's wonderful. In terms of attendance, um, the lectures are around about 40 students attending in person,
+
+24
+00:02:25,440 --> 00:02:31,280
+plus minus five, depending on, I guess, uh, different obligations you may have.
+
+25
+00:02:32,400 --> 00:02:41,800
+Uh, and, uh, that also includes zoom. And then I have another round about 20 students plus minus five who are watching the lecture recordings.
+
+26
+00:02:43,640 --> 00:02:55,320
+So if I assume that these plus minus five are the students who sometimes show up or not and then watch the recordings, if I add this together,
+
+27
+00:02:56,000 --> 00:03:04,190
+I still have round about 30 students that are unaccounted for that seem not to follow the lectures or watch the recordings.
+
+28
+00:03:05,670 --> 00:03:11,750
+I don't know what to say or to do about those, but that's just what it is.
+
+29
+00:03:13,830 --> 00:03:17,030
+Um, you see that? Uh.
+
+30
+00:03:19,550 --> 00:03:30,510
+Here are the course evaluations from this year. For 2026, only 15 students out of our 100 or 98 students, uh, chose to complete those.
+
+31
+00:03:30,910 --> 00:03:34,870
+So I'm not sure how statistically significant these results are.
+
+32
+00:03:35,550 --> 00:03:44,110
+The past years have been much more favorable in that sense. Um, so we have to take the numbers with a little bit of with a little grain of salt.
+
+33
+00:03:44,430 --> 00:03:54,850
+But, uh, 73% of students said they attend the lecture every week, which I guess, uh, kind of.
+
+34
+00:03:55,330 --> 00:03:58,330
+Yeah, exactly. The 30 students? 30%.
+
+35
+00:03:59,770 --> 00:04:05,890
+Uh, as a but then again, this is heavily biased, I guess, because it's only the students who actually attend two thirds of fill it up.
+
+36
+00:04:07,570 --> 00:04:10,730
+Um, at least we are roughly on par with the previous years.
+
+37
+00:04:11,050 --> 00:04:15,410
+You can also see here how happy everyone was after Covid to return.
+
+38
+00:04:16,250 --> 00:04:19,850
+Uh, so there's a yeah, that's been Peter a little, which is a shame.
+
+39
+00:04:20,570 --> 00:04:28,730
+Uh, it was good times. Good times. All right. General observations from, uh, the mid-course evaluation.
+
+40
+00:04:29,810 --> 00:04:38,770
+Uh, overall, there was a lot of positive feedback. Uh, which I'm grateful for because, uh, I need that to balance out the negative feedback.
+
+41
+00:04:39,130 --> 00:04:43,130
+Right? If I only see negative feedback, I might actually change something that works for most people.
+
+42
+00:04:44,010 --> 00:04:47,370
+Uh, so it's good to also state what actually works for you.
+
+43
+00:04:48,050 --> 00:04:53,230
+Uh, so that there is not this one lone voice that says I the quizzes are the worst thing ever, I never.
+
+44
+00:04:53,830 --> 00:05:00,870
+Don't do this ever again. Right. And then I actually believe that, uh, so you need to also put the positive in.
+
+45
+00:05:01,190 --> 00:05:06,710
+And you did. Uh, there were a lot of criticism on points over which I have no agency.
+
+46
+00:05:09,110 --> 00:05:16,350
+Um, I do not plan this lecture where it lies time wise or in the in the week.
+
+47
+00:05:17,390 --> 00:05:22,670
+Uh, actually, I have so little agency over this that, uh, actually.
+
+48
+00:05:25,310 --> 00:05:34,390
+So they asked me, I think, in September to fix the course description for next Hall's visualization lecture,
+
+49
+00:05:35,270 --> 00:05:41,710
+which means that this feedback I've gotten here and the feedback you will give me at the end of the semester,
+
+50
+00:05:42,590 --> 00:05:49,230
+has no chance at all to be reflected anymore in the course that I run next fall, only in two years from now.
+
+51
+00:05:49,590 --> 00:05:53,170
+And that's kind of the lead time we we look at here.
+
+52
+00:05:53,610 --> 00:05:56,610
+Yeah. Uh, there are other issues.
+
+53
+00:05:57,090 --> 00:05:59,730
+Technical issues. Some of them are my fault.
+
+54
+00:06:00,570 --> 00:06:07,250
+I thank you for bearing with me and my, you know, uh, attempts to be, uh, digitally sovereign and, uh, run on Linux.
+
+55
+00:06:08,210 --> 00:06:11,570
+Uh, which I think also adds to the entertainment value of this lecture.
+
+56
+00:06:12,650 --> 00:06:17,090
+Um, but also there are technical limitations to what this room can offer.
+
+57
+00:06:18,090 --> 00:06:26,650
+Uh, and there are legal restrictions in terms of GDPR, etc., of what I can and cannot record in these to sessions and so forth.
+
+58
+00:06:27,050 --> 00:06:34,610
+Right. So I understand and I try to make videos available as best as possible and to the limit that I'm allowed to do that.
+
+59
+00:06:36,970 --> 00:06:47,170
+Um, there were actually criticism on points where I said, I'm totally missing this or that feature in the lecture, which, uh, well, it's it's coming.
+
+60
+00:06:47,810 --> 00:06:51,910
+You know, you're missing something. that's. We only have five hours per week.
+
+61
+00:06:52,750 --> 00:06:57,350
+Uh, so I cannot just put everything in that front. We have still a couple of weeks.
+
+62
+00:06:57,670 --> 00:07:02,510
+And what you are missing is, is on the menu. Uh, just wait a little longer, but that's great.
+
+63
+00:07:02,750 --> 00:07:06,430
+So you are eager to to learn and, uh, and get more input.
+
+64
+00:07:07,590 --> 00:07:12,630
+There was some criticism that I actually didn't take as anything negative, but that was quite positive.
+
+65
+00:07:13,150 --> 00:07:17,430
+There were people who said, uh, for example, the reading material doesn't do anything for me.
+
+66
+00:07:17,830 --> 00:07:22,190
+I find the lectures much more informative and they tell me everything I need to know.
+
+67
+00:07:22,950 --> 00:07:27,630
+Uh. That's fine. That is absolutely fine, right? That's the way it is intended.
+
+68
+00:07:28,510 --> 00:07:33,030
+If you need, I guess, an additional perspective. The reading material is there.
+
+69
+00:07:33,710 --> 00:07:40,390
+It gives you a little more depth on some of the points. Um, but different students learn differently.
+
+70
+00:07:41,150 --> 00:07:51,690
+Some like to read texts and learn from books. Others like to be a class and others are very comfortable with, uh, lecture videos, uh, and so forth.
+
+71
+00:07:52,010 --> 00:07:56,610
+Right. So you just cherry pick what works for you. I'm just offering you a broad range of things.
+
+72
+00:07:57,490 --> 00:08:00,770
+And that is not anything that I necessarily consider negative.
+
+73
+00:08:01,770 --> 00:08:06,290
+Yeah, but not everything is valuable to the same level for you.
+
+74
+00:08:06,610 --> 00:08:13,410
+Yeah. Caters to different students in different situations. And there is, of course the usual.
+
+75
+00:08:14,130 --> 00:08:20,650
+Yeah. The criticism on both ends. So of course the opinions voiced follow a normal distribution.
+
+76
+00:08:21,690 --> 00:08:26,850
+So I have a few voices that say that there are there will be increases.
+
+77
+00:08:27,410 --> 00:08:30,490
+We need more. And then I have other words that say there are way too many quizzes.
+
+78
+00:08:30,930 --> 00:08:35,970
+We need less. And then I have the big bulge in the middle that says it's actually quite.
+
+79
+00:08:36,330 --> 00:08:39,850
+Yeah. So, uh, kind of balanced out. All right.
+
+80
+00:08:40,250 --> 00:08:45,130
+Just a few things maybe for you to understand. Uh, also for the final course evaluation.
+
+81
+00:08:46,560 --> 00:08:51,800
+Uh course design is a multi criteria optimization problem.
+
+82
+00:08:55,440 --> 00:08:59,800
+The optimal solution, which is of course a corner case,
+
+83
+00:09:00,120 --> 00:09:10,080
+would be that you have an individual tutor that helps you 24 over seven with your data visualization, uh, teaching and learning.
+
+84
+00:09:11,040 --> 00:09:16,160
+Yeah, that is of course not feasible with the resources the department gives me.
+
+85
+00:09:16,840 --> 00:09:22,480
+Yeah, I cannot hire as many K students. And even if I did, uh, they don't have as many hours in the day.
+
+86
+00:09:22,760 --> 00:09:29,000
+Maybe in the future with AI, this is going to change and we can actually offer you something along these individual tutor.
+
+87
+00:09:29,480 --> 00:09:39,440
+But for now you have to make do with me. And the department pays me a certain number of hours that are allotted to run this course.
+
+88
+00:09:39,960 --> 00:09:43,160
+And I have to make the most out of these hours.
+
+89
+00:09:43,960 --> 00:09:53,700
+Yeah. Um, so basically that's what I'm evaluated at the end of how well I use these hours to teach you.
+
+90
+00:09:53,860 --> 00:09:56,980
+Data visualization as evidenced by the exam grades.
+
+91
+00:09:59,940 --> 00:10:06,620
+So, uh, there is there is a certain limit to what is possible.
+
+92
+00:10:07,820 --> 00:10:11,500
+And within that limit, I try my best.
+
+93
+00:10:12,380 --> 00:10:19,540
+Yeah. Whether I have to bribe you with chocolate, whether I have to make a snarky comment here or there,
+
+94
+00:10:19,980 --> 00:10:24,300
+which may not feel comfortable in the moment, but you definitely remember during the exam.
+
+95
+00:10:25,140 --> 00:10:33,780
+Yeah, that you do not talk about your feelings, but that you talk about first principles of why a visualization is good or bad, etc..
+
+96
+00:10:34,460 --> 00:10:41,500
+Right. That is what what my job here is. The second fact is that this course is very heterogeneous.
+
+97
+00:10:42,180 --> 00:10:45,040
+So we have I mentioned that already? The introductory lecture.
+
+98
+00:10:45,400 --> 00:10:52,560
+We have students here from a broad range of study programs, and I'm trying to cater to all of them to the degree possible.
+
+99
+00:10:53,320 --> 00:11:01,000
+Yeah, I think it's one of the strengths of these courses because, uh, it gives us a lot of different opinions and perspectives, different projects.
+
+100
+00:11:02,160 --> 00:11:10,040
+Uh, and that's fine. Yeah. So if you are a biologist and now after, you know, in week eight,
+
+101
+00:11:10,840 --> 00:11:18,000
+you finally figured out what this thing is that your team keeps talking about all the time and you maybe even manage to do your first commit.
+
+102
+00:11:18,680 --> 00:11:26,200
+That is wonderful. Yeah. Uh, and I fully acknowledge this, and I find it great that you take this course and that.
+
+103
+00:11:26,400 --> 00:11:31,200
+Yeah. You just started learning from a different starting point then the CS students in the course.
+
+104
+00:11:31,600 --> 00:11:38,680
+Right. So when you take the exam, usually one of my first question is which study program are you in?
+
+105
+00:11:38,800 --> 00:11:43,220
+So that I can kind of adjust a little to that because I know that, you know,
+
+106
+00:11:43,620 --> 00:11:46,380
+we are all starting at different points and bringing in different perspectives.
+
+107
+00:11:49,460 --> 00:11:53,340
+The third fact is, um, yeah, I already mentioned the normal distribution.
+
+108
+00:11:54,180 --> 00:12:03,740
+And the fourth fact is, and that's actually an interesting conundrum, that the better I make the course, uh, the less it is attended.
+
+109
+00:12:05,740 --> 00:12:09,420
+So give you two examples. The first example is.
+
+110
+00:12:12,780 --> 00:12:16,100
+About videos. I make videos available.
+
+111
+00:12:18,860 --> 00:12:25,060
+I have students who tell me I cannot attend your lecture because all the other,
+
+112
+00:12:25,420 --> 00:12:30,020
+the other lecture I have that collides with your lecture does not make videos available.
+
+113
+00:12:30,580 --> 00:12:35,060
+So I cannot just swap and attend your lecture every other week and the other lecture every other week.
+
+114
+00:12:35,300 --> 00:12:38,900
+But I have to attend that other lecture and miss out on the videos.
+
+115
+00:12:40,360 --> 00:12:48,680
+Yeah. So just by making my course more convenient, I'm losing out against the colleagues who say, no, no, you don't have to be here.
+
+116
+00:12:50,280 --> 00:13:00,480
+Another example. Even if you do not have a colliding course, data visualization is the course at the faculty that has the most restrictions,
+
+117
+00:13:01,400 --> 00:13:07,200
+meaning the most study programs have said we want our students to be able to take this course.
+
+118
+00:13:10,560 --> 00:13:18,880
+So I don't know, it's like 14 or 15 different study programs have said, yeah, as an elective or, you know, some of them mandatory whatever.
+
+119
+00:13:19,360 --> 00:13:21,800
+Right. We want our students to be able to take this course.
+
+120
+00:13:22,120 --> 00:13:31,160
+Please, when you make the schedule for the lectures, keep that spot free so that our students can actually go to this course and attended.
+
+121
+00:13:32,760 --> 00:13:39,740
+That means, though, that if you are in a different course in a project team that works together.
+
+122
+00:13:42,260 --> 00:13:44,380
+They tell you, well, why don't we meet up Monday mornings?
+
+123
+00:13:45,220 --> 00:13:49,300
+No one ever seems to have a lecture there on the you poor schlub who shows the visualization lecture.
+
+124
+00:13:50,100 --> 00:13:55,580
+Yeah. So it creates this suddenly, this free space that everyone else is having who is not attending lecture.
+
+125
+00:13:55,900 --> 00:14:00,420
+And you are the one in the team missing out on the team discussion because you actually
+
+126
+00:14:00,860 --> 00:14:04,860
+go to my lecture instead of going to your project team and work with them for them.
+
+127
+00:14:05,580 --> 00:14:12,460
+Yeah. So you see everything I do to make things better, reserve the time, provide videos actually works against me.
+
+128
+00:14:13,100 --> 00:14:18,620
+Yeah. So that is something that comes on top of this, uh, which I'm very aware of.
+
+129
+00:14:18,780 --> 00:14:22,620
+And I don't have a solution for that. I really don't I don't know what to do about it.
+
+130
+00:14:24,740 --> 00:14:33,900
+All right. Then, the reasons behind some of the critical points that were mentioned in the course evaluation.
+
+131
+00:14:34,420 --> 00:14:39,570
+Well, the first is that there is a, I guess a lot of uncertainty out there.
+
+132
+00:14:40,010 --> 00:14:47,170
+Students feeling out of their comfort zone, right? Uh, with the project, for example, here, this is the project you have to do.
+
+133
+00:14:47,690 --> 00:14:50,730
+This is the hand end date. If you have questions, come to the office.
+
+134
+00:14:51,690 --> 00:14:56,810
+I understand that this is not what you're used to from maybe the bachelor studies.
+
+135
+00:14:58,010 --> 00:15:02,290
+So. I let you in on a little secret here.
+
+136
+00:15:02,610 --> 00:15:14,410
+And that is that by obtaining the masters, you are not just expected to pick up a bunch of, I guess, uh,
+
+137
+00:15:15,130 --> 00:15:21,170
+in my code, in our case, the CS study program, a bunch of computer science skills and learn about, I don't know,
+
+138
+00:15:21,410 --> 00:15:26,410
+compilers and programing languages and human centered computing and whatnot,
+
+139
+00:15:27,010 --> 00:15:36,070
+but that you are also expected by the companies that hire you to pick up some of the soft skills that come with doing a masters,
+
+140
+00:15:37,110 --> 00:15:40,350
+you should be able to run a half year project.
+
+141
+00:15:43,150 --> 00:15:45,510
+Most of you here in the room, there are a few exceptions.
+
+142
+00:15:46,670 --> 00:15:54,870
+Uh, have already done a bachelor project which runs over one semester and requires you to structure your work by yourself.
+
+143
+00:15:55,430 --> 00:16:05,590
+And at the end, hand in the report, uh, and some piece of software or whatever, and defend that, uh, in front of, uh, two opponents sensors.
+
+144
+00:16:06,430 --> 00:16:16,270
+Right. Uh, so running a project, uh, being able to pitch a project to present a project, uh, to work in a team, etc..
+
+145
+00:16:16,830 --> 00:16:21,510
+These are all skills that somehow we are expected to teach you, but there is no course for that.
+
+146
+00:16:22,790 --> 00:16:26,750
+So we have to sneak it into the courses that we run here.
+
+147
+00:16:27,110 --> 00:16:33,230
+Yeah. So yes, we teach data visualization, but along the way we also look a little bit at how do you actually talk to a customer.
+
+148
+00:16:35,250 --> 00:16:40,170
+How did you actually run such a project? What do you do if you run into a dead end with your project?
+
+149
+00:16:40,610 --> 00:16:47,130
+What happens if, uh, you turn out to be in a project team that doesn't get along well and you need to split up?
+
+150
+00:16:47,490 --> 00:16:51,370
+Right. Change management as a professional term comes to mind.
+
+151
+00:16:51,770 --> 00:16:56,210
+Yeah. So these are all skills that we are kind of training along the way.
+
+152
+00:16:56,810 --> 00:17:00,210
+And that needs to be taken into account. Yeah.
+
+153
+00:17:00,650 --> 00:17:06,890
+This is not just about learning data visualization here. Even though that's the part that will be of course in the exam.
+
+154
+00:17:07,250 --> 00:17:11,850
+Everything else has to be kind of a mix in.
+
+155
+00:17:12,690 --> 00:17:16,170
+So why do I push you into the cold water?
+
+156
+00:17:16,930 --> 00:17:24,250
+And the reason is simple. Uh, there are a bunch of different learning models out there with which I fully agree that,
+
+157
+00:17:24,570 --> 00:17:27,410
+say you cannot do learning without getting out of your competition.
+
+158
+00:17:29,370 --> 00:17:34,630
+You need to first, in this case, overcome the fear zone and then get into the learning zone.
+
+159
+00:17:34,870 --> 00:17:38,390
+There needs to be a drive. There needs to be a need for you to learn something new.
+
+160
+00:17:39,190 --> 00:17:42,310
+Yeah. Uh, and that is the reason.
+
+161
+00:17:43,230 --> 00:17:46,910
+Same way as I mentioned in the beginning with the change effect.
+
+162
+00:17:47,270 --> 00:17:50,670
+Right? Changing your seat every time in the lecture. Yeah.
+
+163
+00:17:50,910 --> 00:17:57,430
+We are just hard wired to just be more vigilant and agile when we are in a new and unfamiliar surrounding.
+
+164
+00:17:58,350 --> 00:18:03,550
+Uh, instead of being in this spot that we always sit in and feel kind of cozy and comfortable, etc..
+
+165
+00:18:04,350 --> 00:18:10,110
+Yeah. All right. There is a bit of a misconception about the course content.
+
+166
+00:18:11,430 --> 00:18:23,510
+Yeah. So some of the feedback was more about where is the prototyping, where is the coding, why don't you teach us D3 or polite or whatever else.
+
+167
+00:18:24,230 --> 00:18:27,830
+And well, this is an academic lecture series.
+
+168
+00:18:29,310 --> 00:18:37,050
+And you do a project and the side. This is not a bootcamp or coding program in any shape or form.
+
+169
+00:18:38,130 --> 00:18:42,290
+Now there are fantastic YouTube tutorials out there if you want to.
+
+170
+00:18:42,730 --> 00:18:45,130
+There are books out there if you want to learn any of these.
+
+171
+00:18:46,050 --> 00:18:53,370
+And there is of course, in this day and age, cloud code and whatever to help you with the coding, uh, to try out different things.
+
+172
+00:18:53,810 --> 00:19:01,810
+Much better than I could ever. Yeah, I know that there are study programs out there where when you sign up for a data visualization course,
+
+173
+00:19:02,130 --> 00:19:07,250
+that's actually what you get first week how to do data visualization with power BI.
+
+174
+00:19:07,650 --> 00:19:12,490
+Secondly, how to do data visualization with our third week, how to do data visualization with D3,
+
+175
+00:19:13,330 --> 00:19:18,010
+fourth week's how to do data visualization with matplotlib. Uh, yeah, and so forth.
+
+176
+00:19:18,770 --> 00:19:22,610
+And to learn the commands that you have to type in. And this is what they are.
+
+177
+00:19:22,890 --> 00:19:31,200
+This is all knowledge that will, in three years from now, already be outdated because they have changed to a new version number.
+
+178
+00:19:32,080 --> 00:19:36,400
+Suddenly things are called differently. Don't work the same way anymore, right?
+
+179
+00:19:36,960 --> 00:19:45,200
+So I'm teaching you the fundamentals that we will stay valid until your retirement.
+
+180
+00:19:46,840 --> 00:19:46,840
+Yeah.
+
+181
+00:19:47,280 --> 00:20:01,440
+So if you think about accumulates ranking of the perceptual channels, which has been around since the 1980s, that will still be valid in the 2080s.
+
+182
+00:20:02,920 --> 00:20:08,520
+Yeah. There is this mysterious knowledge that just stands the test of time and that you can then
+
+183
+00:20:08,720 --> 00:20:14,280
+translate yourself with the help of cloud code or whatever you are using into a visualization.
+
+184
+00:20:17,520 --> 00:20:21,400
+And then finally, there are also a bit of a misconception about the level of.
+
+185
+00:20:21,960 --> 00:20:25,960
+So this is a master's level course which means there is a minimal handholding.
+
+186
+00:20:27,040 --> 00:20:30,940
+Yeah. Uh, you are working on a realistic task.
+
+187
+00:20:31,420 --> 00:20:34,900
+A task that you can also expect to get later in a job.
+
+188
+00:20:35,260 --> 00:20:39,420
+Right? Your manager coming to you, telling you. Okay, uh, I want you to implement this dashboard.
+
+189
+00:20:40,060 --> 00:20:44,580
+Right. Uh, you have, uh, I don't know, four months to do that.
+
+190
+00:20:45,260 --> 00:20:48,340
+Uh, if you need input or help along the way, just come by my office.
+
+191
+00:20:49,140 --> 00:20:53,100
+Uh, deadline is that we have the presentation in front of the manager. Yeah.
+
+192
+00:20:53,820 --> 00:20:57,100
+And then you are expected to. To just do your job. Yeah.
+
+193
+00:20:58,180 --> 00:21:05,900
+Uh, only here. The difference is that you are allowed to fail, that you are allowed to make mistakes.
+
+194
+00:21:07,540 --> 00:21:12,740
+Yeah. Choose the wrong library. Uh, make a bad design.
+
+195
+00:21:13,660 --> 00:21:15,780
+Yeah. And then we can talk about this.
+
+196
+00:21:16,260 --> 00:21:25,720
+Sometimes it happens that, uh, students come to the exam and say, well, we only have, I don't know, we we have this minimalistic Visualization.
+
+197
+00:21:26,840 --> 00:21:32,120
+Because we made a couple of stupid mistakes in the beginning and made this decision, which turned out to be bad.
+
+198
+00:21:32,360 --> 00:21:35,560
+So we had to go for a different data set. And we made the decision for this library.
+
+199
+00:21:36,680 --> 00:21:42,560
+So we learned everything that was to learn about Plotly, only to find out that Plotly doesn't do what we wanted to do for our visualization.
+
+200
+00:21:43,440 --> 00:21:49,080
+So we had to discard that and move over to D3. Uh, then and so they go from one.
+
+201
+00:21:49,320 --> 00:21:54,920
+So that is fine as long as you document that you had the learning outcome from this course.
+
+202
+00:21:55,520 --> 00:21:55,520
+Yeah.
+
+203
+00:21:56,520 --> 00:22:05,240
+It's not negative just because you don't have a result or proper result that maybe reflects these hours that you have put in that's different, right?
+
+204
+00:22:05,760 --> 00:22:16,640
+They actually need to deliver a successful product. A lot of things I guess, work well.
+
+205
+00:22:18,600 --> 00:22:22,440
+The quizzes for most of you, uh, the interactivity,
+
+206
+00:22:25,180 --> 00:22:36,260
+The structure with the lectures and the third hour of not just plowing through three hours of content would be, uh, really hard to follow.
+
+207
+00:22:37,580 --> 00:22:45,340
+Uh, just coming by for a quick chat in the office or also, uh, on the side of the lectures of the Ta session.
+
+208
+00:22:45,700 --> 00:22:48,300
+Right. If you can't make the office hours, etc., and the videos.
+
+209
+00:22:49,260 --> 00:22:54,460
+Many of you commented favorably on the availability of the videos and that this is a huge,
+
+210
+00:22:55,500 --> 00:23:01,780
+uh, bonus for for many who have already family or taking the course from from the draw.
+
+211
+00:23:04,780 --> 00:23:07,660
+Yes, I want to skip that. This is interesting.
+
+212
+00:23:10,420 --> 00:23:16,060
+So for the question, I'm making good headway on the course project and think it is already half completed.
+
+213
+00:23:16,660 --> 00:23:21,020
+Now at the midpoint of the semester. Uh, we're doing a little better than last year.
+
+214
+00:23:21,780 --> 00:23:28,840
+Again, with the little asterisk. Only 15 people responded, so I do not know how statistically significant these results are.
+
+215
+00:23:29,880 --> 00:23:41,120
+Um, but there are still, you know, six out of ten, uh, students who think, uh, no, we are we are behind, you know, what we're doing.
+
+216
+00:23:43,720 --> 00:23:52,840
+Um, that was mostly positive feedback on the project, but also a lot of criticism on the lack of predefined milestones.
+
+217
+00:23:54,880 --> 00:23:58,600
+Um, yes, I skipped that.
+
+218
+00:23:59,520 --> 00:24:06,360
+Here are a couple quotes. Yeah. So students saying the lack of deadlines gives more flexibility to work on the project
+
+219
+00:24:06,800 --> 00:24:11,000
+without having to stress over finishing specific parts at specific time points,
+
+220
+00:24:11,320 --> 00:24:15,800
+or it is really appreciated that we are able to work on the project in this course when we want to.
+
+221
+00:24:15,960 --> 00:24:18,400
+This allows me to focus on my exams this week. Thank you.
+
+222
+00:24:18,800 --> 00:24:23,940
+But there's also I'm a little confused about the project timeline since our group have not started working on it.
+
+223
+00:24:24,060 --> 00:24:30,300
+But then I guess we should. You guessed right. Uh, and uh, generally I'm missing some assignments or something.
+
+224
+00:24:30,660 --> 00:24:34,980
+We don't really have an idea if we are where we are supposed to be with the project.
+
+225
+00:24:35,380 --> 00:24:37,860
+Could be very nice. It is a very large project.
+
+226
+00:24:40,940 --> 00:24:48,740
+But the problem with the assignments or the predefined milestone, is that I would kind of squeeze you into a schedule that is mine and not yours.
+
+227
+00:24:49,500 --> 00:24:58,420
+Some of you are working with customers you first had to find, uh, I guess a company or an NGO to work with.
+
+228
+00:24:59,180 --> 00:25:03,500
+Figure out with them how to share the data. Sign an NDA or whatever is necessary.
+
+229
+00:25:04,780 --> 00:25:11,740
+Uh, yeah. So you had a much longer on ramp than those students who just downloaded a data set from Kaggle and started working right away.
+
+230
+00:25:12,740 --> 00:25:16,020
+And that needs to be factored in somehow. Yeah.
+
+231
+00:25:16,780 --> 00:25:21,570
+Maybe you are one of these biologist biology students who needs have the semester to
+
+232
+00:25:21,690 --> 00:25:25,850
+understand what it is and how this whole programing thingy works and working in a team,
+
+233
+00:25:26,130 --> 00:25:31,890
+etc. that is fine, right? You should have that time and not be stressed by deadlines that I define.
+
+234
+00:25:32,730 --> 00:25:36,370
+So due to the heterogeneity of this course and the projects,
+
+235
+00:25:37,290 --> 00:25:44,250
+I shy away from making these deadlines and making deadlines that I don't enforce are then I can leave them out anyway.
+
+236
+00:25:45,650 --> 00:25:54,410
+Now, if you are a little confused like this respondent here, uh, let me show you.
+
+237
+00:25:55,650 --> 00:25:59,810
+So where is my browser again? Uh, I actually have that up.
+
+238
+00:26:00,330 --> 00:26:04,410
+Let's try to just come. Yes. Here we go.
+
+239
+00:26:05,810 --> 00:26:11,050
+So it's not really a big secret.
+
+240
+00:26:14,250 --> 00:26:17,810
+We had, uh.
+
+241
+00:26:19,270 --> 00:26:26,790
+first week I told you about the project, and then you had, I guess, 1 or 2 weeks to form a group.
+
+242
+00:26:27,510 --> 00:26:31,510
+You had another, uh, 2 to 3 weeks to find the data set.
+
+243
+00:26:31,990 --> 00:26:41,150
+And then we had our design exercise. By that, you were supposed to have a data set and have fixed what they want to do with their data set.
+
+244
+00:26:42,030 --> 00:26:50,230
+Right. That was the week 39. Then let's fast forward, um, to the second half of the semester.
+
+245
+00:26:51,590 --> 00:26:59,310
+So that was week 39. You see that in week 46 we have our first project presentations.
+
+246
+00:27:00,430 --> 00:27:12,070
+Right. So you have if you remove the fall break, you have six weeks between the creating the five design sheets and having the first prototype.
+
+247
+00:27:13,030 --> 00:27:17,450
+Yeah. Think about the make step in the design activity framework, right?
+
+248
+00:27:17,690 --> 00:27:21,090
+So idea was then. Now you're in the mix up until here.
+
+249
+00:27:21,850 --> 00:27:26,690
+Yeah. Where you create the hi fi prototype that you can show to us the project presentations.
+
+250
+00:27:27,770 --> 00:27:33,370
+If you choose to present your project, uh, and then you have another what is that,
+
+251
+00:27:34,170 --> 00:27:41,930
+four weeks until our hackathon, uh, where you can finalize the deploy stage and document your work.
+
+252
+00:27:43,570 --> 00:27:47,450
+So these milestones are there. They just completely option.
+
+253
+00:27:48,330 --> 00:27:54,050
+Yeah. I'm not forcing you to do a project presentation. Uh, I strongly encourage you to do so.
+
+254
+00:27:58,930 --> 00:28:03,730
+Good. Then go away.
+
+255
+00:28:04,210 --> 00:28:13,330
+All right, let's get back here. Overall very satisfactory.
+
+256
+00:28:14,330 --> 00:28:20,910
+Like, almost every year is that. Most of you think that the course delivers exactly what you expected from it.
+
+257
+00:28:21,390 --> 00:28:21,950
+That's the idea.
+
+258
+00:28:22,710 --> 00:28:30,590
+That's also one of the reasons why I make the videos from the past year's available, so that that student is, I expected something more life sciency.
+
+259
+00:28:31,350 --> 00:28:36,790
+I mean, they couldn't have just looked at the videos and saying, okay, there is not no biology in it whatsoever.
+
+260
+00:28:37,910 --> 00:28:43,630
+Uh, maybe this is not my kind of deal. And, uh, and enrolled from the course before I even start.
+
+261
+00:28:44,630 --> 00:28:54,870
+Yeah. So that's nice. For those of you who are in the group of, uh, you know, a 9 a.m. lecture is too early.
+
+262
+00:28:55,750 --> 00:28:59,590
+I strongly recommend you watch this YouTube video here.
+
+263
+00:29:00,310 --> 00:29:03,830
+That is called man with a reputation for getting up early.
+
+264
+00:29:04,190 --> 00:29:14,130
+Can stay in bed all day. Yeah. So, uh, just, uh, as a teaser, no Take aways for myself.
+
+265
+00:29:15,810 --> 00:29:20,450
+Uh, in the past, these, uh, mid-course evaluations were very helpful.
+
+266
+00:29:21,130 --> 00:29:25,930
+So I've made a lot of changes to the course based on, uh, the responses from the mid-course.
+
+267
+00:29:26,450 --> 00:29:36,290
+And it is just a quick list. So adding the semantic business in the first place was something that I did based on the feedback I got from this.
+
+268
+00:29:36,730 --> 00:29:44,050
+Uh, also then someone mentioned, well, I'm dyslexic, I'm having a hard time with the standard setting of 15 seconds per answer.
+
+269
+00:29:44,410 --> 00:29:49,290
+I can't even get through reading all of the things right. So can you extend it to 20s?
+
+270
+00:29:50,050 --> 00:29:52,450
+That's what I now do to make the mental quizzes more accessible.
+
+271
+00:29:53,810 --> 00:30:03,410
+Uh, in the beginning, when this, uh, lecture started, I did not have the contents of the sessions already pre-planned for the entire semester.
+
+272
+00:30:04,290 --> 00:30:07,010
+Some students were asking for that, so I added that.
+
+273
+00:30:07,330 --> 00:30:14,630
+And it actually takes a lot of stress from myself as well, uh, to not at the beginning of the week, say, okay, what are we going to do in the session?
+
+274
+00:30:14,950 --> 00:30:18,070
+But I already have something of a plan ahead. Yeah.
+
+275
+00:30:18,950 --> 00:30:21,710
+Uh, we have made this, uh, VGA light video tutorial.
+
+276
+00:30:22,710 --> 00:30:29,910
+There are more tutorials to come and also an update to the video tutorial, uh, to the newest version.
+
+277
+00:30:31,190 --> 00:30:40,550
+Uh, in the past, I had a lot of additional materials, reading materials, uh, uh, YouTube channel and whatnot.
+
+278
+00:30:41,670 --> 00:30:47,510
+Um, on the Bright Space page, some students felt overwhelmed by this and got anxious.
+
+279
+00:30:48,070 --> 00:30:51,390
+Do I have to know all of this, even though it really said optional?
+
+280
+00:30:52,190 --> 00:31:00,030
+So I removed those from bright Space and actually moved that out to its extra its own website visualizations of info, which again, is a benefit.
+
+281
+00:31:00,430 --> 00:31:05,470
+Now, it's not only for the students, but everyone around the world can use this as a resource for themselves.
+
+282
+00:31:06,430 --> 00:31:09,700
+I added the lecture seven and 14 as a recap. lectures.
+
+283
+00:31:10,980 --> 00:31:14,100
+I've also added the third hour of these visualization critiques.
+
+284
+00:31:15,500 --> 00:31:20,460
+Uh, that was last year where students asked for the embedded videos from the slides
+
+285
+00:31:20,820 --> 00:31:24,620
+because they are PDFs and you cannot really play the videos if you wanted to,
+
+286
+00:31:24,940 --> 00:31:30,140
+to make those available. So wherever there is a link to a YouTube video or something, I now make this available.
+
+287
+00:31:31,540 --> 00:31:36,500
+Uh, and I've also now, uh, added an example of a project report and video,
+
+288
+00:31:37,260 --> 00:31:42,620
+which was a little hard to do because I cannot publish any of the students work.
+
+289
+00:31:42,980 --> 00:31:49,460
+So I had up and created for the use case the report that we already saw in the last session,
+
+290
+00:31:51,180 --> 00:31:57,620
+um, from this year's course evaluation, unfortunately, there was not anything concrete.
+
+291
+00:31:58,300 --> 00:32:01,540
+But I said, okay, let's, uh, you know, let's change this for next year.
+
+292
+00:32:03,140 --> 00:32:07,580
+So, uh, now is your a chance to chime in if you want, uh,
+
+293
+00:32:07,780 --> 00:32:13,080
+and to let me know if there is anything you think you know, anything concrete that you would like to see changed.
+
+294
+00:32:14,040 --> 00:32:18,000
+Uh, then, uh, you can bring it up now, if you like.
+
+295
+00:32:23,640 --> 00:32:30,160
+So I'm always looking for good improvements, right? Even though it makes people not attend my lecture.
+
+296
+00:32:33,520 --> 00:32:38,000
+Or writing. You can also just let me know in person or write an email or whatever.
+
+297
+00:32:38,840 --> 00:32:46,600
+Right. Good. So that, uh, concludes my little, I guess, summary from the mid-course evaluation.
+
+298
+00:32:48,280 --> 00:32:56,360
+Um, it's a nice way of, uh, I guess, touching base on where the course, whether the course is working for you and in which ways it does.
+
+299
+00:32:56,640 --> 00:33:02,120
+So. Um, and, uh, again, this is completely unofficial.
+
+300
+00:33:02,720 --> 00:33:09,260
+This is just between us. Right. The final evaluation. This is then the big thing that is being read by all,
+
+301
+00:33:09,820 --> 00:33:15,580
+all kinds of people at the university and the study boards and the faculty and the dean at the head of department and whatnot.
+
+302
+00:33:15,940 --> 00:33:20,020
+Right. So there you have to be more diplomatic in what you learn. Uh, yeah.
+
+303
+00:33:20,300 --> 00:33:26,140
+Here you can just your lecture is crap, right? Uh, but, uh, the other one is a little more.
+
+304
+00:33:26,740 --> 00:33:30,900
+Yeah. All right, good with that. Let's take our break.
+
+305
+00:33:31,580 --> 00:33:37,180
+15 minutes until 1:20, and then we are going to finally revisit you.
+
+306
+00:33:38,060 --> 00:33:42,860
+Yeah. 21st one back here. Let's continue.
+
+307
+00:33:43,820 --> 00:33:55,620
+And so the first model we have on the blackboard, uh, before the before the break was monsters,
+
+308
+00:33:56,340 --> 00:34:05,060
+nested model monsters nested in what was the outer layer of monsters nested model.
+
+309
+00:34:08,600 --> 00:34:14,520
+Recourse. Why do you think you have.
+
+310
+00:34:17,280 --> 00:34:32,160
+An. Outer layer.
+
+311
+00:34:37,040 --> 00:34:40,360
+In the main situation. Yes, that's the domain situation.
+
+312
+00:34:42,840 --> 00:34:54,240
+Domain situation. And the next layer. Is construction.
+
+313
+00:34:56,440 --> 00:35:01,640
+Dusty. Next layer.
+
+314
+00:35:17,780 --> 00:35:24,660
+Yes. Encoding. And interaction.
+
+315
+00:35:29,060 --> 00:35:36,340
+Medium. And finally. Yes.
+
+316
+00:35:39,540 --> 00:35:43,100
+What would we do without that percentage? Right. Good.
+
+317
+00:35:43,540 --> 00:35:51,900
+So now. We had the design activity framework tying into these.
+
+318
+00:35:54,060 --> 00:35:57,180
+So the step from domain situation to data and task abstraction.
+
+319
+00:35:57,780 --> 00:36:08,770
+How is that called. Did you understand?
+
+320
+00:36:09,450 --> 00:36:18,210
+Yes, exactly. We're trying to understand the domain situation and forming a more formal representation of that in the form of a data task expression.
+
+321
+00:36:19,330 --> 00:36:23,770
+So that's the understand step. Yeah. So this is the design activity framework.
+
+322
+00:36:26,810 --> 00:36:30,330
+And from the data task abstraction to visual encoding and interaction idiom.
+
+323
+00:36:35,650 --> 00:36:49,170
+Yes. And then from visual interaction idiom we had two steps going to the final algorithm which were those.
+
+324
+00:36:52,810 --> 00:36:55,850
+Yeah. They can make a difference. Wonderful.
+
+325
+00:37:01,350 --> 00:37:06,950
+Now. In the session.
+
+326
+00:37:10,030 --> 00:37:14,990
+Which steps were you asked to carry out a birthday session?
+
+327
+00:37:22,230 --> 00:37:27,470
+The idea. The idea. And in order to ideate, you had to first understand.
+
+328
+00:37:27,910 --> 00:37:31,230
+You had to first do the requirements engineering by asking the questions.
+
+329
+00:37:32,030 --> 00:37:37,390
+And your end goal was a low fi prototype that you could then sketch on the whiteboard.
+
+330
+00:37:41,390 --> 00:37:49,230
+What's the implications for the questions you ask during the understand step?
+
+331
+00:37:56,310 --> 00:38:02,010
+Which questions should you ask? Which questions don't you need to ask?
+
+332
+00:38:19,690 --> 00:38:24,530
+Give you an example. That was, for example, there were questions about where do you store your data?
+
+333
+00:38:24,810 --> 00:38:29,090
+What is this? There is in a database. This in a spreadsheet. Is this in or whatever?
+
+334
+00:38:30,850 --> 00:38:33,930
+Which step to this?
+
+335
+00:38:34,370 --> 00:38:41,810
+Does this question relate to? Make or even deploy it right.
+
+336
+00:38:42,090 --> 00:38:48,050
+Because in the Mac we could do with whatever give us a we could even do something whip up some synthetic for that maybe.
+
+337
+00:38:48,410 --> 00:38:51,730
+Yeah, it doesn't really matter yet where Jimmy stores his data.
+
+338
+00:38:52,490 --> 00:38:54,530
+We only need to connect in the very end.
+
+339
+00:38:54,850 --> 00:39:03,230
+Once we have found a solution for him, then we need to connect that solution up to whatever infrastructure he has for storing that data.
+
+340
+00:39:03,750 --> 00:39:08,230
+So that's that's definitely part of the deploy stage, which was completely out of scope for that.
+
+341
+00:39:08,430 --> 00:39:10,910
+Right? We don't even know what to deploy it. Yeah.
+
+342
+00:39:11,270 --> 00:39:23,910
+So understanding where the data resides is like, uh, yeah, it might overwhelm Jimmy, who is not a technical expert, and it's not relevant to idea it.
+
+343
+00:39:25,670 --> 00:39:37,030
+Yeah. Other questions you could come up with or that you remember from that session that were asked that, uh,
+
+344
+00:39:37,910 --> 00:39:44,790
+I guess should not have been asked or we're not really part of that exercise now looking at this discernment here.
+
+345
+00:39:45,590 --> 00:39:52,710
+Uh, all that should have been asked. But when? We ask what the what that means.
+
+346
+00:39:54,470 --> 00:39:57,610
+But also I didn't know that. Yes.
+
+347
+00:39:58,050 --> 00:40:01,170
+So? So that's. Of course. Uh, which device?
+
+348
+00:40:01,930 --> 00:40:05,370
+Like, whether it is an iPad or a whatever.
+
+349
+00:40:05,850 --> 00:40:09,930
+The Samsung and the Samsung tablet is the equivalent.
+
+350
+00:40:10,610 --> 00:40:16,290
+We don't care because we don't care whether we have to implement this, uh, on an Apple device or an Android device.
+
+351
+00:40:16,730 --> 00:40:24,370
+But we, of course, care for the phone. Yeah. Uh, so that we do not ideate something for big screen if we don't have that.
+
+352
+00:40:25,010 --> 00:40:31,330
+Yeah. Also, I was actually thinking when I was, uh, preparing the surgery session yesterday.
+
+353
+00:40:33,010 --> 00:40:37,890
+Uh, an interesting one also follows from the device class he's using.
+
+354
+00:40:39,050 --> 00:40:46,450
+If he is using that on a on a laptop or on a desktop PC, we are all good.
+
+355
+00:40:47,050 --> 00:40:55,950
+The moment he starts using that on an iPad, we run into an interesting issue that he might actually start using it while he's driving.
+
+356
+00:40:59,510 --> 00:41:02,710
+Which has implications for our interaction design.
+
+357
+00:41:03,790 --> 00:41:13,270
+So we could, for example, make an interaction design that relies on two hands so that he cannot use it during
+
+358
+00:41:13,950 --> 00:41:18,350
+driving because he always needs both hands to interact with the visualization.
+
+359
+00:41:19,230 --> 00:41:27,550
+Yeah. Zooming in, zooming out. Yeah. Whatever. Uh, or have maybe a voice interaction or something like this.
+
+360
+00:41:27,950 --> 00:41:34,670
+Yeah. So so there are other considerations that you may want to take into account here.
+
+361
+00:41:35,190 --> 00:41:40,390
+Yeah, yeah. So point the device class uh, is.
+
+362
+00:41:41,270 --> 00:41:49,750
+Yeah. Depending can be in any of these. What else. Maybe what problem he wants to solve with this dashboard data.
+
+363
+00:41:50,030 --> 00:41:53,540
+Whatever thing. Yes, that was quite unclear.
+
+364
+00:41:54,220 --> 00:42:02,340
+I think in the end. We had two problems on the on the whiteboard, two main problems at least, that I heard from what he was saying.
+
+365
+00:42:03,420 --> 00:42:11,220
+Uh, and that first one was to, to get a, a gauge on his, uh, inventory and what he needs to, to restock.
+
+366
+00:42:11,940 --> 00:42:18,260
+And the other one is what he needs to, to pack and which routines to choose for a particular day.
+
+367
+00:42:19,700 --> 00:42:28,900
+Um, if I were the visualization expert, the consultant in this case, I would not leave it at that, because that's way too broad.
+
+368
+00:42:29,180 --> 00:42:33,820
+And this is 2 to 3 different goals. I would really pin it on okay.
+
+369
+00:42:34,060 --> 00:42:37,980
+So what's what's the you know, what I heard for now you can restate that.
+
+370
+00:42:38,140 --> 00:42:41,300
+Right? What I heard for now is three different issues that you are having.
+
+371
+00:42:41,980 --> 00:42:48,100
+Which one is the most, uh, the most annoying issue, which is giving you the most headaches at the moment.
+
+372
+00:42:48,740 --> 00:42:53,240
+Yeah. Let's build a visualization for that first. Yeah. And then agree on this.
+
+373
+00:42:53,440 --> 00:42:59,080
+And if he likes what he's seeing. Then extend this with another contract for more hours or whatever.
+
+374
+00:42:59,560 --> 00:43:05,920
+Right. I would not. Otherwise it's a little squishy because then you build a visualization that works kind
+
+375
+00:43:06,160 --> 00:43:11,240
+of well for keeping track of the inventory and is kind of okay ish for the others.
+
+376
+00:43:11,840 --> 00:43:14,520
+And it says, but it doesn't do the trick for the others well enough.
+
+377
+00:43:15,480 --> 00:43:20,400
+You give me, you know, so many conflicting tasks I have to somehow squeeze into one visualization.
+
+378
+00:43:21,160 --> 00:43:29,280
+It's impossible. Right. So I would build it up and really do not let the guy out of the question without getting a concrete answer.
+
+379
+00:43:29,640 --> 00:43:33,320
+First. What is the main issue that you solve? Yeah.
+
+380
+00:43:33,920 --> 00:43:41,120
+And he may need you and your questioning to to even externalize that for himself.
+
+381
+00:43:41,800 --> 00:43:45,160
+Yeah. That may be a very cloudy for the customer. Yeah.
+
+382
+00:43:45,560 --> 00:43:49,040
+They have all these kind of things and thoughts and everything is connected to everything else.
+
+383
+00:43:49,520 --> 00:43:53,980
+So they may need your questions to lead them towards that.
+
+384
+00:43:54,700 --> 00:44:00,180
+One thing it's not that they are hiding this on purpose, right? It's just very inaccurate to them.
+
+385
+00:44:00,380 --> 00:44:04,100
+They do not have a full, uh, understanding of their problem.
+
+386
+00:44:04,540 --> 00:44:08,660
+But you need that formula. What else?
+
+387
+00:44:26,660 --> 00:44:40,380
+For data task abstraction. So we have to understand the data and task abstractions are no, uh, ended in themselves,
+
+388
+00:44:42,620 --> 00:44:48,320
+but we need them as a tool to create something that is expressive and effective at yet?
+
+389
+00:44:49,960 --> 00:44:54,600
+Yeah. So there is. How should I say it's not?
+
+390
+00:44:55,200 --> 00:44:59,640
+There is no dogma of what has to be part of the data and task abstraction.
+
+391
+00:45:00,160 --> 00:45:03,120
+I've given you a couple of ideas of how to do that.
+
+392
+00:45:04,280 --> 00:45:16,640
+Uh, you need to, in the end, use them as a tool to give you a complete enough picture for you to create something that is expressive and effective.
+
+393
+00:45:19,240 --> 00:45:23,640
+So, for example. Data abstraction.
+
+394
+00:45:26,480 --> 00:45:38,920
+We may not care where he is storing the data, uh, or how to connect to it, but we are certainly we certainly care about how large the data is.
+
+395
+00:45:40,000 --> 00:45:45,440
+How many years back should we take into account in this visualization?
+
+396
+00:45:46,160 --> 00:45:52,540
+Is he interested in seeing what has worked? Ten years ago. Is he interested in seeing what has worked?
+
+397
+00:45:52,860 --> 00:45:57,980
+Five years ago. Is there a strict cut off everything.
+
+398
+00:45:58,540 --> 00:46:01,180
+Five years ago is still interesting. Everything beyond that or not.
+
+399
+00:46:01,620 --> 00:46:08,220
+Or is that more something that gradually fades out so data becomes less and less important further bracket goes.
+
+400
+00:46:08,940 --> 00:46:12,540
+Yeah. So data from last year has like the highest importance in the visualization
+
+401
+00:46:13,740 --> 00:46:17,700
+and then data from two years ago a little less and then kind of peters off.
+
+402
+00:46:18,140 --> 00:46:25,580
+Yeah. And that's of course important for you to consider scalability issues.
+
+403
+00:46:26,380 --> 00:46:33,260
+Scalability issues. This is again uh. These stages are of course, intertwined.
+
+404
+00:46:34,260 --> 00:46:34,260
+Right.
+
+405
+00:46:34,660 --> 00:46:45,600
+So if you have large data and a slow algorithm to display that data, then the visualization may not be as interactive as you would like it to be,
+
+406
+00:46:48,040 --> 00:46:52,800
+which may not be an issue if he is only looking at that visualization every morning
+
+407
+00:46:53,400 --> 00:46:57,200
+when packing up his van with whatever he needs for the day and planning this route,
+
+408
+00:46:57,680 --> 00:46:59,440
+then you can basically say, well, you know,
+
+409
+00:46:59,600 --> 00:47:05,280
+you just start the computation the evening before and then run over the night and in the morning when you get into your shop,
+
+410
+00:47:06,200 --> 00:47:15,480
+you will get a result there. It doesn't matter that it calculates for a couple hours, but if he wants to make interactive adjustments are kind of a.
+
+411
+00:47:16,200 --> 00:47:19,720
+The weather prognosis has changed for today. I need to to, you know,
+
+412
+00:47:20,120 --> 00:47:27,320
+redo this and then he can't because he needs to be on the go with his with his van already and can't wait for another five hours.
+
+413
+00:47:27,800 --> 00:47:33,080
+So that's also factors into the effectiveness.
+
+414
+00:47:33,840 --> 00:47:37,320
+And also in this case to a certain degree to the efficiency. Right.
+
+415
+00:47:37,640 --> 00:47:45,990
+So is the I guess, the effort that is needed to create the visualization justified by the visualization and the use it has in point.
+
+416
+00:47:46,750 --> 00:47:48,830
+So you may need to make a trade out there.
+
+417
+00:47:49,150 --> 00:47:55,950
+And for that, it's important to understand the data and how important which which parts of the data are to be.
+
+418
+00:47:56,310 --> 00:48:00,910
+And his decision making. Right. Again, he is the domain expert know.
+
+419
+00:48:01,270 --> 00:48:04,790
+Right. So you need to get that information. You cannot make an assumption or just put it.
+
+420
+00:48:05,350 --> 00:48:08,550
+You know, everything beyond 80 years is kind of no longer relevant, right?
+
+421
+00:48:09,030 --> 00:48:11,990
+That is information that you put together from that process.
+
+422
+00:48:15,030 --> 00:48:20,150
+I think in this case, it wasn't an issue because he said he doesn't have more than two years back or something like that.
+
+423
+00:48:20,470 --> 00:48:30,910
+Right. But good managers has a model. Next model we had on the blackboard was the visualization pipeline.
+
+424
+00:48:33,990 --> 00:48:38,190
+And we start of course with some data.
+
+425
+00:48:39,950 --> 00:48:42,970
+And that what do we do with this data. The first pipeline step.
+
+426
+00:48:45,850 --> 00:48:51,610
+We've seen the pipeline a couple of times now. Should, of course, come naturally to you to say.
+
+427
+00:48:55,050 --> 00:48:58,850
+Take what we have. Analysis. Analysis. Exactly.
+
+428
+00:49:04,250 --> 00:49:10,650
+And then we have, uh, the, uh.
+
+429
+00:49:13,850 --> 00:49:23,130
+The analysis. Prepare data.
+
+430
+00:49:27,570 --> 00:49:30,850
+If you said clean data, you know, preprocessed data.
+
+431
+00:49:32,850 --> 00:49:39,950
+So then the next stage is. Filtering.
+
+432
+00:49:40,630 --> 00:49:50,670
+Exactly. So that would be the stage where we take into account a decision like after how many years back?
+
+433
+00:49:51,310 --> 00:49:56,590
+Does the data actually matter? Yeah. So you can filter it down to something that is sensible filtering.
+
+434
+00:49:57,670 --> 00:50:05,870
+And for filtering we get anyone. In the back focus data.
+
+435
+00:50:06,190 --> 00:50:14,390
+Yes. Thank you. And then we have which stage.
+
+436
+00:50:17,310 --> 00:50:22,150
+Yeah. The mapping. Running out of space here.
+
+437
+00:50:23,910 --> 00:50:27,950
+Uh. And from the mapping, we get what?
+
+438
+00:50:33,750 --> 00:50:39,290
+The geometry data. Exactly. Like that goes into.
+
+439
+00:50:42,250 --> 00:50:47,730
+The last step which is. Rendering.
+
+440
+00:50:50,970 --> 00:50:58,130
+Which spits out. What kind of data?
+
+441
+00:51:03,250 --> 00:51:09,530
+In which image? Data. And that is.
+
+442
+00:51:12,690 --> 00:51:18,730
+Being perceived. By the user who interacts.
+
+443
+00:51:22,370 --> 00:51:25,410
+With these operators to adjust the visualization.
+
+444
+00:51:26,570 --> 00:51:37,190
+Now, for example, maybe there is a slider with which, uh, Jimmy can specify the range.
+
+445
+00:51:39,830 --> 00:51:45,790
+The historic range of data that's relevant to him is actually our five year spec.
+
+446
+00:51:46,110 --> 00:51:49,390
+Doesn't really give me a clear answer at two more years to that.
+
+447
+00:51:49,590 --> 00:51:52,750
+Let's take a look at seven years back. Maybe that's that's easy. Yeah.
+
+448
+00:51:54,790 --> 00:51:59,390
+So that's the visualization pipeline. Now based on the visualization pipeline.
+
+449
+00:52:06,590 --> 00:52:09,670
+What does that.
+
+450
+00:52:11,070 --> 00:52:15,790
+So the visualization pipeline is of course already very much on this level.
+
+451
+00:52:16,630 --> 00:52:19,790
+Yeah. So it is something if we should ask about.
+
+452
+00:52:20,790 --> 00:52:28,510
+We are more asking about it in the way of creating something that is expressive.
+
+453
+00:52:29,870 --> 00:52:33,470
+Yeah. So we have this direction for expressiveness.
+
+454
+00:52:38,250 --> 00:52:46,810
+We have in this direction for effectiveness. Yeah.
+
+455
+00:52:47,130 --> 00:52:51,050
+So looking at it, is the resulting visualization useful to Jimmy?
+
+456
+00:52:51,610 --> 00:52:54,930
+And does the resulting visualization truthfully represent the data?
+
+457
+00:52:58,530 --> 00:53:03,970
+And there was a. There was a a train of him.
+
+458
+00:53:05,090 --> 00:53:13,290
+Yeah. So as I mentioned, sometimes it is, uh, that you cannot have both at the same time,
+
+459
+00:53:13,450 --> 00:53:18,490
+but you have to trade in a little bit of expressiveness to make the visualization more effective, or vice versa.
+
+460
+00:53:21,810 --> 00:53:30,530
+And that is, of course, a consideration that we to know about, you know, how important is expressiveness to Jimmy.
+
+461
+00:53:33,170 --> 00:53:38,320
+Truthfulness of the data, for example, truthfulness of the underlying map.
+
+462
+00:53:39,880 --> 00:53:48,080
+Can we use an abstracted schema version of us as the underlying map, which works fine for general planning?
+
+463
+00:53:48,440 --> 00:53:52,640
+Oh, I'm going down to the harbor, or I'm going to the university or the campus, or I'm going to.
+
+464
+00:53:53,400 --> 00:54:00,560
+Or does the map need to be accurate? Because he also wants to use that map for actually navigating there and and driving
+
+465
+00:54:01,000 --> 00:54:04,320
+his way around and seeing where he has already been and where he still needs to go,
+
+466
+00:54:04,640 --> 00:54:08,720
+etc.. Yeah.
+
+467
+00:54:09,040 --> 00:54:21,800
+So this factors into, uh, into, I guess, the mapping in this case of how realistic does the resulting visualization need to be?
+
+468
+00:54:24,160 --> 00:54:37,260
+Uh. So which questions would you think of now with the visualization pipeline at hand that we should have asked it.
+
+469
+00:54:46,460 --> 00:54:51,020
+Or maybe paid more attention to when making the design.
+
+470
+00:54:54,220 --> 00:54:59,900
+Of course, there are certain questions we cannot ask. It would be inappropriate.
+
+471
+00:55:06,100 --> 00:55:25,020
+Any ideas? So one that comes to mind is related here to this, to the perception.
+
+472
+00:55:26,660 --> 00:55:34,160
+Yeah, I have just looked at the resulting visualizations we we had at the whiteboard.
+
+473
+00:55:35,520 --> 00:55:40,920
+Many of them were using red and green. Which is, of course an issue.
+
+474
+00:55:43,640 --> 00:55:48,320
+Now, you cannot ask me, are you colorblind? Come on, tell me.
+
+475
+00:55:48,720 --> 00:55:50,840
+All right. Uh, in the same way as I.
+
+476
+00:55:51,120 --> 00:55:59,760
+By the way, I cannot ask you that in the exam because it's, uh, personal health related information, and I'm not allowed to ask you any of this.
+
+477
+00:56:00,280 --> 00:56:03,520
+And it is super helpful to know particular for the visualization critique.
+
+478
+00:56:04,280 --> 00:56:08,720
+Yeah. So, uh, if you don't mind, and you are colorblind. Uh, give me a little hint.
+
+479
+00:56:09,240 --> 00:56:15,840
+Front. Yeah. Uh, and then I, uh, can again, uh, gauge your responses accordingly.
+
+480
+00:56:16,480 --> 00:56:20,520
+I know that guy can't see what I can see. Right. That makes a lot of sense.
+
+481
+00:56:21,400 --> 00:56:26,080
+Yeah. So we cannot ask Jimmy that, but we can certainly take that into account when we create our designs.
+
+482
+00:56:27,200 --> 00:56:31,780
+Yeah, that we, of course Design with accessibility in mind, with colorblindness.
+
+483
+00:56:36,100 --> 00:56:41,340
+And then there is something that is a little underrepresented here.
+
+484
+00:56:42,140 --> 00:56:45,860
+And this is this whole business here.
+
+485
+00:56:46,220 --> 00:56:49,940
+We have already a very nice way of interacting or very nice specification,
+
+486
+00:56:50,500 --> 00:56:55,820
+because it's not just interaction like how do we want to interact, but we actually we have four different ways of interacting.
+
+487
+00:56:57,540 --> 00:57:04,940
+Does you want to make adjustments to the underlying analysis? There's some aggregation going on.
+
+488
+00:57:05,820 --> 00:57:10,140
+Yeah two weeks and two months and two hours of the day I don't know.
+
+489
+00:57:10,660 --> 00:57:16,660
+You can aggregate the data in different ways. Is that something that he wants to have an influence over that he wants to change to to
+
+490
+00:57:16,860 --> 00:57:21,260
+look at the data at different levels of granularity being aggregated as such or not.
+
+491
+00:57:22,580 --> 00:57:27,560
+So that would be the direction that we would then add that directly affects the analysis.
+
+492
+00:57:29,480 --> 00:57:34,480
+Filtering. We already talked about that. Right. Uh, is he fixed on saying no?
+
+493
+00:57:34,680 --> 00:57:37,960
+It's always five years into the into the past, right?
+
+494
+00:57:38,960 --> 00:57:42,880
+Uh, but then you might have years like the Covid years in which, where people couldn't go outside.
+
+495
+00:57:43,360 --> 00:57:49,800
+So they're not really representative. So you might actually want to take them out and take two other years from before Covid to make your,
+
+496
+00:57:50,720 --> 00:57:54,480
+I guess, visual prognosis of where to go or what sells best, at which point.
+
+497
+00:57:54,880 --> 00:57:58,760
+So adjusting this might actually be a good idea.
+
+498
+00:58:01,400 --> 00:58:15,000
+Mapping. So that mapping is what will be a great call for change.
+
+499
+00:58:15,440 --> 00:58:28,150
+The how to adjust the mapping. No one has made a map like this, but, I mean, it could be.
+
+500
+00:58:28,630 --> 00:58:37,390
+We could make a map that shows like a heat map overall for all the different ice cream types.
+
+501
+00:58:37,790 --> 00:58:42,750
+Right. So chocolate sells best in Skyview and the University Park.
+
+502
+00:58:43,710 --> 00:58:46,710
+Uh, vanilla says best at the harbor. Yeah.
+
+503
+00:58:46,950 --> 00:58:55,310
+So you see different distributions or something like this. And you could either you have small multiples of them side by side, or you could adjust.
+
+504
+00:58:56,030 --> 00:59:01,950
+What do you actually map on to? Uh, the in this case actually a bunch of the map.
+
+505
+00:59:02,510 --> 00:59:06,990
+Yeah. Um, so that could be an adjustment to make here.
+
+506
+00:59:07,590 --> 00:59:14,190
+Rendering is usually. Yeah, maybe if you are putting multiple data layers on top of each other you want.
+
+507
+00:59:14,510 --> 00:59:17,590
+Right. What if you like Google Maps. Yeah.
+
+508
+00:59:18,190 --> 00:59:26,610
+To be able to to to take on or off certain layers that he's seeing, uh, or make them semi-transparent or something like this.
+
+509
+00:59:26,810 --> 00:59:29,010
+So you could you could think about that.
+
+510
+00:59:29,890 --> 00:59:38,810
+Uh, but in general it's not so keen on on interacting, but at least it gives you a framework to think about interaction.
+
+511
+00:59:39,370 --> 00:59:46,370
+It's not just interaction in general, but you would think, okay, you know, these are the different levers that Jimmy could have.
+
+512
+00:59:46,850 --> 00:59:53,330
+Does he need them? In which ways does he want to employ them? Does he need to adjust the analysis, the filtering, the mapping or the rendering?
+
+513
+00:59:57,410 --> 01:00:00,930
+And then finally, we've had fun.
+
+514
+01:00:01,290 --> 01:00:05,890
+Mike's. Model of visualization.
+
+515
+01:00:11,770 --> 01:00:17,930
+So we had data which contained the internal data.
+
+516
+01:00:19,170 --> 01:00:24,350
+And then we had visualization which contains the visualization.
+
+517
+01:00:25,070 --> 01:00:30,310
+Now it's actually, uh, and then, uh, let me see this, uh.
+
+518
+01:00:32,790 --> 01:00:36,310
+This is probably the data artifact.
+
+519
+01:00:38,030 --> 01:00:42,430
+This visualize visualization is based on a specification.
+
+520
+01:00:44,390 --> 01:00:52,390
+It creates an image. That image is perceived by the user.
+
+521
+01:00:53,110 --> 01:00:56,310
+Yeah. So we have here the user.
+
+522
+01:00:58,710 --> 01:01:04,950
+Um, the perception generates hopefully some knowledge.
+
+523
+01:01:06,910 --> 01:01:11,710
+Yeah. And, uh, this knowledge influences the perception.
+
+524
+01:01:14,190 --> 01:01:24,610
+And then based on that knowledge, the user might decide to do some exploration Which changes the specification to create a new visualization.
+
+525
+01:01:31,330 --> 01:01:40,370
+So you see again all of the nicely. Uh, hesitate interaction here here just glob together as exploration.
+
+526
+01:01:41,610 --> 01:01:46,090
+Yeah. But it has some other perception we have in here.
+
+527
+01:01:46,250 --> 01:01:57,210
+We already talked about perception. Um, what's interesting here is that we have this knowledge that is not present in any of the others.
+
+528
+01:01:57,530 --> 01:02:03,370
+And also what we have here much more clearly is this cycle, this loop.
+
+529
+01:02:03,610 --> 01:02:13,730
+I mean, it is kind of in here, right? The user interacts general changes, which creates a new image, etc. but uh, here it is much clearer as a cycle.
+
+530
+01:02:14,530 --> 01:02:22,030
+So the question would here be how can this model guide us in asking better questions to Jimmy.
+
+531
+01:02:40,870 --> 01:02:50,390
+So what we want to do. Just to remind you, is that this arrow, in fact, is, uh, tk over the, uh.
+
+532
+01:02:52,630 --> 01:03:00,070
+Yeah. So we have a rate of change in knowledge. And that is what we want to maximize it.
+
+533
+01:03:01,190 --> 01:03:08,030
+So we want to have the highest possible knowledge gain for Jimmy from our visualization.
+
+534
+01:03:10,910 --> 01:03:16,430
+Uh, that's kind of the optimization we do. We can present him with any kind of different visualizations that he might find.
+
+535
+01:03:16,710 --> 01:03:25,250
+Okay. That's not too bad. But which of all the different possible visualizations will give it the highest gain and knowledge in the shortest amount?
+
+536
+01:03:27,210 --> 01:03:31,890
+That's the one we're looking for. That's what he's paying us for, to figure out for him.
+
+537
+01:03:33,930 --> 01:03:39,410
+So it gives you, if you do the five design sheets, which we didn't know by then, and also the time to do.
+
+538
+01:03:39,770 --> 01:03:45,690
+But if you had multiple options to choose a month, that would be a criterion by which to choose.
+
+539
+01:03:46,570 --> 01:03:56,290
+Right. Say, okay, which of all these three designs that I have now thought through gives you the highest in the scheme in the amount of time?
+
+540
+01:03:59,210 --> 01:04:04,850
+But for the questions that we ask, what does that mean?
+
+541
+01:04:05,130 --> 01:04:09,970
+What? How could we phrase our questions to tease that out?
+
+542
+01:04:10,210 --> 01:04:52,200
+From what would we need to know? Yeah.
+
+543
+01:04:53,320 --> 01:04:57,320
+Like. Where it goes.
+
+544
+01:04:58,160 --> 01:05:03,160
+Like, how long does it take when you're going to.
+
+545
+01:05:04,680 --> 01:05:08,080
+Yes. So that's a good idea to ask for basically.
+
+546
+01:05:08,760 --> 01:05:11,960
+How do you currently solve these tasks.
+
+547
+01:05:12,920 --> 01:05:16,660
+Yeah. To kind of see. Okay. Which means he is already solving them.
+
+548
+01:05:16,860 --> 01:05:26,660
+So we will not have like new knowledge for him, but we will hopefully decrease the time he needs to make these decisions and to gain that knowledge.
+
+549
+01:05:27,420 --> 01:05:31,340
+Yeah, so that's one way of just speeding things up through visualization.
+
+550
+01:05:32,620 --> 01:05:37,140
+Yeah. What he currently does with the spreadsheet, he might then do, you know, pretty attentively,
+
+551
+01:05:38,060 --> 01:05:41,460
+attentively by looking at a visualization, say, oh, I see immediately what I need to do.
+
+552
+01:05:42,020 --> 01:05:44,540
+Right. So that's one way of maximizing it.
+
+553
+01:05:45,060 --> 01:05:53,380
+The other way would be, uh, to try to find out if there's anything that he doesn't know he would like to know.
+
+554
+01:05:53,660 --> 01:05:57,740
+Don't say that. And so, are there aspects of this data,
+
+555
+01:05:58,180 --> 01:06:08,380
+of his sales data that he would like to drill into that he currently can't because he's not the Excel advisor to do that?
+
+556
+01:06:08,660 --> 01:06:17,840
+Or if he doesn't know exactly how to do that or it requires maybe, uh, advanced analytics up front, maybe some clustering or.
+
+557
+01:06:18,600 --> 01:06:23,160
+Uh, regression line or something, which I guess we think of as being rather basic.
+
+558
+01:06:23,760 --> 01:06:30,400
+But for someone like maybe this is like, you know, high enough possible for you to understand.
+
+559
+01:06:31,160 --> 01:06:39,640
+Yeah. So can we do something, uh, to, to to bring out, um, something that you would like to know?
+
+560
+01:06:39,880 --> 01:06:47,040
+Maybe there are long term trends, his data that he is currently not looking at because he is only looking at short term decisions.
+
+561
+01:06:47,520 --> 01:06:53,200
+So what do I have to pick for today? Now, what do I have to, uh, order for next month?
+
+562
+01:06:53,880 --> 01:06:58,880
+But he's not looking at. Okay, so how are my sales actually developing? Do I need.
+
+563
+01:06:59,480 --> 01:07:10,360
+Yeah. Are there certain, uh, bonus programs or, uh, uh, parts, like, you know, the, uh, five times you buy an ice cream?
+
+564
+01:07:10,680 --> 01:07:14,900
+The sixth month is on me or something like this. You know, that would actually drive up my sales.
+
+565
+01:07:15,740 --> 01:07:19,700
+Uh, and is there a way to ab test that or something like this to just, you know,
+
+566
+01:07:20,060 --> 01:07:24,820
+get an edge on the competition and also on, uh, whatever the sign of the times are.
+
+567
+01:07:26,140 --> 01:07:30,620
+So that could be something. So, you know, it's in your data. We just need it for that.
+
+568
+01:07:31,020 --> 01:07:35,420
+Yeah. Uh, so that could be interesting to make strategic decisions.
+
+569
+01:07:35,940 --> 01:07:40,380
+Should I buy a bigger ice cream truck, for example? Yeah. So it's not about which route should I take?
+
+570
+01:07:40,860 --> 01:07:47,540
+Well, what should my inventory be next? Next month? But about what should be my investment for the next five years in my business?
+
+571
+01:07:48,460 --> 01:07:54,100
+Yeah. Um, so that's something that we could that we could talk with him about.
+
+572
+01:07:54,940 --> 01:08:00,140
+Yeah. That he may not even have thought about that. That could be pulled from that data.
+
+573
+01:08:05,100 --> 01:08:14,280
+So these are just a couple of suggestions. Right. Uh, you notice you don't necessarily have to have the full model in front of you,
+
+574
+01:08:15,000 --> 01:08:21,040
+but just to let them guide you to understand, okay, in which stage am I at?
+
+575
+01:08:21,400 --> 01:08:27,520
+Am I talking with Jimmy about how to actually deploy that thing? It's, uh, if he's, uh, business?
+
+576
+01:08:28,440 --> 01:08:35,320
+Or are we talking about creating first ideas or even still trying to understand what is it that he wants out of the visualization?
+
+577
+01:08:36,360 --> 01:08:45,480
+Yeah. Which brings us back to this here, uh, which gives us kind of a good idea of how to structure the discussion of this understanding.
+
+578
+01:08:46,400 --> 01:08:52,400
+Yeah. To figure out together with him what he might want from the visualization and to show him
+
+579
+01:08:52,960 --> 01:08:56,600
+what he could get from a visualization because he might not know all the possibilities.
+
+580
+01:08:58,040 --> 01:09:06,400
+Yeah. And then we have each one here, which is particularly helpful for untangling interaction.
+
+581
+01:09:07,760 --> 01:09:10,460
+Uh, interaction is often something that is invisible,
+
+582
+01:09:11,180 --> 01:09:16,540
+in the sense that you have a hard time of sketching it out, or the visualization that charts the graphs.
+
+583
+01:09:16,940 --> 01:09:20,260
+You can make a sketch and you can discuss the interactions a little more.
+
+584
+01:09:21,260 --> 01:09:28,620
+Yeah. How do you talk about something that, you know, cannot really be sketched or you have a hard time?
+
+585
+01:09:28,820 --> 01:09:33,620
+So so this this helps you a bit. Think about, uh, different interactions.
+
+586
+01:09:34,780 --> 01:09:38,260
+Yeah. Uh, on top of, of course, the things that you have anyway.
+
+587
+01:09:38,980 --> 01:09:43,660
+Yeah. Schneiderman mantra. All of you. First human filter details on demand.
+
+588
+01:09:44,420 --> 01:09:48,260
+If Jimmy can't tell you, you can always go with Schneiderman mantra.
+
+589
+01:09:49,020 --> 01:09:54,860
+It will be a very good first bet. First shown rendering an overview of all this data.
+
+590
+01:09:55,700 --> 01:10:05,100
+Then allow him to zoom and filter to adjust the time range that's relevant to him to, uh, to, uh, to zoom in to.
+
+591
+01:10:05,340 --> 01:10:09,210
+Also, if he has also ventured beyond that or whatever he's interested in.
+
+592
+01:10:09,770 --> 01:10:17,170
+Yeah. And then details on demand to kind of, uh, figure out, okay, so what has worked on what kind of days in the past?
+
+593
+01:10:19,490 --> 01:10:22,610
+Good. Or is that helpful in any way? I've seen a lot of blank stares.
+
+594
+01:10:23,050 --> 01:10:32,530
+That's why I'm asking. Right. But but these two, these models, they are no again, no end in themselves in the same way as the data task.
+
+595
+01:10:32,850 --> 01:10:35,970
+Abstraction is no. So they are there to help you.
+
+596
+01:10:37,210 --> 01:10:48,210
+Uh, so. Uh, it's good to internalize them a bit so that you have them at the back of your head when you are talking to a client.
+
+597
+01:10:48,930 --> 01:10:59,890
+Right. So I think our, our actual client is coming in two weeks from now, uh, from a company called bw II.
+
+598
+01:11:01,130 --> 01:11:07,350
+So they deliver, uh, Energy and, uh, internet.
+
+599
+01:11:08,270 --> 01:11:11,710
+And he was, uh.
+
+600
+01:11:12,270 --> 01:11:15,670
+He's not a computer scientist. He cannot tell you how the data is stored.
+
+601
+01:11:15,910 --> 01:11:20,270
+He doesn't know. So even if you ask questions about this, how should we know?
+
+602
+01:11:20,990 --> 01:11:26,150
+Right. But he can tell us, hopefully, on what his issues are that we can solve for him.
+
+603
+01:11:26,830 --> 01:11:33,990
+Uh, yeah. Yeah. So you can practice this now, uh, with an actual client, not just you.
+
+604
+01:11:34,870 --> 01:11:39,510
+Yeah. So there will be two weeks from now. Uh, I think that very much looking forward to that.
+
+605
+01:11:41,310 --> 01:11:46,830
+Good. Any more questions? We still have two minutes to kill anyone.
+
+606
+01:11:49,310 --> 01:11:54,630
+If that's not the case, then, uh, I'll see you back at Nano next Monday.
+
+607
+01:11:55,270 --> 01:11:59,070
+For, I believe, time oriented or visualization of time oriented data.
+
+608
+01:12:00,150 --> 01:12:03,230
+Uh, and some data. Have a nice day.
+
+609
+01:12:03,670 --> 01:12:04,350
+Thank you. Bye bye.
+

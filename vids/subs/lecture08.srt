@@ -1,0 +1,3285 @@
+1
+00:00:00,360 --> 00:00:05,560
+[Auto-generated transcript. Edits may have been applied for clarity.]
+Good morning everyone. So I see a few of you made it back from photos for you.
+
+2
+00:00:05,720 --> 00:00:09,600
+That's great. Uh, welcome to the second half of the show, so to speak.
+
+3
+00:00:10,720 --> 00:00:19,960
+Uh, we are going in this, uh, second half of the semester to look at more, I guess, complex visualizations.
+
+4
+00:00:20,920 --> 00:00:29,880
+Right? So, so far we have looked at the basics marks, channels, tasks, uh, data,
+
+5
+00:00:30,960 --> 00:00:35,520
+a little bit of pre-processing the data, uh, a little bit of doing designs, whatnot.
+
+6
+00:00:36,960 --> 00:00:47,320
+This was all fine and good, but now when you go out into the real world, you will encounter data that is more complex.
+
+7
+00:00:48,000 --> 00:00:57,240
+You will encounter data that is suddenly no longer, yeah, you know, just quantitative or qualitative,
+
+8
+00:00:57,960 --> 00:01:03,000
+but you suddenly have network relations that don't really fit that structure.
+
+9
+00:01:03,520 --> 00:01:07,960
+You suddenly have geospatial positions. You suddenly have timestamps.
+
+10
+00:01:09,240 --> 00:01:20,960
+None of these we have covered so far. Maybe you are asked to integrate data visualization with machine learning, like not as a pre-processing step,
+
+11
+00:01:21,200 --> 00:01:25,080
+and then just visualize the outcome, but really as a tight coupling between the two.
+
+12
+00:01:25,920 --> 00:01:30,040
+So this is what we are going to look at in this second half of this semester.
+
+13
+00:01:30,920 --> 00:01:38,680
+And these more complex settings that I guess are more realistic than what we have talked about so far,
+
+14
+00:01:39,200 --> 00:01:46,080
+and also what is not definitely not captured in the Excel charting Wizard, etc..
+
+15
+00:01:46,720 --> 00:01:51,080
+Right. So where you really need some good visualization knowhow.
+
+16
+00:01:52,440 --> 00:02:02,240
+The plan for this week is as follows. We will be talking about multivariate visualization for the first two hours today, there is no quiz.
+
+17
+00:02:02,880 --> 00:02:08,880
+It kind of seemed I mean, our last lecture was already kind of a recap lecture.
+
+18
+00:02:09,520 --> 00:02:16,360
+So doing another quiz like a recap of the recap seemed a little too meta for me, so I left that out.
+
+19
+00:02:16,560 --> 00:02:25,000
+We're going to start up the quizzes, then next week again. Then in the third hour today we will be doing two visualization critiquing critiques.
+
+20
+00:02:25,920 --> 00:02:30,800
+Yeah. And on Wednesday where we'll start a little later than usual.
+
+21
+00:02:31,280 --> 00:02:38,680
+So around 1230 because I have a meeting up until 12 and the main campus and it's a bit involved.
+
+22
+00:02:39,760 --> 00:02:44,440
+So anyhow, we start a little later, around about 15 minutes later on on Wednesday.
+
+23
+00:02:44,960 --> 00:02:50,480
+And on Wednesday we will be, uh, first discussing the mid-course evaluation a little bit,
+
+24
+00:02:50,840 --> 00:03:00,160
+and then we are going to revisit, uh, the, I guess, three models that we had on the blackboard last lecture.
+
+25
+00:03:01,120 --> 00:03:06,760
+Yeah. You remember Munster's nested model, the visualization pipeline, Fenwick's model of visualization.
+
+26
+00:03:07,720 --> 00:03:13,040
+And we are going to apply them to Jimmie's case, the ice cream truck.
+
+27
+00:03:13,600 --> 00:03:19,000
+Yeah. To kind of see how if we had known these models in the first to session,
+
+28
+00:03:19,400 --> 00:03:27,720
+how could it have helped us to answer or to ask better questions, uh, to maybe guide us towards better solutions also?
+
+29
+00:03:28,680 --> 00:03:34,520
+Yeah. So that they are not just left hanging there, but we try to, I guess, tag on to them.
+
+30
+00:03:35,480 --> 00:03:38,560
+Good. So that's the that's the overall plan.
+
+31
+00:03:39,920 --> 00:03:46,480
+Uh, one more quick service announcement. I'm, uh, Oswald, uh, from Group 31.
+
+32
+00:03:47,720 --> 00:03:51,640
+If you are hearing this, seeing this, if you are in the room, uh, please check your emails.
+
+33
+00:03:52,040 --> 00:03:55,560
+I need you to swap into a different, uh, The exams slot to.
+
+34
+00:03:56,040 --> 00:04:00,480
+It's just to compact the schedule, right? So please, uh, do that.
+
+35
+00:04:01,560 --> 00:04:05,160
+All right. Good. Then let's get started. We are here.
+
+36
+00:04:06,920 --> 00:04:12,200
+Yeah. Multivariate visualization is our topic today.
+
+37
+00:04:14,800 --> 00:04:17,800
+Why should we talk about multivariate visualization specifically?
+
+38
+00:04:18,800 --> 00:04:28,200
+I mean, we've already had our basic chart types. Uh, and I guess they can cope with a bunch of variables because we have a bunch of channels.
+
+39
+00:04:29,240 --> 00:04:35,640
+So if we have two attributes. Well, you know, I'm a stickler for I really like my scatter plots.
+
+40
+00:04:36,040 --> 00:04:42,800
+Right. Position position. It doesn't get any better than that. So just map them onto a scatter plot.
+
+41
+00:04:43,080 --> 00:04:46,240
+If they are quantitative you can add a third variable.
+
+42
+00:04:47,800 --> 00:04:50,800
+Then you have maybe the size to encode that third variable.
+
+43
+00:04:51,760 --> 00:04:56,720
+All right. So far so good. You maybe have a fourth variable that you want to add.
+
+44
+00:04:57,000 --> 00:05:00,720
+Well, you can add color. Still a channel that is available. Yeah.
+
+45
+00:05:01,320 --> 00:05:07,240
+Maybe you add then another categorical value. On top of that you can use shapes to do that.
+
+46
+00:05:09,520 --> 00:05:13,560
+Not only does this not scale. Yeah.
+
+47
+00:05:13,920 --> 00:05:17,360
+What if I want to add four more variables to this. Or ten.
+
+48
+00:05:18,080 --> 00:05:27,760
+Yeah I mean there is only so many channels to go around. But also it becomes very unwieldy to to read off.
+
+49
+00:05:29,480 --> 00:05:36,480
+If I asked you, you know, can you tell me what the is, whether there is some kind of correlation or pattern between,
+
+50
+00:05:37,560 --> 00:05:48,200
+uh, I don't know, color and size, I don't know, or shape and size or it's very hard to really draw these conclusions.
+
+51
+00:05:49,200 --> 00:05:52,280
+The more of these, uh, Channels you have.
+
+52
+00:05:52,600 --> 00:06:03,480
+And the reason is simple. You remember I showed you how we test for which channel is, I guess, a more pre attentive than another channel.
+
+53
+00:06:04,240 --> 00:06:09,840
+How a channel is more quick, how we are more quick to perceive a certain channel than the other,
+
+54
+00:06:10,240 --> 00:06:14,480
+is by encoding something into one channel and then using the other channel as kind of a distractor.
+
+55
+00:06:15,760 --> 00:06:22,600
+Uh, that is kind of sprinkled across that. Now imagine not just another channel as a distractor, but you have one channel you want to read,
+
+56
+00:06:22,800 --> 00:06:26,040
+and then you have five other channels serving as distractors.
+
+57
+00:06:26,720 --> 00:06:31,480
+You have form and you have color and you have size, and you have all kinds of things that you have in there.
+
+58
+00:06:31,760 --> 00:06:36,480
+It becomes really, really hard to read of that one channel that you are interested in.
+
+59
+00:06:37,280 --> 00:06:41,560
+Yeah. So this doesn't scale. Here is a real life example.
+
+60
+00:06:42,480 --> 00:06:55,190
+People still try uh, so apart from uh, of course, the botched color scale that you should have spotted like me when I put the the slide up.
+
+61
+00:06:55,870 --> 00:07:00,270
+How many channels do they use in this example that I found on the net?
+
+62
+00:07:03,550 --> 00:07:12,350
+Just count them real quick. So who has an idea how many channels are being used in this?
+
+63
+00:07:14,710 --> 00:07:19,030
+Yeah. Four. Do we have more?
+
+64
+00:07:21,910 --> 00:07:31,110
+Yeah. Five. So what are the five channels? Yeah, that's that's the attributes.
+
+65
+00:07:31,790 --> 00:07:38,350
+But but what's the the channels. Yes.
+
+66
+00:07:38,750 --> 00:07:41,830
+Positions. Exactly. Size, color.
+
+67
+00:07:44,870 --> 00:07:50,030
+Yes. And then they have the the label to indicate the geospatial location.
+
+68
+00:07:51,070 --> 00:07:55,710
+Yeah. So they have put five channels together here.
+
+69
+00:07:55,950 --> 00:08:01,270
+I would not recommend doing that. Oh good.
+
+70
+00:08:01,710 --> 00:08:04,830
+So we are going to look at how can we do better today.
+
+71
+00:08:05,310 --> 00:08:10,950
+And as a I guess a way to order the different ways in which you can do this.
+
+72
+00:08:11,470 --> 00:08:19,390
+We are looking at our different marks, using points, using lines, using areas through nesting.
+
+73
+00:08:20,950 --> 00:08:30,790
+Uh, and then we are looking also at uh, what I call others because they don't really fit into maybe pixel based could maybe be used for points.
+
+74
+00:08:31,110 --> 00:08:34,990
+But anyhow, it's it's kind of a different sort. You will see. All right.
+
+75
+00:08:35,510 --> 00:08:40,190
+So let's start with points. How can we use points to show multivariate data.
+
+76
+00:08:41,550 --> 00:08:49,230
+And one plot that I don't want to spend too much time on, but that it's important that you know it's out there is the ternary plot,
+
+77
+00:08:50,270 --> 00:08:56,030
+and the ternary plot is a special plot for three variables.
+
+78
+00:08:56,950 --> 00:08:56,950
+Ternary.
+
+79
+00:08:58,270 --> 00:09:08,270
+Yeah, but these three variables variables cannot just be any variables, but they have to add up to a given total of 1 or 100% or something like that.
+
+80
+00:09:10,910 --> 00:09:16,270
+And then you have this triangular coordinate system,
+
+81
+00:09:17,510 --> 00:09:25,270
+and you use points in the same way as you would use them in scatter plots to position, uh, a data point there.
+
+82
+00:09:25,510 --> 00:09:30,430
+So here, you see, it's very common in the earth sciences, in the,
+
+83
+00:09:30,830 --> 00:09:36,470
+in the geosciences when they take soil samples and then they measure the percentage
+
+84
+00:09:37,110 --> 00:09:41,230
+of silt and the percentage of clay and the percentage of sand in these samples.
+
+85
+00:09:43,030 --> 00:09:46,430
+And then these, of course, need to add up to 100%.
+
+86
+00:09:48,430 --> 00:09:54,990
+So we have three variables adding up. And uh, let's, uh, where are we here?
+
+87
+00:09:55,590 --> 00:10:00,390
+Here is my bubble. So let's take, uh let's take, uh, like this point here.
+
+88
+00:10:00,590 --> 00:10:09,790
+So this point is exactly on the what is this here on the no, on the 90% line here.
+
+89
+00:10:11,750 --> 00:10:15,070
+So it has 90% silt. Does that even make sense?
+
+90
+00:10:15,990 --> 00:10:20,870
+No. It has. Wait a second. I'm confusing myself here.
+
+91
+00:10:21,390 --> 00:10:24,390
+No, it's it's this line here. It's on the 70% line.
+
+92
+00:10:24,990 --> 00:10:29,750
+It's on the 70%, uh, I believe. And then we have 20%.
+
+93
+00:10:30,710 --> 00:10:36,630
+Yes. So 70% silt, 20% sand and 10% clay.
+
+94
+00:10:37,670 --> 00:10:45,510
+I think that's the way. Yeah. So it takes, you see, uh, even I because I don't use these kind of plots.
+
+95
+00:10:45,830 --> 00:10:50,230
+Right. They are they are a bit specific to certain domains, but you will encounter them in practice.
+
+96
+00:10:51,110 --> 00:10:59,550
+Uh, um, and these domains are very fond of these plots, and they work once you've gotten used to how to actually read them off.
+
+97
+00:11:00,310 --> 00:11:02,830
+Uh, they work well. Why do they work so well?
+
+98
+00:11:03,070 --> 00:11:14,630
+Because if you have a plot like this, what happens is that your drawing area can be subdivided into, I guess, regions of similarity.
+
+99
+00:11:15,990 --> 00:11:23,630
+So anything you see here that has over 55% clay and I guess.
+
+100
+00:11:24,270 --> 00:11:31,270
+What is that? Now I'm again confusing myself, I guess, uh, trying to make that out here.
+
+101
+00:11:32,070 --> 00:11:35,550
+Well, you see this this this top part basically that's just called Clay, right?
+
+102
+00:11:35,950 --> 00:11:41,230
+Uh, because it has a high amount of clay, no matter of whatever else, uh, is mixed in there.
+
+103
+00:11:41,430 --> 00:11:44,590
+And then you have the loam and you have the silty loam and you have the.
+
+104
+00:11:44,710 --> 00:11:53,670
+Whatever. Right. So you have these, these different categories of soil that kind of in which this, this space is subdivided.
+
+105
+00:11:55,990 --> 00:12:04,910
+And that's the nice thing about showing, I guess, a space of all possible combinations of these three variables.
+
+106
+00:12:05,510 --> 00:12:12,710
+Right. So this gives you the full, I guess we would call a design space of, uh, of, uh, soil.
+
+107
+00:12:13,790 --> 00:12:17,710
+Yeah. All possible combinations. And then you see what they are being called.
+
+108
+00:12:18,670 --> 00:12:25,430
+Uh, yeah. So it's a very common visualization in certain fields and you should know about it.
+
+109
+00:12:26,030 --> 00:12:29,870
+Not sure whether you should be using it. I've seen it only once in a student project.
+
+110
+00:12:30,670 --> 00:12:34,190
+They used it for basketball visualization. So they had three attributes.
+
+111
+00:12:34,910 --> 00:12:40,670
+Three player attributes. Like how good of a, I don't know, shooter and catcher and whatever.
+
+112
+00:12:41,190 --> 00:12:47,590
+They were right. Uh, and, uh, they kind of added up to, to an overall profile, whatnot.
+
+113
+00:12:48,590 --> 00:12:52,990
+Um, so yeah, they had, I guess overall 100% talent points.
+
+114
+00:12:53,350 --> 00:12:59,950
+And then they were kind of subdivided into these three different, uh, skills that a basketball player needs.
+
+115
+00:13:00,390 --> 00:13:04,510
+And then they had, I guess, all the whatever.
+
+116
+00:13:04,950 --> 00:13:06,950
+I'm not I have no idea about basketball. Right.
+
+117
+00:13:07,110 --> 00:13:13,550
+But they had all the, the people who, who go for the, the basket and they have all the ones who do defense and whatnot.
+
+118
+00:13:13,910 --> 00:13:18,030
+And it kind of separated nicely into these. So it, it kind of made sense.
+
+119
+00:13:18,430 --> 00:13:23,270
+And it's a little easier to read off once you add interaction with them.
+
+120
+00:13:23,510 --> 00:13:26,190
+Right. So at the moment I can actually hover over regions,
+
+121
+00:13:26,630 --> 00:13:32,030
+hover over points and get the readouts so that I don't have to painstakingly follow these crazy lines.
+
+122
+00:13:32,910 --> 00:13:36,190
+Uh, things become a little easier. All right.
+
+123
+00:13:36,870 --> 00:13:42,990
+Now, usually you have more than three. And this is what is interesting for us.
+
+124
+00:13:43,110 --> 00:13:48,150
+And again, you know, I like scatter plots. So why not scale up scatter plots?
+
+125
+00:13:49,630 --> 00:13:53,710
+Scatter plots are known for only showing two variables.
+
+126
+00:13:54,990 --> 00:13:59,550
+So here you see a scatter plot matrix of what is that?
+
+127
+00:13:59,830 --> 00:14:04,590
+Eight variables. And they show all pairwise combinations.
+
+128
+00:14:07,030 --> 00:14:12,990
+So I'm having a hard time reading this here. But maybe I yeah maybe maybe I can read it here.
+
+129
+00:14:13,190 --> 00:14:18,230
+So if we have take this guy down here.
+
+130
+00:14:18,990 --> 00:14:24,830
+Yeah. So that would be wind speed on the y axis and vapor pressure on the x axis.
+
+131
+00:14:26,150 --> 00:14:30,390
+Yeah. So you have all possible combinations in here.
+
+132
+00:14:30,910 --> 00:14:37,470
+And yes, you can of course not see the individual details and all the finer things, but you get the big picture right?
+
+133
+00:14:37,710 --> 00:14:42,590
+You see that there is a correlation, as it should be, between max temp, min temp,
+
+134
+00:14:42,870 --> 00:14:50,990
+and average temp, and that the temperatures are correlated with the vapor pressure, for example.
+
+135
+00:14:51,510 --> 00:14:55,470
+Right. So you have uh, can I get my where is that here.
+
+136
+00:14:55,710 --> 00:14:59,550
+Yeah. So so you have these guys here show the positive correlation.
+
+137
+00:15:00,150 --> 00:15:03,510
+And you show here the negative correlation between the temperatures. Yeah.
+
+138
+00:15:03,710 --> 00:15:06,830
+Also the soil temperature, uh, and the vapor pressure.
+
+139
+00:15:07,630 --> 00:15:10,110
+Yeah. So you see these patterns immediately.
+
+140
+00:15:10,830 --> 00:15:20,390
+And you can then select a scatter plot of this kind of set to investigate it in more detail and find outliers or whatever you're interested in.
+
+141
+00:15:22,990 --> 00:15:32,990
+Now, if you take a look at this, uh, matrix, you will see that the main diagonal is kind of unused.
+
+142
+00:15:34,030 --> 00:15:43,110
+So what you will also often see is that they use the main diagonal to just show histograms of the individual variables by themselves.
+
+143
+00:15:44,750 --> 00:15:49,910
+Yeah, so you cannot just see each variable against plotted against each other variable.
+
+144
+00:15:50,310 --> 00:15:56,390
+But you can also see how each variable by itself kind of distributes within its own value range.
+
+145
+00:15:57,790 --> 00:16:01,150
+So this is a nice addition to embed that there.
+
+146
+00:16:02,110 --> 00:16:15,070
+Now we still wasting space because all the panels above the main diagonal are just mirrored from the panels below the main diagonal.
+
+147
+00:16:16,030 --> 00:16:21,030
+And that's kind of I mean that's kind of an easy twist to do in your head.
+
+148
+00:16:21,510 --> 00:16:25,270
+So why waste that precious, uh, drawing space?
+
+149
+00:16:25,590 --> 00:16:31,830
+So what you will also sometimes see is so what you have here is above the main diagonal.
+
+150
+00:16:32,350 --> 00:16:39,230
+You have the original scatter plots. Then on the main diagonal here. It's not, um, a histogram, but.
+
+151
+00:16:39,430 --> 00:16:46,310
+Kind of a continuous, um, density function showing us the distribution of these variables.
+
+152
+00:16:47,150 --> 00:16:49,830
+You see that they are bimodal, the two down there, etc..
+
+153
+00:16:50,550 --> 00:16:59,750
+And then what they have below the main diagonal is kind of a contour map that shows you how many points there are in certain regions,
+
+154
+00:17:00,310 --> 00:17:05,310
+how dense the points are, because that's one issue that you have that you have up here.
+
+155
+00:17:05,670 --> 00:17:09,950
+You have no idea how many points there actually are over plotted here. Is that only ten?
+
+156
+00:17:10,270 --> 00:17:16,270
+Is that a hundred? What's what's going on here? Right. With the density map you can get a read on that.
+
+157
+00:17:16,470 --> 00:17:22,590
+You can see how many points are there. You can even in these I guess bigger, uh, clusters.
+
+158
+00:17:24,430 --> 00:17:30,070
+Yeah. You can see then, uh, here where, oh where is where am I?
+
+159
+00:17:30,190 --> 00:17:33,310
+Here. Yeah. This this the mirror? Uh, yes, exactly.
+
+160
+00:17:33,710 --> 00:17:43,310
+You can see that that here is where the meat lies. Uh, and this is, there's a lot of points, uh, being, I guess, than in this spot here.
+
+161
+00:17:43,910 --> 00:17:55,430
+Yeah. So scatterplot, um, matrix allows you for, you know, playful customizations.
+
+162
+00:17:56,390 --> 00:18:01,070
+You have these panels and you can use these panels to your advantage.
+
+163
+00:18:01,590 --> 00:18:05,590
+You don't have to fill them all with scatter plots. Yeah.
+
+164
+00:18:06,110 --> 00:18:12,470
+Scatter plots by the way often also just uh, abbreviated as plums as called for scatter plot matrix.
+
+165
+00:18:13,630 --> 00:18:17,350
+Yeah. Interaction and scatter plot matrices.
+
+166
+00:18:18,630 --> 00:18:21,630
+Uh, classic brushing and linking. Yeah.
+
+167
+00:18:22,070 --> 00:18:32,180
+So, uh, if I select points in one scatter plot, then this selection is passed on to all the other panels,
+
+168
+00:18:32,820 --> 00:18:40,940
+and I can then see where the points that I selected in that one panel are, where they lie in the other panel.
+
+169
+00:18:41,460 --> 00:18:48,660
+Yeah, that's kind of the if you want to have interaction within a scatterplot matrix, that's the one that you want.
+
+170
+00:18:49,900 --> 00:18:53,020
+Yeah I'm not sure why it says linking and brushing. It's brushing and linking.
+
+171
+00:18:53,420 --> 00:18:57,300
+But yeah so that's the scatterplot.
+
+172
+00:18:58,220 --> 00:19:04,420
+It's a very powerful technique to use if you don't know what else to do yet.
+
+173
+00:19:05,180 --> 00:19:11,700
+You're seeing the data set for the first time. You have no idea what might be a good way of showing it yet.
+
+174
+00:19:12,420 --> 00:19:15,660
+Well, start with the scatterplot matrix and see what it gives you.
+
+175
+00:19:15,780 --> 00:19:19,020
+And then you, uh, you go further down from there.
+
+176
+00:19:21,260 --> 00:19:33,980
+Another option is red vs in red vs each Attribute that you have in your data becomes an anchor point.
+
+177
+00:19:34,980 --> 00:19:41,700
+On a on the, I guess, circumference of a circular drawing space.
+
+178
+00:19:42,300 --> 00:19:51,260
+So we have the circular drawing space here. And then in this case they put a variable one variable two variable three variable four.
+
+179
+00:19:51,540 --> 00:19:55,460
+Here it's just anchor points just points for each variable. You put one of these points.
+
+180
+00:19:56,500 --> 00:20:01,380
+And then whenever you want to put a point into that drawing space.
+
+181
+00:20:04,260 --> 00:20:19,380
+You have a I guess the mental model would be to have a spring that connects that point to that anchor point, and the spring force.
+
+182
+00:20:20,220 --> 00:20:24,580
+Pulling that point towards that anchor point is proportional to the value.
+
+183
+00:20:26,460 --> 00:20:30,220
+So we have to normalize the values so that the higher the value,
+
+184
+00:20:30,860 --> 00:20:35,660
+then I guess the spring force becomes one, and the lower the value, the spring force becomes zero.
+
+185
+00:20:36,180 --> 00:20:39,940
+Yeah. So you see that this point is not at all pulled in this direction.
+
+186
+00:20:40,660 --> 00:20:45,380
+So I guess it's the lowest possible value for, uh, variable three here.
+
+187
+00:20:46,060 --> 00:20:49,860
+Yeah. But it's pulled quite a bit towards v4 and v1.
+
+188
+00:20:56,220 --> 00:20:59,820
+This this technique has an issue.
+
+189
+00:21:03,060 --> 00:21:13,300
+Can anyone think of the issue that we might run into when visualizing the points in this particular manner?
+
+190
+00:21:19,220 --> 00:21:32,100
+Um. Yeah, this is not for reading off.
+
+191
+00:21:32,340 --> 00:21:35,580
+Right. This is again in the same way as for the scatterplot matrix.
+
+192
+00:21:36,020 --> 00:21:42,340
+This is just to to get the big picture. Yeah. So so this is not about reading of individual points etc..
+
+193
+00:21:43,540 --> 00:21:49,380
+Um. But there's a principal issue with this visualization technique.
+
+194
+00:21:49,860 --> 00:21:59,780
+Yeah. Yeah.
+
+195
+00:22:00,300 --> 00:22:07,180
+You're getting close there. You're getting close. So the issue is correlation between variables.
+
+196
+00:22:09,740 --> 00:22:16,020
+So let's assume let's assume we have here our radial drawing space.
+
+197
+00:22:17,900 --> 00:22:21,580
+And I have here we what do we have here V3.
+
+198
+00:22:22,340 --> 00:22:29,580
+And I have here V1. Now if we one and v3 are correlated.
+
+199
+00:22:33,100 --> 00:22:41,540
+Meaning that if whenever we run has a high value, also v3 has a high value, they will cancel each other out.
+
+200
+00:22:42,420 --> 00:22:46,020
+And if v1 has a low value, then also v3 will have a low value.
+
+201
+00:22:46,300 --> 00:22:57,020
+They cancel each other out, which means that our points will be lying on like a very thin elliptical kind of a.
+
+202
+00:22:58,900 --> 00:23:09,620
+They will be lying somewhere here. Yeah, I mean they still distribute nicely between V2 and V4, but we we don't get to see anything from that.
+
+203
+00:23:09,940 --> 00:23:16,300
+Yeah. We are not using our drawing space nicely. So that's, that's the issue.
+
+204
+00:23:18,420 --> 00:23:24,060
+And this is where red vs Deluxe comes in.
+
+205
+00:23:26,500 --> 00:23:29,900
+Redfish Plus plus is similar, both similar ideas.
+
+206
+00:23:30,380 --> 00:23:35,420
+So what they do is you see here four variables and you see the original redfish.
+
+207
+00:23:35,940 --> 00:23:38,060
+And you see exactly that pattern that I just mentioned.
+
+208
+00:23:38,460 --> 00:23:46,660
+Yeah, we have this very strong linear, uh uh, yeah I guess pattern showing up mode of showing up here.
+
+209
+00:23:47,740 --> 00:23:59,980
+Um, that is an indication that some that in uh, the, the cobalt, I guess, and the iron here are somehow correlated with each other.
+
+210
+00:24:00,420 --> 00:24:08,220
+What Redfish Deluxe does for us is that it computes the pairwise correlation between these variables.
+
+211
+00:24:09,380 --> 00:24:16,260
+And then you see that here it does not only make sure to place those that are correlated side by side,
+
+212
+00:24:16,740 --> 00:24:24,780
+so they are no longer separated, uh, by another element here, but also it spaces them according to their correlation.
+
+213
+00:24:25,460 --> 00:24:32,300
+So the more they are correlated, the closer they are being placed on that circumference and the less they are correlated.
+
+214
+00:24:33,860 --> 00:24:43,420
+The further apart they are. And then you can see how nicely these three clusters that they have there, whatever that is, are suddenly visible.
+
+215
+00:24:44,340 --> 00:24:48,140
+Yeah. Which is completely botched together in the original radius.
+
+216
+00:24:48,860 --> 00:24:54,900
+Yeah. So if you want to use read this, uh, always use the deluxe or the red verse plus.
+
+217
+00:24:55,180 --> 00:24:57,740
+Plus, uh, there are other versions out there.
+
+218
+00:24:58,660 --> 00:25:10,340
+Uh, if if you dive into this field, um, it's of course, important to understand that you can no longer read off the individual position.
+
+219
+00:25:11,340 --> 00:25:18,620
+Yeah. This is a latent space. Yeah. Only the relative position from one point to another is meaningful.
+
+220
+00:25:19,420 --> 00:25:22,820
+But the absolute position of a point? Not so much.
+
+221
+00:25:23,540 --> 00:25:28,820
+I mean, yes, you can of course see in particular for those that are very close here to the.
+
+222
+00:25:29,300 --> 00:25:35,940
+Yeah, that I mean yes, we get some feeling but for those that, that, that are somewhere in the middle,
+
+223
+00:25:36,460 --> 00:25:43,740
+you don't know how the different forces have been kind of pulling them to the side in particular if you have more than four variables, right.
+
+224
+00:25:43,980 --> 00:25:51,220
+Let's say you have 8 or 12 there, it becomes very hard to kind of see how that in which direction they actually lean.
+
+225
+00:25:54,820 --> 00:25:58,580
+You can, in the same way as we had it for the scatterplot matrices.
+
+226
+00:25:59,540 --> 00:26:03,260
+You can also add histograms as they have done here.
+
+227
+00:26:04,100 --> 00:26:11,500
+Yeah. Here you see a bunch of different uh I don't know how many variables these are, but instead of having anchor points,
+
+228
+00:26:11,860 --> 00:26:15,020
+they have these regions where they actually show the histogram of how these distribute.
+
+229
+00:26:16,100 --> 00:26:24,500
+And you can also as you see here, over there on the right, have something of a density map underneath.
+
+230
+00:26:25,420 --> 00:26:34,940
+In case you have a lot of different points, you can then, uh, see where is the meet, where, where actually most of them.
+
+231
+00:26:38,340 --> 00:26:40,860
+So these are the point techniques.
+
+232
+00:26:41,260 --> 00:26:51,740
+Point techniques are very, um, a very prominent points are beautiful structures because they don't take away a lot of drawing space.
+
+233
+00:26:52,260 --> 00:26:57,020
+Yeah. This is we will revisit this idea when we get to the pixel based techniques later.
+
+234
+00:26:58,580 --> 00:27:04,980
+But, uh, they, they scale up quite nicely. So this is why there is much, much more out there, right?
+
+235
+00:27:05,260 --> 00:27:09,580
+I'm not going into, uh, the details of, of any of these.
+
+236
+00:27:09,980 --> 00:27:14,660
+Right. But people are trying point techniques for a bunch of different, uh, data.
+
+237
+00:27:15,900 --> 00:27:22,300
+Uh, the Piper diagram, by the way, is something of a generalization of this ternary plot that you saw before.
+
+238
+00:27:22,780 --> 00:27:25,980
+So if we want to have a ternary plot with more than three variables,
+
+239
+00:27:26,860 --> 00:27:32,700
+then they draw these, uh, Piper diagrams, which is even harder to read off, right?
+
+240
+00:27:33,500 --> 00:27:39,980
+I wouldn't know how to do that, but just to give you an indication that this can grow quite complex, quite, quite easily.
+
+241
+00:27:42,660 --> 00:27:48,740
+Good. So scatter plot matrices and and read this.
+
+242
+00:27:50,620 --> 00:28:02,780
+Now on to lines. So for lines what we do or the first technique I want to introduce you to here are parallel coordinate systems.
+
+243
+00:28:03,140 --> 00:28:07,380
+You have already seen in the first half of the semester a couple of parallel coordinate systems.
+
+244
+00:28:08,500 --> 00:28:11,300
+Now finally comes the proper introduction to them.
+
+245
+00:28:12,220 --> 00:28:22,300
+So let's take here a Cartesian coordinate system on the left, and then you see its parallel coordinate equivalent on the right.
+
+246
+00:28:23,140 --> 00:28:26,220
+You see three data points on that chart.
+
+247
+00:28:26,740 --> 00:28:35,780
+On the left you have the orange, the blue, and the green one. And you see also three lines on the left, because each data point now becomes a line.
+
+248
+00:28:38,900 --> 00:28:47,180
+And we are in Cartesian coordinate system. We have our coordinate axes standing orthogonally on top of each other.
+
+249
+00:28:47,860 --> 00:28:49,500
+You know we have them in parallel.
+
+250
+00:28:51,540 --> 00:29:00,100
+So meaning that when we have the green point which has a high value in x2 and the low value in x1, that's exactly what you're seeing here, right?
+
+251
+00:29:00,420 --> 00:29:06,260
+Low value in x1, high value in x2. And then it's being connected with this green line.
+
+252
+00:29:07,460 --> 00:29:11,780
+The orange point on the other hand, has a low value in X2 and a high value in x1.
+
+253
+00:29:12,380 --> 00:29:20,500
+So high value in x1 low value in x2. So this is how this, uh, system comes about.
+
+254
+00:29:22,100 --> 00:29:30,260
+You will need to start learning how to read the patterns in these coordinate systems.
+
+255
+00:29:31,580 --> 00:29:35,500
+Yeah. So one of the strongest patterns that you will see are correlations.
+
+256
+00:29:36,740 --> 00:29:41,340
+Because correlations and particular inverse correlations they give you the star shape pattern.
+
+257
+00:29:41,660 --> 00:29:44,700
+So this will of course be a perfect correlation here. This is a perfect line.
+
+258
+00:29:45,420 --> 00:29:50,820
+If the correlation is a little more noisy. You'll still see the star shaped pattern right.
+
+259
+00:29:51,740 --> 00:29:56,020
+And uh but it does not all cross through the same point in the middle.
+
+260
+00:29:56,500 --> 00:30:04,420
+And that makes a lot of sense, right? Because again we have inverse correlation means we have when we have high values here we have low values there.
+
+261
+00:30:04,780 --> 00:30:09,700
+And if we have low values here we have high values there. So so they must form this pattern.
+
+262
+00:30:11,980 --> 00:30:16,490
+Whereas when we have a positive correlation we have these.
+
+263
+00:30:17,050 --> 00:30:20,250
+Well, they are not really parallel, but they do not cross each other as much. Right.
+
+264
+00:30:20,530 --> 00:30:27,930
+So so they are going more over straight because we have high values here, high values there, low values here.
+
+265
+00:30:28,410 --> 00:30:29,890
+Low values there. Yeah.
+
+266
+00:30:31,650 --> 00:30:42,090
+If you have clusters like those here very nicely and well separated, you can also see them uh, like this uh, in the parallel coordinate system.
+
+267
+00:30:42,450 --> 00:30:49,330
+It's in a real life example usually not as easy to see, but you can still spot them,
+
+268
+00:30:50,210 --> 00:30:57,370
+uh, when there is like denser regions of lines in the parallel coordinate system.
+
+269
+00:30:59,210 --> 00:31:03,330
+Now, this all seems very elaborate. Why would we do this? Why would we turn points into lines?
+
+270
+00:31:03,970 --> 00:31:06,490
+Yeah. This is, uh, this is kind of counterintuitive.
+
+271
+00:31:07,850 --> 00:31:15,650
+And the reason for this is quite simple, because once we have parallel coordinates, we can have as many as we want.
+
+272
+00:31:17,850 --> 00:31:22,330
+So this is how you usually use them? Yeah. So you go from lines to poly lines.
+
+273
+00:31:22,770 --> 00:31:33,610
+So you have a data point and you connect that that data point with a line across all the different axes.
+
+274
+00:31:34,450 --> 00:31:38,530
+Yeah. And that works quite nicely if you have 20 if you have 30.
+
+275
+00:31:39,010 --> 00:31:42,210
+I have seen parallel coordinates for, for up to 40 and 50 axes.
+
+276
+00:31:42,890 --> 00:31:48,210
+You just put more side by side. And.
+
+277
+00:31:51,810 --> 00:31:58,970
+Everything that I've shown you before. Yeah. And you can see the classes I mean, here they are already color coded by, I guess,
+
+278
+00:31:59,250 --> 00:32:03,090
+this, uh, these categories here, but you can see how they nicely cluster, right?
+
+279
+00:32:03,290 --> 00:32:08,850
+How how this setosa species here has all a petal width that is down here, etc..
+
+280
+00:32:09,370 --> 00:32:16,930
+so. So you can see the patterns. Everything I've told you for the point based still works here as well.
+
+281
+00:32:17,250 --> 00:32:29,170
+Right. So we can have histograms if you want to see the distribution of the individual data items for one variable, you can put them on the axis.
+
+282
+00:32:30,770 --> 00:32:34,370
+I've also seen these histograms being used for interaction. Right.
+
+283
+00:32:34,850 --> 00:32:39,970
+So if you are interested uh in in this particular bin here,
+
+284
+00:32:40,210 --> 00:32:49,650
+you click that bin and it will highlight the lines that only pass through this particular region and gray out or D accentuate all the others.
+
+285
+00:32:50,370 --> 00:32:57,610
+Yeah. So here is a uh there comes a yeah, there comes a video of this in just a moment.
+
+286
+00:33:00,050 --> 00:33:10,610
+There is one principal limitation to parallel coordinates As opposed to let's say scatterplot matrices.
+
+287
+00:33:11,530 --> 00:33:24,410
+And what would that limitation be? Who can think of one.
+
+288
+00:33:32,370 --> 00:33:39,970
+The quite obvious. Yeah.
+
+289
+00:33:43,490 --> 00:33:53,650
+Exactly. Exactly. So in the scatterplot matrix we had all pairwise relations no longer only between the neighboring variables.
+
+290
+00:33:55,810 --> 00:34:01,330
+Huh. So that's why it is very important that there are two solutions to that one.
+
+291
+00:34:01,730 --> 00:34:08,010
+And that's the most common solution that you will find is that you can reorder the axes again,
+
+292
+00:34:08,370 --> 00:34:13,650
+being shown in the video in just a moment, so that you can bring those side by side that you are actually interested in.
+
+293
+00:34:14,570 --> 00:34:20,730
+The other one, if you want to see how all the different variables relate to one variable.
+
+294
+00:34:23,410 --> 00:34:28,890
+So you have one attribute, and you want to see how that kind of relates to all the others.
+
+295
+00:34:29,490 --> 00:34:35,890
+Instead of only two, it's two neighbors. No one is preventing you from adding these multiple times.
+
+296
+00:34:36,490 --> 00:34:42,210
+So you have multiple axes for the same for the same attribute that you intersperse once in a while,
+
+297
+00:34:42,410 --> 00:34:46,810
+so that it's always two different neighbors, two different neighbors, and in the middle is always the same axis.
+
+298
+00:34:47,250 --> 00:34:53,050
+Yeah. So each axis here does not just have to be there once, it can be added multiple times.
+
+299
+00:34:55,170 --> 00:34:59,690
+Yeah. Which is of course in particular if you want to use this in a static in a print out version,
+
+300
+00:35:00,410 --> 00:35:03,610
+then that's the way to go because you can no longer interactively reorder.
+
+301
+00:35:05,530 --> 00:35:10,290
+So but now in the video. So this here is a simple example. And it shows you the reordering.
+
+302
+00:35:10,810 --> 00:35:17,690
+And it also shows you the brushing. This um yeah you could call it cross filtering across different dimensions.
+
+303
+00:35:18,810 --> 00:35:21,930
+So here's the reordering. Yeah that's usually how it works.
+
+304
+00:35:24,570 --> 00:35:28,530
+And then the cross filtering. So I might only be interested in a particular year range.
+
+305
+00:35:29,090 --> 00:35:35,930
+And I'm only interested in a particular weight uh interval and mileage.
+
+306
+00:35:36,330 --> 00:35:40,570
+And then I have only a few poly lines left to investigate.
+
+307
+00:35:41,370 --> 00:35:52,250
+Right. And these are of course much easier than to investigate, maybe in a, um, I don't know, in a, in a different plot type, for example.
+
+308
+00:35:52,850 --> 00:35:57,450
+Yeah. So it's a very nice way. Again, for an overview, you will often see as, uh,
+
+309
+00:35:58,010 --> 00:36:04,370
+parallel coordinates being used in the same way as scatterplot matrices if you don't know what else to do,
+
+310
+00:36:05,210 --> 00:36:08,770
+just throw the data into parallel coordinates and just see what pops up, right?
+
+311
+00:36:09,010 --> 00:36:12,050
+Because it scales so nicely, it doesn't matter. You have. You have 50 variables.
+
+312
+00:36:13,170 --> 00:36:18,490
+Great. Put them out there. Some of the better parallel coordinates libraries.
+
+313
+00:36:19,770 --> 00:36:25,570
+They do something similar to read this and read this deluxe that.
+
+314
+00:36:25,930 --> 00:36:33,050
+They compute the pairwise correlation between the axes and actually put those axes side by side that are correlated.
+
+315
+00:36:34,130 --> 00:36:39,810
+So they reorder the axes based on that correlation so that it like already the
+
+316
+00:36:39,930 --> 00:36:43,370
+first glance without you having to rearrange everything and try every combination,
+
+317
+00:36:44,210 --> 00:36:52,010
+it already comes up with an initial view that brings out most of the interesting patterns, or at least correlations in in the data set.
+
+318
+00:36:52,650 --> 00:36:59,410
+Yeah. So so there are clever libraries that do that, that make your life with parallel coordinates easier.
+
+319
+00:37:03,090 --> 00:37:10,010
+They're a bit hard to get used to, but but they are actually quite useful. So unlike the ternary plot, I'm very supportive of this.
+
+320
+00:37:10,290 --> 00:37:13,410
+Maybe not for, you know, my mother wouldn't know what to do with those. Right.
+
+321
+00:37:13,610 --> 00:37:15,090
+So this is not something for the lay user.
+
+322
+00:37:16,090 --> 00:37:22,850
+Uh, but for you as a data analyst or, you know, again, getting a first look at the data plausibility checking.
+
+323
+00:37:23,850 --> 00:37:33,810
+Uh, this is this is quite perfect. Yeah. If you have a lot of data points.
+
+324
+00:37:34,530 --> 00:37:41,130
+Yeah. Now, each data point is no longer just a single point, which takes up only very little screen space.
+
+325
+00:37:41,690 --> 00:37:45,290
+But each data point becomes a line which takes up quite a bit of screen space.
+
+326
+00:37:46,330 --> 00:37:56,330
+Yeah. Uh, everything that we already discussed for line charts, of course, or for spaghetti plots, also holds here,
+
+327
+00:37:56,770 --> 00:38:02,530
+meaning that those lines that go straight, you want to draw those last and those lines that go up and down.
+
+328
+00:38:03,050 --> 00:38:08,890
+You want to draw those first, but you might still run into visual clutter like this.
+
+329
+00:38:09,330 --> 00:38:22,730
+So you might need to combine this, um, this drawing technique with some transparency to get the actual, uh, patterns out or the sampling lens.
+
+330
+00:38:23,090 --> 00:38:29,010
+You have seen the sampling lens already, and that was also something that was designed for the parallel coordinates.
+
+331
+00:38:29,690 --> 00:38:33,410
+If you remember that screenshot that I showed you in the lecture there.
+
+332
+00:38:37,090 --> 00:38:40,450
+Is another option that you have. And some libraries offer this.
+
+333
+00:38:40,690 --> 00:38:43,970
+For example, this parasol JS library here is bundling.
+
+334
+00:38:44,810 --> 00:38:50,730
+So what they do is if you have a lot of lines going in the general same direction,
+
+335
+00:38:51,650 --> 00:38:58,930
+they bundle them together into one bundle so that they are kind of tidied up the drawing space.
+
+336
+00:39:01,330 --> 00:39:04,330
+So it's a form of clustering, you could say. Yeah.
+
+337
+00:39:05,330 --> 00:39:09,090
+And you I mean you see that this is the original. This is the bundled version.
+
+338
+00:39:09,690 --> 00:39:16,370
+I'm not even sure whether it is necessary for this. I think the original is still quite, quite good to read.
+
+339
+00:39:16,810 --> 00:39:21,930
+Yeah. But the bundled version would look like this. Uh, you can easily spot here.
+
+340
+00:39:22,650 --> 00:39:27,930
+Yeah. The inverse correlation. So here we have our yeah, our star shape pattern.
+
+341
+00:39:28,250 --> 00:39:32,410
+Our cross shape pattern, uh, which is quite, quite nice to see.
+
+342
+00:39:33,490 --> 00:39:39,970
+Um, yeah. So this is parallel coordinates.
+
+343
+00:39:41,050 --> 00:39:47,490
+One issue with parallel coordinates is that they don't really work well for categorical data.
+
+344
+00:39:48,850 --> 00:39:51,850
+You have seen before that there were a couple of categories on the axis.
+
+345
+00:39:52,210 --> 00:40:01,770
+I would not do that. And if so there are techniques again That try to transform categorical variables into quantities first.
+
+346
+00:40:02,130 --> 00:40:05,410
+So, for example, uh, maybe I can go back here.
+
+347
+00:40:06,450 --> 00:40:11,330
+Where was that initial example that I showed you here? This one. Right. So you have these three species there.
+
+348
+00:40:12,290 --> 00:40:16,410
+And there is of course no high or low between them.
+
+349
+00:40:16,570 --> 00:40:18,570
+It doesn't really make sense to put them in an axis.
+
+350
+00:40:19,250 --> 00:40:27,970
+So what these techniques do is that they compute based on the other values we have for each data point.
+
+351
+00:40:28,610 --> 00:40:34,970
+They compute how I guess similar these categories are to each other,
+
+352
+00:40:35,730 --> 00:40:42,210
+and they use this similarity not only to order those that are more similar closer to each other,
+
+353
+00:40:42,370 --> 00:40:44,290
+but also to space them out unevenly,
+
+354
+00:40:44,970 --> 00:40:52,250
+so that if you have a category that is based on all the other attributes you see here very dissimilar from the others,
+
+355
+00:40:52,610 --> 00:40:55,050
+it will have a be further away from. Yeah.
+
+356
+00:40:55,250 --> 00:41:07,970
+So so so there are I guess there's a lot of cleverness that people have put into, uh, on how to show categorical data in, in parallel coordinates.
+
+357
+00:41:08,850 --> 00:41:12,170
+It works to a certain degree, but still not awfully well.
+
+358
+00:41:12,930 --> 00:41:16,490
+What you would do is if you have only categorical data.
+
+359
+00:41:20,450 --> 00:41:23,650
+Is you use a variant of parallel coordinates.
+
+360
+00:41:24,130 --> 00:41:36,130
+That's called parallel sets. In parallel sets, uh, they basically take the different categories you have and they count.
+
+361
+00:41:36,610 --> 00:41:41,010
+How many instances of data do we have in these categories.
+
+362
+00:41:41,530 --> 00:41:45,930
+So you see here that we have here the classic Titanic data set.
+
+363
+00:41:46,410 --> 00:41:51,850
+And we have the survived versus the perished uh passengers.
+
+364
+00:41:52,730 --> 00:41:57,170
+And you can see that. What is that? Maybe one third survived and two thirds perished.
+
+365
+00:41:57,690 --> 00:42:04,250
+Right. So they have subdivided that. And then the next, uh, axis here is female versus male.
+
+366
+00:42:04,530 --> 00:42:11,770
+And we again we have the split between. So we see maybe 1 or 25% female and 75% male.
+
+367
+00:42:12,210 --> 00:42:22,050
+And then we see through these ribbons that connect them how these two categories, uh, interrelate with each other.
+
+368
+00:42:22,330 --> 00:42:28,410
+How many, uh, women perished, how many, uh, men survived?
+
+369
+00:42:29,250 --> 00:42:33,770
+Yeah. Then we have the next one. Yeah. The age children versus adults.
+
+370
+00:42:34,690 --> 00:42:46,250
+And then the different classes down here. Yeah. This makes or this becomes very useful when you color code that based on the first axis.
+
+371
+00:42:48,890 --> 00:42:56,560
+And then you can kind of think about it as if like the color is trickling down into these different categories.
+
+372
+00:42:57,320 --> 00:43:06,960
+And if you would be interested in seeing more closely how, I guess the class they booked correlates with the survival,
+
+373
+00:43:07,800 --> 00:43:18,200
+then you would again move that axis up here so that you get an immediate yeah, you don't have to add up these orange ribbons here across all that.
+
+374
+00:43:18,480 --> 00:43:24,520
+That becomes a little finicky. Yeah. So this is how parallel sets work in principle.
+
+375
+00:43:25,880 --> 00:43:33,800
+Uh, it's not always top to bottom, even though I like it for the aspect ratio and also for this mental image of the data kind
+
+376
+00:43:33,960 --> 00:43:37,800
+of trickling down through different filters or sieves or whatever you want to call them.
+
+377
+00:43:38,720 --> 00:43:45,520
+Uh, but you can also find same data set here. Um, you can also find left to right versions.
+
+378
+00:43:46,080 --> 00:43:51,840
+And here you see that the ribbons are no longer just straight, but they have curved the ribbons a little.
+
+379
+00:43:53,440 --> 00:43:56,560
+You can also see, by the way, here. Yeah.
+
+380
+00:43:56,960 --> 00:44:03,280
+How do we call that? Anyone remembering?
+
+381
+00:44:10,280 --> 00:44:16,880
+We talked about this for the stacked area charts. That's the sign.
+
+382
+00:44:17,400 --> 00:44:21,440
+Illusion. Right where you. Where it appears as if it starts out wide.
+
+383
+00:44:22,040 --> 00:44:30,040
+And then it becomes thinner, and then it becomes wide again. Just because we are mapping to the height instead of through the width of this ribbon.
+
+384
+00:44:30,800 --> 00:44:36,920
+Yeah. So there are libraries out there that um, that correct for that.
+
+385
+00:44:37,360 --> 00:44:41,120
+So that at least from our perceptual standpoint, it looks equally wide,
+
+386
+00:44:41,360 --> 00:44:48,280
+but it just has a kind of a uses a, an enlarged height in the middle so that it becomes that way.
+
+387
+00:44:48,880 --> 00:44:52,360
+Yeah. Good.
+
+388
+00:44:54,520 --> 00:44:58,960
+Let me see. Here comes my. Yeah. We do the radar charts, and then we do our break.
+
+389
+00:45:01,320 --> 00:45:10,280
+Because I don't want to end on a high note. Radar charts are the worst things, uh, the humanity has ever invented.
+
+390
+00:45:11,800 --> 00:45:22,760
+And I hope I can convince you of that. Uh, so, that being said, yes, there are maybe a handful of scenarios where you could actually use real charts,
+
+391
+00:45:23,040 --> 00:45:26,040
+but in general, the radar charts are useless for what we are wanting to do.
+
+392
+00:45:26,560 --> 00:45:35,600
+And here is why. So radar charts are you could say, um, radial parallel coordinates.
+
+393
+00:45:36,960 --> 00:45:44,640
+Yeah. So instead of placing our coordinate axes in parallel, we put them all out here as this, uh, yeah.
+
+394
+00:45:45,080 --> 00:45:48,240
+In this star shaped manner. So we have them all, and then we connect them up.
+
+395
+00:45:48,560 --> 00:45:58,400
+So again, we can only see the connection from one to their neighbors, etc. so, so very much in the same way as we had that for parallel coordinates.
+
+396
+00:45:59,320 --> 00:46:05,800
+What's then usually done is instead of just keeping it a polyline, they color the area in between.
+
+397
+00:46:06,240 --> 00:46:10,720
+Not that that area matters in anything. It's not that this area is meaningful or whatnot, it's not.
+
+398
+00:46:11,080 --> 00:46:16,760
+But it helps you to distinguish the moment you have more than one data point.
+
+399
+00:46:17,120 --> 00:46:21,720
+So here you see an incredibly large data set of three data points.
+
+400
+00:46:22,880 --> 00:46:25,880
+And you can now compare these three data points with each other.
+
+401
+00:46:26,640 --> 00:46:33,640
+Yeah. Um, you can immediately see that this doesn't work.
+
+402
+00:46:34,440 --> 00:46:37,440
+It does neither work for actually showing actual data.
+
+403
+00:46:37,840 --> 00:46:42,520
+So if you have more than three data points, this is the garbage you get.
+
+404
+00:46:43,640 --> 00:46:46,920
+Yeah. So here they have 6060 data points.
+
+405
+00:46:47,240 --> 00:46:55,200
+Imagine that. Yeah, 60 different sports that they have kind of put in this radar chart to compare them with each other.
+
+406
+00:46:55,560 --> 00:46:59,880
+There is it's you cannot do anything with this chart. It's complete garbage.
+
+407
+00:47:01,200 --> 00:47:05,000
+Yeah. So it does not scale in terms of data points.
+
+408
+00:47:06,280 --> 00:47:09,360
+And also it does not scale in terms of axes.
+
+409
+00:47:10,560 --> 00:47:17,560
+So it still works kind of what what many people do is instead of overlaying them, they use them as small multiples.
+
+410
+00:47:18,200 --> 00:47:24,880
+So each data point becomes its own little radar chart. So here you see again a whopping data set of ten data points.
+
+411
+00:47:25,640 --> 00:47:30,800
+Yeah. And you can compare these ten data points with each other based on the shapes of these areas.
+
+412
+00:47:31,360 --> 00:47:35,800
+So you can kind of see okay, you have this Pac-Man shaped, uh, yeah.
+
+413
+00:47:36,000 --> 00:47:39,040
+With this, uh, little mouth hole here or whatever that is.
+
+414
+00:47:39,200 --> 00:47:44,520
+Right. And you see that there are a couple of at least three others that also have a similar shape.
+
+415
+00:47:44,880 --> 00:47:48,000
+Yeah. So you can kind of see they are.
+
+416
+00:47:48,360 --> 00:47:51,560
+I guess round about equal or. Yeah.
+
+417
+00:47:51,760 --> 00:47:57,520
+And here you have some uh, that are similar that have here this uh, this kind of hole or whatnot.
+
+418
+00:47:57,960 --> 00:48:02,360
+Right. Okay. Ten data points give you that.
+
+419
+00:48:03,040 --> 00:48:09,600
+The moment you have a few more axes, you can no longer do that because you no longer see.
+
+420
+00:48:09,800 --> 00:48:12,480
+Well, is it that axis or is it just the axis beside right.
+
+421
+00:48:12,720 --> 00:48:18,640
+Because the, the angle between them becomes just too acute to tell the axes apart from each other?
+
+422
+00:48:19,800 --> 00:48:27,680
+Yeah. So it does neither scale in terms of the number of data points, nor does it scale in terms of the number of axes.
+
+423
+00:48:30,320 --> 00:48:36,200
+Yeah. So I am not very much in favor of radar charts.
+
+424
+00:48:36,520 --> 00:48:42,440
+That doesn't mean you can use them in your project, but you can definitely expect a question from me during the exam.
+
+425
+00:48:43,120 --> 00:48:52,080
+and you better have a good answer why you use them? Yeah, because I have no idea what the person who invented radar charts thought.
+
+426
+00:48:52,560 --> 00:48:55,960
+It's a it's impossible. Right? So.
+
+427
+00:48:56,520 --> 00:49:01,960
+And just to give you a yes again, I told you there are a handful of use cases where it actually makes sense.
+
+428
+00:49:02,200 --> 00:49:10,960
+So for example, when, uh, uh, in the, um, in the school or in the kindergarten where our, our daughter was.
+
+429
+00:49:11,280 --> 00:49:17,400
+Right. What when, when we had this, uh, uh, this, uh, parent teacher conference or something.
+
+430
+00:49:17,680 --> 00:49:21,440
+Right. They ask you to fill some out so they have something like this.
+
+431
+00:49:21,920 --> 00:49:24,960
+So either you or the child has to fill this out, right?
+
+432
+00:49:25,200 --> 00:49:29,760
+And they have different categories. Uh, like, I don't know how.
+
+433
+00:49:33,400 --> 00:49:40,320
+I don't know what how well they think they can read and how well they think they can write and how well they think they can do math and whatnot.
+
+434
+00:49:40,680 --> 00:49:46,560
+Right. So And so the child fills this out. The parents fill this out, and the teacher fills this out.
+
+435
+00:49:46,880 --> 00:49:52,000
+Right. And then you have three side by side. Or maybe it's overlaid on top of each other.
+
+436
+00:49:52,240 --> 00:49:56,400
+And this gives you a conversation starter. I give you that for three data points.
+
+437
+00:49:57,320 --> 00:50:03,960
+Yeah. It kind of works. Yeah. But that's not a realistic data set that we talk about when we do data visualization.
+
+438
+00:50:04,960 --> 00:50:11,440
+Yeah. So yes, there are cases where this is actually a good idea, but I only yeah maybe a handful.
+
+439
+00:50:13,000 --> 00:50:16,440
+Yeah. So I hope I convinced you.
+
+440
+00:50:17,040 --> 00:50:21,240
+Yeah. So I put the radar chart and I'm very much alone on this.
+
+441
+00:50:21,520 --> 00:50:24,440
+I know many of my colleagues are very fond of radar charts, but I am not.
+
+442
+00:50:24,840 --> 00:50:32,040
+And in my personal opinion, it belongs in the same list as a, uh, rainbow color maps.
+
+443
+00:50:33,120 --> 00:50:40,120
+Yeah. 3D visualizations. Uh, like every all the bad things that I showed you basically so far.
+
+444
+00:50:40,440 --> 00:50:51,880
+Right. So again, if you think you have one of these handful of cases in your project where it actually makes sense, convince me I'm.
+
+445
+00:50:52,440 --> 00:50:53,920
+Yeah, that's that's absolutely fine.
+
+446
+00:50:55,120 --> 00:51:00,920
+If you put something like this in your project, you will already know in which direction the discussion in your exam will go.
+
+447
+00:51:01,440 --> 00:51:04,880
+Yeah. I mean, there is an upside to that. You can prepare extra slides.
+
+448
+00:51:06,120 --> 00:51:10,840
+Uh, but uh, yeah, again, you better have a good reason.
+
+449
+00:51:12,040 --> 00:51:16,440
+All right. So let's take our break until 1022.
+
+450
+00:51:17,440 --> 00:51:23,120
+And then we look at trellis displays, mosaic plots, glyphs and pixel based displays.
+
+451
+00:51:24,920 --> 00:51:31,480
+1022 back here. All right then let's get going again.
+
+452
+00:51:32,800 --> 00:51:40,680
+And, uh, yes. So the next option that we have for multivariate data is to use nesting.
+
+453
+00:51:42,840 --> 00:51:54,120
+And, uh, the I guess a very powerful technique here in terms of nesting is the so-called trellis displays.
+
+454
+00:51:56,480 --> 00:52:00,240
+You will see that in our recap lecture at the end of the semester.
+
+455
+00:52:01,280 --> 00:52:08,200
+Like the answer to every second questions I have for you will be trellis displays
+
+456
+00:52:09,360 --> 00:52:12,400
+because they are so versatile and they can be used in so many different ways.
+
+457
+00:52:13,440 --> 00:52:16,240
+So trellises are I didn't know that either.
+
+458
+00:52:17,080 --> 00:52:25,720
+Uh, but are apparently these, uh, structures that they use in gardening where you can have plants grow kind of, uh, you know, growing on.
+
+459
+00:52:26,240 --> 00:52:37,480
+So that's where the name comes from. So in our case, we use this grid like structure to subdivide our data set.
+
+460
+00:52:38,280 --> 00:52:42,680
+And you usually do this by a categorical value.
+
+461
+00:52:44,160 --> 00:52:47,680
+So here we have I have no idea what they have measured here.
+
+462
+00:52:47,840 --> 00:52:51,760
+Doesn't really matter. Just some figure that I stole from Google image search.
+
+463
+00:52:52,760 --> 00:52:56,600
+Uh, and uh, so we have one variable.
+
+464
+00:52:58,120 --> 00:53:02,480
+Sorry for the, uh, or to the color blind among you.
+
+465
+00:53:02,920 --> 00:53:06,800
+So the green one up top. Yeah. That says low and high.
+
+466
+00:53:07,680 --> 00:53:10,920
+That's where we have the first subdivision into two rows.
+
+467
+00:53:12,000 --> 00:53:24,960
+Yeah. So in the top row of this chart, we have only the data points where the value is low in the bottom of the chart in the bottom row.
+
+468
+00:53:25,400 --> 00:53:33,000
+We have only the data points where the value is high. And then we subdivide further by the next variable.
+
+469
+00:53:33,760 --> 00:53:36,760
+The next variable is this other category that we have here.
+
+470
+00:53:37,000 --> 00:53:43,840
+Hard, medium and soft. So the first column is all the hard data points.
+
+471
+00:53:44,920 --> 00:53:50,440
+Middle column all the medium data points. Or in the last column all the soft data points.
+
+472
+00:53:51,200 --> 00:54:00,760
+So that means that in this in this panel we have only the data points where this variable is low and this variable is hard.
+
+473
+00:54:01,080 --> 00:54:04,840
+And we can see how they distribute over these two.
+
+474
+00:54:05,240 --> 00:54:08,800
+Yeah. Then and then there is some embedded visualization here that they use.
+
+475
+00:54:09,040 --> 00:54:12,520
+In this case they have a bar chart there huh.
+
+476
+00:54:13,320 --> 00:54:19,040
+So this is the principal idea. And here is a more complex scenario.
+
+477
+00:54:19,600 --> 00:54:30,120
+So here you see the embedded visualization is a scatter plot. And this is some kind of a automobile data set.
+
+478
+00:54:30,400 --> 00:54:34,590
+So we have uh, basically where the, weather.
+
+479
+00:54:35,030 --> 00:54:39,790
+It's a front. Front Wheeler. This is the middle row here.
+
+480
+00:54:40,430 --> 00:54:48,350
+Whether the. It's the wheels in the back that are, uh, driven by the motor, uh, which are in the top row here.
+
+481
+00:54:48,750 --> 00:54:52,310
+And then we have the four wheel drive down here.
+
+482
+00:54:53,150 --> 00:54:57,510
+Yeah, in these rows. And then they have subdivided it in different columns.
+
+483
+00:54:58,350 --> 00:55:01,870
+We have the minivans, we have the pickups, the SUVs and so forth.
+
+484
+00:55:02,350 --> 00:55:09,470
+And then in each panel we have a scatterplot that plots the miles per gallon.
+
+485
+00:55:10,710 --> 00:55:16,790
+So the fuel efficiency against the weight of the car.
+
+486
+00:55:17,390 --> 00:55:22,910
+And then it has color coded the number of cylinders. So five different variables.
+
+487
+00:55:26,070 --> 00:55:32,790
+What's nice about this is that you can actually easily see that there are certain combinations for which we don't have any data points.
+
+488
+00:55:33,150 --> 00:55:36,950
+Right. So rear driven SUVs, front driven pickups,
+
+489
+00:55:37,830 --> 00:55:46,670
+etc. there are also a few combinations where we have only very few data points right rear driven minivans, pickups, four wheel minivans, etc..
+
+490
+00:55:47,350 --> 00:55:53,390
+Right. So you can make these observations also about the absence of data, which is quite nice.
+
+491
+00:55:53,790 --> 00:55:58,030
+So there are certain combinations of values for which we simply don't have any data.
+
+492
+00:55:58,350 --> 00:56:04,830
+That's hard to do with any other plot. Um.
+
+493
+00:56:08,070 --> 00:56:14,590
+Question for you. Could I use brushing and linking here?
+
+494
+00:56:15,270 --> 00:56:25,950
+And as we discussed for scatterplot matrices. Opinions ideas.
+
+495
+00:56:28,990 --> 00:56:33,950
+So if I want to add interaction? Yeah. Could I just do brushing and linking here?
+
+496
+00:56:34,310 --> 00:56:38,670
+Yeah. Exactly.
+
+497
+00:56:39,550 --> 00:56:42,670
+So each data point is only there once.
+
+498
+00:56:43,190 --> 00:56:47,230
+So if I select data points here, they don't appear in any of the other panels.
+
+499
+00:56:47,950 --> 00:56:55,270
+Yeah. Because it's it's only because these data points have, uh, a front driven sedan's.
+
+500
+00:56:55,950 --> 00:56:58,110
+And none of the other points are right.
+
+501
+00:56:58,430 --> 00:57:06,830
+So unlike the scatterplots that show the same points in all of the panels there, the brushing and linking makes sense here.
+
+502
+00:57:07,230 --> 00:57:10,950
+It doesn't because we're actually subdividing the data. Yeah.
+
+503
+00:57:11,270 --> 00:57:15,590
+Each panel shows different data items. Hmm.
+
+504
+00:57:17,470 --> 00:57:27,310
+So that's the basic idea of trellis displays. Now, I told you that usually what you do is you subdivide by categorical variables.
+
+505
+00:57:27,870 --> 00:57:31,470
+Or qualitative variables can also be ordinal. Yeah, like they did here.
+
+506
+00:57:33,030 --> 00:57:38,470
+You will find extensions that do this also for quantitative variables.
+
+507
+00:57:38,910 --> 00:57:42,470
+And this is where it gets really interesting. And here's a use case.
+
+508
+00:57:42,710 --> 00:57:46,190
+And I'm trying to I'm not an earthquake expert in any way.
+
+509
+00:57:46,390 --> 00:57:49,790
+But I'm just trying to tell you the story as best as I understand it.
+
+510
+00:57:50,230 --> 00:57:53,830
+So somewhere in the Tonga trench there are these earthquakes, right?
+
+511
+00:57:54,590 --> 00:57:59,870
+And, uh, when you plot these earthquakes and you color code the depth.
+
+512
+00:58:00,750 --> 00:58:04,910
+Yeah. You see here, yellow are the shallow ones and red are the deep earthquakes.
+
+513
+00:58:05,910 --> 00:58:09,550
+Then you get kind of this picture. Okay.
+
+514
+00:58:10,190 --> 00:58:17,270
+So what? Yeah. Um, it's pretty overcrowded or cluttered as well.
+
+515
+00:58:17,830 --> 00:58:31,110
+Yeah. But anyhow, what the researchers have then done and this is a little hard to read because first of all, it so it it goes from here to here.
+
+516
+00:58:31,350 --> 00:58:38,950
+So this is the most shallow earthquakes. Then come these, then these etc. all the way to the most to the deepest earthquakes up here.
+
+517
+00:58:41,310 --> 00:58:46,910
+Don't ask me why. The deep ones are top and the shallow ones at the bottom, and why they made these strange whatever, right?
+
+518
+00:58:47,710 --> 00:58:49,870
+These are geoscientists, not visualization experts.
+
+519
+00:58:50,710 --> 00:59:00,590
+So but what they have done here, and that's pretty cool, is they have taken this quantitative variable depth and they have subdivided it in quantiles.
+
+520
+00:59:01,310 --> 00:59:05,510
+In this case they have taken one eighth of the data set.
+
+521
+00:59:05,830 --> 00:59:14,790
+So the top one eighth, the top 12.5% of all data points in terms of depth are in this panel.
+
+522
+00:59:15,830 --> 00:59:28,750
+And then the next deepest 12.5% of all data points are in the next panel, and so forth, all the way to the deepest 12.5% of data points.
+
+523
+00:59:30,310 --> 00:59:35,990
+So they have subdivided in the same way as we discussed for the histogram equalized color scale.
+
+524
+00:59:36,710 --> 00:59:40,750
+They have done something similar here. They have used these quantiles.
+
+525
+00:59:42,470 --> 00:59:48,310
+And now what I guess and again I'm not an expert.
+
+526
+00:59:48,790 --> 00:59:57,790
+But what they found in this data set is that for the deepest earthquakes they get here, this what they call a fishhook pattern.
+
+527
+00:59:58,390 --> 01:00:01,430
+And that for some reason was like a huge revelation to them.
+
+528
+01:00:02,390 --> 01:00:08,390
+Uh, which again, that shows you it really makes a lot of sense if you have some, uh, domain knowledge.
+
+529
+01:00:08,790 --> 01:00:14,150
+Right. Because I wouldn't know that, but I, I know that this fishhook pattern is not visible here.
+
+530
+01:00:15,670 --> 01:00:27,550
+Yeah. So it only comes out by slicing the data along this, uh, this, this quantitative value range in equal slices and using that.
+
+531
+01:00:28,430 --> 01:00:35,870
+To in this trellis display to show these different subsets of the data sets individually and comparing them.
+
+532
+01:00:36,550 --> 01:00:40,630
+Yeah. So that's also a trick you can use.
+
+533
+01:00:40,910 --> 01:00:46,030
+And in a sense, if you think back to the first example I gave you, it was already used.
+
+534
+01:00:46,990 --> 01:00:51,150
+Not in a very nice way, but if you look here. Yeah. Low and high.
+
+535
+01:00:52,150 --> 01:00:55,750
+Yeah. I mean that could be a quantity behind that.
+
+536
+01:00:56,150 --> 01:01:04,670
+And we have some kind of middle value and say, okay, everything above that value is high, everything below that value is low.
+
+537
+01:01:05,070 --> 01:01:08,110
+And that's how we kind of subdivide into these two categories.
+
+538
+01:01:09,270 --> 01:01:13,950
+Yeah. So that's a trick to use.
+
+539
+01:01:14,350 --> 01:01:19,190
+And I strongly encourage you to use trellis displays. They they are extremely powerful.
+
+540
+01:01:19,910 --> 01:01:23,910
+You can as I said yeah we already I've already shown you two things.
+
+541
+01:01:24,230 --> 01:01:27,830
+The fishhook pattern that came out that no other visualization will show you,
+
+542
+01:01:28,150 --> 01:01:33,910
+and also for the car data set that you can identify value combinations for which you don't have any data.
+
+543
+01:01:35,710 --> 01:01:43,110
+And that's also interesting information. Also value combinations for which you have only few data versus others for which you have a lot of data.
+
+544
+01:01:43,750 --> 01:01:50,270
+So you can see these multivariate distributions that that that is otherwise very hard to come by.
+
+545
+01:01:53,670 --> 01:02:05,470
+And then the second one also this one is only for um that that's not well is it.
+
+546
+01:02:06,070 --> 01:02:19,270
+Now I'm so this yeah mostly you will see these mosaic plots also only for stative um qualitative attributes.
+
+547
+01:02:21,430 --> 01:02:27,990
+They are very much used in the, in the clinical sciences, medicine, life sciences as well.
+
+548
+01:02:28,750 --> 01:02:32,030
+What they do is they take the drawing space.
+
+549
+01:02:33,430 --> 01:02:36,470
+This is our quadratic drawing space here.
+
+550
+01:02:37,590 --> 01:02:42,590
+And then they do a an approach that is called slice and dice.
+
+551
+01:02:43,390 --> 01:02:47,910
+We will revisit slice and dice briefly when we talk about tree visualizations and tree maps,
+
+552
+01:02:48,270 --> 01:02:57,710
+because it's the same technique on what Slice and Dice does, is they look first of whether the patients that are shown here.
+
+553
+01:02:58,030 --> 01:03:01,550
+So this whole drawing space is all our patients that we have.
+
+554
+01:03:03,630 --> 01:03:09,470
+And then we start slicing them first by whether they are on antibiotics or not.
+
+555
+01:03:10,270 --> 01:03:16,630
+And we can see that it's pretty evenly split. So we have one column here for those who are not on antibiotics.
+
+556
+01:03:18,070 --> 01:03:26,950
+And we have another column here for those who are on antibiotics. Then the next one is about the risk factors.
+
+557
+01:03:27,790 --> 01:03:34,870
+Do the patients have risk factors or not. So slice and dice means first we sliced.
+
+558
+01:03:35,430 --> 01:03:42,910
+Now we turn it by 90 degrees. And now we dice. So that means the next subdivision is in this direction here.
+
+559
+01:03:43,350 --> 01:03:46,430
+And it always you can kind of see it from the.
+
+560
+01:03:47,150 --> 01:03:50,830
+The gap grows thinner and thinner. So this is the widest gap we have.
+
+561
+01:03:51,030 --> 01:03:56,230
+This is the first subdivision. This is then the second subdivision we have here horizontally right.
+
+562
+01:03:56,550 --> 01:04:01,310
+So you see for those who are not on antibiotics I guess, what is that.
+
+563
+01:04:01,470 --> 01:04:09,630
+Maybe one third don't have risk factors and two thirds have risk factors for those who have been given antibiotics.
+
+564
+01:04:11,110 --> 01:04:15,990
+Uh, most of them are have risk factors.
+
+565
+01:04:16,470 --> 01:04:19,710
+And I guess only a very few don't have risk factors.
+
+566
+01:04:22,150 --> 01:04:25,870
+Then comes the next variable and we again turn by 90 degrees.
+
+567
+01:04:26,270 --> 01:04:30,390
+Now we slice again. So that's now this subdivision here.
+
+568
+01:04:31,070 --> 01:04:43,310
+Yeah. Was the procedure planned or not. So we see that, uh, among those who do not have risk factors and are not given antibiotics, maybe.
+
+569
+01:04:44,270 --> 01:04:49,230
+What might that be? 20%, uh, did have a procedure that was not planned.
+
+570
+01:04:49,990 --> 01:04:54,070
+80% had a procedure that was planned. Yeah.
+
+571
+01:04:54,750 --> 01:05:03,270
+Here. It's maybe one third. Right. For those who had risk factors, one third, uh, had a procedure that was not planned.
+
+572
+01:05:04,350 --> 01:05:11,030
+Uh, and two thirds have a procedure that was planned, and then they turn it again.
+
+573
+01:05:11,390 --> 01:05:15,630
+Don't ask me why they have this, uh, infection type. And don't ask me why this is the same color.
+
+574
+01:05:15,950 --> 01:05:18,990
+I have no idea what they botched here. But again, you know, these are domain experts.
+
+575
+01:05:19,390 --> 01:05:24,230
+They need our help, right? Uh, but but but the picture is otherwise quite clear.
+
+576
+01:05:24,510 --> 01:05:28,550
+So they have then whether they have type one, type two or no infection or whatnot.
+
+577
+01:05:28,950 --> 01:05:37,270
+Right. So basically you subdivide your drawing space further and further and further and further in this way.
+
+578
+01:05:37,870 --> 01:05:47,350
+Yeah. So for example, you see that, uh, among those who don't have risk factors and.
+
+579
+01:05:50,510 --> 01:05:55,270
+Have been given antibiotics that's basically close to no infection.
+
+580
+01:05:55,830 --> 01:06:01,950
+There's only this one tiny red dot here, right between those who have no risk factors and were given no antibiotics.
+
+581
+01:06:02,870 --> 01:06:09,670
+Surprisingly, there is not a single infection. So the one with the infection here, the one with antibiotics, actually gets more infected than,
+
+582
+01:06:10,030 --> 01:06:13,270
+uh, not probably not statistically significant, but still interesting observation.
+
+583
+01:06:14,710 --> 01:06:18,710
+Yeah. So that's the, uh, mosaic plot.
+
+584
+01:06:19,790 --> 01:06:26,870
+There is a. Variant of the mosaic plot that works very much in the same way.
+
+585
+01:06:27,030 --> 01:06:31,870
+I should probably also include a slide on that for quantitative variables,
+
+586
+01:06:32,870 --> 01:06:39,310
+where they also take, uh, percentiles and show how the data distributes and they slice it up.
+
+587
+01:06:39,470 --> 01:06:43,350
+Then. And this chart is called a.
+
+588
+01:06:46,790 --> 01:06:51,870
+Marry Mecca. Marry Mecca chart.
+
+589
+01:06:54,270 --> 01:06:57,910
+You will sometimes see that people are not, uh.
+
+590
+01:07:00,470 --> 01:07:05,550
+How should I say not? Not very. Not very.
+
+591
+01:07:06,430 --> 01:07:10,630
+Um. Yeah. Consistent in the naming.
+
+592
+01:07:11,230 --> 01:07:18,100
+So you will also see that people call mosaic plots or charts, and you will see my macro charts that are called mosaic plots.
+
+593
+01:07:18,780 --> 01:07:25,580
+But once you actually do the research and look at where these charts come from and who invented them, etc.,
+
+594
+01:07:26,140 --> 01:07:34,700
+you will see that this is the actual idea that for the qualitative data, this is called a mosaic plot.
+
+595
+01:07:34,980 --> 01:07:40,140
+And for the quantitative data this is usually called a macro chart. The principle is the same with the slicing and dicing.
+
+596
+01:07:41,180 --> 01:07:47,740
+Oh, and while we are on charts, there was a good question I forgot to answer at the beginning of the.
+
+597
+01:07:48,580 --> 01:07:54,100
+There was a good question in the in the break that we should uh, just quickly.
+
+598
+01:07:56,820 --> 01:08:04,620
+So the question was on the not on this, on this, on the parallel sets.
+
+599
+01:08:06,740 --> 01:08:17,580
+Aren't these Sankey diagrams? Both of you knows or has seen a Sankey diagram before?
+
+600
+01:08:19,140 --> 01:08:27,500
+Yes, so a few. So I guess you could say they are a special case of Sankey diagram.
+
+601
+01:08:28,100 --> 01:08:31,980
+And the reason is if we go. Let me bring that up real quick.
+
+602
+01:08:35,060 --> 01:08:38,620
+Um. Give me a sack here.
+
+603
+01:08:40,620 --> 01:08:53,300
+So if we go and ask for Sankey diagram and, uh, so we go.
+
+604
+01:08:55,540 --> 01:08:59,540
+So you see that many of those look very much like a parallel sets.
+
+605
+01:08:59,900 --> 01:09:04,380
+But where is the here, this this would, for example, be an example.
+
+606
+01:09:05,540 --> 01:09:10,660
+This is also a Sankey diagram. So Sankey diagrams can have loops.
+
+607
+01:09:12,140 --> 01:09:19,980
+Yeah. Sanjay, diagrams can also have flows that end in nothing that just go out.
+
+608
+01:09:21,380 --> 01:09:28,020
+Uh, because Sankey diagrams are made for showing material flows.
+
+609
+01:09:28,900 --> 01:09:34,900
+Yeah. Here is the one that I just had. Do we have one that were just, uh, or energy flows.
+
+610
+01:09:35,540 --> 01:09:39,660
+Right. So here for example, that would also be a Sankey diagram. Yeah.
+
+611
+01:09:40,140 --> 01:09:47,500
+And uh, sometimes it then has an error that says, you know, loss energy loss or heat loss or whatever.
+
+612
+01:09:47,900 --> 01:09:54,700
+It doesn't end up in any other category on the side. It's just lost along the way because Sankey diagrams are really about flow.
+
+613
+01:09:56,060 --> 01:10:04,180
+Yeah. And flow can also be circular, whereas parallel sets is about the interrelation between categorical variables.
+
+614
+01:10:04,860 --> 01:10:07,260
+So yes they can look the same.
+
+615
+01:10:07,580 --> 01:10:17,460
+You could I guess, say that a parallel set chart is a special form of a Sankey diagram that doesn't have any loops and etc.,
+
+616
+01:10:18,660 --> 01:10:25,260
+but Sankey diagrams are much more generic and actually thought for different kind of problem and different kind of data.
+
+617
+01:10:25,740 --> 01:10:31,340
+So this is flow data. This is not not about how variables interrelate with each other.
+
+618
+01:10:31,620 --> 01:10:34,820
+Categorical variables interrelate with each other. Does that answer your question?
+
+619
+01:10:35,460 --> 01:10:39,580
+Yeah. Good. Good.
+
+620
+01:10:39,820 --> 01:10:47,900
+But it was a very good question. And since we're on the topic of, uh, chart names here, good.
+
+621
+01:10:48,660 --> 01:10:53,100
+Then I have prepared a little.
+
+622
+01:10:55,020 --> 01:10:58,100
+Let's move up again. Here. Nesting.
+
+623
+01:10:58,820 --> 01:11:03,100
+Yes, we had that. Yeah. I have prepared a little chart practice.
+
+624
+01:11:04,900 --> 01:11:08,980
+So first one. This is our Cars data set.
+
+625
+01:11:12,220 --> 01:11:20,820
+We have a parallel coordinates plot on the left, and we have a bubble chart on the right.
+
+626
+01:11:23,580 --> 01:11:30,980
+And I want you to tell me one thing that you can see in the parallel coordinates plot that's not visible in the bubble chart.
+
+627
+01:11:45,580 --> 01:11:49,940
+What would that be? Or what could that be? There's more than one thing, but one thing is good enough.
+
+628
+01:11:56,700 --> 01:12:00,740
+What can we see in the parallel coordinates that's not visible in the bubble chart?
+
+629
+01:12:10,540 --> 01:12:19,740
+Yeah. Yeah.
+
+630
+01:12:20,260 --> 01:12:25,620
+It's not just much clearer. It's it's I wouldn't I wouldn't be able to pick that up, at least not in a pre attentive way.
+
+631
+01:12:25,740 --> 01:12:29,300
+Like here. You take one long, you see me. Okay. These are inversely correlated right.
+
+632
+01:12:29,580 --> 01:12:34,820
+So the more horsepower I have, the fewer seconds it takes to, uh, accelerate to 100.
+
+633
+01:12:35,620 --> 01:12:41,060
+Yeah. So. And the fewer horsepower I have, the more seconds it takes to accelerate.
+
+634
+01:12:41,780 --> 01:12:47,900
+So these are clearly inversely correlated. That's not really visible here.
+
+635
+01:12:48,340 --> 01:12:54,860
+I, I would be hard pressed to read that off. So that's between the x axis and the size of the bubbles.
+
+636
+01:12:56,580 --> 01:13:03,420
+Meaning that you would have larger bubbles on the left side and smaller bubbles towards the right side.
+
+637
+01:13:03,660 --> 01:13:07,820
+I, I it's not something that jumps my eye. Yeah.
+
+638
+01:13:10,860 --> 01:13:15,540
+What can we see in the scatter plot that's not visible in the parallel coordinates chart?
+
+639
+01:13:24,180 --> 01:13:30,660
+Yeah. Exactly.
+
+640
+01:13:31,300 --> 01:13:37,820
+So here we see a an inverse correlation between horsepower and miles per gallon, which makes a lot of sense.
+
+641
+01:13:38,300 --> 01:13:42,740
+Yeah. And that is obviously not visible here because these two axes are not side by side.
+
+642
+01:13:43,660 --> 01:13:46,940
+Yeah. So you cannot see that relation in here. Mhm.
+
+643
+01:13:50,620 --> 01:13:54,620
+Next one a mosaic plot of the Titanic data set.
+
+644
+01:13:54,900 --> 01:13:58,100
+And a parallel sets visualization of the same data set.
+
+645
+01:13:59,420 --> 01:14:07,660
+My first question is What is shown in this, uh, square area.
+
+646
+01:14:09,060 --> 01:14:16,380
+The arrow points to on the left here. What kind of data does that represent?
+
+647
+01:14:41,180 --> 01:14:49,980
+What would you say? Yes.
+
+648
+01:14:51,420 --> 01:14:55,180
+So it is. Um, exactly. So we have.
+
+649
+01:14:56,420 --> 01:15:01,220
+Let's say it's the survivors. Right. That's our first subdivision here.
+
+650
+01:15:01,540 --> 01:15:04,540
+They. They diced first, so to speak.
+
+651
+01:15:04,820 --> 01:15:09,580
+So they subdivided, uh, in two, uh, I guess.
+
+652
+01:15:09,980 --> 01:15:13,060
+Yeah. They subdivided horizontally here. So the.
+
+653
+01:15:13,300 --> 01:15:18,700
+Yes. Row at the bottom, this is where we're in. So it's the ones that subdivide, uh, the, the ones that survived.
+
+654
+01:15:19,580 --> 01:15:23,180
+Then the next subdivision is about the passenger class.
+
+655
+01:15:23,700 --> 01:15:28,740
+And here you cannot just go straight up and say it's the third class, but you have to, of course,
+
+656
+01:15:29,020 --> 01:15:34,020
+count and say, okay, this is the second subdivision, and the second subdivision is the second class.
+
+657
+01:15:35,180 --> 01:15:39,380
+Yeah. So this here is the second subdivision.
+
+658
+01:15:40,180 --> 01:15:43,180
+Right. So it belongs to these here.
+
+659
+01:15:44,580 --> 01:15:48,820
+And then the next subdivision comes and that's gender here.
+
+660
+01:15:49,220 --> 01:15:54,660
+And you see that's the women. Yeah. So that's that.
+
+661
+01:15:56,180 --> 01:16:04,220
+Now the same exercise here. So what does this, uh, see on ribbon here represent?
+
+662
+01:16:16,140 --> 01:16:24,540
+Yeah, it's much easier to read off. Right. You just have to kind of trace the the ribbon from the, uh, top to the bottom in this case.
+
+663
+01:16:25,500 --> 01:16:43,260
+Mhm. Um. The next question is what can we see in the parallel sets that cannot be seen in the mosaic plot.
+
+664
+01:17:41,820 --> 01:17:48,020
+Yeah. Yeah.
+
+665
+01:17:48,340 --> 01:17:52,140
+Well, that's I guess, a gimmick they have added.
+
+666
+01:17:52,420 --> 01:17:55,780
+That's not really part of the parallel sets in its base version.
+
+667
+01:17:56,180 --> 01:17:58,500
+But but that's true. But that's not what I'm after.
+
+668
+01:17:58,980 --> 01:18:08,460
+So even if we remove that, there is one thing that you can see from the parallel sets that is not visible in the in the mosaic plot.
+
+669
+01:18:09,940 --> 01:18:10,620
+What would that be?
+
+670
+01:18:29,660 --> 01:18:39,220
+If I only showed you the mosaic plot and asked you to tell me what was the district, the gender distribution on board of the Titanic?
+
+671
+01:18:44,860 --> 01:18:51,300
+You would have a hard time answering that, because you would have to add up all these different awkward areas,
+
+672
+01:18:52,260 --> 01:18:54,610
+some of them very long, some of them more quadratic,
+
+673
+01:18:55,290 --> 01:19:06,970
+etc. and kind of in your head relate this plus this plus this plus this plus this plus this plus this plus this to this this this this and this,
+
+674
+01:19:07,490 --> 01:19:10,810
+this this and this. Impossible. Here.
+
+675
+01:19:13,490 --> 01:19:25,370
+You see that at one glance. Yeah. So that's because a parallel sets visualization has these stacked bar charts kind of built in.
+
+676
+01:19:26,090 --> 01:19:36,010
+Each axis is like a little stacked bar in itself that shows you the distribution within that one categorical attribute.
+
+677
+01:19:39,770 --> 01:19:47,290
+And yes, if you add a and a quantitative access to that.
+
+678
+01:19:48,090 --> 01:19:55,210
+Yeah, that of course becomes even more powerful. Yeah. But that's not part of the original parallel sets.
+
+679
+01:19:56,650 --> 01:20:04,890
+Good questions about any of these. Not for now.
+
+680
+01:20:05,570 --> 01:20:10,530
+Well, then, let's move on to other techniques for the remaining minutes.
+
+681
+01:20:10,890 --> 01:20:21,450
+And here I want to talk to you about glyphs first and glyphs here we have churn of faces and talking about
+
+682
+01:20:22,130 --> 01:20:29,730
+visualizations that belong on the same heap as rainbow color maps and 3D visualizations and radar charts.
+
+683
+01:20:31,170 --> 01:20:44,210
+That brings us to churn of faces. So churn of faces come with the idea that researchers thought, well, we as, um,
+
+684
+01:20:46,570 --> 01:20:56,010
+human beings have evolved to read faces when we meet a stranger, we need to make a split second decision.
+
+685
+01:20:56,690 --> 01:21:02,610
+Fight or flight. Friend or foe? So we are good at reading faces.
+
+686
+01:21:03,050 --> 01:21:12,570
+We are hardwired evolutionary to read faces. There is something pretty attentive about reading faces, so we should encode our data into faces.
+
+687
+01:21:13,970 --> 01:21:19,930
+And, uh, that's what they did here. So each phase is one data point small multiples again.
+
+688
+01:21:20,650 --> 01:21:24,410
+And each data point has different attributes with different values.
+
+689
+01:21:25,090 --> 01:21:36,250
+And depending on whether these values are low or high, we have large or small eyes or long and or short noses or whatever.
+
+690
+01:21:36,770 --> 01:21:40,370
+Right. So they have here different encodings on different aspects.
+
+691
+01:21:42,690 --> 01:21:48,850
+This has been disproven. Fortunately for us already in the year 2000.
+
+692
+01:21:49,570 --> 01:21:51,210
+Here is the paper. I put this for you.
+
+693
+01:21:51,330 --> 01:21:57,250
+So if anyone ever wants to force you to do churn of faces, you just point them to this paper and say, no, I refuse.
+
+694
+01:21:58,530 --> 01:22:02,170
+Yeah. Uh, you will find this technique.
+
+695
+01:22:02,690 --> 01:22:07,690
+You you you may laugh at this, but you will find here is one, uh, very recent, uh, from the web,
+
+696
+01:22:08,730 --> 01:22:12,450
+uh, that they used something about Australia, apparently, but that's all I can read off.
+
+697
+01:22:13,570 --> 01:22:19,970
+Um, so turn off faces are still being used, even though it is well known that they don't work.
+
+698
+01:22:21,370 --> 01:22:28,410
+Yeah. The reasoning was sound, but didn't hold up in practice.
+
+699
+01:22:29,690 --> 01:22:34,210
+So that churn of faces, that doesn't mean that glyphs don't work.
+
+700
+01:22:34,970 --> 01:22:41,370
+So we have other kind of glyphs that aren't faces that actually do work quite well.
+
+701
+01:22:42,770 --> 01:22:49,130
+The most common glyph that you might know are the wind barbs that you see sometimes on meteorological charts,
+
+702
+01:22:50,210 --> 01:22:55,690
+where you see the measurement point at which the wind was measured.
+
+703
+01:22:56,730 --> 01:23:06,010
+You see the direction in which the wind was blowing, based on the direction in which this barb is being oriented, and then the speed.
+
+704
+01:23:06,450 --> 01:23:08,530
+And that's interesting. I didn't know that, apparently.
+
+705
+01:23:09,650 --> 01:23:19,330
+Different countries have different standards on how to indicate the speed with these little flags or whatever they put here.
+
+706
+01:23:19,650 --> 01:23:26,610
+Right. So a wind barb here in Denmark would be different from a wind barb in the US, at least speed wise.
+
+707
+01:23:26,930 --> 01:23:30,090
+Of course, the idea with the direction is always the same. Yeah.
+
+708
+01:23:31,450 --> 01:23:34,650
+So these are very common ways, but there are others.
+
+709
+01:23:36,250 --> 01:23:38,610
+Data checks. Yeah. So here we have four different attributes.
+
+710
+01:23:39,210 --> 01:23:46,290
+And depending on how I guess long the different spikes are you have then high or low values.
+
+711
+01:23:46,930 --> 01:23:52,570
+Petroglyph. This star glyph, very common, is kind of a small radar chart.
+
+712
+01:23:53,610 --> 01:23:57,090
+If you think about it. Right. They don't draw out the axis.
+
+713
+01:23:57,730 --> 01:24:04,170
+So they here they have what is that. Eight different variables. And then the longer the line the higher the value.
+
+714
+01:24:04,530 --> 01:24:13,130
+And then they connect that. So you get these shapes. Yeah. And that actually works reasonably well because you use them as small multiples.
+
+715
+01:24:13,610 --> 01:24:22,250
+So each glyph is one data point that you show. There are basically no limits to the glyphs you can create.
+
+716
+01:24:23,050 --> 01:24:26,050
+Here is the corn glyph. Yeah.
+
+717
+01:24:27,450 --> 01:24:32,850
+So for Brazil they showed uh, I guess in order to grow corn there,
+
+718
+01:24:33,730 --> 01:24:41,370
+there are six different factors to how good a certain region is for growing corn in.
+
+719
+01:24:42,330 --> 01:24:47,290
+If it's, uh, you see here we have regions where all of these factors are given.
+
+720
+01:24:48,650 --> 01:24:54,210
+Uh, so the corn cob is fully yellow and beautiful as it should be.
+
+721
+01:24:54,810 --> 01:24:59,010
+There are other regions where one factor is missing. So this one here is all.
+
+722
+01:24:59,650 --> 01:25:04,810
+Yeah. Uh, brownish. And then there are other regions where there is completely brown and whatnot.
+
+723
+01:25:05,770 --> 01:25:05,770
+Yeah.
+
+724
+01:25:06,530 --> 01:25:18,210
+So I don't advocate this kind of I mean, this is a little too fancy for my personal taste, but, uh, yeah, it's, uh, that's what what what you can do.
+
+725
+01:25:18,610 --> 01:25:28,530
+Yeah. Still better than a churn of face. Um, glyphs are usually used in, in the way you see here that they are embedded into, into regions.
+
+726
+01:25:28,850 --> 01:25:40,450
+So you have already a base visualization that is, um, that that has little regions or areas in which you can then put the glyphs.
+
+727
+01:25:41,130 --> 01:25:47,730
+This can be, for example, a in matrix visualization or like it's almost like a spreadsheet kind of thing.
+
+728
+01:25:48,010 --> 01:25:51,810
+Right. So we have different cells here for all possible combinations.
+
+729
+01:25:53,250 --> 01:25:56,970
+You see there are some summary statistics here per column and per row.
+
+730
+01:25:57,330 --> 01:26:04,650
+And then within each cell we have this glyph that is explained here that shows us how two different.
+
+731
+01:26:04,970 --> 01:26:11,090
+Because here they wanted to put two different values into one cell and then code it there.
+
+732
+01:26:11,330 --> 01:26:18,050
+And this is how they did it with this glyph. Here they have used glyphs and embedded them into the states of the US.
+
+733
+01:26:19,170 --> 01:26:22,170
+Works quite well for the larger states. Gets a little iffy here.
+
+734
+01:26:23,090 --> 01:26:27,770
+Uh, but maybe you have an inset or something like this that enlarges this area.
+
+735
+01:26:28,690 --> 01:26:36,450
+Uh, so there are different ways to circumvent this here. They actually use this uh, uh, star glyph that I showed you, this little radar chart.
+
+736
+01:26:36,770 --> 01:26:43,450
+And you can see, okay, this one are spiky in this direction and other other states that are spiky in the same direction or not.
+
+737
+01:26:43,690 --> 01:26:47,610
+Yeah. So you can kind of, uh, look at these. What have they here?
+
+738
+01:26:47,930 --> 01:26:51,010
+Five different variables. So what they show in this one glyph.
+
+739
+01:26:52,690 --> 01:27:01,130
+Yeah. So that's something that you can. Yeah. Where the bivariate color scale that I showed you where you can encode two values into one color.
+
+740
+01:27:02,010 --> 01:27:05,210
+But again that only I already showed you that with tri variate color scales.
+
+741
+01:27:05,530 --> 01:27:12,010
+What? Some people tried it it breaks down. It doesn't work anymore. But with a glyph you can still pull something like this off.
+
+742
+01:27:16,610 --> 01:27:26,690
+Then finally. Pixel based techniques. Pixel based techniques follow the idea that if we have a lot of data,
+
+743
+01:27:28,610 --> 01:27:37,050
+we need to make our visualization in a way that it preserves space as much as possible.
+
+744
+01:27:37,730 --> 01:27:43,250
+And the way to do that to show as much data as possible in as little space as possible,
+
+745
+01:27:43,730 --> 01:27:50,530
+is to use the smallest possible mark that you can imagine, and that's the individual pixel.
+
+746
+01:27:52,530 --> 01:27:54,250
+You cannot do much with an individual pixel.
+
+747
+01:27:55,250 --> 01:28:04,410
+I mean, it, uh, you can use the position to a certain degree, but not freely, because you don't want any empty pixels.
+
+748
+01:28:05,050 --> 01:28:08,570
+Yeah. So all pixels should ideally be filled with some data.
+
+749
+01:28:09,250 --> 01:28:18,290
+And then you can color code here. You see, um, such a data set we have six different attributes.
+
+750
+01:28:19,610 --> 01:28:25,610
+We have what is this here. 18 different years each I guess.
+
+751
+01:28:26,210 --> 01:28:29,330
+What is that? Probably not day, but maybe each week or whatnot.
+
+752
+01:28:30,250 --> 01:28:36,010
+Uh, becomes a pixel with the average temperature, minimum temperature, max temperature, etc..
+
+753
+01:28:36,690 --> 01:28:45,610
+And this gives you an overview of how these data behaves across the different attributes, but in this case also across time.
+
+754
+01:28:46,130 --> 01:28:49,530
+You have the always starting from January going through December.
+
+755
+01:28:50,050 --> 01:28:59,250
+So you see the seasonal patterns nicely popping up here. Um, that's that's I guess a space efficient as it goes.
+
+756
+01:29:00,170 --> 01:29:13,770
+Yeah. When you use pixel based techniques, uh, one issue that you have is again, you want to fill your drawing space as tightly as possible,
+
+757
+01:29:14,770 --> 01:29:16,970
+but sometimes your data is sparse,
+
+758
+01:29:17,650 --> 01:29:26,690
+so you don't have an observation for every possible point in the data context for which you would like to place a pixel.
+
+759
+01:29:27,370 --> 01:29:30,930
+Yeah. And then the question is how do you actually arrange the data.
+
+760
+01:29:32,450 --> 01:29:35,530
+So line by line that's or column by column.
+
+761
+01:29:35,810 --> 01:29:41,690
+That's what we just saw. with the years, right? But maybe your data is not like that.
+
+762
+01:29:41,890 --> 01:29:47,330
+Maybe the data would be if I take data like some data points from everyone here in the room,
+
+763
+01:29:47,890 --> 01:29:52,730
+I don't have like a calendar view or something I can place it in.
+
+764
+01:29:53,210 --> 01:29:56,410
+How can I still visualize that in a tight fashion?
+
+765
+01:29:56,810 --> 01:30:02,850
+And this is then where space filling curves come into the picture, where we just use these,
+
+766
+01:30:03,250 --> 01:30:09,730
+uh uh, piano Hilbert or Morton Z curve, or these fractal like placements of of pixels,
+
+767
+01:30:10,410 --> 01:30:18,530
+so that I guess similar observations are ideally be close to, to each other in the same region, are being placed close to each other.
+
+768
+01:30:19,410 --> 01:30:28,050
+Uh, but we still get this tight packing. And you can see that changing the order gives you different insights.
+
+769
+01:30:28,970 --> 01:30:33,850
+Yeah. So here we have the same data, uh, some stock prices, I assume.
+
+770
+01:30:35,240 --> 01:30:38,280
+And here we have a line by line arrangement.
+
+771
+01:30:38,960 --> 01:30:42,400
+So it always so time goes just from top to bottom. Yeah.
+
+772
+01:30:43,160 --> 01:30:48,640
+Uh, I'm not sure whether this is years or weeks or whatnot. And here we have a calendar based arrangement.
+
+773
+01:30:49,360 --> 01:30:54,320
+Yeah. So we have the different month showing up nicely. We can suddenly see patterns.
+
+774
+01:30:54,880 --> 01:31:00,400
+Yeah, we have a quarter here. Uh, so three, uh, know this if this is a month.
+
+775
+01:31:01,520 --> 01:31:06,000
+Uh, so a quarter would be here. One, one column, I guess would be a quarter.
+
+776
+01:31:06,560 --> 01:31:13,600
+Right. So you you can you have some semantics to that placement that is not visible here.
+
+777
+01:31:13,800 --> 01:31:15,840
+But then again, you're losing this nice,
+
+778
+01:31:16,400 --> 01:31:23,720
+I guess a trajectory from low to high to because you have to kind of wrap around and read this off as you would read off a calendar.
+
+779
+01:31:25,920 --> 01:31:30,440
+Good. And I see I'm missing slides here and that's a shame.
+
+780
+01:31:31,760 --> 01:31:39,240
+Let me just, uh, real quick, I guess they are hidden and I don't want to.
+
+781
+01:31:40,560 --> 01:31:48,560
+I don't know why did I hide them? Unhide and unhide and let you let me show you this.
+
+782
+01:31:49,160 --> 01:31:56,680
+So that's the last example for pixel based techniques. And that's uh called literature fingerprinting.
+
+783
+01:32:00,240 --> 01:32:03,160
+Very different data now. Yeah.
+
+784
+01:32:03,520 --> 01:32:12,920
+So this is a different example for how pixel based techniques can be used to visualize very large data sets, in this case entire books.
+
+785
+01:32:15,200 --> 01:32:19,680
+What literature fingerprinting is doing is that they want to find out.
+
+786
+01:32:19,920 --> 01:32:26,440
+So let's say each author has a certain writing style, a certain sentence length that they use.
+
+787
+01:32:26,720 --> 01:32:33,240
+There's a certain, I guess, richness in their vocabulary that they use and they want to see, you know, maybe.
+
+788
+01:32:33,720 --> 01:32:43,800
+How did an author from his early works towards his later works develop, or maybe other works in the mix that are likely ghost written,
+
+789
+01:32:44,120 --> 01:32:50,760
+because these measures don't fit to the other books that the author has written.
+
+790
+01:32:52,280 --> 01:33:00,600
+How do they do this? Well, they take the book and they subdivide the book into usually equal space or, I don't know,
+
+791
+01:33:00,840 --> 01:33:05,800
+maybe ten pages, 2050 pages, something like this, depending on how large the book is.
+
+792
+01:33:06,240 --> 01:33:10,000
+And for each of these they compute some measures.
+
+793
+01:33:10,440 --> 01:33:21,920
+So in this case they have used the average sentence length from uh, read being very short sentences and blue being very long sentences.
+
+794
+01:33:23,520 --> 01:33:35,080
+And then they have for each of these blocks of whatever that is, ten pages, 20 pages or 1000 words or 2000 words or whatever you you use there.
+
+795
+01:33:35,480 --> 01:33:42,160
+They put you could say one pixel and then you can see that in one year, for example, Jack London's work,
+
+796
+01:33:42,720 --> 01:33:53,240
+you suddenly have a book coming up here, uh, that has much longer sentences that Jack London would usually write.
+
+797
+01:33:54,320 --> 01:33:54,320
+Yeah.
+
+798
+01:33:55,120 --> 01:34:04,080
+Or here, Mark Twain's work, where you see that, uh, Tom Sawyer has much shorter sentences than he would usually write, which can be an indication.
+
+799
+01:34:04,840 --> 01:34:11,520
+And it becomes interesting when you don't have just one measure, but where you have maybe something else here.
+
+800
+01:34:11,880 --> 01:34:16,280
+So, for example, one other vocabulary measure that you can use is the so-called apex,
+
+801
+01:34:17,720 --> 01:34:23,840
+which counts how many words within this block of text occur only once.
+
+802
+01:34:25,600 --> 01:34:32,640
+The more words occurring only once means the richer the vocabulary of the author, because they use synonyms a lot.
+
+803
+01:34:32,840 --> 01:34:35,040
+They are not repeating the same word.
+
+804
+01:34:36,360 --> 01:34:45,360
+And then you see that suddenly, suddenly, Huckleberry Finn is turning up, uh, as an outlier in Mark Twain's work here.
+
+805
+01:34:47,080 --> 01:34:53,480
+And I don't have the slide here, but it becomes really interesting when you then use this technique.
+
+806
+01:34:53,960 --> 01:34:57,000
+And that's what they have done in the paper for the Bible, for example.
+
+807
+01:34:57,640 --> 01:35:04,280
+And look at the Bible and you look at verse length and whatnot, and you can draw certain conclusions about,
+
+808
+01:35:04,840 --> 01:35:10,600
+you know, shared authorship or maybe certain parts that have been latched onto a book later on, etc..
+
+809
+01:35:11,200 --> 01:35:15,160
+So you can can find out you have the whole Bible on one screen.
+
+810
+01:35:15,880 --> 01:35:19,640
+Like it's a very space efficient visualization. Yeah. Pixel based visualization.
+
+811
+01:35:20,560 --> 01:35:25,280
+One verse, one pixel pop pop pop pop pop pop pop pop pop. Really interesting patterns emerge.
+
+812
+01:35:26,360 --> 01:35:35,040
+Yeah. Good. So that's for our overview on multivariate visualization.
+
+813
+01:35:35,560 --> 01:35:41,600
+I've shown you a lot of options that I hope you didn't know about before and that you start using now,
+
+814
+01:35:42,560 --> 01:35:48,600
+uh, practice in particular the, uh, reading of and working with the parallel coordinates.
+
+815
+01:35:49,680 --> 01:35:53,480
+Uh, if I have one tip and of course, don't use radar charts anymore.
+
+816
+01:35:54,520 --> 01:35:58,360
+Uh, but that goes without saying, um, but, uh, yes.
+
+817
+01:35:58,880 --> 01:36:03,960
+So the parallel coordinates are probably the most out of everything I've shown you.
+
+818
+01:36:04,360 --> 01:36:10,920
+They are probably the ones that that give you the most bang for the buck. If if you want to just take have one takeaway from this lecture.
+
+819
+01:36:11,640 --> 01:36:15,720
+Yeah. Good. Then we go into our break until.
+
+820
+01:36:17,280 --> 01:36:23,960
+Yeah, again. 1122 for some reason. And uh, then we do our two visualization critiques.
+
+821
+01:36:24,960 --> 01:36:26,880
+Yeah. 1122 back here.
+

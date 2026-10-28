@@ -1,0 +1,3533 @@
+1
+00:00:00,160 --> 00:00:03,360
+[Auto-generated transcript. Edits may have been applied for clarity.]
+All right. Good. Then let's get started.
+
+2
+00:00:03,760 --> 00:00:11,880
+Welcome. Welcome to today's to. Session. Uh, last service announcement as on Monday.
+
+3
+00:00:12,880 --> 00:00:16,800
+Group number ten. Aaron. Andrea. Anton. Timo, one of you here?
+
+4
+00:00:19,440 --> 00:00:24,320
+Group number ten is missing in action, I guess. Well, so be it.
+
+5
+00:00:25,960 --> 00:00:33,920
+Um, the plan for today is as follows. We will be, uh, I guess, talking about the exam.
+
+6
+00:00:34,880 --> 00:00:39,160
+Even better. We are not just talking about it. But if time permits, we will have two exams.
+
+7
+00:00:39,760 --> 00:00:48,240
+One life here in front of you, and, uh, another one that is prerecorded so that we can.
+
+8
+00:00:48,880 --> 00:00:56,120
+I guess you can see what the exam is like. You can get a feel of how it's being graded and what's expected of you.
+
+9
+00:00:56,640 --> 00:01:00,230
+Yeah. Um, that's pretty much there is today.
+
+10
+00:01:02,390 --> 00:01:11,590
+And at the end, hopefully there is a little bit of time. If you haven't filled out the course midterm survey yet to just do that real quick.
+
+11
+00:01:12,830 --> 00:01:16,990
+Good. So let's get started right away.
+
+12
+00:01:17,870 --> 00:01:23,470
+The exam, as you know, consists of three parts. There is the first part about the course project.
+
+13
+00:01:24,070 --> 00:01:29,270
+There's the second part about the lecture contents. And there is the third part about the visualization critique.
+
+14
+00:01:30,470 --> 00:01:35,310
+You come into the room. It's the situation is very much similar to this here today.
+
+15
+00:01:35,750 --> 00:01:39,230
+Only there is only one Co sensor, not a couple dozen of them.
+
+16
+00:01:39,870 --> 00:01:44,470
+Yeah. But the Danish exams are by law open to the general public.
+
+17
+00:01:45,110 --> 00:01:49,350
+So in theory, you know, there could be a dozen of people sitting there listening in.
+
+18
+00:01:49,990 --> 00:01:53,070
+Please dress accordingly. You never know when the King comes along, right?
+
+19
+00:01:53,870 --> 00:01:57,350
+Uh, never happened so far. But in theory, it could. Huh?
+
+20
+00:01:57,670 --> 00:02:04,290
+He has the legal right to sit in any exam he likes, or anyone else for that matter.
+
+21
+00:02:04,890 --> 00:02:08,690
+Yeah. Uh, which also means you can bring your family, your friends, whatever.
+
+22
+00:02:09,330 --> 00:02:13,690
+If you expect a large entourage. Let me know. I need to book a different room then.
+
+23
+00:02:13,890 --> 00:02:20,570
+Yeah. Um, you will not have to plug something in.
+
+24
+00:02:20,770 --> 00:02:24,770
+You come with your laptop. There will be a zoom ID on the whiteboard.
+
+25
+00:02:25,930 --> 00:02:31,210
+You just connect to that zoom room, and then there will automatically it will go on to the big projector.
+
+26
+00:02:31,890 --> 00:02:35,850
+Right. So there's no fiddling with connectors and oh my gosh, it doesn't work and whatnot.
+
+27
+00:02:36,290 --> 00:02:44,570
+Right. You just join the zoom room and automatically, uh, your screen will be once you share it also on the projector.
+
+28
+00:02:45,370 --> 00:02:50,690
+Yeah. Has turned out to be the more robust solution over the past years.
+
+29
+00:02:52,770 --> 00:02:57,840
+There will be, uh, on your table This little guy?
+
+30
+00:02:58,320 --> 00:03:02,320
+Yeah. So as I mentioned before, I make that available to everyone taking the exam.
+
+31
+00:03:03,360 --> 00:03:11,920
+Uh, so there is no reason not to properly argue for your visualization choices by saying I didn't learn McKinley schema off by heart.
+
+32
+00:03:12,640 --> 00:03:17,160
+No problem. It's there right in front of you. I expect you to make good use of it.
+
+33
+00:03:17,440 --> 00:03:21,760
+Saying, I, of course use the position as a channel because it is the strongest, etc. etc., etc..
+
+34
+00:03:22,440 --> 00:03:28,920
+Yeah, good. Then, uh, I guess let's get started.
+
+35
+00:03:29,920 --> 00:03:34,360
+And, uh, Arvind agreed to play our, uh, examinee today.
+
+36
+00:03:35,560 --> 00:03:36,720
+Arvind will play Rasmus.
+
+37
+00:03:37,640 --> 00:03:48,440
+Rasmus is one of the students who was involved in, uh, doing the example course project that you can find on the, uh, Bright Space page.
+
+38
+00:03:48,840 --> 00:03:56,700
+Let me just bring this up here real quick. So here, the bright, bright space page under course Project at the very bottom.
+
+39
+00:03:57,900 --> 00:04:01,300
+You can find the example Project Jimmy's ice cream truck.
+
+40
+00:04:02,300 --> 00:04:06,020
+There is an example project report that you can see, and there is also an example,
+
+41
+00:04:07,260 --> 00:04:13,700
+a demo video that you can watch in case you are in doubt of, you know, what's expected for an excellent grade.
+
+42
+00:04:14,420 --> 00:04:24,780
+You can take some inspiration from that. So from this example project, Rasmus is one of the imaginary students doing that.
+
+43
+00:04:24,980 --> 00:04:28,340
+And Arvind is going to play that imaginary student for us today.
+
+44
+00:04:29,380 --> 00:04:37,940
+And so I ask you, Rasmus, to step into the room and share your presentation.
+
+45
+00:04:42,380 --> 00:04:47,300
+With us all. Can you. Can you share your screen, your presentation of your course project?
+
+46
+00:04:50,060 --> 00:04:53,100
+You mean the slides? Yes. Okay.
+
+47
+00:04:54,330 --> 00:04:58,010
+I don't know the slides. Is it, uh. Sorry. Uh, I don't have it as slides.
+
+48
+00:04:58,490 --> 00:05:02,930
+You don't have slides? How are you going to present your course project? Um, yeah.
+
+49
+00:05:03,530 --> 00:05:09,970
+Yes. So I once had that a student who actually came in and started to draw their course project on the whiteboard.
+
+50
+00:05:10,410 --> 00:05:14,130
+Not a good idea. Right. Uh, you run out of time real quick.
+
+51
+00:05:14,370 --> 00:05:16,450
+You only have three minutes to present your course project.
+
+52
+00:05:17,130 --> 00:05:22,170
+Once you start sketching all your wonderful designs, uh, these three minutes will be over real soon.
+
+53
+00:05:23,010 --> 00:05:29,370
+Uh, so it's usually a good idea to bring some slides, uh, to present your course project.
+
+54
+00:05:29,850 --> 00:05:35,450
+What also some students do is that they actually do their presentation on top of the software.
+
+55
+00:05:36,370 --> 00:05:39,530
+Say, okay, I'm going to do a demo here. This is this is how our software looks.
+
+56
+00:05:39,770 --> 00:05:42,810
+This is the problem it addresses. And now let's dive in. Yeah.
+
+57
+00:05:43,290 --> 00:05:50,770
+Others do it on top of the video. Yeah. They just mute the audio in their video and they let it play and they give some explanations alongside this.
+
+58
+00:05:50,930 --> 00:05:57,230
+So there are different styles and different ways of doing this. Please don't do the whiteboard slash blackboard style.
+
+59
+00:05:57,950 --> 00:06:02,310
+It's not going to work out well. Yeah. So which one's going to be for you?
+
+60
+00:06:02,910 --> 00:06:10,670
+I'll do the video voice. Okay. That's fine. So Rasmus is going to, uh, narrate the video.
+
+61
+00:06:11,390 --> 00:06:18,910
+The presentation of your project is, well, not 100% strictly time, but we try to keep it in three minutes.
+
+62
+00:06:19,110 --> 00:06:23,750
+We only have 20 minutes for the exam. Maybe if you're a little anxious, we extend it a little.
+
+63
+00:06:24,150 --> 00:06:31,310
+Yeah, so that you can get the shakes out first and have 1 or 2 minutes to, uh, to get into the groove of things.
+
+64
+00:06:32,270 --> 00:06:38,310
+Uh, but overall we need to kind of speed through, uh, the different parts of the exam.
+
+65
+00:06:38,790 --> 00:06:41,390
+There's not a lot of time to dwell on anything. Yeah.
+
+66
+00:06:41,630 --> 00:06:49,550
+So that's why at some point at the latest, when you were at the four minute mark, I will stop you and say, okay, thank you very much.
+
+67
+00:06:49,750 --> 00:06:53,100
+We've heard enough. Let's discuss this a little bit. Yeah. Don't take this personally.
+
+68
+00:06:53,820 --> 00:06:57,540
+It's just because we need to. Yeah. There is another student waiting outside for the next exam slot.
+
+69
+00:06:58,060 --> 00:07:01,500
+Yeah. All right. So please don't do this.
+
+70
+00:07:02,140 --> 00:07:05,220
+Yeah. Go ahead. Yeah, whatever. All right. We see you here.
+
+71
+00:07:05,460 --> 00:07:08,540
+Okay. So I can I can be you. You can be. You can stand at the back. All right.
+
+72
+00:07:09,220 --> 00:07:14,900
+That's the wonderful thing about, uh, sharing via zoom. Uh, we're not tied to a particular position.
+
+73
+00:07:16,580 --> 00:07:20,380
+Yeah. Can you hear me? The zoom folks will hear you.
+
+74
+00:07:20,540 --> 00:07:24,620
+Yes. All right. Sure. And if not, it will at least be recorded on that thing.
+
+75
+00:07:24,820 --> 00:07:28,500
+If it is on. Yes. Looks okay. So.
+
+76
+00:07:29,780 --> 00:07:33,060
+But please speak up so that everyone else in the room can also hear you. All right.
+
+77
+00:07:33,500 --> 00:07:43,260
+Uh, so I'm, uh, Rasmus, and I'm presenting, uh, Jimmy scoop sheet, uh, our project for a dashboard for an ice cream truck.
+
+78
+00:07:43,700 --> 00:07:56,760
+And I'm presenting on behalf of my team. Um, And, uh, it was uh, we actually interviewed, uh, Jimmy, uh, first and we asked him,
+
+79
+00:07:57,240 --> 00:08:01,480
+uh, uh, 40 leading 40 questions, and none of them were leading and open ended.
+
+80
+00:08:01,760 --> 00:08:06,800
+And we based on the those, uh, interview questions, we started out, uh,
+
+81
+00:08:07,200 --> 00:08:13,560
+his finding his needs and what he wanted to, uh, uh, look for and what he looked for in a dashboard.
+
+82
+00:08:14,120 --> 00:08:18,560
+And, uh, based on that, we came up with, uh, uh, a dashboard implementation.
+
+83
+00:08:19,640 --> 00:08:29,320
+So, um, uh, I can I'll give you a short overview on how the dashboard looks before talking about my own part and what I did.
+
+84
+00:08:29,760 --> 00:08:35,440
+So, um, the dashboard that you see over here, as you can see, has, uh, three different, uh, tabs.
+
+85
+00:08:36,320 --> 00:08:42,440
+You have, uh, the today, uh, view and you have the freezer and order view and then the lookback view.
+
+86
+00:08:42,760 --> 00:08:46,280
+And this was, uh, arrived at based on uh, uh,
+
+87
+00:08:46,840 --> 00:08:55,590
+conversations with them and then classifying his common goals into three different uh uh uh, common needs that he had.
+
+88
+00:08:56,030 --> 00:09:07,990
+So the first knee that he had was to actually, uh, look at a glance, find out, um, uh, based on, uh, prior, uh, prior information where he,
+
+89
+00:09:08,350 --> 00:09:19,950
+he has to, uh, uh, go and then, uh, uh, what would be a good place to start and, uh, how much he should, uh, uh, probably, uh, stock up to handle.
+
+90
+00:09:20,510 --> 00:09:28,750
+So all of these things that he needs to, uh, start, uh, every morning, uh, all those information will be present in the two day view.
+
+91
+00:09:29,350 --> 00:09:41,990
+And, um, uh, here, all we offered, uh, was, uh, just a way to reconcile past information that he had with the current state,
+
+92
+00:09:42,550 --> 00:09:49,050
+and we did not have any, uh, uh, Forecasting are offered because, uh.
+
+93
+00:09:49,730 --> 00:09:55,530
+Um, uh, Jimmy explicitly mentioned he did not want any forecasts and he didn't want any statistics and, uh, data.
+
+94
+00:09:56,170 --> 00:10:00,090
+He was not not really well versed with data. So we, uh, we kept it simple.
+
+95
+00:10:00,690 --> 00:10:04,970
+All he had to do was, uh, if you if you had to check, uh,
+
+96
+00:10:05,210 --> 00:10:11,690
+how much he has to order and how much he has in the freezer, he can just go to the freezer tab and then, uh, enter.
+
+97
+00:10:12,410 --> 00:10:16,250
+Uh, uh, how much, uh, of each ice cream he has.
+
+98
+00:10:16,690 --> 00:10:27,690
+And based on, uh, the current state of the freezer and the expected, uh, uh, um, outcomes in similar days under similar weathers.
+
+99
+00:10:28,650 --> 00:10:36,930
+Uh, we give suggestions. And of course, these are not forecasts and, uh, but these are just suggestions based on his old data.
+
+100
+00:10:37,370 --> 00:10:47,240
+And, uh, uh, after that, uh, each of these different, uh, uh, bars are color coded based on the ice cream,
+
+101
+00:10:47,440 --> 00:10:54,080
+so that he knows at a glance how much of the ice cream uh, he has and how much.
+
+102
+00:10:54,720 --> 00:10:58,000
+Right. Thank you, thank you. So time is more than up. All right.
+
+103
+00:10:58,400 --> 00:11:03,720
+Uh. So good. Um, maybe the first question.
+
+104
+00:11:04,120 --> 00:11:07,640
+What jumps into into the eye when looking at your project?
+
+105
+00:11:08,360 --> 00:11:14,040
+It is very text heavy, right. Uh, which is a bit unusual for a data visualization project.
+
+106
+00:11:14,840 --> 00:11:19,000
+Why did you choose, uh, this much text? All these explanations.
+
+107
+00:11:20,320 --> 00:11:30,000
+This, uh. And do you expect, Jimmy, I guess, who will be using this software on a day to day basis, actually needing all this text,
+
+108
+00:11:30,360 --> 00:11:38,440
+which seems more like onboarding information that after you've used this dashboard for a week or two, you actually know what everything is.
+
+109
+00:11:38,880 --> 00:11:45,420
+Uh, and this is more or less just cluttering the screen and, uh, taking away precious screen space.
+
+110
+00:11:45,740 --> 00:11:48,700
+So? So why this choice? Why? How did you come up with that?
+
+111
+00:11:49,660 --> 00:11:57,260
+Uh, well, uh, we, uh, came up with this choice because we wanted to keep all the information about the enter,
+
+112
+00:11:58,260 --> 00:12:03,540
+uh, interface in the dashboard transparent so that, uh, uh, uh, whether it was,
+
+113
+00:12:04,140 --> 00:12:09,500
+uh, uh, Jimmy or his son Miguel, who comes later and has no, uh, insight,
+
+114
+00:12:10,140 --> 00:12:16,980
+no understanding of the system, uh, he could still see and, uh, at a glance, uh, uh, work with this.
+
+115
+00:12:17,300 --> 00:12:23,340
+And also the layout and the text heavy nature was probably was primarily because he mentioned he,
+
+116
+00:12:24,260 --> 00:12:29,820
+uh, he was familiar with newspaper, uh, like plots and graphs and metrics.
+
+117
+00:12:30,300 --> 00:12:37,540
+So, uh, we assumed to we wanted to give him a familiar experience, uh, of a newspaper style layout,
+
+118
+00:12:38,220 --> 00:12:46,170
+uh, that could, uh, sort of, uh, make it much more, uh, easier for him to, uh, get used to this.
+
+119
+00:12:46,770 --> 00:12:53,650
+So other systems like this, they have a little, you know, question mark, icon, item icon in the corner of each of these.
+
+120
+00:12:53,930 --> 00:12:59,290
+And you can click on it and it gives you, uh, the explanation of what can be seen, but otherwise it's out of the way.
+
+121
+00:12:59,530 --> 00:13:03,730
+Right. It's not cluttering anything. So that's that's just makes me wonder, right?
+
+122
+00:13:04,290 --> 00:13:09,610
+Yeah. It has to be there kind of as a constant or should be something that can be at least switch off.
+
+123
+00:13:10,090 --> 00:13:13,930
+Yeah. Uh, next question I have is about entering the freezer, right?
+
+124
+00:13:14,130 --> 00:13:18,050
+I mean, should not once I have entered, I guess the freezer. Yeah.
+
+125
+00:13:18,250 --> 00:13:21,930
+Then shouldn't the system be able to keep track based on the sales logs?
+
+126
+00:13:22,850 --> 00:13:28,530
+Uh, and update the freezer automatically? And I may, of course, need to manually change here or there.
+
+127
+00:13:28,730 --> 00:13:32,650
+If I have to throw out a package of ice that that that has gone sour.
+
+128
+00:13:33,370 --> 00:13:37,290
+Uh, but otherwise, uh, you know why, why do I have to do this all manually?
+
+129
+00:13:38,690 --> 00:13:44,590
+Uh, well, uh, uh, right now, his inventory system, based on the data that we collected,
+
+130
+00:13:44,990 --> 00:13:50,870
+the inventory system that he had, uh, uh, it was uh, it was patchy and it had outages.
+
+131
+00:13:51,510 --> 00:14:00,070
+And, uh, so, uh, we did not have a continuous stream of data that we can reliably, uh, make use of to automatically update this.
+
+132
+00:14:00,270 --> 00:14:04,870
+So that's why we had the option to, uh, manually change this.
+
+133
+00:14:05,270 --> 00:14:17,110
+But of course, uh, as you said, uh, we can uh, uh, we we we would of course, had the have the additional option to, uh, do, do what you just said.
+
+134
+00:14:17,830 --> 00:14:23,390
+Yeah. So last question to round this off. So you said you talked to Jimmy beforehand and got.
+
+135
+00:14:23,910 --> 00:14:31,830
+Yes. Uh, so so have you also talked to him afterwards or maybe even in between during kind of iterations with him showing him intermediate steps?
+
+136
+00:14:32,630 --> 00:14:41,700
+And what does he say about this, uh, which aspects I think, uh, he, he appreciates most, Which is most critical of Steele?
+
+137
+00:14:42,460 --> 00:14:47,620
+Yes. Um, he liked the, uh, freezer and order, uh, the most.
+
+138
+00:14:48,500 --> 00:14:54,580
+Uh, and the lookback was the one that he criticized and and, uh, uh, today you he felt was,
+
+139
+00:14:54,980 --> 00:14:59,500
+uh, there was a lot of things going on in the two day view and, uh, as you, uh, said,
+
+140
+00:14:59,820 --> 00:15:03,500
+as you said, uh, he said he had to read through a lot and to, to debut,
+
+141
+00:15:03,900 --> 00:15:13,900
+but ideally he would have liked to debut to actually be just a glance and then, uh, uh, go away to do his own work.
+
+142
+00:15:14,300 --> 00:15:21,220
+So the look back view was fine, uh, because he had the time to look at all the different information.
+
+143
+00:15:21,940 --> 00:15:30,500
+So but the today view needed to be much more simplified. But of course, uh, I mean, throughout the entire process, we actually had design sheets, uh,
+
+144
+00:15:30,700 --> 00:15:35,580
+three different iterations and then showed him these are the different possible ways we could design it for him.
+
+145
+00:15:35,700 --> 00:15:40,840
+And then he chose the designs. Yeah. And, um, we implemented them.
+
+146
+00:15:41,000 --> 00:15:44,520
+And after the implementation, he said these were the comments that he said. So that I.
+
+147
+00:15:45,160 --> 00:15:48,960
+Okay. Thank you very much. Then let's move on to the lecture contents.
+
+148
+00:15:50,000 --> 00:15:53,880
+Uh, maybe you can just stop the screen sharing and come up here to the whiteboard.
+
+149
+00:15:55,080 --> 00:16:02,640
+Okay. Yes. And what I want to discuss with you is interaction for data visualization.
+
+150
+00:16:03,520 --> 00:16:09,000
+Okay. Right. So which principle? I guess, uh, uh, concept.
+
+151
+00:16:09,880 --> 00:16:13,640
+Does interaction in data visualization follow? Which different types do we have?
+
+152
+00:16:14,000 --> 00:16:17,080
+Maybe you just take it from the top, and then we break it further down along the way.
+
+153
+00:16:17,200 --> 00:16:20,400
+And feel free to to sketch on the whiteboard as you see fit. All right.
+
+154
+00:16:20,800 --> 00:16:22,520
+Uh, to illustrate your ideas here.
+
+155
+00:16:25,560 --> 00:16:36,910
+So, uh, well, uh, with interaction, I mean, first, uh, uh, minus like, why do we need to have interaction and data visualization.
+
+156
+00:16:38,350 --> 00:16:45,350
+Um. Uh, one of the primary reasons we need to have interaction is, uh, it helps you to, um,
+
+157
+00:16:46,150 --> 00:16:54,110
+uh, move away from a one size fits all to, um, to to a more tailored fit, and then, um.
+
+158
+00:16:56,990 --> 00:17:12,070
+And then you also have the ability to actually, uh, move away from just statically viewing to, uh, more, uh, uh, exploratory, uh, actions.
+
+159
+00:17:12,790 --> 00:17:14,790
+So, so you can, you can go from viewing to exploring.
+
+160
+00:17:17,110 --> 00:17:23,990
+So, um, I mean, these are some of the reasons why having interactions and visualization is, uh, interesting.
+
+161
+00:17:24,950 --> 00:17:33,350
+And uh, uh, the, the one principle that comes to mind when I think about, uh, interaction is nature man's mantra.
+
+162
+00:17:34,190 --> 00:17:39,570
+Uh, uh, which he published in 1996. It was, uh, it's overview.
+
+163
+00:17:42,370 --> 00:17:48,490
+Uh, first, uh, zoom. And, uh.
+
+164
+00:17:52,090 --> 00:17:57,010
+Zoom and filter. Yeah. Filter.
+
+165
+00:17:57,690 --> 00:18:07,890
+Uh, details on demand. Yes. And, uh, based on this, like, uh, there's an overview and details.
+
+166
+00:18:08,690 --> 00:18:13,810
+You can, uh. Uh, you can actually, uh, look at two different ways of looking at this.
+
+167
+00:18:14,410 --> 00:18:17,690
+First is the combined, uh, first the separated view.
+
+168
+00:18:19,650 --> 00:18:29,930
+Uh, uh, another is the combined view. And in the separated view, you have, for example, let's say, uh, a mini map.
+
+169
+00:18:30,530 --> 00:18:39,240
+Uh, it's an example for, uh, separated overview. And, uh, how do we call this separated views or this, uh, we call it, uh, overview plus details.
+
+170
+00:18:39,920 --> 00:18:44,360
+Yes. And then, uh, uh, the combined views, we call it focus plus context.
+
+171
+00:18:45,320 --> 00:18:53,480
+And uh, um, there are different reasons for using one over the other and uh, uh, separated.
+
+172
+00:18:54,320 --> 00:19:11,120
+The, uh, gives you the ability to, uh, keep, um, uh, keep the zoom, zoom, the, uh, part and cc the entire context, uh, based on the zoom.
+
+173
+00:19:11,520 --> 00:19:15,480
+So, so basically, what you what I mean to say is, like, you don't lose the, uh,
+
+174
+00:19:16,080 --> 00:19:20,480
+overall, uh, context when you, when you, when you compare the entire visualization.
+
+175
+00:19:21,120 --> 00:19:23,880
+But the problem is you have to switch between both the views. Uh.
+
+176
+00:19:24,240 --> 00:19:29,480
+So that's a, that's an issue with the separated one and with the combined, uh, focus and context.
+
+177
+00:19:30,400 --> 00:19:39,620
+You have everything in place. But having everything in place means some part of the original visualization might be hidden.
+
+178
+00:19:39,980 --> 00:19:52,180
+And that could be an issue, especially when you are dealing with the maps and the like doing in-place changes.
+
+179
+00:19:52,940 --> 00:20:01,180
+That would be um, um, that something combined would be tricky, um, to deal with.
+
+180
+00:20:01,540 --> 00:20:12,220
+But besides these, uh, another thing that I remember now is, uh, um, there are the concept of interaction lenses or visual visual elements.
+
+181
+00:20:12,700 --> 00:20:19,660
+We're not quite there yet. Yeah. Uh, there is a fundamental distinction since you brought this up, when to use one over the other?
+
+182
+00:20:20,100 --> 00:20:28,820
+Yeah. And and you see that here? Uh, parts of the information are potentially over plotted, and that points at that.
+
+183
+00:20:29,020 --> 00:20:32,050
+So what is different here? then here.
+
+184
+00:20:33,170 --> 00:20:41,690
+If you look at where overview and detail are kind of in comparison to each other, how important they are.
+
+185
+00:20:42,370 --> 00:20:49,010
+What would you say is the difference between these two approaches? Um, and it's already kind of in the name.
+
+186
+00:20:49,570 --> 00:21:01,250
+Yes. Yeah. So, uh, here, um, um, in the combined view, you see both the entire, uh, uh, context along with the part that you are focusing on.
+
+187
+00:21:02,010 --> 00:21:09,570
+Uh, so it is very useful if you want to, uh, see the entire, uh, uh, the, the, the,
+
+188
+00:21:09,930 --> 00:21:16,570
+the focused area in the context of the entire map in place so that in that the relationship between focus and context.
+
+189
+00:21:17,690 --> 00:21:21,690
+Um. I don't understand.
+
+190
+00:21:22,410 --> 00:21:29,870
+So which one is more important? Uh, here the I think, uh, I think the context is, uh, more important.
+
+191
+00:21:30,630 --> 00:21:33,750
+No, no. So that's the term I mean it's just context. Yeah.
+
+192
+00:21:33,990 --> 00:21:37,710
+So yeah the focus is what you're focusing on. This is the region I'm interested in.
+
+193
+00:21:37,830 --> 00:21:43,910
+This is the region I'm enlarging. I'm having additional information like labels and whatnot.
+
+194
+00:21:44,630 --> 00:21:55,230
+Right. And the context is just context. It's just to kind of put the information I see in the focus region into context and be able to,
+
+195
+00:21:55,470 --> 00:22:00,110
+to, to, to gauge it and be able to move the focus region to,
+
+196
+00:22:00,830 --> 00:22:05,510
+you know, in an informed manner to say, oh, there might be something interesting here, but in the end it is just context.
+
+197
+00:22:05,950 --> 00:22:09,590
+It's not as important as the focus region. And how is that different here?
+
+198
+00:22:10,470 --> 00:22:21,670
+Uh, here. Um, so, um, uh, in the overview, you, you see the entire, um, um, uh, thing and in the, in the,
+
+199
+00:22:21,790 --> 00:22:27,110
+in the detail view, the separate detail view, you see the part that you are zoomed in, uh, on the overview.
+
+200
+00:22:27,510 --> 00:22:34,900
+That's the overview. That's. That's all. We're the detail. Yeah. Um, so, uh, this is there a hierarchy between these?
+
+201
+00:22:35,660 --> 00:22:48,620
+Um, I would say there's, uh, there is a hierarchy, uh, between these, uh, because here the, um, overview has the entire picture of, uh, the,
+
+202
+00:22:49,580 --> 00:22:56,540
+uh, visualization and the and, and it tells you what part of the visualization is currently being shown in the detailed, uh, detail view.
+
+203
+00:22:56,860 --> 00:23:01,660
+So. Yeah, but there's no they are on par with each other. Yeah, they are on par.
+
+204
+00:23:02,060 --> 00:23:06,660
+There is nothing that says somehow the overview is less important than the detail or vice versa.
+
+205
+00:23:07,020 --> 00:23:11,820
+They they are so much on par that they even get their own drawing space in this particular case.
+
+206
+00:23:12,260 --> 00:23:16,660
+Yeah. What different forms of separations do? You know, just real quick before we have to move on.
+
+207
+00:23:16,860 --> 00:23:19,980
+Okay. Next, uh, determined form of separation would be spatial and temporal. Yeah.
+
+208
+00:23:20,500 --> 00:23:35,040
+Uh, and temporal separation would be what, uh, temporal separation would be, uh, uh, when the separation, uh, um, happens, uh, uh, across time.
+
+209
+00:23:35,440 --> 00:23:38,640
+Uh, I, I I'm not sure about that. Uh. Okay.
+
+210
+00:23:39,120 --> 00:23:44,920
+Yeah. And let's stop here. Yeah. Just to resolve that last question. Uh, the temporal separation is the zooming.
+
+211
+00:23:45,720 --> 00:23:50,640
+Yeah. Where you start with an overview and you zoom into the detail and back out to the overview again,
+
+212
+00:23:51,040 --> 00:23:54,840
+which gives you another idea of, uh, that these are on par.
+
+213
+00:23:55,320 --> 00:24:00,040
+Right. There is there's nothing more important. It's not that the zoomed in view is more important than the zoomed out view.
+
+214
+00:24:00,280 --> 00:24:04,440
+Anytime it's they they are on level with each other. Is it like the space scale diagram?
+
+215
+00:24:05,080 --> 00:24:08,160
+Yeah. So that's that's, uh, we will we don't have time to get into this.
+
+216
+00:24:08,400 --> 00:24:14,080
+All right, let's move on to the third part of the, um, of the exam.
+
+217
+00:24:14,800 --> 00:24:24,520
+And, uh, for those of you who want to follow along, I put the, uh, visualization, uh, that Rasmus is going to critique also.
+
+218
+00:24:26,670 --> 00:24:31,950
+here on the roundup. And then you have here visualization critique image.
+
+219
+00:24:32,910 --> 00:24:36,750
+Yeah. And when you click that you will arrive at this image.
+
+220
+00:24:38,150 --> 00:24:41,030
+Uh, just to give you a little bit of background of what you're seeing here.
+
+221
+00:24:41,990 --> 00:24:53,390
+Uh, there is some form of, I don't know, NGO or something like this that is collecting data or has been collecting data over a certain timespan of,
+
+222
+00:24:54,150 --> 00:25:05,430
+uh, I guess, protests and actions, um, that were in relation to, I guess, uh, yeah, emancipatory movements.
+
+223
+00:25:06,710 --> 00:25:13,150
+Uh, and they have, uh, kind of, uh, categorized them into various ways.
+
+224
+00:25:13,550 --> 00:25:18,430
+So you see whether these actions were protest or whether there was violence or riots,
+
+225
+00:25:19,150 --> 00:25:23,710
+attacks and peaceful protest and mob violence and sexual violence and whatnot.
+
+226
+00:25:24,250 --> 00:25:27,630
+And then you have the different dates here and you see March 8th.
+
+227
+00:25:28,130 --> 00:25:35,130
+Yeah. The International Women's Day at the top there with the having the largest share of these, uh, events.
+
+228
+00:25:35,650 --> 00:25:41,450
+And then it kind of, uh, uh, the fewer days are down here where there were fewer days.
+
+229
+00:25:41,690 --> 00:25:46,290
+Right. I'm happy to zoom in. Uh, the resolution here is a little crappy.
+
+230
+00:25:46,890 --> 00:25:50,650
+In reality, you will get a printout, right? It won't be on the screen, but you will get a printout.
+
+231
+00:25:51,050 --> 00:25:58,450
+You can scribble on it and make notes and do whatever. Right? Uh, so this is how it looks in all its gory details.
+
+232
+00:25:59,090 --> 00:26:02,410
+So what I'm interested in is, uh, what you make of this visualization.
+
+233
+00:26:03,530 --> 00:26:08,610
+What is good about it, if anything, what's bad about it, and how would you improve the bad aspects?
+
+234
+00:26:10,010 --> 00:26:15,410
+I mean, the good thing about it is, is like, it's creative. I mean, I can see the idea behind doing this.
+
+235
+00:26:15,610 --> 00:26:25,960
+It's almost like hair. But, uh, besides that point, uh, I feel like, uh, it'll be nice if, they use the color,
+
+236
+00:26:26,440 --> 00:26:36,520
+I mean the same having the same color throughout the entire version with just differences in the, uh, um, the values sort of, uh, uh, hard to parse.
+
+237
+00:26:37,360 --> 00:26:41,840
+Um, ideally it will be nice to have colors. Uh, it's just hard to parse.
+
+238
+00:26:42,200 --> 00:26:49,560
+So, so so what kind of an issue is that? Uh, I think it's a, um, color, um, coding show, like.
+
+239
+00:26:50,280 --> 00:26:55,680
+I mean, this seems to be, uh, seems like categories, and then they have given it, uh, yeah, like the three E's.
+
+240
+00:26:56,960 --> 00:27:00,000
+Yeah. Expressiveness. Effectiveness. Uh, efficiency. Efficiency.
+
+241
+00:27:00,520 --> 00:27:07,680
+Yeah. So which, uh, e does that relate to? Um, an expressiveness issue and effectiveness issue on efficiency issue.
+
+242
+00:27:08,240 --> 00:27:18,480
+I think uh, I would say, um, um, I think it's a, um, efficiency issue.
+
+243
+00:27:18,880 --> 00:27:22,940
+I mean, I mean, uh, what is efficiency? Let's just revisit this real quick.
+
+244
+00:27:23,340 --> 00:27:23,340
+Yeah.
+
+245
+00:27:24,220 --> 00:27:34,140
+I mean, um, efficiency is like, uh, if there is a better way to represent the same information, um, um, then I think I think then that's not the case.
+
+246
+00:27:34,820 --> 00:27:40,420
+So, uh, I think it is probably, um.
+
+247
+00:27:43,700 --> 00:27:47,980
+Uh, expressiveness. It is an expressiveness issue.
+
+248
+00:27:48,300 --> 00:27:50,060
+Yes. Why? Why is it an expressiveness?
+
+249
+00:27:50,940 --> 00:28:01,540
+Um, because, uh, um, the, uh, the different splits across the, uh, um, uh, the diagram, uh, diagram, it's not really,
+
+250
+00:28:02,340 --> 00:28:09,020
+uh, very, uh, visible, especially if you look at how the, you were talking about the, the color for now.
+
+251
+00:28:09,180 --> 00:28:10,100
+Yes. The pillars. Yes. Yeah.
+
+252
+00:28:10,420 --> 00:28:20,570
+So, so, uh, so here, uh, the color almost, uh, says as if like, uh, the, the riots and, uh, mob violence and violent demonstrations.
+
+253
+00:28:22,050 --> 00:28:25,490
+There seems to be some link between, um.
+
+254
+00:28:26,130 --> 00:28:32,450
+At a glance between, uh. Um, if it's more violent, it's much more darker in value.
+
+255
+00:28:32,850 --> 00:28:43,490
+And, uh, if it's peaceful, it's, uh, lighter in value. Uh, but, uh, um, besides that, uh, it would have been nice to actually separate them.
+
+256
+00:28:43,810 --> 00:28:50,770
+The reason is because, uh, it's mixing peaceful protests with violent acts in a, in the same, um.
+
+257
+00:28:52,010 --> 00:28:59,650
+So that's one issue that we have. Yeah, that, I guess actions taken for women and actions taken against women.
+
+258
+00:28:59,930 --> 00:29:05,170
+Women are mixed in one visualization somehow. So you're comparing apples with oranges here.
+
+259
+00:29:05,450 --> 00:29:09,770
+Right. So yeah. So so that doesn't make sense at all. Okay. So that's the first issue we have.
+
+260
+00:29:10,210 --> 00:29:15,490
+Yeah. Then you have still not talked about or we have still not talked through the color yet.
+
+261
+00:29:15,770 --> 00:29:20,070
+So so what what's the problem with the color. What's the problem of using these different shades of red?
+
+262
+00:29:21,150 --> 00:29:28,630
+Um, why is that an expressiveness issue? Uh, it makes the, uh, relation relationships and the connections hard to read.
+
+263
+00:29:29,710 --> 00:29:34,990
+Uh, no, that's not the reason. And.
+
+264
+00:29:39,350 --> 00:29:47,070
+Well, uh, I mean, um, I mean, besides that, uh, there's also like, uh, maybe I can go to the next issue and then.
+
+265
+00:29:47,230 --> 00:29:50,350
+Yeah. You can. Yeah. Of course. It's your exam, right? You go wherever you want.
+
+266
+00:29:50,830 --> 00:29:57,230
+Uh, yeah. So, uh, here there's also like, uh, scaling of the labels,
+
+267
+00:29:57,910 --> 00:30:07,630
+which scales with the available space and that sorts of, uh, also um, is, uh, a readability issue.
+
+268
+00:30:07,870 --> 00:30:13,750
+And the other thing is these dates are also not sorted, uh, in chronological order, so.
+
+269
+00:30:14,750 --> 00:30:22,340
+Exactly. That's another issue. That's also another issue that's, of course, uh, never take a chronological axis or a time axis out of its order.
+
+270
+00:30:22,860 --> 00:30:36,900
+Never. Right. Never. And then, um, um, of course, uh, there seems to be more importance sort of given to the figure,
+
+271
+00:30:37,260 --> 00:30:40,380
+but, uh, it's not I mean, the illustration, but it's not.
+
+272
+00:30:40,900 --> 00:30:44,020
+So which design principle does that violate? Um.
+
+273
+00:30:50,980 --> 00:30:55,580
+It's the principle of, uh. It's, uh.
+
+274
+00:30:55,860 --> 00:30:59,460
+Okay, good. Then let's, uh, end the exam here.
+
+275
+00:30:59,820 --> 00:31:05,700
+All right. Just again, to resolve, uh, my last question. Uh, that's the principle of functional design, right?
+
+276
+00:31:05,980 --> 00:31:11,780
+First, build something that works and then make it more beautiful and not form follows function.
+
+277
+00:31:12,620 --> 00:31:16,600
+Yeah. And not first build something that. Oh, I want something that looks like a women's hairdo.
+
+278
+00:31:17,520 --> 00:31:25,800
+Uh, and in order to do that, I am throwing overboard everything I know about visualization and making it really hard to read off.
+
+279
+00:31:26,320 --> 00:31:29,600
+Yeah, that's not the right prioritization. Yeah.
+
+280
+00:31:29,920 --> 00:31:31,320
+Yes. Good. Thank you very much.
+
+281
+00:31:32,080 --> 00:31:42,120
+This is the point where then the examinee steps outside and us co examiners and myself are going to deliberate over the grade.
+
+282
+00:31:42,720 --> 00:31:49,680
+So thank you very much. Good.
+
+283
+00:31:50,560 --> 00:31:54,640
+And I know you have to run. You have another place to be so I won't keep you any longer.
+
+284
+00:31:55,440 --> 00:31:59,200
+I can tell you your grade later. Good.
+
+285
+00:31:59,760 --> 00:32:04,920
+So that was, uh, kind of a already a lengthy.
+
+286
+00:32:05,760 --> 00:32:11,440
+Yeah, it was already 20. We already at 25 minutes here. Right. And even though we really rushed through and I had to, uh.
+
+287
+00:32:11,800 --> 00:32:20,550
+Yeah. But it gives us a pretty good picture of, uh, Rasmus, I guess, understanding of the course up to this point.
+
+288
+00:32:21,190 --> 00:32:28,630
+So. And before we go any further. Uh, now comes the big part where for the international students who may not have seen this before.
+
+289
+00:32:28,950 --> 00:32:33,030
+I'm going to reveal the Danish grading scheme. Yes.
+
+290
+00:32:34,230 --> 00:32:45,470
+So give me a SEK to bring that up here. Uh, that's my favorite part of this to session, where I, uh, where I.
+
+291
+00:32:48,270 --> 00:32:52,550
+I have that on the desktop. Come on. Here.
+
+292
+00:32:52,750 --> 00:33:01,750
+We know there is so much politics around the Danish grading system that I don't want to add or categories.
+
+293
+00:33:03,670 --> 00:33:10,590
+Thank you so much. So. Here we go.
+
+294
+00:33:11,710 --> 00:33:16,610
+And maybe I should share my screen for the folks on the zooms.
+
+295
+00:33:18,930 --> 00:33:22,010
+Where is my zoom? Here. There it is.
+
+296
+00:33:23,970 --> 00:33:28,330
+This is killing me. Turn my neck. So share.
+
+297
+00:33:30,290 --> 00:33:36,890
+And, uh. Yes. Share. And, uh, this was good.
+
+298
+00:33:37,970 --> 00:33:44,450
+So here we are. Danish grading scheme, the 12 points.
+
+299
+00:33:44,810 --> 00:33:49,610
+So you see here that we have a 12. That's the best grade you can have.
+
+300
+00:33:50,690 --> 00:33:54,290
+And it's defined in the law as an excellent performance,
+
+301
+00:33:55,210 --> 00:34:02,730
+displaying a high level of command of all aspects of the relevant material, with only a few minor weaknesses.
+
+302
+00:34:03,450 --> 00:34:08,690
+Right. Maybe you forgot Schneider man's name or monster's name or Fenwick's name.
+
+303
+00:34:09,010 --> 00:34:13,600
+I won't hold it against you. Yeah, but you knew exactly what you were talking about.
+
+304
+00:34:14,480 --> 00:34:15,320
+Yeah. So that's a 1210.
+
+305
+00:34:16,800 --> 00:34:22,480
+A very good performance, displaying a high level of command of most aspects of the relevant material, with only minor weaknesses.
+
+306
+00:34:23,800 --> 00:34:28,480
+Seven is still a good performance, displaying no longer a high level of command,
+
+307
+00:34:28,840 --> 00:34:35,520
+but a good command and not of of all or most material, but only of the relevant material, but also some weaknesses.
+
+308
+00:34:36,120 --> 00:34:39,200
+Who is going to decide what's relevant? Me? Yeah.
+
+309
+00:34:40,360 --> 00:34:47,960
+Uh, four is a fair performance, displaying some command of the relevant material, but also some major weaknesses.
+
+310
+00:34:49,120 --> 00:34:53,960
+Two is the minimum passing grade. Yeah. Meeting only the minimum requirements for acceptance.
+
+311
+00:34:55,080 --> 00:35:05,080
+Zero means that you did not. You did your best, but you did not get over the threshold of, uh, passing.
+
+312
+00:35:05,880 --> 00:35:09,040
+Yeah. So. But you performed right. There was there was some.
+
+313
+00:35:09,360 --> 00:35:17,100
+You showed some of it was just not good enough. And then we have the minus three, uh, which is a specialty in the Danish grading system.
+
+314
+00:35:17,580 --> 00:35:20,940
+And this is a performance that is unacceptable in all aspects.
+
+315
+00:35:21,740 --> 00:35:25,020
+Yeah. So under minus three I would file plagiarism.
+
+316
+00:35:25,820 --> 00:35:30,180
+Under minus three I would file you come in and start cursing your examiners.
+
+317
+00:35:31,300 --> 00:35:36,340
+Uh, under minus three I, uh, yeah. Everything that is basically completely unacceptable.
+
+318
+00:35:36,980 --> 00:35:45,340
+It's not that we had a regular exam and it just didn't live up to the standards, but no, it was just something happened that was completely off.
+
+319
+00:35:45,820 --> 00:35:49,180
+Yeah. Then we give a minus three. I've never had to do that.
+
+320
+00:35:49,460 --> 00:35:54,900
+But I know colleagues who have done that. So that's our wonderful grading scheme.
+
+321
+00:35:55,900 --> 00:35:59,500
+Uh, the seven is kind of. Yeah. So you have this normal distribution.
+
+322
+00:36:00,260 --> 00:36:05,740
+So most grades that we give, uh, are sevens and then it kind of peters off.
+
+323
+00:36:06,460 --> 00:36:10,170
+Yeah. Just the way it is. Good.
+
+324
+00:36:11,570 --> 00:36:18,930
+Then let's discuss what we've just seen. And in the exam, you will not get individual grades for each part.
+
+325
+00:36:19,330 --> 00:36:24,130
+But we will, of course, give you a little bit of feedback on each part.
+
+326
+00:36:25,010 --> 00:36:27,210
+Yeah. And then we will give you the overall grade.
+
+327
+00:36:27,690 --> 00:36:33,650
+But for the sake of us here today and to get a little bit of transparency into this process, let's do this.
+
+328
+00:36:34,250 --> 00:36:42,210
+So how would you grade the, uh, the project presentation, the Q and A,
+
+329
+00:36:42,530 --> 00:36:48,970
+and if you had a chance to glance it over the project report and potentially the video.
+
+330
+00:36:49,410 --> 00:36:52,250
+Right. So because that also factors into the overall grade.
+
+331
+00:36:53,370 --> 00:37:01,690
+Um, and I will of course have looked at them beforehand and already come with a bit of a mind made up about the project by itself.
+
+332
+00:37:02,210 --> 00:37:07,310
+And then you have a chance through your presentation to either raise that or lower that?
+
+333
+00:37:07,790 --> 00:37:11,030
+Yeah. So what what was your impression here?
+
+334
+00:37:12,030 --> 00:37:21,510
+Yes, I think maybe. And like there were some user facing problems, the tutorial ization versus usage thing.
+
+335
+00:37:21,750 --> 00:37:26,190
+But it was solid. Yeah. So it's a three person project.
+
+336
+00:37:26,790 --> 00:37:34,270
+You have to take that into account. But I think that shows right. I mean there's a there's a lot enough meet there uh, for a three person project.
+
+337
+00:37:34,670 --> 00:37:46,110
+It's not that they slacked off or anything. Yeah. Um, the project report, if you get a chance to read over is it is excellent.
+
+338
+00:37:47,470 --> 00:37:51,550
+Yeah. So I would I would even grade the project report with a with a 12.
+
+339
+00:37:52,750 --> 00:37:57,750
+His presentation. Not so much. Yeah, but even if we give him a seven for the presentation,
+
+340
+00:37:58,870 --> 00:38:05,270
+I think it would kind of end up with a ten overall given the materials that were handed in.
+
+341
+00:38:05,550 --> 00:38:09,340
+Yeah. That you don't probably haven't had time to to look at yet.
+
+342
+00:38:09,980 --> 00:38:19,740
+Yeah. Other ideas in the room. Anyone saying I'm completely off or you have a different opinion, you would grade the guy.
+
+343
+00:38:19,900 --> 00:38:23,740
+I mean, you're a consensus, right? So give me your opinion. That's what co sensors do.
+
+344
+00:38:23,940 --> 00:38:32,580
+Yeah. You just didn't say the 10% is the project will have that trended a couple times.
+
+345
+00:38:32,980 --> 00:38:36,140
+No but that would. Yes. Ideally.
+
+346
+00:38:37,100 --> 00:38:41,460
+Ideally that would have been the case. But uh, only very few students do.
+
+347
+00:38:42,460 --> 00:38:46,980
+Yeah. So. And that is fine. You know, I mean, different students have different ambitions.
+
+348
+00:38:47,420 --> 00:38:51,980
+Maybe he was not the most ambitious in the group. Yeah, he's the one who just runs with it.
+
+349
+00:38:52,100 --> 00:38:57,340
+And then, you know, he knows that with that project report, he's not going to fail that part of the exam.
+
+350
+00:38:58,140 --> 00:39:01,300
+Good enough. Right. And it was good enough. Yeah.
+
+351
+00:39:02,220 --> 00:39:06,120
+I'm confused on how it works on a team versus individual level.
+
+352
+00:39:06,360 --> 00:39:09,440
+Like, what do the other members of this team do? Yeah. Same.
+
+353
+00:39:10,320 --> 00:39:15,080
+Yes. Very good question. So my suggestion here is you can do whatever you want.
+
+354
+00:39:16,120 --> 00:39:27,160
+Uh, my suggestion though is that everyone, without talking to the others, prepares their own presentation in their own style.
+
+355
+00:39:28,080 --> 00:39:32,320
+By highlighting, you only have three minutes. You cannot tell us about the entire project.
+
+356
+00:39:32,840 --> 00:39:39,280
+So you highlight those parts that are most important to you, that you find most notably about your project.
+
+357
+00:39:39,800 --> 00:39:46,640
+And your teammates may find other parts about the project more interesting and automatically by having different slides,
+
+358
+00:39:47,080 --> 00:39:53,440
+by having different ways of structuring this presentation, having different aspects of the project that you bring to the forefront,
+
+359
+00:39:54,240 --> 00:39:58,960
+you will have completely different presentations, even if you are on one after the other.
+
+360
+00:39:59,480 --> 00:40:03,190
+For sensors, it will never be boring, right? We have a completely blank slate.
+
+361
+00:40:03,430 --> 00:40:07,070
+We see something completely new. That's the ideal scenario.
+
+362
+00:40:08,190 --> 00:40:13,390
+I'm not saying that all the students are following my suggestion here, but if I were you, that's what I would be doing.
+
+363
+00:40:14,030 --> 00:40:20,110
+Make this presentation your take on the group project. Probably a cultural thing.
+
+364
+00:40:20,310 --> 00:40:24,310
+Should we focus on what we did in the project or just the project itself?
+
+365
+00:40:25,950 --> 00:40:29,230
+Ideally you have. I mean, you have three minutes. There's a lot of time, right?
+
+366
+00:40:29,470 --> 00:40:34,830
+So you have one minute to give us the the lay of the land talk a little bit broadly about the project.
+
+367
+00:40:35,350 --> 00:40:42,070
+What's interesting, the background a little, just also for the internal code censor who is very likely to not have read your report.
+
+368
+00:40:42,750 --> 00:40:51,310
+Yeah. Uh, so give them just a little bit of background information then you still have two more minutes to go into depth on something.
+
+369
+00:40:51,950 --> 00:40:57,350
+And yes, it makes of course sense to go into depth on those aspects that you were actually responsible for.
+
+370
+00:40:57,750 --> 00:41:04,050
+That doesn't mean that you won't get questions about other aspects, but you are kind of nudging us in that direction.
+
+371
+00:41:04,850 --> 00:41:08,370
+Yeah. But again, it's your choice.
+
+372
+00:41:09,010 --> 00:41:12,530
+Yeah. Yes. More questions here.
+
+373
+00:41:15,610 --> 00:41:24,330
+Good. So everyone agrees that I mean, again, you at least for those who may have had a glance at the report that this is a ten.
+
+374
+00:41:24,890 --> 00:41:28,890
+So that's the first part. Then we have the second part of the lecture contents.
+
+375
+00:41:36,810 --> 00:41:48,610
+Who has a suggestion here for a grade. And by the way, don't underestimate the co censor.
+
+376
+00:41:49,410 --> 00:41:57,730
+Yeah. If our final grade is in between and we cannot decide then it is the vote of the Co sensor.
+
+377
+00:41:58,130 --> 00:42:01,160
+Who decides in which direction the grade is going to lean. Yeah.
+
+378
+00:42:01,680 --> 00:42:07,240
+So if you leave a good impression with the Co sensor, that is usually a good a good idea.
+
+379
+00:42:07,880 --> 00:42:15,080
+Yeah. So you and also I have ideally I have seen your project grow over time.
+
+380
+00:42:16,440 --> 00:42:21,160
+Yeah. You have been to the office hours. You have done maybe a project presentation later in the semester.
+
+381
+00:42:21,960 --> 00:42:24,240
+We have talked at the hackathon whatnot. Right.
+
+382
+00:42:24,480 --> 00:42:31,880
+So I have kind of seen, you know, you came to me with your data set and along and I have a good idea of, you know,
+
+383
+00:42:32,640 --> 00:42:39,240
+the amount of work you have put into it, who has maybe done a little more work than the other, depending on the discussions we have had, etc..
+
+384
+00:42:39,960 --> 00:42:47,200
+Yeah. So, uh, I have a bit of background knowledge, uh, that so, so it's really mainly for the code sensor.
+
+385
+00:42:47,600 --> 00:42:53,880
+You're showing this off. Yeah. And of course I have also read your report. So I know much more than you can even present me in three minutes with.
+
+386
+00:42:54,480 --> 00:42:59,700
+Yeah. So great for the second part. I think I'm leaning Devenish.
+
+387
+00:43:00,900 --> 00:43:07,100
+I feel like some connections between condoms could have been made a bit more solidly, but they were made.
+
+388
+00:43:08,500 --> 00:43:14,540
+Um, he could have presented a bit more dense than, like, the subject remastered.
+
+389
+00:43:15,260 --> 00:43:18,820
+Yes, exactly. So, so that that would also be that that's of course, an issue.
+
+390
+00:43:19,020 --> 00:43:27,140
+And that's also what dragged on so long and why the exam went a little bit of overtime, because he has a very wordy way of putting things.
+
+391
+00:43:28,140 --> 00:43:31,780
+Uh, and that is again a matter of preparation. Right.
+
+392
+00:43:32,220 --> 00:43:38,140
+So prepare for each topic at home. Say okay, if I get interaction, this is how I'm going to structure it.
+
+393
+00:43:38,340 --> 00:43:43,580
+I'm not going to to to write things out. Right. I'm this is the big lay of the land.
+
+394
+00:43:43,860 --> 00:43:49,540
+Right? Overview. First zoom and filter details on demand separated combined temporal spatial.
+
+395
+00:43:50,420 --> 00:43:55,140
+And then you have this laid out. And I mean that shouldn't take you more than 1.5 minutes at most.
+
+396
+00:43:55,460 --> 00:44:03,290
+And then we can because with the really good students, I get all the way to discussing smooth interaction and whatnot, right?
+
+397
+00:44:03,450 --> 00:44:10,930
+We didn't even get there. Even with the overtime I gave him. Yeah. So improvising that could have filled that in as well.
+
+398
+00:44:11,450 --> 00:44:15,890
+Like if you can connect things quickly and in the moment and yes.
+
+399
+00:44:16,210 --> 00:44:19,570
+Or say okay, I can't connect that at the moment. Can we take the next question please.
+
+400
+00:44:19,810 --> 00:44:24,410
+Yeah. Just so not to lose time. Yeah. Because time is your enemy on this aspect.
+
+401
+00:44:24,890 --> 00:44:30,210
+You want to get as much lecture content as you can remember into these seven minutes, right?
+
+402
+00:44:31,290 --> 00:44:35,330
+Uh, so so don't. Yeah. And again, that needs some practice.
+
+403
+00:44:35,930 --> 00:44:42,050
+That's all. Yeah. So it's not just a matter of learning things, but also to be able to kind of shoot them out like a pistol.
+
+404
+00:44:43,210 --> 00:44:47,490
+Right. Focus on context. Overview. Yeah. Perfect.
+
+405
+00:44:48,890 --> 00:44:53,170
+It's the lectures. Yeah. Each lecture is one topic.
+
+406
+00:44:54,050 --> 00:45:01,910
+Yeah. And, uh, like these, these are the on the lower levels that that things that I might ask about.
+
+407
+00:45:02,230 --> 00:45:09,110
+Right. Uh, yeah. And don't be surprised if you get the question from the first lecture.
+
+408
+00:45:09,830 --> 00:45:14,510
+What is visualization? I have students who say, I did.
+
+409
+00:45:14,750 --> 00:45:18,830
+Look, that was just the introduction. I said, yeah, but it was a lecture. So, you know, we had definitions.
+
+410
+00:45:19,550 --> 00:45:27,270
+We had very not just design space. We had a lot of cool things, you know, that I want to know about a complete blank right now.
+
+411
+00:45:29,630 --> 00:45:33,230
+So. Right. So, uh, don't don't overlook these.
+
+412
+00:45:33,470 --> 00:45:42,110
+Yeah. Don't overlook the recap lectures. Yeah. Everything is fair game from the lectures and also some of the stuff.
+
+413
+00:45:42,510 --> 00:45:47,350
+Yeah. You should know what a glass slipper is. You should know what these things that we have covered here.
+
+414
+00:45:47,590 --> 00:45:52,270
+And they're here in the session. So A7I would concur.
+
+415
+00:45:53,990 --> 00:45:59,780
+It's a big seven, but still is seven. Uh, it does not live up to a very good performance, I have to say.
+
+416
+00:46:01,300 --> 00:46:05,140
+Anyone disagreeing from my esteemed consensus here.
+
+417
+00:46:07,100 --> 00:46:12,900
+Okay, so then we have the final part. That was the visualization critique, and that was arguably the weakest.
+
+418
+00:46:14,700 --> 00:46:19,660
+Um, and that is a part that is in the sense hard to prep for.
+
+419
+00:46:20,580 --> 00:46:31,340
+The only preparation you can make is to just be in the lectures, do the third hour exercises, be in the Ta session, sing through it.
+
+420
+00:46:32,140 --> 00:46:35,860
+Any visualization that runs across you over the course of the semester?
+
+421
+00:46:36,940 --> 00:46:44,220
+Yeah, practice on it. Use that as as your own visualizations from your, uh, from your project.
+
+422
+00:46:44,900 --> 00:46:50,220
+Yeah. If someone of your teammates brings in a visualization, says, yeah, I made this for our project, go about it.
+
+423
+00:46:50,380 --> 00:46:56,160
+Expressiveness. Effectiveness, efficiency. Does it violate any of these principles and in which ways and how to improve it?
+
+424
+00:46:56,400 --> 00:47:00,880
+Right. So that is something that you just need to get the hang of.
+
+425
+00:47:01,120 --> 00:47:04,320
+It's a skill. It's not knowledge that you can just learn off by heart.
+
+426
+00:47:04,680 --> 00:47:11,320
+Right. I mean, we will in the second half of the semester at some point have a big, I guess,
+
+427
+00:47:11,560 --> 00:47:16,320
+checklist with all the issues that we have covered about visualizations so far.
+
+428
+00:47:16,600 --> 00:47:23,760
+You can, of course, learn this checklist and then just go through it in your mind when doing the visualization critique.
+
+429
+00:47:24,360 --> 00:47:27,920
+But apart from that, it is really something that that requires practice.
+
+430
+00:47:28,600 --> 00:47:35,120
+Yeah. And if you don't practice, uh, like Rasmus did, then you will you will have a hard time.
+
+431
+00:47:35,400 --> 00:47:38,680
+So Rasmus found two things. Yeah.
+
+432
+00:47:39,200 --> 00:47:51,600
+So the temporal axis that was out of order. And, uh, that we have this mix in data right from a actions pro women versus actions against women.
+
+433
+00:47:52,590 --> 00:47:59,150
+There was he was kind of onto something with the color, but he couldn't bring it all the way to the end to just say,
+
+434
+00:47:59,310 --> 00:48:03,070
+well, that's a magnitude channel and not an identity channel, but the underlying data is categorical.
+
+435
+00:48:03,750 --> 00:48:08,950
+So it's a mismatch. It's an expressiveness issue. Boom. Done. Yeah. Uh, that would be the right.
+
+436
+00:48:09,470 --> 00:48:12,990
+Oh, it's hard to read. Yeah. It was kind of a wobbling around there.
+
+437
+00:48:13,150 --> 00:48:16,470
+Yeah. So that was not something. And there was of course more to find.
+
+438
+00:48:17,390 --> 00:48:21,590
+Uh, the categories that you saw there, they were, of course, not mutually exclusive.
+
+439
+00:48:22,390 --> 00:48:26,750
+Yeah. You have mob violence. You have sexual violence. Who says which one is which?
+
+440
+00:48:27,470 --> 00:48:31,390
+If there is, I don't know. It's a very strange data set.
+
+441
+00:48:31,630 --> 00:48:35,030
+It's very fuzzy in a in a way.
+
+442
+00:48:35,590 --> 00:48:46,190
+Uh, the categories they have there. Yeah. Uh, you could also see if you paid close attention that there were unnecessary crossings of these ribbons.
+
+443
+00:48:47,310 --> 00:48:50,580
+If you had ordered the categories in a different way.
+
+444
+00:48:50,740 --> 00:48:55,140
+You could have cleaned up that mess much better, but then again,
+
+445
+00:48:55,580 --> 00:49:00,740
+that would maybe not look as much like actual hair then, you know, having less crossings.
+
+446
+00:49:02,100 --> 00:49:06,700
+So I get why they did it. I don't get behind that choice though.
+
+447
+00:49:07,220 --> 00:49:10,500
+Yeah, I would not. So so there was more to find there.
+
+448
+00:49:11,620 --> 00:49:18,540
+Um, yeah, that's I guess, what what I have to say at this and I have not heard from him any improvement.
+
+449
+00:49:21,100 --> 00:49:24,780
+Right. So it says, okay, we have these two aspects.
+
+450
+00:49:25,940 --> 00:49:30,860
+Pro Women Against Women Connect are kind of muddled together in one visualization.
+
+451
+00:49:31,660 --> 00:49:35,700
+But he did not present me with the solution for that now.
+
+452
+00:49:36,940 --> 00:49:42,140
+So an easy solution if you wanted to keep the strange visualization they had,
+
+453
+00:49:42,340 --> 00:49:46,900
+would be to put the time axis in the middle to sort it, of course, chronologically.
+
+454
+00:49:47,620 --> 00:49:55,040
+And then you have the, uh, categories of actions for women up top and the categories for the actions against women at the bottom.
+
+455
+00:49:55,400 --> 00:49:59,680
+And then you connect them out, ideally with two different colors so that it cannot be mistaken.
+
+456
+00:50:00,360 --> 00:50:03,560
+Yeah. Which side is the positive side. Which one side is the negative side.
+
+457
+00:50:04,480 --> 00:50:08,480
+Uh, and then you can kind of compare over time, uh, how these actions.
+
+458
+00:50:09,320 --> 00:50:13,880
+Yeah, that would be one simple idea of, of disentangling this mess.
+
+459
+00:50:15,440 --> 00:50:21,480
+Yes. I think the problem was that he, he didn't start with very simple criticisms.
+
+460
+00:50:22,400 --> 00:50:29,640
+I think he was also so afraid to say something bad or too simple, that he didn't end up saying something very good.
+
+461
+00:50:29,920 --> 00:50:35,560
+Like, you can start with like, I don't know what the card is actually saying, all that I'm leaning maybe like a four.
+
+462
+00:50:36,840 --> 00:50:40,800
+Yeah. So two pro tips. One is take your time.
+
+463
+00:50:41,360 --> 00:50:48,470
+Don't just start rattling off something, but, you know, say, can I have a minute to just think this over, I say.
+
+464
+00:50:48,670 --> 00:50:54,830
+Of course you can have a minute. Right? And then in your head you go through your mental checklist and you kind of and you build it, okay.
+
+465
+00:50:55,070 --> 00:50:57,270
+And then say, okay, now I'm ready to talk about this chart.
+
+466
+00:50:57,830 --> 00:51:03,190
+The first thing you should do is not say anything, but just say, okay, what kind of chart type are we actually looking at?
+
+467
+00:51:04,470 --> 00:51:09,110
+Yeah. And this was a Sankey diagram, a strange way of a Sankey diagram, but it was a Sankey diagram.
+
+468
+00:51:09,790 --> 00:51:13,710
+Yeah. So that already gives you a point that you actually know what chart type that is.
+
+469
+00:51:14,910 --> 00:51:23,910
+Yeah. And then you break it down from there. Um, would it would have been helpful if you said, oh, I don't know what quantities this is even matter.
+
+470
+00:51:24,390 --> 00:51:28,590
+Is it how many things happen in one day, how bad they are?
+
+471
+00:51:28,790 --> 00:51:32,110
+Yeah yeah yeah yeah yeah. That could also. And of course, you can always ask questions.
+
+472
+00:51:32,630 --> 00:51:38,470
+Yeah. It doesn't mean that I know the answers because I also only have that visualization and maybe a little bit more background knowledge,
+
+473
+00:51:38,710 --> 00:51:48,050
+but not much more. Uh, yeah. Uh, but that's a very realistic scenario that you will be faced with a visualization that you know nothing about.
+
+474
+00:51:48,730 --> 00:51:54,810
+Yeah, from some domain. Yeah. As mass spectrometry data in food science with peptides and whatnot.
+
+475
+00:51:55,170 --> 00:51:58,730
+What do I know about this stuff? Right. But I know visualization. Yeah.
+
+476
+00:51:59,010 --> 00:52:02,250
+And I know a categorical variable from a ordinal one.
+
+477
+00:52:02,850 --> 00:52:09,290
+Yeah. And that already helps me to to point in directions of improvement if we have domain knowledge.
+
+478
+00:52:10,010 --> 00:52:13,290
+If we haven't. Should we use it or should we stick to you. Can you.
+
+479
+00:52:13,410 --> 00:52:16,490
+Yes yes yes yes of course. Yeah. If you have domain knowledge you can use it.
+
+480
+00:52:16,650 --> 00:52:20,370
+But let me think, among the examples I have, I don't think there is.
+
+481
+00:52:20,650 --> 00:52:24,850
+Uh, yeah. It's just one of our interests and it's like.
+
+482
+00:52:25,010 --> 00:52:28,850
+Oh, sure. Good.
+
+483
+00:52:32,650 --> 00:52:43,450
+I personally am leaning more towards the two. I mean, it's still past, but yeah, it's it's it's it was not a glamorous experience.
+
+484
+00:52:48,200 --> 00:52:53,040
+So that would give us a ten. What do we have for ten?
+
+485
+00:52:53,560 --> 00:53:00,040
+A is seven and a two. So that is 19 divided by three.
+
+486
+00:53:00,680 --> 00:53:05,920
+That's a small seven. Given the very strong project he had that's very much justified.
+
+487
+00:53:06,840 --> 00:53:10,200
+Yeah. So he would end up with a seven.
+
+488
+00:53:10,680 --> 00:53:18,880
+Pretty much in the middle of the road. That's kind of average of that's what I guess we tend in roughly to do.
+
+489
+00:53:19,280 --> 00:53:23,800
+Right. Again we are not going to give you the individual grades for each part.
+
+490
+00:53:24,640 --> 00:53:27,680
+Only the final grade. But we give you a little bit of critiquing on each part.
+
+491
+00:53:27,920 --> 00:53:31,520
+What was good. What was maybe the bully? Yeah.
+
+492
+00:53:31,760 --> 00:53:35,800
+Interesting. You know, this was this was probably the weakest part. This was the strongest part of your exam.
+
+493
+00:53:36,160 --> 00:53:41,360
+Right. But in the end, you already know when you walk out of this room, you know what worked well and what didn't.
+
+494
+00:53:42,000 --> 00:53:48,220
+So it's really just putting into words what you already, uh, kind of, uh, guessed, I guess.
+
+495
+00:53:49,020 --> 00:53:52,340
+Yeah. All right. That was Rasmus.
+
+496
+00:53:54,260 --> 00:53:58,300
+Any questions? Good.
+
+497
+00:53:59,700 --> 00:54:01,180
+Then let's see. We have it now.
+
+498
+00:54:03,220 --> 00:54:09,660
+If we want to discuss the second case at the same depth that we discussed this one, we should maybe only take a ten minute break.
+
+499
+00:54:09,900 --> 00:54:17,020
+Would that be okay with you, or should we do a 15 minute break? But then we have to rush through the discussion any time.
+
+500
+00:54:18,940 --> 00:54:22,940
+Yeah. Good. Then let's meet back here at 120.
+
+501
+00:54:24,300 --> 00:54:30,620
+And then we look at a recorded case and we do the same exercise again.
+
+502
+00:54:31,460 --> 00:54:34,700
+Yeah. All right. Good.
+
+503
+00:54:36,460 --> 00:54:40,060
+Then let's get started again for our second.
+
+504
+00:54:42,050 --> 00:54:49,210
+For our second exam example here. And that's this prerecorded one which I'm going to play right now.
+
+505
+00:54:49,690 --> 00:54:52,850
+And I, uh, think I have to. What's going on here?
+
+506
+00:54:54,450 --> 00:55:04,490
+Dismiss. Uh, and, uh, I will have to fiddle around with the controls here so that we don't have the stupid feedback loop.
+
+507
+00:55:05,210 --> 00:55:08,330
+Uh, so just bear with me in the first few seconds. Uh, yeah.
+
+508
+00:55:08,530 --> 00:55:11,610
+And if you guys on the zoom stop hearing stuff, then let me also know.
+
+509
+00:55:11,770 --> 00:55:18,330
+But I think I got it figured out. Uh, all right, so let's, uh, hit the play button on this guy here.
+
+510
+00:55:24,490 --> 00:55:31,250
+Okay. Uh, yeah. Hi. I would like to present now our, uh, our project for the visualization course.
+
+511
+00:55:32,610 --> 00:55:41,310
+Um, we recorded our drinking habits over the course of a semester, and then, um, According to what we drank,
+
+512
+00:55:41,630 --> 00:55:48,110
+we recorded how much we drank, what types of beverages we drank, and some other categorical data that we could think of.
+
+513
+00:55:48,270 --> 00:55:53,030
+That might be interesting when looking at what our drinking habits were.
+
+514
+00:55:53,230 --> 00:55:56,190
+And you can see on the slide the different things that we were collecting.
+
+515
+00:55:57,590 --> 00:56:04,150
+The goal for our visualization was that we wanted to compare, first of all, how people in our team drink.
+
+516
+00:56:04,710 --> 00:56:13,110
+So if there are any interesting patterns that we can think of regarding who drinks the most of a certain beverage, does that vary between beverages?
+
+517
+00:56:13,710 --> 00:56:18,230
+Is there someone who drinks a lot of water? Someone drinking a lot of juice? Someone drinking a lot of alcohol?
+
+518
+00:56:18,950 --> 00:56:23,390
+We're also looking into, um, patterns that we could think of.
+
+519
+00:56:23,550 --> 00:56:32,630
+So is there are people drinking the same amount throughout the day, or is there some peaks at certain parts we were interested in?
+
+520
+00:56:33,710 --> 00:56:42,260
+If people drink at certain points in time or if that shifts throughout the day, or if there's like a time to drink.
+
+521
+00:56:42,980 --> 00:56:50,860
+And we're also interested in exploring. So all these questions that we couldn't ask before and but could come up when we looked at the data,
+
+522
+00:56:51,100 --> 00:56:52,660
+if there's anything interesting that we could see.
+
+523
+00:56:53,260 --> 00:57:02,140
+So here's our visualization which shows this main layout where we have a big stream graph or visualization
+
+524
+00:57:03,540 --> 00:57:09,620
+area visualization on the on the left and on the right we have some bar charts that show the detailed views,
+
+525
+00:57:10,100 --> 00:57:13,220
+and on top we see some configurations that we can make.
+
+526
+00:57:13,660 --> 00:57:18,260
+So the stream graph which shows as a main visualization because we found it visually pleasing.
+
+527
+00:57:18,740 --> 00:57:20,700
+First of all, I should probably motivate that.
+
+528
+00:57:20,860 --> 00:57:28,420
+We used stream graphs and stacked area charts because we wanted to show the evolution of a numerical value over time across categories,
+
+529
+00:57:29,340 --> 00:57:36,980
+which is why we chose this layering. And then we chose the stream graph as our main first encoding that pops up when
+
+530
+00:57:37,100 --> 00:57:40,640
+we open the page because we found it visually pleasing and fitting the metaphor,
+
+531
+00:57:41,120 --> 00:57:45,080
+but we also allowed to show the stacked area charts because the stream graphs,
+
+532
+00:57:45,360 --> 00:57:48,880
+as we all know, are hard to read off because they are centered in the middle.
+
+533
+00:57:49,320 --> 00:57:53,200
+So the stacked area charts make it easy to read off absolute values.
+
+534
+00:57:53,800 --> 00:57:59,720
+We also have the normalized view, where we can see who relatively drinks the most at a certain time.
+
+535
+00:58:00,120 --> 00:58:05,120
+We can also isolate individual layers to analyze them through interaction.
+
+536
+00:58:05,760 --> 00:58:08,640
+So if we want to have a particular look at a certain person,
+
+537
+00:58:09,160 --> 00:58:18,680
+or we can also compare multiple people at the same time with the categorical color scale to map to the categories, which made sense.
+
+538
+00:58:19,240 --> 00:58:24,880
+And then we have the the customization on the top because we wanted to explore our data.
+
+539
+00:58:25,600 --> 00:58:28,720
+Okay. Thank you very much. The three minutes add. Yes.
+
+540
+00:58:29,480 --> 00:58:33,360
+Um, so, uh, interesting data, interesting visualization choice.
+
+541
+00:58:34,920 --> 00:58:38,830
+How did you determine the order of the individual layers of the stream graph?
+
+542
+00:58:39,430 --> 00:58:46,790
+The order right now is just alphabetically. That's also one of the drawbacks and limitations that our visualization has.
+
+543
+00:58:47,110 --> 00:58:54,870
+So because we are fixing things to alphabetical order, that means it's sometimes hard to compare two different attributes,
+
+544
+00:58:55,430 --> 00:58:58,830
+but it would be nicer to have them interactively rearranged.
+
+545
+00:59:00,630 --> 00:59:02,830
+I'm not. I'm not so much talking about interactive rearrangement.
+
+546
+00:59:03,830 --> 00:59:12,470
+I'm talking more about an automated arrangement that aims at, I guess, reducing the the ups and downs.
+
+547
+00:59:13,270 --> 00:59:18,670
+Have you thought about this? Um, what's what's what's the the status of that?
+
+548
+00:59:18,990 --> 00:59:26,990
+Yes. We have thought about this. We wanted to find minimized and minimizing algorithms for stacked area charts as we discussed in the lecture.
+
+549
+00:59:27,350 --> 00:59:35,370
+But we didn't really have time to implement that. So we stuck with the easy choice for the project, which is just to have the alphabetical order,
+
+550
+00:59:35,690 --> 00:59:40,810
+and then as an extension, to have things rearrange either automatically or manually.
+
+551
+00:59:43,010 --> 00:59:49,330
+Um, how did you choose the color scale? Uh, for, for the different, uh, stripes of the stream?
+
+552
+00:59:50,130 --> 00:59:58,450
+Um, so we chose, uh, categorical colors, which were picked from, I think, the website politico.com,
+
+553
+00:59:59,570 --> 01:00:06,450
+where you can select for of or like how many colors you want, and then it picks a categorical color scheme.
+
+554
+01:00:07,330 --> 01:00:14,890
+Ours is not optimal because we have red and green in there as categories, which is a problem for, um, colorblind, certain types of colorblindness.
+
+555
+01:00:16,090 --> 01:00:23,290
+Um, but it shows it's not that we have a continuous color scale where we would have chosen different shades of blue, for example.
+
+556
+01:00:24,650 --> 01:00:31,530
+Um, we chose this one because we the palette and tool gave us colors that are as far away as possible on the color ring.
+
+557
+01:00:32,760 --> 01:00:37,680
+Huh? Did you, using your visualization, find anything interesting in your data?
+
+558
+01:00:38,080 --> 01:00:41,440
+Any patterns that you did not expect to find or something?
+
+559
+01:00:42,120 --> 01:00:49,800
+Yes. I unfortunately don't have a slide for that, but we found that one of our team members always drinks a lot during the night because
+
+560
+01:00:50,320 --> 01:00:54,440
+he goes to the gym at night and then of course also drinks a lot of water at night.
+
+561
+01:00:55,360 --> 01:01:03,360
+And we also found that one of our teammates drinks a lot of water in during lunchtime, and nothing throughout the rest of the day.
+
+562
+01:01:04,200 --> 01:01:12,120
+Um, and we also found that in, as you would expect, and I think you can also see it on some of the images.
+
+563
+01:01:12,560 --> 01:01:17,280
+In the night times we see people drinking the least amount of water.
+
+564
+01:01:18,360 --> 01:01:20,640
+Okay. Um, maybe one last question.
+
+565
+01:01:21,600 --> 01:01:31,180
+How do you expect your solution to to scale up, let's say if you, you know, continue collecting over a year or two years, five years, ten years.
+
+566
+01:01:32,140 --> 01:01:35,820
+Uh, when will your solution, your visualization solution, break down?
+
+567
+01:01:36,140 --> 01:01:39,780
+Because it's just too much data for the kind of design you chose here.
+
+568
+01:01:40,900 --> 01:01:49,260
+Um, I think right now what what this encoding is, is hours of the day.
+
+569
+01:01:49,620 --> 01:01:54,900
+So this visual encoding could scale up to whatever amount of data we have.
+
+570
+01:01:55,060 --> 01:02:01,500
+And then using aggregated SQL queries, we could always just compute these, these layers here.
+
+571
+01:02:02,620 --> 01:02:11,140
+Um pretty quickly. So I'm not um, I don't think this would be an issue with regards to this with regards to,
+
+572
+01:02:11,580 --> 01:02:14,900
+uh, visualizing this stream graph when it comes then to interaction,
+
+573
+01:02:15,620 --> 01:02:23,460
+it might be a bit more challenging that the more data we have to, um, aggregate, the more things we have to filter out.
+
+574
+01:02:23,700 --> 01:02:28,940
+It's going to, um, have some issues with regards to the other visual encodings.
+
+575
+01:02:29,500 --> 01:02:32,850
+So the, the bar charts will always also scale up.
+
+576
+01:02:33,130 --> 01:02:37,810
+Well, um, if we were to count for only five people.
+
+577
+01:02:38,570 --> 01:02:42,810
+But as long as we. As long as we keep it to five people recording their drinking habits, that's okay.
+
+578
+01:02:43,850 --> 01:02:47,250
+But as soon as we get more than that, we would need more.
+
+579
+01:02:47,810 --> 01:02:52,490
+More layers. That means more colors. And that means, um, it's going to be very messy.
+
+580
+01:02:52,850 --> 01:03:01,970
+So, um, if we want to to have more people, then I guess this is where the visualization would break.
+
+581
+01:03:02,770 --> 01:03:07,490
+Okay. Thank you very much. Uh, okay.
+
+582
+01:03:07,810 --> 01:03:12,130
+Let's talk graph visualization. Which kind of graph visualizations do you know like the principal approaches.
+
+583
+01:03:12,730 --> 01:03:22,410
+When would you use which one for graph visualizations? Um, I can think of node link diagrams for whenever you have nodes and edges,
+
+584
+01:03:22,970 --> 01:03:30,230
+but if you have hierarchical data, then space filling things like, uh, um, tree Neutrinos come to light.
+
+585
+01:03:30,990 --> 01:03:35,390
+What about matrix visualization? Yeah, those are also a good solution.
+
+586
+01:03:35,990 --> 01:03:38,350
+Okay. For for for which kind of graphs are they good solutions.
+
+587
+01:03:38,990 --> 01:03:50,710
+Um, so I would use matrix visualizations whenever I want to emphasize, uh, edges between on my graph rather than the nodes.
+
+588
+01:03:51,270 --> 01:03:57,710
+If I want to put emphasis on connections rather than the, um, the actual nodes that connect things,
+
+589
+01:03:57,950 --> 01:04:08,670
+because in a node link diagram you draw, uh, edges as lines and um, nodes as nodes as circles.
+
+590
+01:04:09,310 --> 01:04:14,430
+And whenever you have a connection between nodes, you draw a line, meaning that, uh, lines can intersect.
+
+591
+01:04:15,190 --> 01:04:21,910
+Lines can overlap. There can be lots and lots of of lines, meaning that it's hard to see individual edges.
+
+592
+01:04:22,350 --> 01:04:26,230
+Whereas in a matrix visualization, you draw a lines as cells,
+
+593
+01:04:26,870 --> 01:04:35,140
+as individual cells of a matrix and thereby you avoid any intersections, any overlapping or.
+
+594
+01:04:36,620 --> 01:04:39,700
+Yeah. Problems of graph drawing basically when it comes to edges.
+
+595
+01:04:40,300 --> 01:04:48,100
+So that was not my question. I was asking for which kind of graphs would you use that and you were describing it for which kind of tasks you would do.
+
+596
+01:04:48,300 --> 01:04:52,620
+So you were under very much on the effectiveness side, and I was more on the expressiveness side.
+
+597
+01:04:53,860 --> 01:04:57,140
+So maybe you can what everything was right, what you were saying.
+
+598
+01:04:58,220 --> 01:05:02,020
+But I was not quite where I wanted to go. So, so maybe for for which paragraph?
+
+599
+01:05:02,580 --> 01:05:05,940
+So you said for regular graphs you would just normally use node link.
+
+600
+01:05:06,500 --> 01:05:08,900
+For trees you would use space filling techniques.
+
+601
+01:05:09,420 --> 01:05:18,700
+And now my question is then for what would you use the matrix visualization for matrix visualization for graphs where I have weighted edges,
+
+602
+01:05:19,020 --> 01:05:28,600
+for example, where I want to show, um, a numerical attribute if I have a numerical attributes available for edges,
+
+603
+01:05:29,520 --> 01:05:39,080
+then it's, uh, easy to to just color in the cell and the matrix based on that attribute in the matrix visualization
+
+604
+01:05:39,720 --> 01:05:46,760
+versus doing some tricks in the node link diagrams or in the in the hierarchical case.
+
+605
+01:05:47,600 --> 01:05:51,880
+So how do you how do you create a matrix visualization.
+
+606
+01:05:52,520 --> 01:05:55,200
+What's important to consider and how do you do that.
+
+607
+01:05:56,560 --> 01:06:05,480
+So the most basic one would be that you take all your nodes that you have in your graph and put them on the columns and rows.
+
+608
+01:06:05,880 --> 01:06:11,120
+And then whenever you have a connection between them, you fill in the cell that corresponds to to that.
+
+609
+01:06:12,520 --> 01:06:15,160
+And that will give you a basic matrix visualization.
+
+610
+01:06:15,840 --> 01:06:26,150
+But if you um, but if you do that, then you can, uh, that you end up with or at least in the undirected case,
+
+611
+01:06:26,630 --> 01:06:30,070
+you end up with a duplicate of your of your visualization.
+
+612
+01:06:30,630 --> 01:06:37,310
+So you have a double encoding of that edge in the column and the row, because the graph is undirected.
+
+613
+01:06:40,150 --> 01:06:47,590
+So so that's the principle I guess layout that you would choose is this uh adjacency matrix.
+
+614
+01:06:48,470 --> 01:06:58,790
+Yes. Yes. Uh, now that's uh which, which additional constraints, uh, do you,
+
+615
+01:06:59,350 --> 01:07:07,350
+do you try to fulfill to make this layout as, as useful and as, uh, as expressive also as possible.
+
+616
+01:07:10,510 --> 01:07:20,110
+You could optimize the order in which you arrange the nodes on the columns and rows so that, for example, clusters become apparent.
+
+617
+01:07:21,150 --> 01:07:24,410
+Things that are connected closely should be located close to each other.
+
+618
+01:07:24,930 --> 01:07:29,050
+Note that are lie in connected components of the graph.
+
+619
+01:07:29,290 --> 01:07:35,610
+For example, should be in the same um should be next to each other in the the columns and row as well,
+
+620
+01:07:35,810 --> 01:07:41,450
+because then you get clear, um, you can see clear patterns emerge.
+
+621
+01:07:42,370 --> 01:07:52,210
+So how do you do that? By computing the computed the the connected components in the graph and then, um,
+
+622
+01:07:52,970 --> 01:08:00,690
+optimizing the layout so that nodes and connected components lie in an order of, of a column or row.
+
+623
+01:08:03,850 --> 01:08:13,050
+Okay. That was the option. Uh, we looked at, uh, to actually embed glyphs into each matrix cell.
+
+624
+01:08:14,370 --> 01:08:20,490
+Under which circumstances would you do that and which kind of glyphs would you use for for these circumstances?
+
+625
+01:08:26,160 --> 01:08:28,960
+So I can remember that example from the lecture.
+
+626
+01:08:29,480 --> 01:08:39,240
+But I assume that whenever you have clips, you want to be able to see some, some shape, um, for the particular data points.
+
+627
+01:08:39,600 --> 01:08:47,800
+So first of all, it might be helpful to have not too many nodes in your data so that you can show glyphs at a size where that shape becomes apparent.
+
+628
+01:08:48,640 --> 01:08:53,640
+So, um, I guess around 100 nodes.
+
+629
+01:08:54,280 --> 01:09:00,800
+And then depending on your screen size, I guess, uh, what kinds of glyphs would I use?
+
+630
+01:09:02,040 --> 01:09:12,960
+Um, maybe some, uh, radar charts that encodes multiple, um, numerical dimensions in a radial layout,
+
+631
+01:09:13,680 --> 01:09:20,780
+and then you draw a line around them, and then based on the shape of that, of that radio charts.
+
+632
+01:09:21,420 --> 01:09:26,620
+You get an impression of how the lights are distributed and what matrix cells are similar to each other.
+
+633
+01:09:28,500 --> 01:09:29,620
+Okay. Thank you very much.
+
+634
+01:09:30,900 --> 01:09:46,940
+So what you see here is a visualization of the US, where each county is color coded according to a ranking of like how livable that area is.
+
+635
+01:09:47,220 --> 01:09:54,420
+If you hover with the mouse over one of these counties, please, you will see a breakdown of the individual, uh, of the individual values.
+
+636
+01:09:54,820 --> 01:10:02,060
+So you see, for example, that here in summit, Utah, it is the fifth most livable county in all the US.
+
+637
+01:10:02,940 --> 01:10:09,540
+And you see the values that were somehow aggregated to come up with this rank.
+
+638
+01:10:09,820 --> 01:10:18,650
+So you see the income, the college education, unemployment numbers, disability, life expectancy and obesity and uh, yeah, that's the visualization.
+
+639
+01:10:19,890 --> 01:10:24,490
+What do you think about it? What is good? What is bad? And how would you improve the things that you know?
+
+640
+01:10:24,850 --> 01:10:26,810
+Um, not as optimal as they could be.
+
+641
+01:10:28,170 --> 01:10:35,210
+Okay, so when I look at visualizations, what I'm interested in is whether they are expressive, if they are effective, and if they're appropriate.
+
+642
+01:10:36,250 --> 01:10:40,370
+So, um, and that helps me then to guess if this is good or bad.
+
+643
+01:10:40,690 --> 01:10:52,650
+So looking at the expressiveness, I want to see if, um, the visualization represents the data with an appropriate mapping to a visual channel.
+
+644
+01:10:53,370 --> 01:11:01,330
+So I guess the data here would be a category of uh, or they say doing better or doing worse.
+
+645
+01:11:01,570 --> 01:11:04,570
+So it's hard to say what the actual measure is.
+
+646
+01:11:04,890 --> 01:11:09,610
+I guess there's an underlying formula that computes whether something is good or bad.
+
+647
+01:11:10,330 --> 01:11:15,330
+And so that would be then some, uh, some continuous value.
+
+648
+01:11:16,170 --> 01:11:21,470
+But They made this into doing better and doing worse,
+
+649
+01:11:21,710 --> 01:11:28,150
+and then kind of giving us A77 ranges that we can say something is doing very bad, something is doing very good.
+
+650
+01:11:28,590 --> 01:11:32,510
+And in the middle we have something that is neutral. So I guess that's kind of expressive.
+
+651
+01:11:33,350 --> 01:11:41,550
+But um, yeah, in general. Then the question comes, what does it actually mean if something is doing better or doing worse?
+
+652
+01:11:42,070 --> 01:11:48,390
+Is something that's doing very bad, doing as bad as something that's doing good.
+
+653
+01:11:49,870 --> 01:11:56,430
+Like is it is the the green most as far away from the median as the orange most.
+
+654
+01:11:57,750 --> 01:12:04,790
+Um, that's hard to say. The way that they present it here is that it suggests that it is the case.
+
+655
+01:12:05,070 --> 01:12:10,910
+So a country that is a county that is very orange compared to a county that is very green.
+
+656
+01:12:12,230 --> 01:12:19,220
+Um, yeah. So It's hard to to guess this in in numerics,
+
+657
+01:12:19,860 --> 01:12:25,140
+but I guess that's why they have their mouse over thing so that you can compare
+
+658
+01:12:25,820 --> 01:12:29,540
+then in detail what the difference is between something once that and the other.
+
+659
+01:12:31,020 --> 01:12:38,700
+So that is, I guess, not a very effective way of representing the data,
+
+660
+01:12:40,460 --> 01:12:50,020
+because I do get this aggregate goodness measure, but I don't know exactly what that means.
+
+661
+01:12:50,300 --> 01:12:57,140
+So I do see the individual values, but I don't see what, uh, how they affect the overall ranking.
+
+662
+01:12:57,740 --> 01:13:02,580
+So what does what is for example, the median income play.
+
+663
+01:13:03,260 --> 01:13:07,100
+What's the role of the median income in, in whether or not the state is good?
+
+664
+01:13:08,460 --> 01:13:13,060
+Um, I guess it's their subjective formula or how did they compute this?
+
+665
+01:13:13,380 --> 01:13:16,400
+Does it say this in the text. I did not find any text.
+
+666
+01:13:17,000 --> 01:13:25,080
+Okay. And I guess the average viewer is not going to look very long if the question even comes up.
+
+667
+01:13:25,280 --> 01:13:30,560
+Yeah, okay. I guess then it's appropriate for the average user.
+
+668
+01:13:31,680 --> 01:13:42,880
+I could say that, but it's not expressive of all these different percentages and dollar values and years in life.
+
+669
+01:13:44,120 --> 01:13:51,000
+Um, breaking this down into one goodness metric is a bit subjective, I would say.
+
+670
+01:13:51,200 --> 01:14:01,520
+So it seems, um, highly dependent on what formula you put to generate a goodness measure from, from these values.
+
+671
+01:14:03,640 --> 01:14:04,600
+So what would I improve?
+
+672
+01:14:05,240 --> 01:14:17,910
+Um, I guess I want to now look at either I want the option to see the formula and then manipulate the formula myself and then see.
+
+673
+01:14:18,230 --> 01:14:25,870
+For example, if I say a county is good for my. From my perspective, if it has a high median income, then I want to prioritize that in the formula.
+
+674
+01:14:26,710 --> 01:14:27,470
+That could be one way.
+
+675
+01:14:27,670 --> 01:14:38,910
+Another way would be to give me the option to switch between these different metrics here, and then visualize the map for each attribute.
+
+676
+01:14:40,110 --> 01:14:45,670
+That could give me then the idea of how, for example, the income is distributed across the US.
+
+677
+01:14:46,150 --> 01:14:52,670
+If there's and then I could, for example, have a side by side with this map and the median income one,
+
+678
+01:14:52,910 --> 01:14:58,950
+and then see if there's some some visual patterns that are similar on the two maps.
+
+679
+01:14:59,310 --> 01:15:11,330
+So I could say that I can see that, um, median income, for example, influences the, the goodness to a high degree or the, the two kind of Correlate.
+
+680
+01:15:13,050 --> 01:15:19,610
+Um, yeah. Another thing that would be interesting, um.
+
+681
+01:15:22,450 --> 01:15:29,330
+Could be to. Compare or show all the different attributes at the same time,
+
+682
+01:15:30,330 --> 01:15:37,130
+so that I get seven seven maps of the US for each individual, uh, measurement that we have available.
+
+683
+01:15:44,930 --> 01:15:48,730
+Good. Yes. All right.
+
+684
+01:15:49,170 --> 01:15:54,210
+Let's stop it here. There's not much coming after that. So interesting.
+
+685
+01:15:54,770 --> 01:15:59,730
+Let's bring up the Danish grades first. Uh.
+
+686
+01:16:04,410 --> 01:16:09,130
+Good. So here we are. All right. Um.
+
+687
+01:16:12,440 --> 01:16:23,360
+Let's take it bit by bit. Or do you have some overarching comment that you want to say project, or are you already taking it bit by bit?
+
+688
+01:16:23,600 --> 01:16:34,280
+So let's take it bit by bit. Uh, so project you saw that you are overthinking the thing with the data, right?
+
+689
+01:16:35,520 --> 01:16:44,720
+Uh, it can be as playful and as fun as, you know, just, uh, counting your beers, uh, and making a visualization out of it.
+
+690
+01:16:48,760 --> 01:16:51,920
+What? Um. I guess.
+
+691
+01:16:53,400 --> 01:16:58,680
+Did you like about his presentation? And what do you think could be improved?
+
+692
+01:17:00,280 --> 01:17:04,720
+And. Yes.
+
+693
+01:17:06,160 --> 01:17:10,260
+You mentioned some of the weaknesses of the, That area?
+
+694
+01:17:11,220 --> 01:17:14,420
+Yes. So he had a whole slide with limitations and weaknesses.
+
+695
+01:17:14,900 --> 01:17:17,700
+That's great. The only issue was that he didn't really get to it in time.
+
+696
+01:17:18,500 --> 01:17:22,300
+Uh, only when I then asked about it, he brought it up, which is good enough, right?
+
+697
+01:17:22,780 --> 01:17:25,980
+To have that as a that's also a good idea to have backup slides.
+
+698
+01:17:26,420 --> 01:17:30,180
+Right. So if there are certain questions that you are already expecting, uh,
+
+699
+01:17:30,380 --> 01:17:36,020
+either because you've heard that your, uh, course mates or your teammates have gotten the same questions,
+
+700
+01:17:36,980 --> 01:17:40,020
+uh, or because you just know that there is this certain limitation,
+
+701
+01:17:40,940 --> 01:17:46,700
+then it might be a good idea to have a slide at the ready, which also eases your mind.
+
+702
+01:17:46,940 --> 01:17:50,500
+Right? You know, you have thought this already through. And here is what you would suggest.
+
+703
+01:17:51,420 --> 01:17:55,300
+Uh, yeah. With respect to, to a particular point of criticism, etc..
+
+704
+01:17:56,020 --> 01:18:06,180
+Yeah. So that's that's definitely a good idea to have. Um, I didn't see the unit and I thought it's alcoholic drinks instead of just types of drinks,
+
+705
+01:18:06,540 --> 01:18:08,410
+which he said he would represent, but I didn't see represented.
+
+706
+01:18:08,970 --> 01:18:13,810
+I just saw the people and I did see which one was water, which one was beer, which one?
+
+707
+01:18:14,170 --> 01:18:18,010
+I didn't find a visualization very useful.
+
+708
+01:18:18,930 --> 01:18:23,650
+Yeah. Or very readable to begin with. Like is that milliliters? Is that bottle, is that what is that.
+
+709
+01:18:23,930 --> 01:18:28,090
+Yeah. Good point. Good point. Maybe that's explained in some legends somewhere.
+
+710
+01:18:29,010 --> 01:18:32,090
+But that legend was at least not directly in the vicinity.
+
+711
+01:18:32,690 --> 01:18:41,810
+Or even better, of course, having a direct labeling so that it's clear just from what it is by by the labels there.
+
+712
+01:18:42,330 --> 01:18:50,690
+Yeah. What else? Yeah.
+
+713
+01:18:52,170 --> 01:18:57,090
+I think when you ask about scaling, you've probably meant multiple people.
+
+714
+01:18:57,890 --> 01:19:05,570
+No. Not necessarily. Uh, it's a common question, right. If I don't know what to ask, uh, then that's a question you, you can expect to get.
+
+715
+01:19:05,810 --> 01:19:13,150
+Right. So, uh, what if, you know, your data sets grows either in terms of number of observations or.
+
+716
+01:19:13,510 --> 01:19:18,230
+Yeah, in some shape or form, when would your design break down just to kind of see.
+
+717
+01:19:18,430 --> 01:19:22,910
+Have you thought this through, uh, what's kind of the the buffer or the sweet spot for your visualization?
+
+718
+01:19:23,590 --> 01:19:30,390
+Can you give me a realistic estimate of that? Yeah, then I don't I don't think I agree that it would care.
+
+719
+01:19:30,750 --> 01:19:37,030
+Well, on if there's smoothing involved in a flow graph if you have like no, no, I mean the the daily basis scales.
+
+720
+01:19:37,430 --> 01:19:42,630
+Well because he just shows from, from, from morning to, to evening. And it doesn't matter how many days you have.
+
+721
+01:19:43,590 --> 01:19:44,950
+Yeah yeah. Yeah. So so that's what he said.
+
+722
+01:19:45,150 --> 01:19:52,870
+And then of course he had, he mentioned issues with the, with the other visualizations so that that was actually, uh, spot on answer.
+
+723
+01:19:53,630 --> 01:19:57,950
+Uh, and I like that he brought in the SQL, uh, aggregation there.
+
+724
+01:19:58,470 --> 01:20:04,110
+Yeah. So there was this, uh.
+
+725
+01:20:06,220 --> 01:20:10,460
+So he was arguing for his design decisions with this argument.
+
+726
+01:20:12,100 --> 01:20:15,540
+They found it visually pleasing to do it in this or that way.
+
+727
+01:20:16,500 --> 01:20:19,620
+That is, of course, something that does not give you any points.
+
+728
+01:20:20,060 --> 01:20:30,300
+Or if it gives you points, then negative points, right? Because of course, I want you to argue with the first principles that you know from lecture,
+
+729
+01:20:31,180 --> 01:20:37,340
+saying it makes a lot of sense to use this kind of data because the silhouette it stacks up to overall.
+
+730
+01:20:37,740 --> 01:20:42,660
+Does that even make sense to kind of look at how much they to add up the number of drinks, right?
+
+731
+01:20:42,940 --> 01:20:50,300
+Or not? Would it be better to have kind of a instead of a stacked area chart to have kind of a regular area chart or whatnot?
+
+732
+01:20:51,380 --> 01:20:57,780
+Right. So, so the principle design choice is to, to to discuss this and whether they make semantically sense for the data underneath.
+
+733
+01:20:59,060 --> 01:21:05,640
+Uh, that would be. And of course whether they scale as needed, That would be what you would want to argue with.
+
+734
+01:21:06,080 --> 01:21:14,560
+If you don't have these arguments from the lecture, then what you could also do is, well, we had the following three options.
+
+735
+01:21:15,600 --> 01:21:19,600
+And according to the lecture, they are all kind of on par with each other.
+
+736
+01:21:19,800 --> 01:21:23,800
+There's none that really outperforms the other. So what we did is we asked 12 random people.
+
+737
+01:21:24,360 --> 01:21:28,040
+Each of us asked 12 random people at their student dorm,
+
+738
+01:21:29,000 --> 01:21:35,360
+and we took that into consideration to kind of see, okay, so what would an end user actually like best?
+
+739
+01:21:35,640 --> 01:21:41,680
+And we use that then to kind of pivot towards this or the other decision. Also, of course, you know this gives you very good points.
+
+740
+01:21:42,040 --> 01:21:49,680
+Yes. Okay. You know it's a there may be questions that we cannot answer based on first principles, but we can always ask a potential user or reader.
+
+741
+01:21:50,960 --> 01:21:54,120
+So that's a big that was a big downside here of his presentation.
+
+742
+01:21:55,600 --> 01:22:01,510
+And the other one anyone notice what about the work effort in this project.
+
+743
+01:22:04,150 --> 01:22:09,590
+How many people were involved in this project? No, there was a five person project, right?
+
+744
+01:22:09,790 --> 01:22:15,350
+There were five people doing their drinking habits, and they together built this visualization.
+
+745
+01:22:16,390 --> 01:22:20,590
+Right? And that does not show. That does not show.
+
+746
+01:22:20,910 --> 01:22:24,950
+Right. So I think I told you in the beginning that roundabout the project should be.
+
+747
+01:22:25,510 --> 01:22:28,510
+I forgot the number 120, 250 hours or something like this.
+
+748
+01:22:28,750 --> 01:22:34,310
+Right. If you subtract from the overall hours, I think 270 hours for ten ECTs.
+
+749
+01:22:35,350 --> 01:22:47,230
+If you subtract from these 270 hours the number of lectures, uh, the to sessions, reading the reading materials, uh, prepping for the exam, uh,
+
+750
+01:22:47,470 --> 01:22:56,390
+all the other stuff that you have to do, uh, you still end up with roundabout, I don't know, 120 hours per person to put into the project.
+
+751
+01:22:56,910 --> 01:23:02,450
+So if that is a five person project, I want to see 600 hours of work there and they were clearly not visible.
+
+752
+01:23:04,690 --> 01:23:14,490
+Yeah, that can be. But then you need to argue for that and say, okay, our visualization doesn't really show off the effort we have put into this.
+
+753
+01:23:15,090 --> 01:23:20,730
+Yeah. And then you need to write up your project report in a different way to actually show all the dead ends that you've had,
+
+754
+01:23:21,450 --> 01:23:23,850
+uh, the troubles you've had with, uh, data preparation.
+
+755
+01:23:25,290 --> 01:23:32,090
+Uh, the, I guess, a wrong design decisions you made or what other people have done in the past is said, okay.
+
+756
+01:23:32,330 --> 01:23:35,010
+You know, we started out with this, uh, visualization library,
+
+757
+01:23:35,650 --> 01:23:41,650
+and at like two thirds of the course, we noticed it's not going to do what we wanted to do.
+
+758
+01:23:41,890 --> 01:23:47,810
+What we need for our project. So we had to switch our underlying visualization framework to a completely different one.
+
+759
+01:23:48,650 --> 01:23:53,890
+Uh, had to learn how to use that, etc.. Uh, and that just took up a lot of time.
+
+760
+01:23:54,130 --> 01:23:58,330
+Right. And that sometimes happens. And that is learning. You need to document that learning.
+
+761
+01:23:58,610 --> 01:24:01,280
+But that gives you points, right? I mean, that's what you're here for, to learn.
+
+762
+01:24:01,480 --> 01:24:06,880
+And if you put in the time to learn two different frameworks instead of one, that, of course, gets you.
+
+763
+01:24:07,520 --> 01:24:13,720
+Yeah. So it's not just the end result there, but you need to document that. Um, yes.
+
+764
+01:24:14,400 --> 01:24:21,280
+So what where did you what did you put for the project? Uh, I think it changed my mind at the board for something too.
+
+765
+01:24:21,640 --> 01:24:27,240
+Is a bit more close. Yes, yes. So he passes, but it's it's not a glamorous project.
+
+766
+01:24:27,760 --> 01:24:31,640
+No, no, but a fun one. Yeah. Second part.
+
+767
+01:24:32,320 --> 01:24:37,960
+Lecture contents. Graph visualization. Now, that may be a little hard to gauge for you because we have not talked about graph visualization.
+
+768
+01:24:38,440 --> 01:24:47,320
+There's a question in the back. Well, in this day and age, back then, there was no AI.
+
+769
+01:24:48,320 --> 01:24:55,480
+Uh, in this day and age, I think, I don't know, two afternoons by a single person.
+
+770
+01:24:57,520 --> 01:25:02,980
+What can I say? I mean, that's I mean, I can't really say.
+
+771
+01:25:03,140 --> 01:25:13,940
+My seven year old daughter can whip this up, but, I mean, it's close, right? Uh, they I considered theirs like, on now with AI, but.
+
+772
+01:25:17,980 --> 01:25:21,140
+Yeah, even without AI.
+
+773
+01:25:23,780 --> 01:25:27,540
+And it's then it's maybe. Yeah, but I mean, that's something.
+
+774
+01:25:27,980 --> 01:25:35,100
+If you only come to the hackathon at the end of the day, after working a full day, five people, you can get away with this.
+
+775
+01:25:35,460 --> 01:25:40,500
+You can have this result, right? So I'm sorry, but that's.
+
+776
+01:25:41,140 --> 01:25:45,460
+Yeah. That's not so. So giving it two is generous. Yeah.
+
+777
+01:25:45,780 --> 01:25:50,980
+And then of course red and green and all the other. Yeah. Things that I of course don't want to see in your project.
+
+778
+01:25:52,220 --> 01:25:56,810
+Oh, we know it's colorblind. Yeah. If you know, then why don't you fix that? I mean, that's the easiest thing, right?
+
+779
+01:25:57,370 --> 01:26:01,290
+Just change one hex value to another. Boom. Done. Yeah. Yes.
+
+780
+01:26:02,170 --> 01:26:08,730
+Um, I've worked with graph visualization, so I think he was off with the matrix.
+
+781
+01:26:09,290 --> 01:26:13,770
+Answer. He didn't mention adjacency matrix. How you visualize.
+
+782
+01:26:16,850 --> 01:26:21,130
+One the addition to a graph. And beautiful. That's kind of when you use a major threat.
+
+783
+01:26:22,050 --> 01:26:27,250
+I don't think he was quite honest with the matrix stuff. So again we have not talked about this.
+
+784
+01:26:27,610 --> 01:26:31,610
+The correct answer would have been you use adjacency matrix mainly for dense graphs,
+
+785
+01:26:32,410 --> 01:26:36,290
+where every node is connected with every other node, which just gives you a giant hairball.
+
+786
+01:26:36,810 --> 01:26:38,450
+If you visualize that as a node link visualization.
+
+787
+01:26:39,330 --> 01:26:45,290
+And even if you have that giant hairball, if one of the edges is missing, you will not be able to see which one.
+
+788
+01:26:45,770 --> 01:26:49,090
+If you have a matrix visualization, you see there is one cell that's empty.
+
+789
+01:26:49,530 --> 01:26:55,910
+What's going on there? Right. So you know exactly what's going on. So if you have a dense graph, you want to use matrix visualizations.
+
+790
+01:26:56,630 --> 01:27:03,590
+If you have a sparse graphs you want to use in node link diagram, and there are even visualization techniques that mix the two to say,
+
+791
+01:27:03,750 --> 01:27:07,270
+okay, there are parts of the graphs that are dense, so I use matrices for those.
+
+792
+01:27:07,590 --> 01:27:11,350
+And there are other parts of the graphs that are sparse. So I use node link for them.
+
+793
+01:27:11,590 --> 01:27:13,630
+And then they connect the two up in a clever way.
+
+794
+01:27:14,230 --> 01:27:19,830
+I'm going to show you in the second half of the semester, I should have mentioned the physical visualizations.
+
+795
+01:27:20,630 --> 01:27:27,350
+Like we didn't even get into the node link, right? That's where we get we are dwelling on the matrix visualization far too long.
+
+796
+01:27:28,550 --> 01:27:37,990
+And uh, he also didn't come up with I mean, he said I would like to reorder the nodes, the rows and columns so that patterns become better visible.
+
+797
+01:27:38,310 --> 01:27:43,710
+But how to do that? To say, okay, I want to create a Neo Robinson matrix, and the Robinson criterion is this and that.
+
+798
+01:27:44,510 --> 01:27:49,030
+And it's an optimization problem that can be easily solved. And then, yeah, that would be the thing.
+
+799
+01:27:49,510 --> 01:27:55,220
+Yeah. So there was a, there was all missing For reasons that I don't really know.
+
+800
+01:27:56,100 --> 01:28:01,540
+Uh, yeah. That was missing.
+
+801
+01:28:01,900 --> 01:28:08,300
+And yes, we didn't even get to talking about how to actually create node link diagrams or what makes a good node link diagram.
+
+802
+01:28:09,340 --> 01:28:14,540
+Uh, maybe even talk about, uh, directed acyclic graphs, uh, the Sugiyama layout framework,
+
+803
+01:28:15,140 --> 01:28:18,220
+etc. all the cool stuff that we are talking about in that lecture.
+
+804
+01:28:18,540 --> 01:28:24,500
+Right? We we were still scratching at the top of the first five slides or whatever it is that, that, that are in that slide deck there.
+
+805
+01:28:24,700 --> 01:28:26,980
+Right. Uh, so so that was a bit disappointing.
+
+806
+01:28:29,300 --> 01:28:36,660
+Uh, we're using clustering decent answers for like when should we use adjacency to see like all the C patterns by clicking them.
+
+807
+01:28:37,340 --> 01:28:40,060
+Oh that was the the good part of that answer was about the attributes.
+
+808
+01:28:40,900 --> 01:28:47,700
+So if you have uh, attributes that you want to show as a glyph or something that you want to embed in the matrix cell in particular for edges,
+
+809
+01:28:47,980 --> 01:28:50,340
+edges are just lines. You cannot embed anything in them. Right?
+
+810
+01:28:51,220 --> 01:28:57,160
+So if you have a have you one or even multiple attributes for an edge, it gets really hard, right?
+
+811
+01:28:57,440 --> 01:29:02,480
+I mean, yes, you have the width that you can adjust and maybe the color or whatnot, but it's trouble.
+
+812
+01:29:03,200 --> 01:29:08,120
+It's really hard, right? With a matrix you you can do much better in that regard.
+
+813
+01:29:08,480 --> 01:29:11,560
+But yeah that's so so so that was right actually. Right.
+
+814
+01:29:11,840 --> 01:29:16,560
+And that could I guess so I could see myself giving him a tool for what he did there.
+
+815
+01:29:17,440 --> 01:29:18,480
+Yeah. Again. Yeah.
+
+816
+01:29:18,680 --> 01:29:29,560
+So he knew I mean, if you say, if you compare this to a written exam where you need to know 50% to pass, right, then a two is really generous.
+
+817
+01:29:31,320 --> 01:29:36,200
+Yeah. Because that was less than 50% of what I would expect for, you know, for a 12.
+
+818
+01:29:37,880 --> 01:29:41,160
+The glyphs being used in a matrix. Yeah.
+
+819
+01:29:41,600 --> 01:29:45,240
+And she said radar charts, I think. Yeah. That didn't make sense.
+
+820
+01:29:45,440 --> 01:29:48,520
+Right. Yeah. Yeah, that that made sense. Oh, okay.
+
+821
+01:29:48,760 --> 01:29:53,150
+I thought it was at all. No no no no. You have star glyphs which are basically just small radar charts.
+
+822
+01:29:53,390 --> 01:29:56,830
+So he remembered that even though he did not remember the name from the lecture.
+
+823
+01:29:58,190 --> 01:30:01,710
+Yeah. So we are two tools now.
+
+824
+01:30:02,230 --> 01:30:06,590
+Woo! Visualization. Critique. What about that one?
+
+825
+01:30:09,350 --> 01:30:12,830
+Yeah. Either of those a bit weak.
+
+826
+01:30:14,030 --> 01:30:18,670
+Well I the it did show that it's a ranking.
+
+827
+01:30:19,550 --> 01:30:23,390
+Yes. I think he didn't pick up on some of the density related problems, especially with America.
+
+828
+01:30:23,830 --> 01:30:29,350
+Like some places are a lot bigger than others. And there's a ranking kind of messes with that inherently.
+
+829
+01:30:30,230 --> 01:30:33,470
+Like a big place being placed below five small places.
+
+830
+01:30:34,390 --> 01:30:40,230
+Like there were some problems. There were some good aspects of the graph. I don't think it was very strong.
+
+831
+01:30:40,590 --> 01:30:46,430
+I think he was on it with the formula that the formula is is is definitely an issue, right?
+
+832
+01:30:47,110 --> 01:30:50,330
+The user would give the formula. Maybe a user would pick a layer like.
+
+833
+01:30:50,770 --> 01:30:55,170
+Which is either that or what I have seen done is that for each, uh.
+
+834
+01:30:56,050 --> 01:31:01,930
+Each component in that formula, you have a little slider to adjust its weight on the overall outcome.
+
+835
+01:31:02,370 --> 01:31:06,610
+So if you say household income is really important to me, a disability rate,
+
+836
+01:31:06,850 --> 01:31:10,690
+not so much, then you adjust adjusted and then you see how the map changes, right?
+
+837
+01:31:10,970 --> 01:31:15,170
+That would be ideal for an interactive exploration of these kind of aspects.
+
+838
+01:31:16,250 --> 01:31:19,770
+Yeah. Just take an overlay which saved my income.
+
+839
+01:31:20,250 --> 01:31:26,770
+Which saved. So other opinions on the on the visualization critique.
+
+840
+01:31:29,690 --> 01:31:34,090
+Yeah, I think it's mostly focused on one thing where you can learn at the beginning.
+
+841
+01:31:34,810 --> 01:31:40,530
+Yeah. So but other than like dominating the population.
+
+842
+01:31:41,610 --> 01:31:47,810
+Yes. That's correct. Yeah. Yeah. So again first start with what kind of chart are we actually looking at.
+
+843
+01:31:48,000 --> 01:31:52,120
+It's a choropleth map, which we will be talking about in the second half of the semester.
+
+844
+01:31:52,560 --> 01:31:59,560
+So we have a choropleth map. We have a divergent color scale that encodes ranking, which is a bit awkward, right?
+
+845
+01:31:59,880 --> 01:32:08,520
+Because he already pointed it out that the one the, the, the lowest ranked, uh, county is not necessarily as far away from the.
+
+846
+01:32:09,240 --> 01:32:12,800
+Yes, of course, from the median, but not necessarily in terms of living quality, actually.
+
+847
+01:32:13,800 --> 01:32:17,360
+Then the highest ranked county is from that center.
+
+848
+01:32:18,480 --> 01:32:22,840
+Uh, yeah. Of of being the, I guess, average livable county.
+
+849
+01:32:23,560 --> 01:32:31,200
+Yeah. Uh, so having ranks and using the median, uh, makes makes for a bit of a, throws the visualization a bit off.
+
+850
+01:32:31,520 --> 01:32:34,640
+But then again, you could actually see patterns. He did not point that out.
+
+851
+01:32:34,840 --> 01:32:34,840
+Right.
+
+852
+01:32:35,000 --> 01:32:43,440
+But you could actually look at this and say, okay, you know, uh, the New England states, the Midwestern states and also the coastline of California.
+
+853
+01:32:44,600 --> 01:32:48,420
+Uh, they they actually showed that there's good living there, right?
+
+854
+01:32:49,180 --> 01:32:53,140
+Uh, you also saw that in the southern states, uh, and so forth.
+
+855
+01:32:53,780 --> 01:33:00,860
+Uh, it's rather on the low end. Yeah. Uh, so that, I mean, these patterns were there, right?
+
+856
+01:33:01,140 --> 01:33:04,140
+They were not hidden by the choice of the ranking.
+
+857
+01:33:04,700 --> 01:33:13,460
+Yeah. So that's to be said for that. So, yeah, overall, that was the strongest part of the of the exam still.
+
+858
+01:33:14,180 --> 01:33:21,500
+Yeah. And, uh, yeah, I could even see us giving a seven for that, which would then give him overall a four.
+
+859
+01:33:22,460 --> 01:33:27,100
+Uh, which is where I, I guess, uh, would see would see the.
+
+860
+01:33:28,260 --> 01:33:31,340
+Yeah. I think giving overall it too might be a little harsh.
+
+861
+01:33:32,380 --> 01:33:39,020
+Uh, but but yes. So that would be overall for. Questions?
+
+862
+01:33:41,100 --> 01:33:45,370
+Comments? Uh, during visual critique.
+
+863
+01:33:46,250 --> 01:33:51,050
+If you say something is unclear about the chart, like it's not strictly good about it.
+
+864
+01:33:51,330 --> 01:33:56,090
+Yeah. Is that valid? Like, that is a valid critique, but I would not do well on it.
+
+865
+01:33:56,330 --> 01:34:02,330
+Just mention it. Move on to the next point. Yeah. Uh, unless and if I have doubts, then I will ask you about it.
+
+866
+01:34:02,490 --> 01:34:08,970
+Yeah. Uh, yes. What he also did well, is he actually said expressiveness, effectiveness, appropriateness.
+
+867
+01:34:09,690 --> 01:34:14,570
+He structured his critique according to that. Whereas, uh, Rasmus before that, he didn't even know what that was.
+
+868
+01:34:14,850 --> 01:34:18,650
+Right. Uh, so that was okay. Good.
+
+869
+01:34:19,690 --> 01:34:22,570
+That should give you a bit of insight of what's coming your way.
+
+870
+01:34:22,810 --> 01:34:29,170
+We'll be revisiting exams in our last session of the semester at the end of the second half.
+
+871
+01:34:29,650 --> 01:34:36,210
+Yeah. Please make sure to fill out that mid-course survey evaluation.
+
+872
+01:34:37,170 --> 01:34:42,810
+This is just between us, right? The final evaluation. This is what you know, the study board will read.
+
+873
+01:34:43,250 --> 01:34:49,230
+And the head of department will read and the protein for education will read and whatnot.
+
+874
+01:34:49,630 --> 01:34:55,070
+This is just us talking, right? So you can throw in whatever you like. Uh, it's a yeah.
+
+875
+01:34:55,310 --> 01:35:01,430
+It's just for us to get kind of a sync on things. Also, I have now fixed the exam dates.
+
+876
+01:35:01,790 --> 01:35:05,310
+I will reach out to a few of you to compact the exam schedule.
+
+877
+01:35:05,710 --> 01:35:11,670
+Right. I have exam schedules where there's maybe one slot or two slots empty in the middle, and that's usually not good for my Co examiners.
+
+878
+01:35:12,190 --> 01:35:14,310
+They will. So what am I supposed to do now. Right.
+
+879
+01:35:14,670 --> 01:35:20,430
+So I will reach out to some of you who are sitting on the edges asking if you are willing to kind of swap into.
+
+880
+01:35:21,030 --> 01:35:24,110
+Yeah, going a little early, a half an hour, 1.5 hour or whatever.
+
+881
+01:35:24,870 --> 01:35:28,590
+Yeah. So watch out for some emails from me. Otherwise, enjoy your fall break.
+
+882
+01:35:29,030 --> 01:35:37,190
+Right. Fall break. Cancun. Yeah. Uh, party hard and we'll see each other back here, uh, in two weeks.
+
+883
+01:35:38,270 --> 01:35:41,750
+Uh, for multivariate visualization. Bye bye.
+

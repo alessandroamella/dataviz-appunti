@@ -1,0 +1,3069 @@
+1
+00:00:00,000 --> 00:00:06,200
+[Auto-generated transcript. Edits may have been applied for clarity.]
+Welcome to today's visualization lecture. The plan for this week is as follows.
+
+2
+00:00:07,160 --> 00:00:14,040
+We are going to talk about visualization of time oriented data in the same way as last week.
+
+3
+00:00:14,320 --> 00:00:21,920
+I'm going to throw a lot of different visualization techniques at you that I guess you have not seen before.
+
+4
+00:00:22,920 --> 00:00:32,600
+Just to give you a broad range of options of what you can do with time oriented data, showing them in ways that you didn't know you could show them,
+
+5
+00:00:33,160 --> 00:00:37,920
+teasing out information that you didn't know you could tease out of them in the third hour.
+
+6
+00:00:38,240 --> 00:00:50,680
+We are going to do another run of two visualization critiques, and then on Wednesday, we will again be doing a Ta session on visualization critiquing.
+
+7
+00:00:51,480 --> 00:00:57,760
+Yeah. So there we will be developing a catalog of the different issues.
+
+8
+00:00:58,440 --> 00:01:01,840
+Yeah. So if you want a checklist, that catalog will be it.
+
+9
+00:01:02,720 --> 00:01:05,240
+Um, so that's what we are going to do.
+
+10
+00:01:05,400 --> 00:01:12,600
+And then there will be an exercise called speed critiquing, where I will give you some real world examples that I pulled from the internet.
+
+11
+00:01:13,080 --> 00:01:20,560
+And, uh, in the same way as you are going to read over text and just underscore the typos and whatnot.
+
+12
+00:01:21,520 --> 00:01:26,880
+Uh, you are now, I guess, tasked to do the same, only with the visualization in the cut off axis.
+
+13
+00:01:27,760 --> 00:01:31,320
+Yeah. Uh, mapped onto the diameter instead of the area.
+
+14
+00:01:31,800 --> 00:01:41,080
+Bup bup bup bup bup. Just so you get the a little more, I guess this into your, uh, into the habit of just doing this.
+
+15
+00:01:41,680 --> 00:01:47,680
+Become quicker at doing this, because, again, at the exam, you only have seven minutes for the, uh, visualization, critiquing exercise.
+
+16
+00:01:48,960 --> 00:01:52,480
+Um, that's plenty of time if you have practiced.
+
+17
+00:01:53,360 --> 00:01:57,360
+It's not enough time. If you stumble your way around this thing.
+
+18
+00:01:57,800 --> 00:02:06,000
+Yeah. So again, this is a skill. Uh, there is no other way of, uh, I guess, acquiring it besides practicing.
+
+19
+00:02:08,080 --> 00:02:11,320
+All right, as always, we start with our quiz.
+
+20
+00:02:11,880 --> 00:02:22,520
+I already put the code up here on the blackboard, and, uh, let's move this up here so that we can all see this and say, start presentation.
+
+21
+00:02:24,760 --> 00:02:28,880
+Five quick questions about last week's content. Good.
+
+22
+00:02:30,120 --> 00:02:35,040
+Then let's get going. And, uh, here we go.
+
+23
+00:02:37,080 --> 00:02:44,120
+Question number one. So you already see this here.
+
+24
+00:02:47,880 --> 00:02:55,720
+In parallel coordinates the shown pattern indicates what it indicates a cluster A positive correlation a negative correlation.
+
+25
+00:02:56,680 --> 00:03:10,960
+Or a high variance or spread of the data? Yes.
+
+26
+00:03:12,720 --> 00:03:16,160
+So that is of course a negative correlation.
+
+27
+00:03:17,280 --> 00:03:20,680
+Yeah. Whenever you see the star pattern in parallel coordinates.
+
+28
+00:03:21,680 --> 00:03:27,400
+Negative correlation high values on one axis connected with low values on the other axis.
+
+29
+00:03:28,160 --> 00:03:31,600
+Low values on one axis. Connected with high values on the other axis.
+
+30
+00:03:31,960 --> 00:03:37,240
+So classic negative correlation. Questions about this.
+
+31
+00:03:39,000 --> 00:03:42,200
+I hope it's pretty straightforward. Good.
+
+32
+00:03:44,240 --> 00:03:49,560
+And let's see. Good.
+
+33
+00:03:51,120 --> 00:04:03,440
+Next one. Pixel based techniques depend on what?
+
+34
+00:04:04,120 --> 00:04:08,360
+On a good ordering, a good labeling, a good aspect ratio or good visual mark.
+
+35
+00:04:28,960 --> 00:04:34,880
+So pixel based techniques are, if you recall, techniques that we use,
+
+36
+00:04:35,200 --> 00:04:47,360
+if we have so much data that we take the smallest possible visual mark, that we have the individual pixel and encode via color value to it.
+
+37
+00:04:48,720 --> 00:04:56,920
+So there is no space for labeling it, just pixel, pixel pixel pixel pixel pixel, uh, it doesn't really care about the aspect ratio.
+
+38
+00:04:57,720 --> 00:05:04,040
+I can put pixels in all kinds of, you know, aspect ratios, whether it's square or rectangular or whatnot.
+
+39
+00:05:05,200 --> 00:05:09,000
+Visual mark is kind of fixed. It's the pixel. It's the individual point.
+
+40
+00:05:10,240 --> 00:05:17,680
+But what's really important is to have a good ordering of these pixels because it's you get these very dense displays,
+
+41
+00:05:18,560 --> 00:05:22,600
+and if the order is crap, you can't see anything in them.
+
+42
+00:05:22,760 --> 00:05:31,840
+But if you order them properly, I've shown you, for example, where the data has been ordered, uh, using kind of a calendar, uh, ordering,
+
+43
+00:05:32,720 --> 00:05:38,640
+you could actually see that certain quarters stood out and you can see seasonal patterns,
+
+44
+00:05:39,280 --> 00:05:43,920
+etc. these all are hidden if you choose a different kind of ordering.
+
+45
+00:05:44,720 --> 00:05:49,800
+Yeah. So it depends heavily on the ordering, what you can see in these pixel based techniques.
+
+46
+00:05:50,680 --> 00:05:53,960
+Now questions about this.
+
+47
+00:05:59,560 --> 00:06:05,400
+Other visualization techniques that you know that depend heavily on ordering.
+
+48
+00:06:11,000 --> 00:06:21,280
+That would be an exam question, for example. Which visualization techniques depend heavily on ordering for you to see anything useful?
+
+49
+00:06:23,000 --> 00:06:27,360
+Yeah. Parallel coordinates.
+
+50
+00:06:27,720 --> 00:06:31,440
+Oh, you mean the ordering of the axes? Yeah. Okay. That's that's true.
+
+51
+00:06:32,040 --> 00:06:37,360
+That's that's absolutely true. Yeah. That's not. Yeah. That's thinking outside of the box.
+
+52
+00:06:37,640 --> 00:06:40,640
+Yeah. I was thinking more about the ordering of the data items themselves.
+
+53
+00:06:41,160 --> 00:06:44,160
+Not so much of the dimensions, but but but you are right. You are absolutely right.
+
+54
+00:06:45,160 --> 00:06:55,040
+Bonus point there. Yeah. Ordering of the data items.
+
+55
+00:07:20,080 --> 00:07:24,720
+So just to give you one example. Stacked area charts,
+
+56
+00:07:25,200 --> 00:07:33,160
+we've talked about ordering how important it is to order these bands so that you don't have a very volatile
+
+57
+00:07:33,760 --> 00:07:39,480
+band at the bottom that then makes it look like as if everything that's stacked on top is also as volatile,
+
+58
+00:07:40,000 --> 00:07:46,120
+even though it isn't right. So you want to order them in a way to have them, I guess, as flat as possible.
+
+59
+00:07:47,160 --> 00:07:51,280
+Also, to counter this, um, uh, cine illusion.
+
+60
+00:07:52,000 --> 00:08:05,240
+Yeah. Uh, so just one example, but that might be, uh, a good question to to maybe revisit the past lectures and see what, uh, what you can find there.
+
+61
+00:08:06,120 --> 00:08:16,560
+Good. Let's see the leaderboard. And next one.
+
+62
+00:08:23,600 --> 00:08:32,200
+Parallel sets are used for what I used for text data, for discrete data, for continuous data or for qualitative data.
+
+63
+00:08:50,400 --> 00:09:00,880
+So parallel sets were kind of the parallel coordinates equivalent for categorical or qualitative data.
+
+64
+00:09:01,840 --> 00:09:13,160
+Yeah. For discrete and continuous you would probably use a parallel coordinates visualization.
+
+65
+00:09:15,160 --> 00:09:20,480
+And for text data. Yeah I've showed you for example the literature fingerprinting last time.
+
+66
+00:09:21,080 --> 00:09:26,800
+Yeah. When you want to visualize entire books or something like this, this is a completely different, um,
+
+67
+00:09:27,480 --> 00:09:33,960
+different category of data altogether that doesn't fit into our data types that I showed you questions about this.
+
+68
+00:09:38,400 --> 00:09:50,570
+That makes sense to everyone. All right. Question number four.
+
+69
+00:09:55,130 --> 00:09:58,570
+Which of these is a problem for the original redfish technique?
+
+70
+00:09:59,330 --> 00:10:04,170
+Quantitative data correlated attributes many data items or clustered data?
+
+71
+00:10:20,370 --> 00:10:26,570
+Yes, absolutely. So it was correlated attributes that were an issue for the original redfish technique.
+
+72
+00:10:26,970 --> 00:10:36,130
+Right. So we were putting our dimensions as anchors on this, um, this circle, this circumference there.
+
+73
+00:10:36,490 --> 00:10:41,770
+And then if two anchors, two dimensions that were opposite from each other.
+
+74
+00:10:42,250 --> 00:10:45,890
+Where correlated, they would cancel each other out, right? When this has a high value.
+
+75
+00:10:46,250 --> 00:10:48,690
+This also has a high value. When this has a low value.
+
+76
+00:10:49,010 --> 00:10:57,730
+This also has a low value which will squish the entire display into a very small kind of drawing space in the middle.
+
+77
+00:10:58,650 --> 00:11:05,730
+And that's of course not helpful to bring out the patterns in this in this data set.
+
+78
+00:11:06,450 --> 00:11:11,650
+So I had a whole sketch here on the on the blackboard. So correlated attributes is an issue.
+
+79
+00:11:12,250 --> 00:11:20,130
+Quantitative data is absolutely no issue. It's actually exactly what the technique has been made for many data items the same.
+
+80
+00:11:20,410 --> 00:11:23,410
+You can throw as many data items as you want on its points.
+
+81
+00:11:24,010 --> 00:11:34,450
+So in the same way as for a scatter plot, once you reach, uh, a lot of points, you have to maybe use a heatmap or something else to instead,
+
+82
+00:11:34,890 --> 00:11:39,010
+instead of showing the individual points, you show the density of the points in the different areas.
+
+83
+00:11:40,050 --> 00:11:46,690
+Cluster data. I've actually shown you exactly an example where the data were clustered and where the red.
+
+84
+00:11:46,970 --> 00:11:54,050
+This technique brought out these clusters really nicely. If, um, if it was adjusted for the correlation.
+
+85
+00:11:56,330 --> 00:12:05,450
+Yeah. Questions? Right then.
+
+86
+00:12:13,050 --> 00:12:16,370
+And then finally last question. Fenwick's model.
+
+87
+00:12:17,850 --> 00:12:27,090
+Where is it? Here. So Fenwick's model of visualization captures which aspect of visualization the mapping step,
+
+88
+00:12:27,650 --> 00:12:32,290
+the iterative exploration, the visualization evaluation or the understand step.
+
+89
+00:12:50,170 --> 00:12:56,050
+So Fenwick's model, the main feature of this model was that we had this cycle.
+
+90
+00:12:57,130 --> 00:13:01,610
+Yeah, we have the resulting visualization. The user perceives this visualization.
+
+91
+00:13:02,730 --> 00:13:08,450
+It changes the knowledge of the user. That in turn leads the user to do an exploration.
+
+92
+00:13:10,090 --> 00:13:15,410
+Uh, that exploration means to adjust the specification which generates a new visualization,
+
+93
+00:13:16,170 --> 00:13:19,410
+which then again is perceived, etc. all round and round it goes,
+
+94
+00:13:19,650 --> 00:13:30,050
+until the user is satisfied that they have explored the data in full and have found whatever they were after has nothing to do with the mapping step.
+
+95
+00:13:30,450 --> 00:13:35,210
+The mapping step is just put together into this specification, kind of.
+
+96
+00:13:35,370 --> 00:13:43,170
+Even the entire visualization pipeline is kind of just squished into this one step, because that's not really the focus of fanfic.
+
+97
+00:13:44,250 --> 00:13:50,370
+Yes, of course there is a mapping taking place, but that's nowhere kind of shown in detail or anything.
+
+98
+00:13:52,250 --> 00:13:57,010
+Uh, the understand step is about visualization design. That has nothing to do with Fenwick at all.
+
+99
+00:13:57,250 --> 00:13:59,890
+This is really about understanding the domain situation.
+
+100
+00:14:01,010 --> 00:14:06,770
+If you think in terms of monstrous nested model and finding out what is the data and task abstraction.
+
+101
+00:14:07,370 --> 00:14:14,850
+So basically, how to come up with the first specification to generate a visualization for the user to start with.
+
+102
+00:14:15,130 --> 00:14:21,650
+And then the user can make interactive adjustments to that specification and visualization evaluation.
+
+103
+00:14:22,410 --> 00:14:26,290
+That was monstrous nested model. Monstrous nested model was all about that.
+
+104
+00:14:26,570 --> 00:14:32,770
+We are using the right form of evaluation for the right Part of the visualization.
+
+105
+00:14:34,410 --> 00:14:41,250
+Yeah. For the algorithm level, we don't run lab studies asking people, how do you like the colors?
+
+106
+00:14:41,930 --> 00:14:48,250
+Right. But we run benchmarks. We do, uh, analysis of runtime complexities, etc..
+
+107
+00:14:49,050 --> 00:14:59,410
+That's what we do when analyzing the algorithm for the, um, visual encoding and interaction idiom.
+
+108
+00:14:59,810 --> 00:15:02,810
+This is where we do lab studies. Try to find out. Okay.
+
+109
+00:15:03,090 --> 00:15:06,090
+Have we hit kind of a sweet spot with our mapping.
+
+110
+00:15:06,650 --> 00:15:13,650
+Does it actually show what the user wants to see. And then for seeing whether we actually have the right data and task abstraction,
+
+111
+00:15:14,490 --> 00:15:23,170
+this is then where we need to go out of the lab into the field doing field studies, uh, looking at adoption rates, etc. to kind of see, okay.
+
+112
+00:15:24,330 --> 00:15:30,290
+Did our visualization actually solve the problem that the users came, uh, came with.
+
+113
+00:15:30,770 --> 00:15:34,610
+Yeah. Or did we misunderstand the problem and solved something completely else?
+
+114
+00:15:35,610 --> 00:15:40,930
+So to have the right kind of evaluation for the right level of that model.
+
+115
+00:15:41,690 --> 00:15:48,850
+That was the main, um, the main, I guess, motivation for monstrous model.
+
+116
+00:15:49,290 --> 00:15:53,810
+Yeah. Uh, Van Wyck has nothing to do with, uh, evaluation at all.
+
+117
+00:15:54,970 --> 00:16:01,770
+Questions about this. All right.
+
+118
+00:16:04,090 --> 00:16:10,010
+Then let's see who the lucky winner is. Looks like Homer took the cake.
+
+119
+00:16:10,970 --> 00:16:20,610
+Homer, is Homer in the room? Yes. Congratulations. All right, then, let's move this out of the way.
+
+120
+00:16:23,610 --> 00:16:29,730
+Good. Then let's come to today's topic Visualization of temporal data.
+
+121
+00:16:31,490 --> 00:16:40,890
+So we are here. Um, we will look at different visualization techniques for different data types.
+
+122
+00:16:41,850 --> 00:16:46,890
+Uh, also for the next two weeks, uh, maybe even the next three weeks,
+
+123
+00:16:47,330 --> 00:16:53,770
+depending on whether you think 3D is a data type or more of a typology or whatnot, doesn't really matter.
+
+124
+00:16:54,330 --> 00:17:02,050
+It's more of a philosophical question why are we looking at visualization of time oriented data?
+
+125
+00:17:02,730 --> 00:17:06,650
+Specifically? Well, because there is so much that can go wrong.
+
+126
+00:17:07,170 --> 00:17:15,250
+Yeah. You've already seen from this example that time is not a quantity in the regular sense.
+
+127
+00:17:15,930 --> 00:17:21,610
+Yeah. I cannot take as it's done here the day of the month and visualize that as a quantity,
+
+128
+00:17:22,130 --> 00:17:26,490
+because there is nothing better or worse between the 13th of a month and the 26th of a the month.
+
+129
+00:17:27,650 --> 00:17:34,570
+It's just two different time stamps, so it is not a quantity in the, um, in the traditional sense.
+
+130
+00:17:36,050 --> 00:17:41,970
+So that makes it special. And that also leads to special visualization techniques.
+
+131
+00:17:42,570 --> 00:17:48,930
+And I'm just going to show you a very few. Today we're going to talk first about the I guess basics.
+
+132
+00:17:49,810 --> 00:17:59,130
+So looking at data and task characterization specifically for time oriented data or scenarios, then uh,
+
+133
+00:17:59,970 --> 00:18:04,330
+the principal mapping possibilities that we have and horizon graphs,
+
+134
+00:18:04,930 --> 00:18:12,050
+as I guess the first more advanced technique of showing of showing, uh, time oriented data.
+
+135
+00:18:12,490 --> 00:18:18,770
+And then we'll look into two specific variants of time, very oriented data.
+
+136
+00:18:19,130 --> 00:18:26,210
+One is the visualization of time intervals, and the other one is the visualization of event based data.
+
+137
+00:18:26,570 --> 00:18:31,170
+Time events. This is a little different than your regular time series.
+
+138
+00:18:33,090 --> 00:18:39,330
+And then just a few words on interaction techniques to round everything off.
+
+139
+00:18:40,890 --> 00:18:46,450
+So let's start with the principles. And here the question of course comes up.
+
+140
+00:18:47,410 --> 00:18:56,930
+What is time. And time is defined as a yeah as a construct from multiple aspects.
+
+141
+00:18:57,490 --> 00:19:05,570
+And the first one are time scales. So time scales in the same way as with data scales or data types.
+
+142
+00:19:06,770 --> 00:19:19,530
+Uh we have ordinal. This is where between different I guess data instances or data items we do not really have timestamps.
+
+143
+00:19:21,450 --> 00:19:24,810
+But what we have is a temporal relation between them.
+
+144
+00:19:25,490 --> 00:19:28,570
+Yeah. So let's say we have three events here.
+
+145
+00:19:28,810 --> 00:19:35,610
+Three data points. The event of I get up, the event of I sit down and the event of I start eating.
+
+146
+00:19:36,050 --> 00:19:40,810
+And these events are then connected with temporal relations to each other.
+
+147
+00:19:42,170 --> 00:19:46,010
+I do not know exactly how much time elapses between them.
+
+148
+00:19:46,730 --> 00:19:54,730
+Yeah, but I can put them in a relation to each other in the same way as you could with ordinal data.
+
+149
+00:19:55,490 --> 00:20:07,450
+Now, remember what I told you about, um, newborn and, uh, I guess baby and, uh, child and teenager and young adult and old adult, etc..
+
+150
+00:20:08,050 --> 00:20:14,370
+Right. Same thing there. There is no age that is associated with these categories.
+
+151
+00:20:15,290 --> 00:20:19,650
+Nevertheless, you would you could easily place them in an order.
+
+152
+00:20:20,050 --> 00:20:23,370
+And the same for these events here. Yeah.
+
+153
+00:20:23,690 --> 00:20:29,770
+So this is an ordinal time scale. Then we have the discrete time scale.
+
+154
+00:20:30,130 --> 00:20:34,290
+This is where we have discrete time points at which things are happening.
+
+155
+00:20:35,130 --> 00:20:40,170
+You see here the moment I sit down I start eating. And then after a few minutes I get up.
+
+156
+00:20:41,410 --> 00:20:49,690
+Um, and then on a continuous time scale, we will see that there's actually maybe a few seconds passing while I pick up the cutlery or whatever.
+
+157
+00:20:50,570 --> 00:20:59,810
+Uh, between sitting down and starting to eat. Why can't there be a categorical scale?
+
+158
+00:21:09,730 --> 00:21:13,130
+So if you take our data types. Right.
+
+159
+00:21:13,370 --> 00:21:17,090
+We had ordinal data. We had categorical data on the qualitative side.
+
+160
+00:21:17,330 --> 00:21:20,370
+And then on the quantitative side We had discrete and continuous data.
+
+161
+00:21:22,130 --> 00:21:27,050
+So but categorical is missing here. So why can't we have categorical data.
+
+162
+00:21:30,330 --> 00:21:34,690
+Yeah. Exactly. It wouldn't be time anymore.
+
+163
+00:21:35,090 --> 00:21:40,650
+Time is inherently ordered. Yeah. Uh, because time is passing somehow.
+
+164
+00:21:41,090 --> 00:21:45,530
+And there's always at least a before and after. I cannot get rid of that.
+
+165
+00:21:45,850 --> 00:21:50,290
+Then it would not be time oriented data anymore. As you say so.
+
+166
+00:21:50,890 --> 00:21:54,410
+Yes. Good. That's time scales.
+
+167
+00:21:55,930 --> 00:22:02,050
+We have the time scope. Time's scope is about for how long?
+
+168
+00:22:03,410 --> 00:22:09,050
+A measurement that is attributed to a particular timestamp is valid.
+
+169
+00:22:10,250 --> 00:22:17,610
+If I take a temperature measurement at midnight. Is it only valid for that particular point in time.
+
+170
+00:22:19,130 --> 00:22:22,410
+And then I have a lot of points for which I don't have measurements.
+
+171
+00:22:22,970 --> 00:22:29,570
+And then midnight the day after, I get another measurement point that is valid for exactly that point in time.
+
+172
+00:22:30,570 --> 00:22:35,890
+Yeah. Time point or is it valid for an entire interval?
+
+173
+00:22:37,210 --> 00:22:37,210
+Yeah.
+
+174
+00:22:37,690 --> 00:22:47,210
+So I take the measurement at midnight and that measurement is then valid until the next measurement comes in for this interval of the entire day.
+
+175
+00:22:49,770 --> 00:22:54,130
+It depends a bit on the semantics of what you are measuring. Which one is the right one.
+
+176
+00:22:54,370 --> 00:22:59,530
+This is not that it's an either or that you have to, uh, to always go with one or the other.
+
+177
+00:22:59,930 --> 00:23:06,690
+It really depends. Then the next aspect is the time arrangement.
+
+178
+00:23:07,850 --> 00:23:13,930
+You could also call it topology. So that's how we usually think of time as kind of being linear.
+
+179
+00:23:15,410 --> 00:23:21,410
+So we have our time axis that goes from all the way in the past to all the way in the future.
+
+180
+00:23:22,250 --> 00:23:30,650
+Yeah. And that's, I guess, the general way of, of, I guess, conceptualizing time or having a mental map of time.
+
+181
+00:23:30,850 --> 00:23:36,810
+But that's not the only way. A very commonly you will also find cyclic time.
+
+182
+00:23:39,650 --> 00:23:46,890
+You will use a cyclic time arrangement, in particular if you want to find seasonal patterns in the data.
+
+183
+00:23:48,650 --> 00:23:54,890
+So if you want to find patterns that are recurring every summer,
+
+184
+00:23:55,450 --> 00:24:01,530
+this and this happens every quarter this and this happens every morning this and this happens every Monday.
+
+185
+00:24:02,090 --> 00:24:11,050
+This and this happens. Right? So you won't be able to see that if you lay out your visualization along a time, a linear time axis.
+
+186
+00:24:11,410 --> 00:24:19,770
+Because then These patterns don't have a chance to kind of line up with each other, but if you put them on a cyclic time arrangement,
+
+187
+00:24:20,410 --> 00:24:29,650
+then you can actually see, okay, every Monday or every summer or whatever it is, the values go up or down or something happens there.
+
+188
+00:24:31,410 --> 00:24:34,810
+So cyclic time particularly useful for seasonal patterns.
+
+189
+00:24:35,850 --> 00:24:46,130
+And then and for us computer scientists, this is uh, not, uh, I guess, uh, two futuristic or science fiction here.
+
+190
+00:24:47,050 --> 00:24:52,850
+Uh, yeah. Because we of course know branching time from version history.
+
+191
+00:24:53,970 --> 00:25:01,130
+Um, so where you branch off, uh, in git, uh, a particular branch, and then later you merge it again,
+
+192
+00:25:01,570 --> 00:25:09,490
+and in between you have different commits, uh, which each commit is then one, um, one of these time points here.
+
+193
+00:25:11,410 --> 00:25:17,370
+Um, that's rare that you have data that's given on a branching timeline, but it can happen.
+
+194
+00:25:17,730 --> 00:25:27,130
+Yeah. In particular, if you have these, uh, versioned data, that's the different time arrangements we can have.
+
+195
+00:25:30,610 --> 00:25:35,250
+Now we have time granularity is the last one. And that's just.
+
+196
+00:25:36,010 --> 00:25:42,530
+Well, as the name already says, the granularity on which the, uh, time is given.
+
+197
+00:25:44,530 --> 00:25:48,130
+And it doesn't have to be exclusively one of these granularity.
+
+198
+00:25:49,370 --> 00:25:53,530
+Yeah. So you can also have data given on multiple granularity.
+
+199
+00:25:54,810 --> 00:26:06,250
+And this is what we call a calendar. Um, so if you have data not only given on a per day or per week or per month basis, but actually on all of these.
+
+200
+00:26:09,370 --> 00:26:14,970
+So that's time from our point of view. Now what does that mean for visualization?
+
+201
+00:26:17,330 --> 00:26:23,090
+Here we have two different visualizations of the.
+
+202
+00:26:24,170 --> 00:26:27,770
+I guess no it's not the same data, but we have two different visualizations.
+
+203
+00:26:29,530 --> 00:26:35,530
+And the first visualization now can say okay the time scale here is continuous.
+
+204
+00:26:37,410 --> 00:26:57,850
+Why is the time scale continuous. How do I know that? Yeah, exactly.
+
+205
+00:26:58,450 --> 00:27:02,170
+Because the points are connected, which means I can interpolate between the points.
+
+206
+00:27:02,810 --> 00:27:07,730
+So any intermediate is possible. And that's continuous data for.
+
+207
+00:27:10,010 --> 00:27:13,130
+The time. Scope. Time points.
+
+208
+00:27:16,370 --> 00:27:24,290
+How do I know that? Yeah, there are points that say okay, here.
+
+209
+00:27:24,730 --> 00:27:29,970
+It was measured. It was measured. And this measurement is only valid for this time point.
+
+210
+00:27:31,290 --> 00:27:36,170
+Yeah. Then I have another measurement that's valid at the next time point.
+
+211
+00:27:36,730 --> 00:27:39,890
+And in between all I can do is I can interpolate with this line.
+
+212
+00:27:40,250 --> 00:27:43,330
+But I don't have any measurements. I don't really know exactly what has happened.
+
+213
+00:27:44,610 --> 00:27:48,490
+Yeah. And the time arrangement is of course linear.
+
+214
+00:27:49,210 --> 00:27:55,130
+So we have our x axis. There is the time axis that goes from the past to the future.
+
+215
+00:27:55,610 --> 00:27:58,330
+Right. So it's a that's clear in this case.
+
+216
+00:28:00,250 --> 00:28:12,490
+On the other end yeah we have a Discrete time scale, so there is no interpolation going on between consecutive measurements.
+
+217
+00:28:13,810 --> 00:28:24,450
+So I have one measurement and then I have the next measurement. Also the scope is interval right.
+
+218
+00:28:25,370 --> 00:28:34,290
+There should probably not have been a I mean it's kind of arguable whether you want the the gap in between the bars.
+
+219
+00:28:35,130 --> 00:28:39,410
+I guess semantically it doesn't really make sense to have these gaps there.
+
+220
+00:28:40,330 --> 00:28:45,970
+Yeah. Because when Monday ends Tuesday starts and when Tuesday ends, Wednesday starts,
+
+221
+00:28:46,450 --> 00:28:51,850
+etc. but still, it kind of it does not really hinder you from reading these off.
+
+222
+00:28:52,410 --> 00:29:01,810
+Yeah. So, uh, it's I think it is permissible, even though semantically it's a bit, it's a bit, I guess off maybe.
+
+223
+00:29:02,490 --> 00:29:06,540
+Yeah. and then. The time arrangement again is linear.
+
+224
+00:29:09,060 --> 00:29:17,140
+So when you look at the time visualization, you should be able to specify what data is encoded there.
+
+225
+00:29:17,900 --> 00:29:24,900
+Just to kind of also see whether it encodes it correctly or does it interpolate data that should not that is not continuous.
+
+226
+00:29:25,980 --> 00:29:39,820
+Yeah. Then you have an expressiveness issue. Question for you can a continuous time scale as we see that on the left right
+
+227
+00:29:40,060 --> 00:29:45,780
+with the interpolation and interval time scopes as we see that on the right.
+
+228
+00:29:46,060 --> 00:29:50,260
+Right. Well we have these different intervals. Can they co-occur.
+
+229
+00:29:53,820 --> 00:30:03,020
+And if not why. And if so how would a visualization for these kind of data look like that is Continuous but interval data.
+
+230
+00:30:04,500 --> 00:30:29,580
+And don't look at the next slide. Yeah.
+
+231
+00:30:29,860 --> 00:30:40,060
+What would you say. Okay.
+
+232
+00:30:40,740 --> 00:30:50,100
+You're still thinking in terms of these charts. Try to break free from these charts and just think about the data type in general.
+
+233
+00:30:50,620 --> 00:31:01,380
+And because it requires a different chart. And it's a chart that I think all of you know, it's not a big secret.
+
+234
+00:31:15,620 --> 00:31:20,460
+So the answer is I've already given that away to a certain degree.
+
+235
+00:31:20,860 --> 00:31:24,940
+Yes, yes, they can co-occur. Yeah. So I can have intervals.
+
+236
+00:31:26,140 --> 00:31:30,940
+And these intervals can be specified on a continuous time scale.
+
+237
+00:31:31,820 --> 00:31:35,460
+So they are specified with a starting point and an end point.
+
+238
+00:31:35,860 --> 00:31:45,340
+And that these starting and end points, they do not have to necessarily align with these discrete tick marks that I have there.
+
+239
+00:31:45,540 --> 00:31:56,340
+But they can start anywhere. And the chart type that incorporates or that shows this kind of data is of course the Gantt chart.
+
+240
+00:31:57,260 --> 00:32:05,900
+Yeah. So you have in a, in a project, you have different tasks that need to be carried out that take a certain amount of time.
+
+241
+00:32:06,260 --> 00:32:13,900
+So they are specified as time intervals. And yes, they can basically start anywhere at any second or microsecond or anywhere in between.
+
+242
+00:32:14,500 --> 00:32:21,180
+And they can end anywhere. Yeah, there is a they are not confined to, to a discrete roster there.
+
+243
+00:32:25,780 --> 00:32:29,540
+I have never ran this visualization through the colorblindness simulator.
+
+244
+00:32:29,980 --> 00:32:33,980
+I'm itching to do so, but, uh, I'll might do that in the in the break.
+
+245
+00:32:35,100 --> 00:32:39,540
+I just know that I look at it. All right, so that's about the data.
+
+246
+00:32:40,540 --> 00:32:50,420
+Let's talk about the tasks. So in general, you have the same tasks as you also have for other kind of data.
+
+247
+00:32:52,020 --> 00:32:55,460
+You have value lookups. You have inverse lookups. You're looking for extremes.
+
+248
+00:32:56,060 --> 00:32:58,180
+You're looking for groups, clusters, distributions, etc..
+
+249
+00:32:58,980 --> 00:33:08,980
+What's interesting, though, is that we now also have a bunch of additional tasks that you usually don't have for other types of data.
+
+250
+00:33:10,500 --> 00:33:16,260
+And these tasks either look for homogeneous behavior.
+
+251
+00:33:16,860 --> 00:33:25,780
+So if you have, I guess overall more or less random behavior, you have a time series that goes up and down and it's very noisy,
+
+252
+00:33:26,220 --> 00:33:39,860
+etc. you might be interested in, uh, in portions of that data that exhibits some order, because usually that data is just all over the place.
+
+253
+00:33:40,300 --> 00:33:43,660
+But there are there is this pattern here, right there you find some order.
+
+254
+00:33:43,900 --> 00:33:46,540
+And these order can, for example, be trends. You see.
+
+255
+00:33:46,700 --> 00:33:55,460
+Okay, besides all that noise, I can still see that overall if I just, you know, abstract from that noise make a moving average or something like that.
+
+256
+00:33:55,900 --> 00:33:59,100
+I can see that overall that line is going up or that line is going down.
+
+257
+00:34:00,460 --> 00:34:03,860
+You can look at periodicities. Yeah.
+
+258
+00:34:04,580 --> 00:34:07,820
+So again think of seasonal patterns. Yeah.
+
+259
+00:34:08,100 --> 00:34:12,180
+So you can find out okay. Uh, there is something that occurs every so often.
+
+260
+00:34:13,780 --> 00:34:20,180
+And of course when looking at periodicities you can look at it either from the frequency point of view.
+
+261
+00:34:20,460 --> 00:34:26,300
+How often does it occur. But you can also, of course, look at it from its value.
+
+262
+00:34:27,060 --> 00:34:32,620
+Yeah. What is it that occurs? Is it a is it a particularly high value that comes up.
+
+263
+00:34:32,780 --> 00:34:36,260
+Is a particular low value that that is shown what is there.
+
+264
+00:34:36,820 --> 00:34:42,660
+And sequences. Yeah. Whenever this happens first three seconds later this happens next.
+
+265
+00:34:43,860 --> 00:34:51,060
+And then one hour later yet another thing happens. Very important for predictive maintenance etc..
+
+266
+00:34:51,700 --> 00:35:01,420
+Right. You want to, uh, of course, find out whether the wind turbine is going to have a malfunction.
+
+267
+00:35:02,460 --> 00:35:11,500
+Not when this happens, but three hours before, so that you can safely switch it off and send the technician there before a bigger damage is incurred.
+
+268
+00:35:12,420 --> 00:35:19,420
+Yeah. So looking at these sequences is a very common, uh, analysis of time series data.
+
+269
+00:35:21,140 --> 00:35:29,580
+So this is looking for patterns or regularities in an otherwise I guess, random and all over the place kind of data set.
+
+270
+00:35:30,060 --> 00:35:40,060
+You can also have it the other way around. So if you have a data set that is usually rather structured, rather monotonous,
+
+271
+00:35:41,380 --> 00:35:47,860
+then of course it becomes interesting to find outliers from these from this monotonicity.
+
+272
+00:35:48,900 --> 00:35:52,580
+Yeah. So Oh, there is a an outlier.
+
+273
+00:35:53,100 --> 00:35:56,940
+There is an extreme, a peak that shouldn't be there.
+
+274
+00:35:57,140 --> 00:36:03,260
+That usually doesn't occur in this particular case. So outliers are, uh, very important.
+
+275
+00:36:03,780 --> 00:36:12,100
+Yeah. Anomaly detection. Then you have fluctuations so you can see them as kind of the opposite.
+
+276
+00:36:12,540 --> 00:36:16,100
+Right. So trends is one side of the coin.
+
+277
+00:36:16,460 --> 00:36:23,660
+And then the outlier is the I guess divergent behavior from a trend that you would usually have
+
+278
+00:36:24,700 --> 00:36:31,780
+fluctuation periodicities is finding regularities in an otherwise very fluctuating data set.
+
+279
+00:36:32,420 --> 00:36:38,180
+If you have a very periodic data set already, you want to find the fluctuations within those.
+
+280
+00:36:38,740 --> 00:36:38,740
+Yeah.
+
+281
+00:36:39,060 --> 00:36:49,180
+So and then here noise is the opposite to, to uh like if you have the same amplitude all the time, if you have noise, then this goes up and down.
+
+282
+00:36:49,660 --> 00:36:55,940
+If you have changes in the in the frequency, that's called jitter and uh, sequences.
+
+283
+00:36:56,820 --> 00:37:03,180
+Yeah. If you have otherwise very sequential data that always goes whenever this happens, then next that happens, etc..
+
+284
+00:37:03,820 --> 00:37:07,220
+Right. You want to find irregularities in them. Yeah.
+
+285
+00:37:08,300 --> 00:37:16,140
+I think there is one group, if I'm not mistaken, who decided to visualize a chess, uh, data uh, as their course project.
+
+286
+00:37:16,820 --> 00:37:23,820
+That would be something like this. Right. So you have standard openings that are, I guess, more or less the same moves.
+
+287
+00:37:24,540 --> 00:37:30,540
+Yeah. So if you want to find, you know, interesting games where they deviate from these standard openings,
+
+288
+00:37:31,140 --> 00:37:41,900
+you are looking exactly for these kind of irregularities. Impact on the visualization here for periodicities.
+
+289
+00:37:43,260 --> 00:37:46,780
+You see, uh, for example, a spiral visualization.
+
+290
+00:37:47,660 --> 00:37:55,860
+That's a visualization that takes the cyclic nature of this, I guess, uh, of the data into account.
+
+291
+00:37:56,500 --> 00:38:08,260
+And you can see here that depending on how you adjust the spiral, like how much time you map onto one turn of the spiral makes a huge difference.
+
+292
+00:38:09,180 --> 00:38:14,460
+If you put one month on the spiral, you don't really see much here.
+
+293
+00:38:15,020 --> 00:38:24,100
+If you make the spiral turn exactly four weeks, then you suddenly see that the data aligns and you see patterns forming here.
+
+294
+00:38:26,820 --> 00:38:36,700
+And these patterns make sense once you know what this data is. This is data from how many, uh, how many people go to the doctor.
+
+295
+00:38:38,700 --> 00:38:44,260
+So you see, on the weekends the doctor is closed. But then on Monday everyone is running to the doctor.
+
+296
+00:38:44,580 --> 00:38:49,020
+Oh my gosh, I have a little cold, right? I can't go to work. And then on Tuesday, a little less.
+
+297
+00:38:49,260 --> 00:38:55,460
+And then it kind of peters out. Uh, until the next, uh, the next weekend comes around.
+
+298
+00:38:55,740 --> 00:38:59,460
+And then on Monday, they are again all running to the doctor. Yeah.
+
+299
+00:39:00,300 --> 00:39:04,660
+So this brings out this pattern quite nicely, but you have to adjust.
+
+300
+00:39:05,380 --> 00:39:15,540
+Interactively adjust, um, the, the mapping onto the spiral for them to, to really show off like this sequences here we have arc diagrams.
+
+301
+00:39:16,420 --> 00:39:26,620
+Yeah. Uh, this these arc diagrams you often see for music visualization where you have certain themes reoccur throughout a musical piece.
+
+302
+00:39:27,060 --> 00:39:28,580
+And then they show, oh, the overture,
+
+303
+00:39:29,340 --> 00:39:35,860
+they have a certain kind of a bunch of notes that are then repeated again and again and again throughout the piece.
+
+304
+00:39:36,860 --> 00:39:40,620
+Uh, this one here is about, uh, precipitation. So rainfall.
+
+305
+00:39:41,100 --> 00:39:44,380
+I'm not sure how, insightful this is.
+
+306
+00:39:44,540 --> 00:39:47,540
+How much? How many patterns you can actually find in rainfall.
+
+307
+00:39:49,060 --> 00:39:55,020
+But you can see that, uh, at least these four days of, uh, I think.
+
+308
+00:39:55,340 --> 00:39:58,860
+Is it is it 0 or 1? I don't know whether there was no rainfall or a lot of rainfall.
+
+309
+00:39:59,940 --> 00:40:05,300
+Uh, but either way, it, uh, recurs like two weeks later or three weeks later.
+
+310
+00:40:06,100 --> 00:40:12,220
+Uh, so you have these, uh, these sequences here. Good.
+
+311
+00:40:13,700 --> 00:40:17,380
+That's the data and task abstraction. Yeah.
+
+312
+00:40:17,660 --> 00:40:20,420
+So you need when you have time oriented data,
+
+313
+00:40:21,100 --> 00:40:28,980
+you have at least the chance to add a little more oomph to your data and task abstraction and to drill a little deeper because there is a little more,
+
+314
+00:40:30,060 --> 00:40:36,940
+um, structure and meaning to the data then as if it's just a set of quantitative or qualitative data.
+
+315
+00:40:38,260 --> 00:40:44,820
+Now, once you have that, you want to map that on to visual channels, and you have different options of doing this.
+
+316
+00:40:45,340 --> 00:40:50,220
+Of course position. Yeah. Our common channel that you see here.
+
+317
+00:40:51,180 --> 00:40:57,420
+Um, just putting a dot on the, uh, I guess on the timeline length.
+
+318
+00:40:59,340 --> 00:41:09,220
+Um, then we have angle particularly useful for cyclic time arrangement, and then we have connection line width and brightness.
+
+319
+00:41:10,500 --> 00:41:22,580
+These are, um, these you usually use when you have, uh, the ordinal, uh, data, uh, time oriented data.
+
+320
+00:41:22,780 --> 00:41:31,380
+Right. So we don't know exactly how much time elapsed between these time points, but we can show the succession of the time points.
+
+321
+00:41:32,220 --> 00:41:36,940
+Think connected scatter plots that I showed you, I think, in week two.
+
+322
+00:41:37,900 --> 00:41:42,140
+Yeah. that's exactly the the idea behind that.
+
+323
+00:41:44,060 --> 00:41:45,780
+Of course there are other channels. Right.
+
+324
+00:41:46,620 --> 00:41:57,980
+Uh, so we have XYZ doesn't really make sense because again, 2011 is not more or bigger than 29 or whatever that is here, right?
+
+325
+00:41:58,180 --> 00:42:03,420
+So I'm I'm not really a fan of those. Texture could work.
+
+326
+00:42:03,740 --> 00:42:08,860
+But then you actually lose the inherent order between the years.
+
+327
+00:42:09,380 --> 00:42:12,420
+So I would also not use that shape the same. Right.
+
+328
+00:42:12,700 --> 00:42:16,820
+So shape is even worse. Never use shape. Uh, yeah.
+
+329
+00:42:17,100 --> 00:42:20,500
+Because then the ordinal nature of the data is completely gone.
+
+330
+00:42:20,980 --> 00:42:24,780
+And you always have to look up in the legend. Okay, which way year was which?
+
+331
+00:42:24,980 --> 00:42:33,220
+Because you cannot tell which came before and which after. You can use containment if the data clusters as nicely as it's shown here.
+
+332
+00:42:33,820 --> 00:42:38,740
+Yeah. So having, Um. I guess the Gestalt principles work for you.
+
+333
+00:42:39,340 --> 00:42:42,940
+And, uh, of course, textural labels. Yeah.
+
+334
+00:42:43,700 --> 00:42:47,020
+Also, if the data points are spread out far enough.
+
+335
+00:42:47,580 --> 00:42:56,220
+Yeah. Then of course, why not just put direct labels there? What you have not seen yet is mapping time to color.
+
+336
+00:42:56,500 --> 00:43:00,220
+And mapping time to color is rare. Here is one of these rare examples.
+
+337
+00:43:01,740 --> 00:43:03,620
+Um, this is a so-called travel time map.
+
+338
+00:43:04,700 --> 00:43:15,300
+Um, what you see here, for each pixel on this world, uh, map, you see how long it takes to get to the nearest city of 50,000 people or more.
+
+339
+00:43:17,180 --> 00:43:26,820
+And you see there that, uh, Greenland and the Himalayas, etc., are they are like all, uh, dark black.
+
+340
+00:43:27,220 --> 00:43:30,540
+There maybe certain parts of the rainforest there in Brazil or whatnot.
+
+341
+00:43:31,020 --> 00:43:41,180
+Right. Um, so it gives you quite an interesting picture of the world, and you usually don't use color.
+
+342
+00:43:41,580 --> 00:43:43,460
+It does not translate well to time.
+
+343
+00:43:44,100 --> 00:43:52,380
+If you think of time just for the moment as something quantitative, which it not really is, but it is a number in the end.
+
+344
+00:43:52,540 --> 00:43:57,060
+You see that color is here at the very bottom of McKinley's chart.
+
+345
+00:43:57,900 --> 00:44:03,980
+Yeah. So it's only been used when you have no other options like on that.
+
+346
+00:44:05,260 --> 00:44:09,780
+Uh, like on that map here. Right. Position is already taken size.
+
+347
+00:44:10,660 --> 00:44:15,660
+Well, it's a pixel. I cannot make that pixel larger or smaller or something like this direction.
+
+348
+00:44:16,420 --> 00:44:19,620
+I cannot use that. Right. So color is all that remains.
+
+349
+00:44:22,180 --> 00:44:32,620
+Here is another example using time as color. Uh, so here we have, um, the I guess spread of some jellyfish in.
+
+350
+00:44:33,100 --> 00:44:33,620
+I don't know where.
+
+351
+00:44:34,460 --> 00:44:45,020
+I think the Mediterranean and you can see so the, the jellyfish all start out here and then uh, the, the currents take them in different direction.
+
+352
+00:44:45,660 --> 00:44:52,460
+And how long it takes them to reach a particular point in place is then encoded as a, as color here.
+
+353
+00:44:53,620 --> 00:44:57,500
+Yeah. And don't ask me why they actually end up on land here.
+
+354
+00:44:58,580 --> 00:45:02,980
+Uh, I, I have to ask my theory at some point what's going on with this?
+
+355
+00:45:03,180 --> 00:45:06,780
+But anyhow, uh, so that's that's color. Yeah.
+
+356
+00:45:08,540 --> 00:45:12,980
+There is a whole bunch of different visualization techniques out there.
+
+357
+00:45:13,980 --> 00:45:21,820
+Uh, you can go to the website time with. Net and click on browser and you will get, uh, a hundred and something different,
+
+358
+00:45:22,300 --> 00:45:31,020
+visualization techniques that, uh, you can go over, we will not be able to to of course, look at all of them.
+
+359
+00:45:31,260 --> 00:45:40,140
+I only have picked a handful of these visualization techniques for us to to look at today that I think are easy to implement,
+
+360
+00:45:40,700 --> 00:45:47,180
+and that cover kind of all the different kinds of time oriented data that you can come across.
+
+361
+00:45:50,580 --> 00:45:55,940
+In principle. The oh, let's stop there.
+
+362
+00:45:56,300 --> 00:46:06,060
+Let's take our break now until 10:15, and then we'll meet back here, uh, to talk a little bit about, uh, small multiples and animation.
+
+363
+00:46:07,500 --> 00:46:12,820
+Yeah. So 10:15 back here then let's continue.
+
+364
+00:46:17,100 --> 00:46:24,300
+If you have seen, by the way, this little thumbnail here, you should recall our, uh,
+
+365
+00:46:24,420 --> 00:46:30,340
+visualization critique from the third hour last week where we were discussing this visualization as well.
+
+366
+00:46:31,660 --> 00:46:36,020
+So good in principle.
+
+367
+00:46:36,980 --> 00:46:43,300
+How can we now visualize time oriented data? And there are two ways in which we can do that.
+
+368
+00:46:43,460 --> 00:46:46,980
+And the first one is to map time to display space.
+
+369
+00:46:48,820 --> 00:46:55,700
+And this is what we call small multiples. You may recall small multiples already from uh, glyphs.
+
+370
+00:46:56,820 --> 00:47:02,140
+Yeah. We used glyphs as small multiples where we have a bunch of different for each data point, so to speak.
+
+371
+00:47:02,420 --> 00:47:06,740
+We had one, uh, little visualization. We had this also for the radar charts.
+
+372
+00:47:07,260 --> 00:47:16,100
+Yeah. To have multiple radar charts side by side. And here, of course, you can also have multiple, uh, time points side by side.
+
+373
+00:47:17,300 --> 00:47:24,300
+So here we have the fertility rate in the US and in Japan all the way from 1947 through 2010.
+
+374
+00:47:27,390 --> 00:47:34,590
+And you can see here for each individual year how these two distributions compare to each other.
+
+375
+00:47:37,270 --> 00:47:44,950
+Now that's interesting. You can see immediately where, uh, it was that, uh, Japan took over the US.
+
+376
+00:47:45,830 --> 00:47:50,790
+Uh, and uh, at which point they become became very similar again, etc..
+
+377
+00:47:51,350 --> 00:47:55,710
+So you can make very detailed reading of what is going on exactly.
+
+378
+00:47:56,230 --> 00:48:05,670
+But the downside of small multiples is of course, well, that they are small, that, uh, you don't really see lots of details there.
+
+379
+00:48:07,510 --> 00:48:18,630
+The other option you have is instead of mapping time to space to map time on to display time, and this is what we then call an animation.
+
+380
+00:48:19,550 --> 00:48:26,470
+So the same data as you've seen before, only now mapping it on to time.
+
+381
+00:48:29,070 --> 00:48:33,790
+Here you have now the visualization in. In all its glory.
+
+382
+00:48:34,350 --> 00:48:36,710
+But you can only see one individual data point.
+
+383
+00:48:36,950 --> 00:48:45,590
+And then you have to either if you have no agency over the animation, you just have to wait for the time point of interest to show up.
+
+384
+00:48:46,110 --> 00:48:50,830
+Usually you have at least a little time slider with which you can steal the animation.
+
+385
+00:48:51,470 --> 00:48:56,830
+Possibly also pause the animation to look at a particular point in time you are interested in.
+
+386
+00:48:58,830 --> 00:49:10,750
+I only know of one visualization technique that combines the two with each other, and that is this guy here I.
+
+387
+00:49:11,390 --> 00:49:18,830
+So it is possible, yeah, to have small multiples and to animate between these small multiples, as you can see here.
+
+388
+00:49:20,350 --> 00:49:23,630
+Um, but again it's not very common.
+
+389
+00:49:24,990 --> 00:49:28,110
+Which also, of course is a bit of a pointer.
+
+390
+00:49:28,670 --> 00:49:35,070
+Right. If you want to do something that is a little, you know, different from everyone else, uh,
+
+391
+00:49:35,350 --> 00:49:42,830
+then you might want to look actually at a combination of animation and small multiples because it is something that,
+
+392
+00:49:43,350 --> 00:49:44,550
+you know, you don't see every day.
+
+393
+00:49:47,070 --> 00:49:58,430
+Now, how does animation people think, okay, this is maybe here for, I don't know, communication purposes to have something fancy to look at,
+
+394
+00:49:59,430 --> 00:50:05,870
+but you can actually use animation also for investigating data for exploring data.
+
+395
+00:50:06,830 --> 00:50:11,950
+And an example is here I took this from the Get Minder website.
+
+396
+00:50:12,510 --> 00:50:20,470
+I think they have redesigned it since I've recorded this video. Um, but what you will see here is we have all the countries in the world.
+
+397
+00:50:22,750 --> 00:50:27,230
+being, uh, plotted in this, uh, bubble plot here.
+
+398
+00:50:29,510 --> 00:50:36,070
+And we have the income level on the x axis, we have the life expectancy on the y axis.
+
+399
+00:50:36,430 --> 00:50:41,750
+And I honestly forgot what I put on the, uh, what I put on the size.
+
+400
+00:50:42,110 --> 00:50:42,750
+It doesn't really matter.
+
+401
+00:50:45,150 --> 00:50:55,110
+And we see here now a bunch of countries in the year 1800, you see that life expectancy and income were generally still very low.
+
+402
+00:50:55,430 --> 00:51:02,310
+Right. We are here down in the bottom, uh, in this bottom part of the chart here on on both axes.
+
+403
+00:51:03,630 --> 00:51:15,110
+Now, what you will see when I start to play this is that I will select three countries and these three countries, uh,
+
+404
+00:51:15,390 --> 00:51:21,030
+for these three countries, when we then play the animation, something like a connected scatterplot will be shown.
+
+405
+00:51:21,310 --> 00:51:25,630
+So it is not an animation in the sense that the old data points disappear,
+
+406
+00:51:26,390 --> 00:51:30,750
+but they will still stay on the screen and you will kind of see a trajectory forming.
+
+407
+00:51:31,190 --> 00:51:35,830
+But all the other countries that I'm not particularly interested in that are just there as a backdrop.
+
+408
+00:51:37,190 --> 00:51:43,790
+They will not draw this little tale behind them, but they will just be redrawn as irregular animation would.
+
+409
+00:51:44,190 --> 00:51:48,910
+So, uh, without being any more cryptic, here is how it goes.
+
+410
+00:51:49,150 --> 00:52:01,510
+So I select China and I think I select the US and there and a third one India.
+
+411
+00:52:02,590 --> 00:52:08,750
+All right. So we have these three countries. And now we start playing the animation.
+
+412
+00:52:11,230 --> 00:52:14,150
+You can see that there's not a lot of happening in the beginning.
+
+413
+00:52:16,270 --> 00:52:22,990
+See the United States is moving out in terms of income level, but the life expectancy isn't really increasing there.
+
+414
+00:52:24,910 --> 00:52:28,790
+Also, China and India, I just did the bottom. They're doing their thing.
+
+415
+00:52:30,270 --> 00:52:36,470
+And then you suddenly see life expectancy in the US starts to rise drastically.
+
+416
+00:52:39,230 --> 00:52:44,030
+China and India still not much happening. And then.
+
+417
+00:52:50,350 --> 00:52:54,150
+You see life expectancy rising now also for China and India.
+
+418
+00:52:54,430 --> 00:52:56,870
+But the income levels are still the same.
+
+419
+00:52:58,470 --> 00:53:08,230
+But then in the past decades, you will see that they move further towards the towards the right of this diagram here.
+
+420
+00:53:09,590 --> 00:53:19,830
+Right. So that gives you an interesting option of how you can actually use animation to explore data.
+
+421
+00:53:20,750 --> 00:53:24,070
+So you have the animation of all the countries moving about.
+
+422
+00:53:25,190 --> 00:53:28,590
+It's just a bunch of colorful confetti there it looks like.
+
+423
+00:53:28,790 --> 00:53:29,870
+Right. There's a lot of different points.
+
+424
+00:53:30,950 --> 00:53:41,110
+Uh, but those that you actually focus on that you are interested in, those you select and then the animation does not delete anything.
+
+425
+00:53:41,670 --> 00:53:50,550
+It just over draws so that you can see the trajectory that these countries have taken within this space of a life expectancy and income,
+
+426
+00:53:52,150 --> 00:53:57,150
+um, throughout the years. And you can trace their, their movements, their and their behavior.
+
+427
+00:53:57,790 --> 00:54:07,310
+Yeah. So I think this is a very well designed way of using animation for actually serious purposes for analyzing this data.
+
+428
+00:54:07,870 --> 00:54:13,870
+This is not just the means of of showing it off and having something fancy to put on the LinkedIn or something like that.
+
+429
+00:54:16,750 --> 00:54:22,270
+The most common chart for time oriented data is, of course, the line chart.
+
+430
+00:54:22,910 --> 00:54:27,510
+Now we've talked about the line chart already. This is just a pointer towards lecture two,
+
+431
+00:54:27,990 --> 00:54:37,470
+where we were looking at line charts and all the different things to have to consider when when designing line charts.
+
+432
+00:54:39,510 --> 00:54:44,350
+It becomes more interesting when you have multiple time series you want to show.
+
+433
+00:54:46,030 --> 00:54:53,070
+So we've already briefly mentioned spaghetti plots where you just put multiple lines in one chart.
+
+434
+00:54:53,750 --> 00:55:01,670
+That works to a certain degree, but it of course does not really help if you want to see individual differences.
+
+435
+00:55:03,310 --> 00:55:07,390
+I want to acquaint you with a plot type that's called the horizon graph.
+
+436
+00:55:08,190 --> 00:55:18,470
+That helps with scaling up, showing multiple time series in a way that actually, you know, gives each time series still its own little drawing space.
+
+437
+00:55:20,990 --> 00:55:25,270
+And how does that work? So these charts are created in the following way.
+
+438
+00:55:25,750 --> 00:55:38,870
+So here you have your original line chart. And what you do first with this original line chart is that you color code this uh, in these intervals.
+
+439
+00:55:40,590 --> 00:55:47,670
+So you go, uh, you have a different color for above the x axis and a different color for below the x axis.
+
+440
+00:55:47,990 --> 00:55:56,390
+And then you have value intervals whatever that is. Uh, steps of 10 or 100 or whatnot in which the color becomes darker and darker.
+
+441
+00:55:58,830 --> 00:56:01,550
+And then once you have done this, in the first step,
+
+442
+00:56:01,790 --> 00:56:11,030
+what you do is you swap the negatives around because you can now tell the positives and the negatives Apart through the color.
+
+443
+00:56:11,470 --> 00:56:14,510
+You don't need to have that extra space anymore.
+
+444
+00:56:15,510 --> 00:56:21,870
+And then in the final step, you actually squish these layers into each other.
+
+445
+00:56:23,390 --> 00:56:33,030
+Yeah. So when you have these, uh, these darker layers get squished into into this, uh, I guess medium red layers and they get squished into these,
+
+446
+00:56:33,790 --> 00:56:43,070
+uh, bright layers so that you get this kind of display, which is only one sixth the height of the original line chart.
+
+447
+00:56:45,470 --> 00:56:51,150
+And if this looks awfully familiar and reminds you of two tone pseudo coloring, then you are absolutely right.
+
+448
+00:56:52,070 --> 00:56:58,630
+Yeah. You can read this off in a very same way as you would read off a two tone pseudo color image.
+
+449
+00:57:00,150 --> 00:57:11,830
+So then we have these very, I guess, thin stripes and can show each time series in one of them.
+
+450
+00:57:12,630 --> 00:57:16,910
+You see here these are, I don't know, maybe 30, 35 different time series here.
+
+451
+00:57:17,030 --> 00:57:24,630
+I haven't counted them. What they have not done in this particular chart is that they have not optimized now
+
+452
+00:57:24,950 --> 00:57:31,910
+this display to show similar line charts or similar behaviors close to each other.
+
+453
+00:57:32,470 --> 00:57:36,550
+So again, order is also important. Here it is.
+
+454
+00:57:37,230 --> 00:57:43,750
+You have to kind of squint your eye to say, okay, I have a stock that goes into the red here.
+
+455
+00:57:44,070 --> 00:57:52,470
+I have another stock that goes into the red here at roughly the same point in time, etc. so they are even though they exhibit a similar behavior,
+
+456
+00:57:53,190 --> 00:57:57,990
+they are still drawn apart from each other, which makes it very hard to kind of find stocks.
+
+457
+00:57:58,350 --> 00:58:00,390
+Say, okay, here we have stocks, I don't know,
+
+458
+00:58:00,950 --> 00:58:08,310
+pharmaceutical stocks that all at some point started taking off or started to tank or whatnot because it's a particular sector.
+
+459
+00:58:08,830 --> 00:58:12,710
+And for that sector, there were bad news in this quarter or whatever happened.
+
+460
+00:58:13,270 --> 00:58:29,310
+Right? So what you would want to do is to sort these so that you minimize the pairwise distance between neighboring, uh, neighboring time series.
+
+461
+00:58:30,350 --> 00:58:33,830
+Now this is a simple optimization algorithm you can run with Python or whatever.
+
+462
+00:58:34,870 --> 00:58:42,350
+Uh, it's just a matter of defining the, uh, the, the cost function for that in a, in a way.
+
+463
+00:58:42,710 --> 00:58:49,710
+Yeah. So so that's something that they have not done here, which I if you want to use, uh, horizon graphs that I strongly urge you to do,
+
+464
+00:58:51,190 --> 00:58:58,230
+but otherwise it is a very powerful technique to show a lot of data in, in a very small space here, the drawing space.
+
+465
+00:59:01,110 --> 00:59:02,070
+That's the horizon graphs.
+
+466
+00:59:05,110 --> 00:59:15,790
+Um, I've mentioned at the beginning that we can have time on different granularity, which we call a calendar, and that is meant literally, right.
+
+467
+00:59:16,070 --> 00:59:19,790
+So you can use a calendar display to show these data.
+
+468
+00:59:20,470 --> 00:59:29,030
+So what you see here is that we have very fine granular data, maybe measured per hour or every 15 minutes or something like this.
+
+469
+00:59:29,550 --> 00:59:35,310
+That then gives us this blue line chart for each individual, uh, day.
+
+470
+00:59:36,630 --> 00:59:41,150
+You can also kind of nicely see how the next day always connects to the previous.
+
+471
+00:59:41,710 --> 00:59:48,710
+Right. So, so there is kind of a continuous, uh, behavior here, uh, of these line charts.
+
+472
+00:59:49,470 --> 00:59:52,670
+Then we have an average given per day.
+
+473
+00:59:53,110 --> 00:59:57,550
+Right. That's the red line here. So this is our value on a different granularity.
+
+474
+00:59:58,310 --> 01:00:06,190
+This is the daily average. And we could, if we wanted to do that, also have a weekly average.
+
+475
+01:00:06,670 --> 01:00:13,150
+So we could add a little display here that then averages over these averages, so to speak.
+
+476
+01:00:13,990 --> 01:00:18,430
+Uh, to give us then a week the values also on a weekly granularity.
+
+477
+01:00:19,550 --> 01:00:27,430
+And if we care to do that, we could even add a little label up here that gives us on the monthly granularity, uh,
+
+478
+01:00:27,590 --> 01:00:35,430
+if we are interested on what was overall for April, uh, the average of whatever this is, uh, uh, this is measuring here.
+
+479
+01:00:35,790 --> 01:00:38,590
+Yeah. So we have these values at different granularity,
+
+480
+01:00:39,390 --> 01:00:45,510
+which allows then whoever explores this data to also use the particular granularity they are interested in.
+
+481
+01:00:45,670 --> 01:00:49,030
+Maybe I'm not interested in the 15 by 15 minute granularity.
+
+482
+01:00:49,750 --> 01:00:53,230
+It's way to fine grained for making whatever decision I need to make.
+
+483
+01:00:53,750 --> 01:01:01,310
+Yeah. So I can then choose the right level. This is the principle, I guess.
+
+484
+01:01:01,750 --> 01:01:06,670
+Ideas for time series data. So mapping time onto space, mapping time onto time.
+
+485
+01:01:07,830 --> 01:01:12,590
+And you have the horizon graphs if you have a lot of them.
+
+486
+01:01:13,030 --> 01:01:16,670
+Otherwise you just use your line charts or spaghetti plots.
+
+487
+01:01:16,990 --> 01:01:21,390
+And if you have them on multiple granularity you can use a calendar display like this.
+
+488
+01:01:22,630 --> 01:01:34,670
+It gets more interesting when we now look at, uh, specific, um, time oriented data that may be a little different from what you usually have.
+
+489
+01:01:35,150 --> 01:01:38,750
+So this is not a time series. This is now a visualization of time intervals.
+
+490
+01:01:40,550 --> 01:01:44,510
+And usually you show time intervals as a Gantt chart.
+
+491
+01:01:45,070 --> 01:01:47,590
+Yeah. We've already looked at Gantt charts briefly.
+
+492
+01:01:48,030 --> 01:01:56,070
+So the only issue with Gantt charts is if you have a lot of time intervals, let's say you have 1000 time intervals.
+
+493
+01:01:56,510 --> 01:02:02,470
+Maybe you have 10,000 time intervals. Maybe you have, I don't know what, a million time intervals.
+
+494
+01:02:04,150 --> 01:02:08,230
+Then you get a chart that is extremely tall, right?
+
+495
+01:02:08,590 --> 01:02:12,430
+You have to stack all of these intervals on top of each other,
+
+496
+01:02:12,710 --> 01:02:18,190
+and you have to scroll back and forth to kind of relate them to each other and to kind of see what's happening there.
+
+497
+01:02:19,830 --> 01:02:23,270
+And this is where the triangular model comes into play.
+
+498
+01:02:24,030 --> 01:02:29,870
+And you can kind of think of the triangular model as being the opposite to parallel coordinates.
+
+499
+01:02:30,430 --> 01:02:37,310
+So where parallel coordinates take the scatterplot and take a point and turn it into a line.
+
+500
+01:02:38,350 --> 01:02:43,670
+The triangular model does it the other way around. So it takes a line, the line that we have in our Gantt chart.
+
+501
+01:02:44,590 --> 01:02:48,590
+And it turns that into a point. How does it do that.
+
+502
+01:02:50,390 --> 01:02:54,550
+Imagine we have here a plot like this.
+
+503
+01:02:54,790 --> 01:02:59,670
+So we have the time axis on the bottom and then on the y axis.
+
+504
+01:03:00,510 --> 01:03:04,030
+We have duration of that interval.
+
+505
+01:03:05,990 --> 01:03:15,710
+And now what we do is when we want to visualize an interval, we take we look up its start point and its end point.
+
+506
+01:03:16,630 --> 01:03:22,870
+And then we draw these 45 degree diagonals in both directions here.
+
+507
+01:03:23,390 --> 01:03:31,390
+And we let them meet at where the duration for that interval is, how many minutes or seconds or whatever.
+
+508
+01:03:31,990 --> 01:03:38,590
+However, whatever the unit of this duration axis is, are these two time points apart?
+
+509
+01:03:39,150 --> 01:03:43,630
+And then we place a point there. So you can see that.
+
+510
+01:03:43,830 --> 01:03:47,550
+For example let's take this one here. This is i4.
+
+511
+01:03:48,870 --> 01:03:53,790
+So interval four whereas i4 here i4 goes from one through nine.
+
+512
+01:03:55,270 --> 01:04:01,590
+So we start at one. We end at nine and the two meet here.
+
+513
+01:04:01,950 --> 01:04:07,590
+Up here where we have a duration of eight. Yeah.
+
+514
+01:04:08,030 --> 01:04:17,270
+And this is where we place the point. And yes, we can also have instantaneous events in here which aren't intervals or intervals of length zero,
+
+515
+01:04:17,670 --> 01:04:23,430
+where the starting point and the end point is the same. And they will then end up here, down here on the time axis.
+
+516
+01:04:25,870 --> 01:04:28,510
+So this looks strange at first.
+
+517
+01:04:29,070 --> 01:04:38,550
+The beauty of this is that you can now not only squeeze a lot of data into the drawing space, because they are only tiny points.
+
+518
+01:04:39,670 --> 01:04:46,270
+You can use everything I told you for scatter plots for these triangular model plots as well, right?
+
+519
+01:04:46,590 --> 01:04:53,150
+If there are too many, you might want to use a binned version of that where you subdivide it into a into little triangles.
+
+520
+01:04:54,550 --> 01:05:05,030
+You can also use heat mapping. You have everything at your disposal for these, but even further you can now do temporal queries.
+
+521
+01:05:07,470 --> 01:05:16,990
+So if you want to find all the intervals, whatever is going on between this time point and that time point,
+
+522
+01:05:17,230 --> 01:05:22,190
+well then they must lie within this triangle that's sketched here as black.
+
+523
+01:05:24,950 --> 01:05:29,430
+If two intervals are equal to each other, well, then they must coincide.
+
+524
+01:05:29,990 --> 01:05:33,830
+They must lie on the same on the same point here.
+
+525
+01:05:34,510 --> 01:05:41,030
+If they start at the same point, well, all intervals that start at the same point must be points on this diagonal.
+
+526
+01:05:44,230 --> 01:05:48,070
+All the intervals that finish at the same point must be on this.
+
+527
+01:05:48,350 --> 01:05:57,310
+They are diagonal. If you want to find all the intervals that end when this interval starts, well,
+
+528
+01:05:57,990 --> 01:06:02,230
+they must be on this diagonal because this is they all finish at this point.
+
+529
+01:06:02,590 --> 01:06:16,030
+And this is the exact same point as when this one starts. It goes further if you want to find all the intervals that happened during another interval.
+
+530
+01:06:16,870 --> 01:06:21,030
+Yeah. Then well if you want to find everything that happened during this particular interval,
+
+531
+01:06:21,430 --> 01:06:29,790
+they must be within this within this triangle here because they have started later and ended earlier.
+
+532
+01:06:30,470 --> 01:06:38,070
+So they must be somewhere in there if you want to find, um, intervals that overlap.
+
+533
+01:06:39,670 --> 01:06:55,480
+Yeah. So with this particular interval. So that means you will want to find intervals that might have started earlier but ended and later or that uh.
+
+534
+01:06:57,080 --> 01:07:06,080
+Uh, that have that that start earlier but end during this interval or that started during this interval and end later.
+
+535
+01:07:06,560 --> 01:07:09,320
+Right. Then you can find them in these areas here.
+
+536
+01:07:09,880 --> 01:07:17,320
+If you want to find all the intervals that contain a particular interval, well then they must be in this region here and so forth.
+
+537
+01:07:17,760 --> 01:07:22,360
+So the drawing space breaks down naturally into these areas.
+
+538
+01:07:23,520 --> 01:07:31,400
+And you don't need like um, you don't need to scroll or kind of find out as you would it.
+
+539
+01:07:31,920 --> 01:07:39,160
+Doing these would be extremely tedious in a Gantt chart. In this you have this on one, uh, in one view.
+
+540
+01:07:39,480 --> 01:07:44,240
+And if there is too many intervals, well then it's just a matter of interacting properly, right.
+
+541
+01:07:44,480 --> 01:07:50,200
+Being able to actually click on this interval, so that then the different regions light up.
+
+542
+01:07:50,400 --> 01:07:53,680
+And you can kind of make this discernment visually yourself.
+
+543
+01:07:55,840 --> 01:08:01,640
+So these are this is the triangular model. It is an extremely useful tool.
+
+544
+01:08:02,040 --> 01:08:08,960
+In particular if you have a lot of intervals it takes a little bit of getting used to reading it.
+
+545
+01:08:09,120 --> 01:08:13,560
+It's not very common right. So if you have my mother wouldn't know what to do this right.
+
+546
+01:08:13,840 --> 01:08:17,600
+So you would have to teach your clients what to do with it.
+
+547
+01:08:17,760 --> 01:08:28,880
+How to read this. It is super easy to implement because basically any library that can do scatterplots can also do can also do these because in its,
+
+548
+01:08:29,600 --> 01:08:32,560
+uh, basics, it's just a scatter plot that you are doing here.
+
+549
+01:08:33,520 --> 01:08:48,640
+What you would need to adjust a little is, uh, interaction making rectangular selections doesn't make sense in this triangular drawing space,
+
+550
+01:08:50,200 --> 01:08:53,840
+because there is no semantic meaning to a rectangular selection here.
+
+551
+01:08:54,240 --> 01:08:59,880
+So you would want, uh, potentially to, uh, to do, uh, triangular selections.
+
+552
+01:09:00,600 --> 01:09:08,680
+Right. Triangular selections, at least the way that we have done this in the past when using this plot is that you you click,
+
+553
+01:09:09,880 --> 01:09:20,120
+you click on a point, you click, and then you either drag in this direction or in this direction to then.
+
+554
+01:09:22,480 --> 01:09:31,680
+Yeah. Or you drag in this direction, uh, to, to kind of open up this triangular, uh, selection area.
+
+555
+01:09:32,520 --> 01:09:39,480
+Yeah. What's even more fascinating?
+
+556
+01:09:40,680 --> 01:09:45,640
+First of all, does everyone understand this principle mapping and how to use the triangular model?
+
+557
+01:09:45,920 --> 01:09:50,120
+That's that's important. Yeah. Good.
+
+558
+01:09:53,000 --> 01:10:01,000
+What's even more fascinating is that you can kind of generalize this idea to continuous data as well.
+
+559
+01:10:03,480 --> 01:10:07,400
+So what we have here is you see a line chart.
+
+560
+01:10:08,280 --> 01:10:13,880
+That line chart captures the running speed of a soccer player on the field.
+
+561
+01:10:16,280 --> 01:10:22,880
+Now you see they are sprinting here and there and then uh, yeah. So they are running around for the time they are on the field.
+
+562
+01:10:24,080 --> 01:10:32,560
+And what they have done now is they have turned this time series into a so-called continuous triangular model.
+
+563
+01:10:33,760 --> 01:10:38,440
+What does the continuous triangular model do? Well, on it's at its basis down here.
+
+564
+01:10:39,760 --> 01:10:43,280
+It basically is just a heatmap encoding of this.
+
+565
+01:10:43,600 --> 01:10:51,640
+So you have each second becomes one pixel and you color code that pixel according to the speed.
+
+566
+01:10:52,400 --> 01:11:00,720
+So you have here this uh, yeah, adjusted, uh, rainbow color scale, whatever.
+
+567
+01:11:02,960 --> 01:11:12,120
+Um, and then the pixel line over that, you don't have a single second anymore, but you have intervals of two seconds.
+
+568
+01:11:12,560 --> 01:11:17,920
+So it starts at one second and ends two seconds later, starts at one second, later ends two seconds later.
+
+569
+01:11:18,160 --> 01:11:23,440
+So you average over these two second intervals and then one level up.
+
+570
+01:11:24,360 --> 01:11:31,360
+You do the same only with three seconds or so that you have the full scale space at the very top.
+
+571
+01:11:31,680 --> 01:11:36,680
+Here you have one pixel that basically averages over the entire 13 point something minutes.
+
+572
+01:11:38,520 --> 01:11:43,280
+So it gives you what we call the scale space. Remember scale space diagrams, right?
+
+573
+01:11:43,720 --> 01:11:50,440
+If I would zoom out all the way so that this visualization became only one pixel, then it would be this blue.
+
+574
+01:11:50,720 --> 01:11:56,640
+If I zoomed in all the way, then I would see every second individually and in between.
+
+575
+01:11:57,120 --> 01:12:01,720
+You can imagine these as being different zoom levels that are along the way.
+
+576
+01:12:03,040 --> 01:12:08,960
+The beauty is, now I don't have to zoom anymore because I see all possible zoom levels in one glance,
+
+577
+01:12:10,160 --> 01:12:15,920
+and I can suddenly make out patterns that were not visible in the line chart before.
+
+578
+01:12:17,040 --> 01:12:23,960
+So I can see, for example, that this player seems to have been rather active in the first half,
+
+579
+01:12:25,040 --> 01:12:30,560
+uh, of, uh, of this period when he was on the, uh, on the field.
+
+580
+01:12:31,200 --> 01:12:38,760
+And then there is kind of a, a short duration where the player was not that active,
+
+581
+01:12:39,160 --> 01:12:44,160
+and then before he was pulled off again, there was another period where he was somewhat active.
+
+582
+01:12:46,080 --> 01:12:49,640
+Tried to see this in the timeline. It's you.
+
+583
+01:12:49,800 --> 01:12:59,680
+You can't. It's just hidden in the noise there. Right? You might be able to to tease that out by using something like a, um, moving average,
+
+584
+01:13:00,160 --> 01:13:05,360
+but then you would have to find the exact right way to specify that moving average to,
+
+585
+01:13:05,600 --> 01:13:09,480
+to bring this out here, you see all the possible averages that you can build, right.
+
+586
+01:13:09,800 --> 01:13:13,680
+And you can immediately see that it subdivides in this particular way.
+
+587
+01:13:15,360 --> 01:13:23,080
+So the same idea only here now not used for time intervals but for actual time series data.
+
+588
+01:13:23,720 --> 01:13:28,720
+And it shows you all possible aggregation levels or zoom levels.
+
+589
+01:13:29,200 --> 01:13:36,400
+And through that it makes patterns visible that you cannot see at the in the individual line chart here.
+
+590
+01:13:36,800 --> 01:13:45,680
+So again very powerful technique uh that you can also apply to other uh data that are linear.
+
+591
+01:13:46,720 --> 01:13:49,960
+Yeah. So uh for the bioinformatics among you.
+
+592
+01:13:50,160 --> 01:13:58,000
+Right. If you have a gene sequence, uh, you can color code the shear and then you can look for regions of different activity or whatever it is,
+
+593
+01:13:58,840 --> 01:14:07,720
+uh, and uh, kind of aggregate over them all the way to, to kind of a, uh, an aggregate for the entire gene sequence or something like this.
+
+594
+01:14:07,880 --> 01:14:14,480
+So any form of linear data could, in essence, be visualized in such a way.
+
+595
+01:14:20,040 --> 01:14:30,360
+So that's for, uh, interval time intervals with a little extension kind of harking back to time series again.
+
+596
+01:14:30,640 --> 01:14:37,920
+Now let's take a look at event based data. Um, and for that I have a technique that's called outflow.
+
+597
+01:14:38,720 --> 01:14:45,480
+And that technique, I struggle every time to explain this. So I brought in the video of the guys who made it and let them explain the technique.
+
+598
+01:14:46,040 --> 01:14:50,000
+And we'll stop at a certain point. There's some music there. I'm sorry for that.
+
+599
+01:14:50,320 --> 01:14:54,200
+Then. People can't I don't know why people put music in their videos.
+
+600
+01:14:54,600 --> 01:15:03,680
+I say, let's just do this. Outflow is designed to visualize collections of temporal event sequences.
+
+601
+01:15:04,520 --> 01:15:08,320
+For example, consider a data set that includes events from a full season of soccer games.
+
+602
+01:15:09,120 --> 01:15:13,040
+Events include the kickoff and the final whistle, as well as goals scored by both teams.
+
+603
+01:15:14,520 --> 01:15:19,600
+In addition, each event sequence has an associated outcome such as a win, loss, or draw.
+
+604
+01:15:21,240 --> 01:15:26,560
+Outflow aggregates this data into a directed acyclic graph that represents the space of all observed event sequences.
+
+605
+01:15:27,520 --> 01:15:31,920
+Because each node in transition in this graph represents a specific subset of soccer games.
+
+606
+01:15:32,440 --> 01:15:37,320
+We can calculate statistics such as average outcome, average time between events, and the number of games.
+
+607
+01:15:39,120 --> 01:15:43,120
+The graph is visually encoded with nodes arranged horizontally based on the sequence of events.
+
+608
+01:15:44,080 --> 01:15:48,440
+The height of each node represents the number of games. Edges are split into two components.
+
+609
+01:15:49,400 --> 01:15:53,920
+Time edges indicate the average time between events, while link edges represent sequential reality.
+
+610
+01:15:55,240 --> 01:15:57,400
+Edges and nodes are then colored by average outcome.
+
+611
+01:15:58,280 --> 01:16:05,840
+As a result, red paths are sequences that lead to poor outcomes, such as Los soccer games, while green paths are ones that lead to better outcomes.
+
+612
+01:16:08,760 --> 01:16:12,680
+This example from our live system shows a full season of Manchester United soccer games.
+
+613
+01:16:13,200 --> 01:16:17,480
+As the overall green appearance shows, this was a successful season for the team.
+
+614
+01:16:18,760 --> 01:16:24,200
+Brushing allows users to highlight specific pathways, while tooltips provide additional details for mouseover elements.
+
+615
+01:16:25,440 --> 01:16:30,080
+For example, this set of paths shows the different ways that games can reach A22 score.
+
+616
+01:16:41,480 --> 01:16:44,960
+Hamming and zooming allows users to focus in on specific regions of the visualization.
+
+617
+01:16:46,120 --> 01:16:51,280
+This is especially useful for more complicated examples where the graph edges can become more difficult to trace.
+
+618
+01:17:06,520 --> 01:17:09,560
+Simplification algorithms are used to collapse nodes and reduce complexity.
+
+619
+01:17:21,600 --> 01:17:24,200
+We have applied the same visualization technique within a medical application,
+
+620
+01:17:25,000 --> 01:17:30,960
+which looks at how interventions such as medications correlate with specific disease progression paths for heart failure patients.
+
+621
+01:17:50,720 --> 01:17:56,680
+And this is, of course, where it becomes interesting, right? Take a huge data set of patient data.
+
+622
+01:17:57,680 --> 01:18:06,520
+Have a bunch of events. Right. Went to the general practitioner first, was then referred to the clinics where they started treatment on this.
+
+623
+01:18:06,920 --> 01:18:09,960
+There may be a surgery that uh then yeah.
+
+624
+01:18:10,200 --> 01:18:13,080
+So you have different events that take a certain amount of time.
+
+625
+01:18:13,400 --> 01:18:20,880
+And then at the end you have an outcome that the patient survive or not was uh, was the patient cured or not?
+
+626
+01:18:21,600 --> 01:18:30,080
+So given you have that overall the patients are in the hospital or in the system.
+
+627
+01:18:30,560 --> 01:18:37,720
+Whatever it is might be multiple hospitals or the whole country. You can actually look at okay, from all the patients I've had,
+
+628
+01:18:37,920 --> 01:18:43,560
+you can make one of these outflow visualizations, aggregating them all into these basic flows and say, okay,
+
+629
+01:18:43,760 --> 01:18:52,280
+now I have a patient here who has gone through the following procedures already and is at this point now looking at what other patients,
+
+630
+01:18:53,920 --> 01:18:59,520
+the experience we've had with other patients in the past. Which path should I take?
+
+631
+01:18:59,800 --> 01:19:05,320
+Which treatment path should I take to maximize the chance of a positive outcome?
+
+632
+01:19:06,480 --> 01:19:09,680
+Yeah. So you can kind of look at all the possibilities.
+
+633
+01:19:10,360 --> 01:19:14,360
+Okay. Some have started, uh, to do the surgery right away.
+
+634
+01:19:14,840 --> 01:19:18,840
+Others have maybe first given this treatment and another treatment and before maybe.
+
+635
+01:19:19,240 --> 01:19:25,640
+Yes, or so, you can kind of see, okay, what has worked in the path by aggregating these into these pathways that you saw there.
+
+636
+01:19:27,080 --> 01:19:33,760
+Yeah. So instead of having this huge chunk of these huge pile of events.
+
+637
+01:19:34,960 --> 01:19:39,720
+Yeah. Putting them into one view like this is extremely beneficial.
+
+638
+01:19:40,680 --> 01:19:44,200
+Yeah. Because it gives you an overview of this entire pile.
+
+639
+01:19:44,960 --> 01:19:49,920
+And yes, you can. Then as they showed filter this you can aggregate them,
+
+640
+01:19:50,160 --> 01:19:58,360
+make them more um um simplify them more or show more detail depending on where you are in your analysis.
+
+641
+01:19:58,920 --> 01:20:05,960
+And you want to kind of see okay. Yes. So the patient has received treatment with this drug, but some have received with a higher dose than others.
+
+642
+01:20:06,400 --> 01:20:12,600
+So you might want to either split them apart into two nodes because this even though it's the same drug,
+
+643
+01:20:13,000 --> 01:20:18,880
+might be different, uh, treatment protocols or whatnot. Uh, so yeah, you can then kind of change that.
+
+644
+01:20:19,880 --> 01:20:30,200
+So this is an extremely useful technique to use this outflow technique to get an overview over a lot of different events in one go.
+
+645
+01:20:32,440 --> 01:20:39,040
+Another way to get a, uh, an overview of a lot of events and an even simpler way.
+
+646
+01:20:39,560 --> 01:20:45,240
+Coming back to, you know, a like, scatter plots, right? Uh, so these are called time maps.
+
+647
+01:20:46,000 --> 01:20:57,400
+In essence, they are still scatter plots. What they have done here is, um, they take an event and they don't care what that event is.
+
+648
+01:20:58,880 --> 01:21:06,440
+They just take the time stamp of that event. And then for that time stamp of the event, they look okay.
+
+649
+01:21:06,720 --> 01:21:12,680
+How much time has elapsed since the last event from your side since the last event?
+
+650
+01:21:13,320 --> 01:21:16,440
+And how much time is elapsed until the next event?
+
+651
+01:21:19,000 --> 01:21:25,880
+So they are just looking at the timestamps and they are looking at these durations, and then they map these two durations.
+
+652
+01:21:27,680 --> 01:21:30,640
+They use them as x and y coordinates in a scatter plot.
+
+653
+01:21:32,080 --> 01:21:38,160
+Here on the left you see the Twitter account of Barack Obama back in the day when he was a US president.
+
+654
+01:21:39,360 --> 01:21:46,120
+And they have not looked at the tweets themselves. They have just looked at the timestamps of these tweets.
+
+655
+01:21:46,720 --> 01:21:49,880
+So when did Barack Obama tweet?
+
+656
+01:21:50,360 --> 01:21:56,400
+How long? How much time has elapsed since the last tweet? How much time is going to elapse until the next tweet?
+
+657
+01:21:57,120 --> 01:22:03,680
+And then you see, when you put this on this log scale here, that patterns emerge.
+
+658
+01:22:04,440 --> 01:22:12,720
+Yeah. So you have these major events there where, uh, there is barely any time between the last and the next tweet,
+
+659
+01:22:13,160 --> 01:22:16,960
+sometimes just minutes or with in under ten minutes.
+
+660
+01:22:17,480 --> 01:22:27,080
+new tweet is coming one after the next, etc. then you have this business as usual where between 1 hour and 12 hours are elapsed,
+
+661
+01:22:27,680 --> 01:22:31,920
+and then you have these two other clusters. The first tweet of the day, right.
+
+662
+01:22:32,120 --> 01:22:35,360
+So a lot of time has happened has elapsed before that tweet.
+
+663
+01:22:36,600 --> 01:22:44,200
+But then there is, uh, an arbitrary number of, um, I guess between 1 and 12 hours that elapse after.
+
+664
+01:22:44,840 --> 01:22:54,320
+And then you have the last tweet of the day. Yeah. So you see that, uh, there is not much time that has elapsed before the tweet,
+
+665
+01:22:54,600 --> 01:22:58,360
+but there is a lot of time elapsed after the tweet until the next one comes in.
+
+666
+01:22:58,640 --> 01:23:02,000
+Yeah, maybe because the guy went off to the weekend or whatnot.
+
+667
+01:23:03,240 --> 01:23:12,520
+So you can immediately see just from looking at these timestamps of the events without really knowing exactly what these events are,
+
+668
+01:23:13,680 --> 01:23:18,040
+uh, or doing natural language processing or whatnot on the contents of the tweet.
+
+669
+01:23:18,320 --> 01:23:26,920
+You can already see that there are patterns emerging. On the right you see the same, only for a Twitter bot.
+
+670
+01:23:28,800 --> 01:23:33,520
+Yeah. So you start seeing patterns that are not humanly possible, right.
+
+671
+01:23:33,880 --> 01:23:41,520
+To always tweet out that, you know, on these, on these strict lines so that it's always exactly a certain amount of time elapsed,
+
+672
+01:23:42,080 --> 01:23:51,880
+etc. that's usually not something that happens. So you can detect spam and Twitter bots just from looking at the timestamps.
+
+673
+01:23:54,240 --> 01:24:01,120
+Yeah. So all you need is the metadata. And that in itself already reveals a lot about the data in itself.
+
+674
+01:24:02,200 --> 01:24:10,080
+So again, event based data here looking only at the duration that elapses between the different timestamps of the events.
+
+675
+01:24:14,200 --> 01:24:19,000
+Good. So general techniques. Techniques for time intervals.
+
+676
+01:24:19,600 --> 01:24:23,440
+Techniques for events. Now let's briefly look at interaction techniques.
+
+677
+01:24:23,880 --> 01:24:27,280
+And here I want to show you two fundamental interaction techniques.
+
+678
+01:24:27,760 --> 01:24:39,600
+The first one is I think the the most important one because that's the one that you if you work with complex time oriented data,
+
+679
+01:24:40,520 --> 01:24:47,320
+you will probably want to implement. The other one is then an extension of that, and the first one is called stack zooming.
+
+680
+01:24:48,960 --> 01:25:02,520
+And uh, stack zooming uh, is a technique where you have the time series, uh, I guess the, an overview of the time series here in this first row.
+
+681
+01:25:03,840 --> 01:25:09,320
+And then you can make selections. Oh, here's an interesting region that I would like to enlarge.
+
+682
+01:25:09,840 --> 01:25:11,760
+Or there is another interesting region I would enlarged.
+
+683
+01:25:12,200 --> 01:25:22,000
+And here's a third interesting region I would enlarged these new regions, pop then up in the next level in the next row,
+
+684
+01:25:23,680 --> 01:25:29,440
+and then maybe in here you find, oh, and in here there's actually a peak I want to see about this peak and, and surrounding.
+
+685
+01:25:30,280 --> 01:25:34,800
+So you still make here a selection. You make here selection. And then another row pops up.
+
+686
+01:25:35,000 --> 01:25:40,640
+So with every selection you make on one row then another row is being stacked,
+
+687
+01:25:41,120 --> 01:25:46,280
+so to speak, underneath where you see the next level, the next zoom level.
+
+688
+01:25:46,600 --> 01:25:55,200
+So you're not losing any of these. It gets really interesting the moment you say now, okay, now I see this.
+
+689
+01:25:55,360 --> 01:25:58,360
+Now if if I change this selection up here.
+
+690
+01:25:58,560 --> 01:26:02,280
+So you actually click on this, this green selection and you move it a little,
+
+691
+01:26:02,800 --> 01:26:09,200
+what will happen is that it will also move all of its children and will adjust their focus.
+
+692
+01:26:10,850 --> 01:26:13,930
+So there is a rather bad video that I'm going to show you now.
+
+693
+01:26:14,770 --> 01:26:21,890
+Uh, this is from 2010. So, um, yeah, there is a better video coming afterwards with a little more fancy, but, uh,
+
+694
+01:26:22,130 --> 01:26:29,530
+just for understanding the principal idea, um, I think it's still worthwhile to show the video, and, uh, here it goes.
+
+695
+01:26:29,850 --> 01:26:33,610
+Let's see. I don't think there is any sound there.
+
+696
+01:26:36,250 --> 01:26:43,530
+And the resolution is really bad, but you'll get the the idea.
+
+697
+01:26:44,130 --> 01:26:53,050
+So yeah. Stock market crashes. Okay. So get to that okay.
+
+698
+01:26:53,370 --> 01:26:57,610
+So to date we have two, uh, time series here.
+
+699
+01:26:58,690 --> 01:27:04,530
+Now they select and then you see immediately that underneath these two, uh,
+
+700
+01:27:04,930 --> 01:27:10,810
+child windows are popping up that show an enlarged version of this selection and, uh.
+
+701
+01:27:16,010 --> 01:27:22,810
+Come on, do something useful here. Uh, so select here gets an enlarged version.
+
+702
+01:27:23,610 --> 01:27:26,810
+Okay. Black Monday. Wonderful. Now let's make another selection.
+
+703
+01:27:27,290 --> 01:27:33,090
+You see, the next row is popping up and another selection. And then this row is split in two so that you have these two.
+
+704
+01:27:33,330 --> 01:27:42,010
+And then once they move, you see this the parent window. Uh, very hesitantly probably the, uh, software would otherwise break.
+
+705
+01:27:43,490 --> 01:27:48,050
+Uh, it's Java, right? I mean, it's what can you say? So.
+
+706
+01:27:48,490 --> 01:27:54,850
+But you get the idea of these, uh, stacked zooming. So this is a very common technique, and it's being used.
+
+707
+01:27:55,210 --> 01:28:03,610
+Yeah. You can readjust and whatnot. It's being used in the following, um, in the following interaction technique,
+
+708
+01:28:04,010 --> 01:28:10,530
+which is called chrono lenses, which you can think of as a more advanced version of this text.
+
+709
+01:28:10,770 --> 01:28:14,290
+Zooming or making use of this step.
+
+710
+01:28:14,690 --> 01:28:17,090
+Zooming. And here is how it goes. And it should have sound.
+
+711
+01:28:19,210 --> 01:28:24,650
+We present Chrono Lens, a novel visualization technique for exploratory time series analysis.
+
+712
+01:28:25,850 --> 01:28:31,970
+Chrono lenses allow the user to build advanced visual analysis pipelines for various kinds of tasks and data sets.
+
+713
+01:28:34,730 --> 01:28:39,970
+Here, two time series have been loaded in a classic stacked view to create a lens.
+
+714
+01:28:40,610 --> 01:28:44,170
+The user first specifies the lens parameters on the lens creation toolbar,
+
+715
+01:28:44,810 --> 01:28:49,690
+and defines the region of interest using rubber band selection by directly brushing it on the panel.
+
+716
+01:28:51,130 --> 01:28:55,210
+The blue focus bar represents the region of interest in the input time series.
+
+717
+01:28:56,810 --> 01:29:01,530
+Data points in this region are transformed and displayed according to the current lens parameters.
+
+718
+01:29:02,970 --> 01:29:07,650
+Since the lens Creation toolbar remembers the configuration of the latest lens generated.
+
+719
+01:29:08,570 --> 01:29:17,890
+Similar lenses can be easily added by initiating. Lenses can be moved freely to any other location and dragged to another panel.
+
+720
+01:29:18,930 --> 01:29:21,850
+The user can rescale the plots by using the mouse wheel,
+
+721
+01:29:22,170 --> 01:29:27,610
+or adjust the region of interest by dragging the red handles when the mouse cursor enters the lens.
+
+722
+01:29:28,370 --> 01:29:34,970
+A toolbar appears to provide easy access to configuration parameters such as changing operators and plot type.
+
+723
+01:29:36,050 --> 01:29:40,450
+The auto adjust plot mode can be activated or deactivated via the toolbar.
+
+724
+01:29:42,010 --> 01:29:48,050
+While moving the lens, the plot is automatically shifted and scaled vertically to fit available display space
+
+725
+01:29:49,490 --> 01:29:53,210
+by scrolling the mouse wheel and dragging the plot while holding the control key.
+
+726
+01:29:53,810 --> 01:29:55,530
+The user can also adjust the plot manually.
+
+727
+01:29:57,810 --> 01:30:06,090
+Properties of the currently selected lens can be modified using the property panel, including additional parameters such as the number of a histogram.
+
+728
+01:30:11,610 --> 01:30:17,970
+With chrono lenses. The user can build lens hierarchies to perform advanced data analysis tasks.
+
+729
+01:30:19,210 --> 01:30:26,770
+Let's start with a basic lens that simply magnifies the region of interest to perform cross data stream computation, such as cross-correlation.
+
+730
+01:30:28,130 --> 01:30:36,450
+The user can create a child lens by first specifying the operator, clicking the create child lens button, and then selecting the region of interest.
+
+731
+01:30:37,610 --> 01:30:45,210
+The parent lens provides the child lens with its resulting data as an additional input of the binary operator, in this case cross-correlation.
+
+732
+01:30:47,050 --> 01:30:55,250
+The user can perform further visual exploratory analysis by adding new lenses to the hierarchy or modifying the lens operators at any time.
+
+733
+01:30:56,610 --> 01:31:02,090
+Changing a lens in the analysis pipeline propagates the computation results down the entire branch.
+
+734
+01:31:04,610 --> 01:31:09,410
+When hovering over a lens. All ancestors are highlighted using a green glowing effect.
+
+735
+01:31:10,690 --> 01:31:16,290
+A tooltip is also displayed with basic information such as operators, scale, and focus range.
+
+736
+01:31:18,450 --> 01:31:27,010
+The user can easily pipe lenses by placing one lens fully on top of another, where the result of the lens below becomes the input of the lens above.
+
+737
+01:31:28,450 --> 01:31:34,090
+When a lens is selected, the tree view shows all lenses upstream in the analysis pipeline.
+
+738
+01:31:35,330 --> 01:31:42,330
+Here, the final result is calculated from the result of the lens below, which is computed from data streams of its two ancestors.
+
+739
+01:31:43,890 --> 01:31:47,690
+Lenses are translucent, enabling the user to make basic visual comparisons.
+
+740
+01:31:49,090 --> 01:31:54,650
+Lens translucency can be changed globally in the property panel to avoid visual clutter.
+
+741
+01:31:55,410 --> 01:32:01,970
+A lens can be minimized or maximized using buttons in the contextual toolbar or by double clicking the focus bar.
+
+742
+01:32:03,530 --> 01:32:07,210
+The user can detach the lens from its focus bar by clicking the lock button.
+
+743
+01:32:08,410 --> 01:32:12,170
+Clicking it again, reattaching the lens to the bar so that they move synchronously.
+
+744
+01:32:13,530 --> 01:32:16,290
+Double clicking it. Recenter the lens on the focus bar.
+
+745
+01:32:17,530 --> 01:32:23,650
+Chrono lenses can be grouped and synchronized to perform various analysis tasks that involve lags in time.
+
+746
+01:32:24,650 --> 01:32:28,930
+Any lens can be added to the currently selected group via a context menu.
+
+747
+01:32:29,650 --> 01:32:35,410
+When selecting one lens in a group, all other lenses in the same group are highlighted in green strokes.
+
+748
+01:32:36,810 --> 01:32:41,650
+Dragging one lens in the group moves the whole group with fixed relative positions in time.
+
+749
+01:32:42,650 --> 01:32:46,770
+Lenses can also be grouped. All right.
+
+750
+01:32:48,730 --> 01:32:52,410
+So try that in Jupyter Notebook right.
+
+751
+01:32:52,930 --> 01:33:05,010
+So this is this is a very nice example of providing interactive exploration of time series where you can drag these lenses,
+
+752
+01:33:05,610 --> 01:33:14,170
+stack these lenses, adjust the parametrization, uh, fiddle around with them just to kind of see if there's anything you can find in the data,
+
+753
+01:33:14,450 --> 01:33:21,490
+anything, you know, noteworthy a needle in the haystack that you would otherwise be hard pressed to find with your,
+
+754
+01:33:22,450 --> 01:33:27,450
+uh, yeah, by using the command line or by, by actually entering Python code or whatnot.
+
+755
+01:33:27,930 --> 01:33:33,090
+Yeah. So you can just look at what you see and investigate further, etc..
+
+756
+01:33:34,050 --> 01:33:43,530
+Very, very powerful way of, of dealing with this, not just for enlarging but to actually do analysis as they say.
+
+757
+01:33:43,730 --> 01:33:49,530
+I mean, there's a reason they call it analysis pipeline, because when you pipe these lenses and they are in the sense, as we discussed,
+
+758
+01:33:50,010 --> 01:33:58,490
+they are smart lenses only that unlike the ones that we've seen before where they did the magnification and the cutting of the edges of the,
+
+759
+01:33:58,970 --> 01:34:08,130
+uh, that, uh, yeah, that that, uh, do not belong to nodes within the lens body and the fisheye magnification and all the other things.
+
+760
+01:34:08,410 --> 01:34:13,130
+So they were more on the visual side here. The lenses are not so much on the visual side.
+
+761
+01:34:13,450 --> 01:34:15,330
+They are on the analysis side.
+
+762
+01:34:15,570 --> 01:34:23,330
+So each lens is basically an analysis operator that you place on top of the time series, and that you can then freely manipulate and move around.
+
+763
+01:34:24,050 --> 01:34:27,330
+Yeah. So very powerful technique. Good.
+
+764
+01:34:28,090 --> 01:34:32,570
+That concludes uh, the lecture on the on the time oriented data.
+
+765
+01:34:32,810 --> 01:34:35,250
+I've shown you a whole lot of different ideas.
+
+766
+01:34:36,090 --> 01:34:42,370
+Uh, hopefully also new ideas where you didn't know you could actually show time oriented data in this way.
+
+767
+01:34:43,530 --> 01:34:52,290
+Uh, we take now our 15 minutes break until 11:20, and then we do the visualization critique 11:20 back here.
+
