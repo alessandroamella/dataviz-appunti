@@ -1,0 +1,30 @@
+{
+  "prompt": "This recorded university class is an exercise session in the Data Visualization course at Aarhus University. Students explore ways to visualize the numbers 30 and 75 individually and in groups, using design constraints to generate expressive alternatives, before moving to advanced chart exercises and color.",
+  "keyterms": [
+    "Data Visualization",
+    "chart exercises",
+    "design constraints",
+    "Hans-Jörg Schulz",
+    "Aarhus University",
+    "DataVis",
+    "Brightspace",
+    "vis critique",
+    "Tamara Munzner",
+    "visual encoding",
+    "mark",
+    "channel",
+    "pre-attentive",
+    "Gestalt",
+    "scatterplot",
+    "colormap"
+  ],
+  "cost_usd": 0.0128,
+  "recording": "tasession04",
+  "decks": [
+    "tasession04.pdf"
+  ],
+  "model": "gpt-6-astra",
+  "transcript_id": "b19a0c0a-5687-4016-942a-8b364d3dceb3",
+  "asr_model": "universal-3-5-pro",
+  "audio_duration": 3671
+}

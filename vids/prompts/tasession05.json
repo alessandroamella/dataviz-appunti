@@ -1,0 +1,43 @@
+{
+  "prompt": "This is a recorded university exercise class in Data Visualization at Aarhus University on the Five Design Sheet method. The session covers brainstorming visualization ideas, filtering and categorizing sketches, combining and refining designs, and selecting promising candidates for group projects.",
+  "keyterms": [
+    "Five Design Sheet method",
+    "five design sheet approach",
+    "FdS",
+    "visualization design",
+    "information visualization",
+    "scatterplot",
+    "line chart",
+    "data preprocessing",
+    "aggregation",
+    "binning",
+    "brainstorm phase",
+    "filter and categorize",
+    "combine and refine",
+    "groupthink",
+    "Spotify",
+    "J. C. Roberts",
+    "Hans-Jörg Schulz",
+    "Aarhus University",
+    "data visualization",
+    "DataVis",
+    "Brightspace",
+    "vis critique",
+    "Tamara Munzner",
+    "visual encoding",
+    "mark",
+    "channel",
+    "pre-attentive",
+    "Gestalt",
+    "colormap"
+  ],
+  "cost_usd": 0.0178,
+  "recording": "tasession05",
+  "decks": [
+    "tasession05.pdf"
+  ],
+  "model": "gpt-6-astra",
+  "transcript_id": "20aa7a02-1665-4c51-b723-f415aba86a54",
+  "asr_model": "universal-3-5-pro",
+  "audio_duration": 1702
+}

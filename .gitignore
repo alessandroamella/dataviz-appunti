@@ -2,3 +2,8 @@
 .obsidian/plugins/*/data.json
 .obsidian/plugins/mcp-tools-istefox/embeddings/
 .DS_Store
+
+# get_subs.py: secrets and re-encoded audio
+vids/.env
+vids/audio/
+__pycache__/

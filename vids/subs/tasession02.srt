@@ -1,2636 +1,4240 @@
 1
-00:00:00,040 --> 00:00:03,799
-Here we go. Try this.
+00:00:00,000 --> 00:00:03,644
+Here we go. Good. Let's try
 
 2
-00:00:07,759 --> 00:00:12,039
-Welcome. Welcome to today's, uh, today's session.
+00:00:03,775 --> 00:00:04,101
+this.
 
 3
-00:00:13,639 --> 00:00:18,439
-Uh, after setting this up, we'll see how that all works out with the live stream and everything.
+00:00:07,882 --> 00:00:11,390
+Welcome, welcome to today's
 
 4
-00:00:19,320 --> 00:00:22,800
-So the plan for today is to talk about visualization, critiquing.
+00:00:11,890 --> 00:00:15,222
+TA session. After a bit of struggle setting
 
 5
-00:00:23,399 --> 00:00:27,399
-So you will be looking at a lot of bad visualizations today.
+00:00:15,238 --> 00:00:19,041
+this up, we'll see how that all works out with the live stream and everything.
 
 6
-00:00:28,519 --> 00:00:33,679
-And I'll first give you a bit of an introduction into what it means and what to look out for, etc..
+00:00:19,507 --> 00:00:23,347
+So, the plan for today is to talk about visualization critiquing.
 
 7
-00:00:34,799 --> 00:00:41,600
-And then we're going to, I guess, uh, get our hands dirty and try it ourselves a bit.
+00:00:23,395 --> 00:00:27,122
+So, you will be looking at a lot of bad visualizations.
 
 8
-00:00:41,960 --> 00:00:48,520
-So visualization, critiquing. The big question here is what makes a bad visualization.
+00:00:28,828 --> 00:00:32,542
+Today. And I'll first give you a bit of an introduction into what it means
 
 9
-00:00:51,320 --> 00:00:55,159
-And, uh, there are different levels of badness.
+00:00:33,042 --> 00:00:36,931
+and what to look out for, etc. And then we are going to,
 
 10
-00:00:56,199 --> 00:01:03,339
-Uh, so you can have. an ugly visualization, huh?
+00:00:37,560 --> 00:00:40,820
+I guess, get our hands dirty and try
 
 11
-00:01:04,179 --> 00:01:08,419
-There's nothing wrong with an ugly visualization. It's just not very esthetically pleasing.
+00:00:40,933 --> 00:00:44,547
+it ourselves a bit. So, visualization critiquing.
 
 12
-00:01:09,939 --> 00:01:16,500
-Yeah, or is it this here ugly? It's a figure that has esthetic problems, but otherwise it's clear and informative.
+00:00:45,209 --> 00:00:49,236
+The big question here is, what makes a bad visualization?
 
 13
-00:01:19,219 --> 00:01:22,819
-So what makes very unhappy?
+00:00:51,083 --> 00:00:54,903
+And There are different levels
 
 14
-00:01:23,379 --> 00:01:33,980
-Or the variant a ugly? Which design choices have they made here that, uh, which design choices have been made that make the chart ugly?
+00:00:54,999 --> 00:01:00,459
+of badness. Yeah, so you can have an
 
 15
-00:01:35,619 --> 00:01:45,099
-Anyone? Oh, you saw someone?
+00:01:00,636 --> 00:01:01,667
+ugly visualization.
 
 16
-00:01:45,659 --> 00:01:50,219
-Yeah. It's so ugly. Yes. It's a low contrast.
+00:01:04,228 --> 00:01:08,337
+There's nothing wrong with an ugly visualization. It's just not very aesthetically
 
 17
-00:01:50,699 --> 00:01:57,879
-It's quite hard to see. Yeah, that's also not a problem.
+00:01:08,435 --> 00:01:12,117
+pleasing. Yeah, why is it this here? Ugly.
 
 18
-00:01:58,359 --> 00:02:01,400
-That's not just ugly. That already makes the chart slightly inaccessible.
+00:01:12,440 --> 00:01:16,216
+It's a figure that has aesthetic problems, but otherwise is clear
 
 19
-00:02:02,439 --> 00:02:05,560
-So that's an actual problem, not just an esthetic problem.
+00:01:16,313 --> 00:01:20,960
+and informative. So what
 
 20
-00:02:06,079 --> 00:02:09,159
-Yeah. What would you say? Yes, exactly.
+00:01:21,009 --> 00:01:24,209
+makes variant B over variant
 
 21
-00:02:09,680 --> 00:02:13,680
-So we have three different font types right. So we have this sans serif font.
+00:01:24,386 --> 00:01:27,555
+A ugly? Which design choices
 
 22
-00:02:14,000 --> 00:02:19,280
-We have this, uh, Comic Sans font. And then we have a serif font down on this axis here.
+00:01:27,603 --> 00:01:29,665
+have they made here that, uh,
 
 23
-00:02:19,400 --> 00:02:24,039
-So we have three different font types. What else. Yeah.
+00:01:31,003 --> 00:01:34,195
+which design choices have they made that make the chart ugly?
 
 24
-00:02:24,359 --> 00:02:27,439
-The colors don't make any sense. We don't need any colors.
+00:01:35,850 --> 00:01:36,115
+Anyone?
 
 25
-00:02:28,000 --> 00:02:34,560
-The colors have been gratuitously thrown in and they aren't pretty on top of things.
+00:01:48,341 --> 00:01:51,641
+Yes, it's low contrast. It's quite hard to see.
 
 26
-00:02:35,000 --> 00:02:43,479
-Right. But, uh. Yeah. So so there is if if I see something like this in your, uh, visualization project, I would ask you.
+00:01:54,430 --> 00:01:58,363
+Yeah, that's also a problem.
 
 27
-00:02:43,840 --> 00:02:49,240
-So what made you choose the colors? Why have you chosen colors here? Well, I don't know.
+00:01:58,427 --> 00:02:02,215
+That's not just ugly, that already makes the chart slightly inaccessible.
 
 28
-00:02:49,560 --> 00:02:52,759
-Was the standard in the book. No, that's not a good enough answer. Right.
+00:02:02,810 --> 00:02:05,999
+So that's an actual problem, not just an aesthetic problem.
 
 29
-00:02:53,319 --> 00:03:03,379
-So you have you need to have a good reason why there is a particular encoding chosen, and in this case there is no good reason.
+00:02:06,145 --> 00:02:09,661
+Yeah, what would you say? Exactly.
 
 30
-00:03:03,739 --> 00:03:14,099
-Unless of course, we had, I don't know, uh, encoded as a b, d we had grapes and blueberries and pears or something like this.
+00:02:09,709 --> 00:02:13,705
+So we have 3 different font types, right? So we have this sans-serif
 
 31
-00:03:14,340 --> 00:03:17,180
-Right. Remember semantic color coding from the lecture on Monday.
+00:02:13,770 --> 00:02:17,160
+font, we have this A Comic Sans font, and then we have
 
 32
-00:03:17,899 --> 00:03:27,339
-Then I could kind of you could win me over with that and say, you know, we wanted to make it easy without having to read the labels to, to quickly.
+00:02:17,660 --> 00:02:21,090
+a serif font down on this axis here. So we have 3 different font types.
 
 33
-00:03:28,579 --> 00:03:31,619
-Okay. What else? There's one more issue that we have here. Yes.
+00:02:21,171 --> 00:02:24,456
+What else? Yeah,
 
 34
-00:03:33,419 --> 00:03:40,060
-On the level of, I don't know, say like like, yes.
+00:02:24,472 --> 00:02:28,471
+the colors don't make any sense. We don't need any colors. The colors
 
 35
-00:03:40,579 --> 00:03:46,979
-So the grid lines in the background are big, black and bold.
+00:02:28,503 --> 00:02:32,212
+have been gratuitously thrown in, and they
 
 36
-00:03:47,979 --> 00:03:51,659
-Yes. And that's not what grid lines should be. Grid lines are helper lines.
+00:02:32,712 --> 00:02:35,538
+aren't pretty on top of things, right? But,
 
 37
-00:03:52,060 --> 00:03:56,919
-Grid lines Are there if you need them, but they are not in your face, right?
+00:02:35,731 --> 00:02:38,639
+uh, yeah, so, so there is— if,
 
 38
-00:03:57,159 --> 00:04:00,360
-They should not dominate the visualization like they do here.
+00:02:38,784 --> 00:02:42,704
+if I see something like this in your, uh, visualization project,
 
 39
-00:04:01,000 --> 00:04:05,120
-They are more. They actually have more contrast than the data itself.
+00:02:42,848 --> 00:02:46,230
+I would ask you, so what made you choose the colors? Why have you chosen
 
 40
-00:04:05,839 --> 00:04:07,399
-Right? So you don't want that.
+00:02:46,730 --> 00:02:50,012
+colors here? I don't
 
 41
-00:04:07,879 --> 00:04:15,840
-If you look here in the original or in the, I guess, proper visualization, if you want to call it, they have slightly grayed them out.
+00:02:50,333 --> 00:02:54,404
+know. No, that's not a good enough answer, right? So you
 
 42
-00:04:16,839 --> 00:04:22,480
-You could also use dotted lines or something like this to really make clear these are helper lines.
+00:02:54,904 --> 00:02:58,523
+have— you need to have a good reason why there
 
 43
-00:04:22,800 --> 00:04:27,519
-They are not part of the data. You know they are not there to add additional visual complexity.
+00:02:58,555 --> 00:03:02,257
+is a particular encoding chosen. And in this case,
 
 44
-00:04:28,719 --> 00:04:32,719
-They are just there if you need them. Then you can focus on them and use them to read off the values.
+00:03:02,578 --> 00:03:07,066
+there is no good reason unless, of course, we had, I don't know,
 
 45
-00:04:33,199 --> 00:04:36,680
-Otherwise they stay in the background and don't bother you. Good.
+00:03:07,787 --> 00:03:12,166
+encoded as ABC. We had Grapes and blueberries
 
 46
-00:04:37,039 --> 00:04:41,479
-So that makes part B ugly. Otherwise it is a well crafted chart.
+00:03:12,359 --> 00:03:15,634
+and pears or something like this, right? Remember semantic
 
 47
-00:04:42,399 --> 00:04:47,519
-Now it shows the data truthfully. It allows you to compare the bars to each other.
+00:03:16,134 --> 00:03:19,713
+color coding from the lecture on Monday. Then I could kind of—
 
 48
-00:04:47,839 --> 00:04:50,959
-It's effective, it's expressive. All is there, right? It's just not pretty.
+00:03:20,451 --> 00:03:23,277
+you could win me over with that and say, you know, we wanted to make
 
 49
-00:04:52,259 --> 00:04:56,259
-Then we get to the bad visualization.
+00:03:23,777 --> 00:03:27,372
+it easy without having to read the labels too
 
 50
-00:04:59,419 --> 00:05:05,299
-What makes visualization see bad? Yes.
+00:03:27,436 --> 00:03:31,434
+quickly. Okay, what else? There's one more issue that we have
 
 51
-00:05:05,699 --> 00:05:09,660
-So they have chosen three different scales, one for each part.
+00:03:31,546 --> 00:03:31,835
+here. Yes.
 
 52
-00:05:12,099 --> 00:05:15,139
-That means the data is still represented.
+00:03:40,047 --> 00:03:44,693
+Yes. So the grid lines in the background are
 
 53
-00:05:16,339 --> 00:05:20,980
-Truthfully, they have not touched with the data or anything, right?
+00:03:45,193 --> 00:03:48,314
+big, black, and bold. Yes.
 
 54
-00:05:21,300 --> 00:05:26,139
-They are. The data is mapped in, uh, I guess in a truthful fashion.
+00:03:48,699 --> 00:03:51,983
+And that's not what grid lines should be. Grid lines are helper lines.
 
 55
-00:05:26,459 --> 00:05:29,579
-So this is an expressive chart, but it is not effective.
+00:03:52,063 --> 00:03:55,251
+Grid lines are there if you need them,
 
 56
-00:05:30,659 --> 00:05:39,379
-You can no longer use the bars at you, as you usually would do, to compare their heights among each other to say, okay,
+00:03:55,332 --> 00:03:58,856
+but they are not in your face, right? They should not dominate the
 
 57
-00:05:39,939 --> 00:05:45,420
-this one here is roughly whatever twice as high as the other, or something like this, since they are all on different scale.
+00:03:59,356 --> 00:04:03,198
+visualization like they do here. They are more— they actually
 
 58
-00:05:46,019 --> 00:05:53,639
-You actually have to read off the numerical values and then in your head kind of compare the numerical values to each other,
+00:04:03,698 --> 00:04:06,886
+have more contrast than the data itself. Right? So you
 
 59
-00:05:54,759 --> 00:05:58,720
-which defeats the whole purpose of doing a visualization in the first place.
+00:04:07,386 --> 00:04:11,189
+don't want that. If you look here in the original, or in the, I guess,
 
 60
-00:05:58,959 --> 00:06:02,360
-Then I could just stick with the spreadsheet that has the three values in them.
+00:04:11,381 --> 00:04:15,283
+proper visualization, if you want to call it, they have slightly grayed
 
 61
-00:06:02,839 --> 00:06:08,600
-Yeah, so truthful representation, but absolutely ineffective.
+00:04:15,700 --> 00:04:19,217
+them out. You could also use dotted lines
 
 62
-00:06:09,439 --> 00:06:14,120
-Yeah, it does not help in any way. It might even complicate matters.
+00:04:19,265 --> 00:04:22,830
+or something like this to really make clear these are helper lines.
 
 63
-00:06:14,599 --> 00:06:18,559
-Yeah. As it invites a comparison that is not permitted. There's a question.
+00:04:22,926 --> 00:04:26,763
+They are not part of the data. You know, they are not there to add
 
 64
-00:06:19,560 --> 00:06:29,600
-So the Baron counsels truthful but deceiving or truthful but confusing because as you said, it's technically mapped onto the scales.
+00:04:26,811 --> 00:04:30,215
+additional visual complexity. They are just there if you need
 
 65
-00:06:29,959 --> 00:06:34,879
-But it's like the Apple distortion thing where they kind of have a.
+00:04:30,248 --> 00:04:33,186
+them, then you can focus on them and use them to read off the values.
 
 66
-00:06:36,560 --> 00:06:41,839
-Yeah, only that Apple. There is no scale for making the distortion explicit.
+00:04:33,298 --> 00:04:35,572
+Otherwise, they stay in the background and don't bother you.
 
 67
-00:06:43,560 --> 00:06:49,220
-Yeah. Here the scale is there. It's. Yeah. So, so so they are not hiding anything away that they have done.
+00:04:36,834 --> 00:04:39,972
+Good. So that makes part B ugly. Otherwise,
 
 68
-00:06:49,459 --> 00:06:52,860
-They're right. But the 3D bar chart was more subtle, right?
+00:04:40,231 --> 00:04:43,725
+it is a well-crafted chart. Yeah, it shows the data
 
 69
-00:06:53,099 --> 00:06:56,939
-And there was nothing to actually indicate there was no drop shadow or anything like this.
+00:04:44,225 --> 00:04:47,829
+truthfully. It allows you to compare the bars to each other.
 
 70
-00:06:57,459 --> 00:07:01,220
-Oh, this is actually 3D. Oh, that's. Yeah. So, um.
+00:04:47,927 --> 00:04:51,090
+It's effective. It's expressive. All is there, right? It's just not
 
 71
-00:07:02,539 --> 00:07:12,139
-Okay. And then we have the wrong visualization. Wrong visualizations are figures that have problems related to the mathematics.
+00:04:51,590 --> 00:04:54,990
+pretty. Then we get to the bad visualization.
 
 72
-00:07:12,819 --> 00:07:16,860
-They are objectively incorrect. They are mapping the data in the wrong way.
+00:04:59,629 --> 00:05:04,827
+What makes visualization C bad?
 
 73
-00:07:17,939 --> 00:07:23,459
-What have they done here to create this wrong visualization? Yeah.
+00:05:05,344 --> 00:05:09,484
+Yes. So they have chosen 3 different scales, one for
 
 74
-00:07:24,180 --> 00:07:28,060
-It doesn't have the y axis. Yeah. And why? What are they hiding away?
+00:05:09,984 --> 00:05:13,610
+each bar. That means the data
 
 75
-00:07:28,379 --> 00:07:31,939
-What have they done to the y axis? Yeah.
+00:05:14,110 --> 00:05:17,147
+is still represented truthfully.
 
 76
-00:07:32,539 --> 00:07:38,419
-They handed it to a different interval to make them look we have not expanded it or shrunk it or something.
+00:05:18,234 --> 00:05:21,245
+They have not fudged with the data or anything, right?
 
 77
-00:07:39,219 --> 00:07:47,829
-They have cut the y axis. Right. Yeah. So you see here what has been the value of three is now kind of roundabout the value of one.
+00:05:21,310 --> 00:05:24,583
+They are— the data is mapped in,
 
 78
-00:07:49,310 --> 00:07:54,509
-Uh, this is three times as high. So they have basically cut the axis at two.
+00:05:25,261 --> 00:05:27,905
+I guess, in a truthful fashion. So this is an expressive chart.
 
 79
-00:07:57,469 --> 00:08:02,189
-And so that they don't get caught. We have hit away the y axis altogether.
+00:05:28,953 --> 00:05:32,786
+But it is not effective. You can no longer use
 
 80
-00:08:03,789 --> 00:08:13,629
-Yeah. So that you don't notice that is in objectively wrong chart because it gives you a wrong visual impression.
+00:05:32,802 --> 00:05:36,843
+the bars as you usually would do to compare their
 
 81
-00:08:14,229 --> 00:08:22,309
-It is the visual impression you are getting is no longer proportional to the underlying values that they are supposed to communicate.
+00:05:36,956 --> 00:05:40,821
+heights among each other to say, okay, this one here
 
 82
-00:08:25,870 --> 00:08:33,830
-So the beauty of this is these categories are mutually exclusive, right?
+00:05:41,321 --> 00:05:44,108
+is roughly whatever, twice as high as the other or something like this. Since they
 
 83
-00:08:34,149 --> 00:08:37,350
-So you can have a bad chart that is also ugly.
+00:05:44,608 --> 00:05:47,781
+are all on the different scale, you actually have to read off the
 
 84
-00:08:40,350 --> 00:08:44,230
-Now let's take a look at some real world examples here.
+00:05:48,281 --> 00:05:51,934
+numerical values and then in your head kind of compare the numerical
 
 85
-00:08:45,529 --> 00:08:53,370
-Here is one that I took from LinkedIn. Um, this is the wrong message.
+00:05:51,950 --> 00:05:55,736
+values to each other. Which defeats
 
 86
-00:08:53,929 --> 00:09:00,330
-Why is it wrong? What would you say?
+00:05:56,236 --> 00:05:59,811
+the whole purpose of doing a visualization in the first place. Then I could just
 
 87
-00:09:00,850 --> 00:09:07,529
-They're not proportional. They're not proportional. But even worse than, uh, they don't show up to 100%.
+00:06:00,311 --> 00:06:05,907
+stick with a spreadsheet that has the 3 values in. Yeah, so truthful
 
 88
-00:09:08,490 --> 00:09:13,129
-Exactly. Yeah. So. Doesn't make any sense at all.
+00:06:05,987 --> 00:06:09,212
+representation, but absolutely ineffective.
 
 89
-00:09:13,889 --> 00:09:25,850
-Yeah. Mathematically incorrect. And it also doesn't show the unit, which is a percentage because it shows it on the left, but on the image itself.
+00:06:09,597 --> 00:06:12,950
+Yeah, it does not help in any way. It might even
 
 90
-00:09:26,289 --> 00:09:29,330
-It could be liters or centimeters. It would be.
+00:06:13,463 --> 00:06:16,592
+complicate matters. Yeah, as it invites a comparison
 
 91
-00:09:29,529 --> 00:09:33,529
-But the image doesn't stand by itself. Right. We have the caption or whatever that is.
+00:06:17,092 --> 00:06:19,977
+that is not permitted. There's a question. So,
 
 92
-00:09:34,329 --> 00:09:37,649
-Yeah. So that's I think okay. Ish. Yeah.
+00:06:20,427 --> 00:06:24,131
+The bad one counts as truthful but deceiving,
 
 93
-00:09:40,409 --> 00:09:48,070
-This is a bad visualization. So it shows rainfall and temperatures in Cairns in Australia.
+00:06:25,037 --> 00:06:28,142
+or truthful but confusing, because as you
 
 94
-00:09:50,069 --> 00:09:58,349
-What makes this visualization bad, you think? What makes this visualization bad?
+00:06:28,642 --> 00:06:33,260
+said, it's technically mapped onto the scales, but it's like the apple distortion
 
 95
-00:10:00,149 --> 00:10:04,029
-What would you say? In 2016?
+00:06:33,357 --> 00:06:36,938
+thing where they kind of have— yeah,
 
 96
-00:10:05,110 --> 00:10:09,990
-Well, yes. So they have used the same scale for both of them.
+00:06:37,794 --> 00:06:42,584
+only that apple, there is no scale for making the distortion explicit.
 
 97
-00:10:12,110 --> 00:10:20,750
-Yeah. So. In order to do that they had to leave out the units because of course centigrade
+00:06:44,051 --> 00:06:48,017
+Yeah, here the scale is there. Yeah, so, so, so they are not hiding
 
 98
-00:10:21,789 --> 00:10:25,509
-and millimeters are completely different units in which these are measured.
+00:06:48,049 --> 00:06:51,502
+anything away that they have done there, right? But the 3D bar chart
 
 99
-00:10:26,470 --> 00:10:38,269
-Yeah. If you are into physics, you would also notice that temperature is an extensive measurement,
+00:06:52,002 --> 00:06:55,425
+was more subtle, right? And there was nothing to actually indicate. There was
 
 100
-00:10:39,269 --> 00:10:45,049
-whereas, uh, It's an intensive measurement, whereas rainfall is an extensive measurement.
+00:06:55,441 --> 00:06:58,658
+no drop shadow or anything like this that could— oh, this is actually 3D.
 
 101
-00:10:45,689 --> 00:10:50,449
-So rainfall is additive where the values actually stack up.
+00:06:58,819 --> 00:07:00,331
+Oh, that's it. So,
 
 102
-00:10:50,929 --> 00:10:57,250
-Yeah. If you have one day you have uh, isn't that many millimeters, the next day you have another millimeters.
+00:07:02,681 --> 00:07:05,255
+okay. And then we have the wrong visualization.
 
 103
-00:10:58,409 --> 00:11:02,210
-They together have a certain value. Temperature works in a different way.
+00:07:07,780 --> 00:07:11,919
+Wrong visualizations are figures that have problems related
 
 104
-00:11:02,409 --> 00:11:08,570
-You cannot add up temperatures over these. Yeah. So they are also semantically quite different in that sense.
+00:07:12,419 --> 00:07:15,799
+to the mathematics. They are objectively incorrect. They are mapping
 
 105
-00:11:09,809 --> 00:11:15,610
-The result of this is that they had to extend the scale all the way up to what is that, 450,500,
+00:07:15,912 --> 00:07:19,140
+the data in a wrong way. What have they done here
 
 106
-00:11:17,850 --> 00:11:27,529
-which of course completely squishes the temperature line into an almost straight line where the differences can no longer be observed.
+00:07:19,640 --> 00:07:21,017
+to create this wrong visualization?
 
 107
-00:11:30,649 --> 00:11:35,409
-How would you make this better? How would you improve this chart?
+00:07:24,222 --> 00:07:26,899
+Yeah, because they cut the Y axis. Yeah. And why?
 
 108
-00:11:39,289 --> 00:11:45,149
-Yeah. What would you say? Adidas. If you could get the Lexus units again?
+00:07:27,270 --> 00:07:30,157
+What are they hiding away? What have they done to the Y axis?
 
 109
-00:11:45,669 --> 00:11:52,990
-You could make it like Google dual axis. Yeah. And if you look at these kind of charts online, what do you also see.
+00:07:32,003 --> 00:07:35,153
+Yeah, they expanded it to a different interval to make
 
 110
-00:11:53,149 --> 00:11:59,629
-What do they do on top of that. To also make clear that we are looking at two very completely different things here.
+00:07:35,653 --> 00:07:38,724
+them look— they have not expanded it or shrunk it or something.
 
 111
-00:12:04,829 --> 00:12:08,909
-In the box. No one has a bar chart.
+00:07:39,354 --> 00:07:42,833
+They have cut the Y axis. Yeah. So you
 
 112
-00:12:09,230 --> 00:12:14,549
-Yes, exactly. So they use a bar graph for the precipitation for the rainfall.
+00:07:43,333 --> 00:07:46,437
+see here, what has been the value of 3 is now kind
 
 113
-00:12:15,189 --> 00:12:18,869
-Because again, it's extensive. It stacks up right.
+00:07:46,937 --> 00:07:49,961
+of round about the value of 1. Uh,
 
 114
-00:12:19,110 --> 00:12:23,110
-It's a certain amount that you are having whereas temperature is not an amount.
+00:07:50,593 --> 00:07:57,610
+this is 3 times as high. So they have basically cut the axis at 2.
 
 115
-00:12:23,709 --> 00:12:30,389
-They leave that as a line chart on top of. Yeah. So that also brings out the different nature of these two measurements quite nicely.
+00:07:58,110 --> 00:08:01,704
+And so that they don't get caught, they have hid away the
 
 116
-00:12:32,750 --> 00:12:37,889
-So that visualization. Now on to.
+00:08:02,204 --> 00:08:05,843
+y-axis altogether. Yeah. So that
 
 117
-00:12:42,129 --> 00:12:45,570
-This chart you will see in almost every visualization lecture.
+00:08:06,343 --> 00:08:10,426
+you don't notice. That is an objectively
 
 118
-00:12:46,569 --> 00:12:51,729
-So this is of course a bar graph. Uh, different things that make it ugly.
+00:08:10,684 --> 00:08:14,348
+wrong chart because it gives you a wrong visual impression.
 
 119
-00:12:52,649 --> 00:12:55,970
-Uh, this is also sometimes called chart junk.
+00:08:14,905 --> 00:08:18,558
+The visual impression you are getting is no longer proportional to the
 
 120
-00:12:57,209 --> 00:13:04,729
-Uh, with all the embellishments and, uh, the picturesque, I guess, framing of the data.
+00:08:18,688 --> 00:08:22,366
+underlying values that they are supposed to
 
 121
-00:13:09,730 --> 00:13:13,970
-You should usually avoid ugly charts, except for one use case.
+00:08:22,431 --> 00:08:23,033
+communicate.
 
 122
-00:13:15,329 --> 00:13:20,729
-There is one scenario in which ugly charts outperform all other charts.
+00:08:26,380 --> 00:08:30,405
+So the beauty of this is these
 
 123
-00:13:21,610 --> 00:13:25,250
-And you actually might want to make your chart a little ugly.
+00:08:30,517 --> 00:08:34,156
+categories aren't mutually exclusive, right?
 
 124
-00:13:26,449 --> 00:13:29,889
-And what scenario do you imagine would that be?
+00:08:34,204 --> 00:08:37,294
+So you can have a bad chart that is also
 
 125
-00:13:35,089 --> 00:13:43,629
-What would you say? I think that advertising is why I say it's not.
+00:08:37,345 --> 00:08:41,716
+ugly. Now let's
 
 126
-00:13:43,990 --> 00:13:48,029
-This is very specific, I think in more abstract terms here, but it would could be an example.
+00:08:41,749 --> 00:08:44,015
+take a look at some real-world examples.
 
 127
-00:13:48,669 --> 00:13:55,029
-So why would you use that in advertising? The customers use it is attention grabbing.
+00:08:44,280 --> 00:08:47,499
+Here is one that I took
 
 128
-00:13:55,709 --> 00:14:01,349
-And as a result of that, uh, it's basically propaganda.
+00:08:47,999 --> 00:08:48,284
+from LinkedIn.
 
 129
-00:14:02,029 --> 00:14:06,269
-You evoke an emotion, emotional feeling which evokes feelings.
+00:08:52,540 --> 00:08:54,953
+This is a wrong— why is it wrong?
 
 130
-00:14:08,909 --> 00:14:17,629
-What's the result of that interaction? Maybe to maybe create a direction to communicate about this.
+00:09:00,017 --> 00:09:03,743
+What would you say? Because they're not proportional. They are not proportional,
 
 131
-00:14:17,829 --> 00:14:22,509
-What's the result of it? Having people engage with the visualization. Exactly.
+00:09:03,760 --> 00:09:07,479
+but even worse, they don't sum up
 
 132
-00:14:23,149 --> 00:14:27,590
-It's memorable. So they have done studies. Do I have that here?
+00:09:07,979 --> 00:09:11,332
+to 100%. Exactly. Yeah,
 
 133
-00:14:27,909 --> 00:14:36,289
-No, I don't have that. So they have done studies with this chart versus the plain bar graph that just shows the data.
+00:09:11,542 --> 00:09:15,955
+so doesn't make any sense at all. Yeah, mathematically incorrect.
 
 134
-00:14:37,809 --> 00:14:41,529
-And they have shown this chart. Two different groups of participants.
+00:09:17,482 --> 00:09:20,939
+And it also doesn't show the units, which is a percentage,
 
 135
-00:14:42,409 --> 00:14:48,730
-And then two weeks later, they have asked them back into the lab, and they have asked them questions about the chart that they saw two weeks ago.
+00:09:22,386 --> 00:09:25,650
+because it shows it on the left, but on the
 
 136
-00:14:49,689 --> 00:14:55,329
-The ones that show the monster were much better at recollecting what they saw than those
+00:09:26,150 --> 00:09:28,155
+image itself it could be liters or centimeters.
 
 137
-00:14:55,689 --> 00:14:59,569
-who saw the bar chart that looked like any other bar chart they had seen in their life.
+00:09:29,157 --> 00:09:32,826
+Could be, but the image doesn't stand by itself, right? We have the caption
 
 138
-00:15:00,889 --> 00:15:04,889
-So making something that sticks out does not have to be pleasant.
+00:09:33,020 --> 00:09:36,259
+or whatever that is. Yeah, so that's I
 
 139
-00:15:05,809 --> 00:15:09,529
-Yeah. If I ask you about the first slide I showed you.
+00:09:36,759 --> 00:09:39,358
+think okay-ish. Yeah,
 
 140
-00:15:10,169 --> 00:15:13,730
-Yeah, the ugly chart will be the one that you remember it at the exam.
+00:09:40,581 --> 00:09:41,887
+this is a bad visualization.
 
 141
-00:15:14,610 --> 00:15:19,490
-Yeah. With all the crazy colors and the three fonts and whatnot, because it just stuck out.
+00:09:44,283 --> 00:09:47,888
+So it shows rainfall and temperatures in Cairns
 
 142
-00:15:20,370 --> 00:15:26,970
-Yeah. So there is a usefulness to ugly charts that cannot be denied.
+00:09:47,937 --> 00:09:51,315
+in Australia. What makes this
 
 143
-00:15:27,409 --> 00:15:34,710
-Yeah. So again, this is not to shun ugly charts. Usually in most cases you don't want an ugly chart, but in some cases you actually do.
+00:09:51,815 --> 00:09:52,933
+visualization bad, you think?
 
 144
-00:15:35,469 --> 00:15:39,229
-Also, what ugly charts have is that they introduce visual difficulties.
+00:09:56,900 --> 00:10:00,631
+What makes this visualization bad? What would
 
 145
-00:15:40,229 --> 00:15:49,589
-So you see that the baseline is no longer straight but slightly curved, which makes it hard to actually read off the values and compare the values.
+00:10:06,330 --> 00:10:09,504
+Yes, so they have used the same scale for
 
 146
-00:15:51,029 --> 00:15:55,669
-As a result, the readers have to spend time on this chart.
+00:10:10,004 --> 00:10:15,435
+both of them. Yeah, so in
 
 147
-00:15:55,949 --> 00:16:03,589
-They have to linger on the chart. That's kind of a Finding Waldo effect, where you just have to spend time with it to make sense of it,
+00:10:15,532 --> 00:10:19,833
+order to do that, they had to leave out the units because of course
 
 148
-00:16:03,789 --> 00:16:10,190
-and that leaves a larger memory impression then a fleeting glance would ever do.
+00:10:20,800 --> 00:10:24,393
+centigrade and millimeters are completely different
 
 149
-00:16:11,229 --> 00:16:15,429
-Yeah. So sometimes you do not want that automobile for the mind.
+00:10:24,893 --> 00:10:26,722
+units in which these are measured. Yeah,
 
 150
-00:16:16,309 --> 00:16:21,710
-You want your readers to take the scenic route so that they actually engage with the content that you have.
+00:10:31,139 --> 00:10:34,930
+if you are into physics, you would also notice that temperature
 
 151
-00:16:21,949 --> 00:16:25,189
-Of course, you have to make it fun, like putting in monsters or something like that.
+00:10:35,497 --> 00:10:39,048
+is an extensive measurement,
 
 152
-00:16:25,469 --> 00:16:29,989
-Right. Good. Now it's your turn.
+00:10:39,354 --> 00:10:42,648
+whereas— is an intensive measurement,
 
 153
-00:16:31,889 --> 00:16:36,049
-What do you make of this charge? Ugly.
+00:10:42,728 --> 00:10:45,650
+whereas rainfall is an extensive measurement.
 
 154
-00:16:37,649 --> 00:16:41,169
-Bad. Wrong. What would you say?
+00:10:45,731 --> 00:10:49,272
+So rainfall is additive, where the values
 
 155
-00:16:49,809 --> 00:16:58,889
-Should be more than two hands up here. Yes.
+00:10:49,451 --> 00:10:53,247
+actually stack up. Yeah, if you have one day, you have
 
 156
-00:17:00,289 --> 00:17:04,450
-What would you say? So I guess.
+00:10:54,092 --> 00:10:57,277
+this and that many millimeters. The next day you have another
 
 157
-00:17:07,049 --> 00:17:10,250
-We can go somewhere between then.
+00:10:57,777 --> 00:11:01,751
+millimeters. They together have a certain value. Temperature works
 
 158
-00:17:10,529 --> 00:17:17,369
-Right. Again, we have a cut off y axis here, basically to make their product look cheaper.
+00:11:01,816 --> 00:11:05,056
+in a different way. You cannot add up temperatures over days. Yeah,
 
 159
-00:17:17,730 --> 00:17:22,289
-Right. There's just a blue product. The others are the competitors. Their product is already the cheap.
+00:11:05,072 --> 00:11:08,332
+so they're also semantically quite different in
 
 160
-00:17:23,730 --> 00:17:33,150
-But still, they resist of making it appear even cheaper by cutting off the y axis so that the others in comparison to be much larger than theirs.
+00:11:08,364 --> 00:11:12,475
+that sense. The result of this is that
 
 161
-00:17:34,710 --> 00:17:42,349
-There's a question or comment. Yeah, I think maybe it's a bad visualization because they come in different size.
+00:11:12,619 --> 00:11:15,638
+they had to extend the scale all the way up to— what is that,
 
 162
-00:17:43,069 --> 00:17:46,829
-That's probably I don't know I don't know anything about what's.
+00:11:15,670 --> 00:11:18,624
+450, 500? Which, of course,
 
 163
-00:17:47,430 --> 00:17:52,349
-Yeah I don't know anything about the data. I just yeah, let's just assume the data is is fine.
+00:11:18,640 --> 00:11:22,205
+completely squishes the temperature line into
 
 164
-00:17:53,230 --> 00:17:55,710
-I have no domain knowledge about this. Right.
+00:11:22,333 --> 00:11:26,893
+an almost straight line where the differences can
 
 165
-00:17:55,950 --> 00:18:07,390
-I mean, this is usually when I run workshops for the whatever Danish Cardiovascular Academy or the Danish Bone Research Society or whatever.
+00:11:27,393 --> 00:11:27,953
+no longer be observed.
 
 166
-00:18:07,669 --> 00:18:12,349
-I don't know what I'm looking at. Right. I'm not an expert in whatever, but I know charts, right?
+00:11:30,831 --> 00:11:32,981
+How would you make this better?
 
 167
-00:18:12,789 --> 00:18:18,190
-And so I wouldn't know whether things are comparable or not. But I can see a kind of y axis when I see one.
+00:11:34,323 --> 00:11:35,745
+How would you improve this chart?
 
 168
-00:18:18,589 --> 00:18:20,150
-Right. And I can point it out. Yes.
+00:11:39,390 --> 00:11:43,883
+Yeah, what would you say, Adidas? You could make it dual axis with
 
 169
-00:18:21,069 --> 00:18:31,569
-Um, well, I think it's all three, but I wanted to point out that they don't actually line up to the text like the 1500 and the 999.
+00:11:44,094 --> 00:11:47,197
+units. Again, you could make it like dual axis.
 
 170
-00:18:32,929 --> 00:18:36,249
-So I think it's objectively wrong. And also that they don't show the gridlines.
+00:11:47,246 --> 00:11:51,237
+Dual axis, yeah. And if you look at these kind of charts
 
 171
-00:18:36,889 --> 00:18:42,129
-So the further away the right it is, the more disconnected it can be from the.
+00:11:51,625 --> 00:11:55,000
+online, what do you also see? What do they do on top of that to
 
 172
-00:18:42,369 --> 00:18:47,970
-Yeah. I'm not sure what they made there. Whether it seems that the label aligns with the line, whatever it is.
+00:11:55,081 --> 00:11:58,715
+also make clear that we are looking at 2 very completely
 
 173
-00:18:48,730 --> 00:18:52,130
-Uh, yeah. But yes, the length is not used correctly then.
+00:11:58,796 --> 00:11:59,957
+different things here.
 
 174
-00:18:52,569 --> 00:18:56,250
-Yes. Okay. Yeah. I have not put a ruler to it.
+00:12:08,242 --> 00:12:11,437
+No, one is a bar chart. Yes, exactly. So they use a bar
 
 175
-00:18:56,849 --> 00:19:00,730
-Right. So the thing that I want to point out is the cutoff y axis.
+00:12:11,937 --> 00:12:16,132
+graph for the precipitation, for the rainfall, because again,
 
 176
-00:19:02,250 --> 00:19:15,769
-Now here to remember this in a bar chart or as we like to call these, uh, vertical bar charts, they're often called column charts.
+00:12:16,409 --> 00:12:20,496
+it's extensive, it stacks up, right? It's a certain amount
 
 177
-00:19:16,210 --> 00:19:22,609
-If you nitpicker, uh, you never cut off the y axis.
+00:12:20,561 --> 00:12:24,195
+that you are having. Whereas temperature is not an amount, they leave
 
 178
-00:19:23,250 --> 00:19:27,269
-Never, ever, never. Don't do it as much as you're tempted.
+00:12:24,695 --> 00:12:28,014
+that as a line chart on top of it. Yeah, so that also brings out
 
 179
-00:19:27,710 --> 00:19:32,430
-Don't. Yeah. That's different.
+00:12:28,159 --> 00:12:30,722
+the different nature of these 2 measurements quite nicely.
 
 180
-00:19:35,470 --> 00:19:41,549
-Put a line chart there. You must cut off the y axis.
+00:12:33,210 --> 00:12:34,473
+So, bad visualization.
 
 181
-00:19:43,669 --> 00:19:50,669
-Otherwise, you can basically squish your line into any shape you want by putting it into the scale that you like.
+00:12:37,370 --> 00:12:39,505
+Now on to ugly ones.
 
 182
-00:19:51,269 --> 00:19:55,349
-As you can see here, the rise of global temperatures. There is no rise.
+00:12:42,170 --> 00:12:46,009
+This chart you will see in almost every visualization lecture.
 
 183
-00:19:55,669 --> 00:19:58,429
-If I look at it from a, you know, at the right scale.
+00:12:46,803 --> 00:12:48,472
+So this is of course a bar graph.
 
 184
-00:19:59,149 --> 00:20:12,629
-So, uh, in order to actually make best use of the drawing space you have, uh, you cut off the y axis, appropriate, uh, appropriate values.
+00:12:50,558 --> 00:12:52,062
+Different things that make it ugly.
 
 185
-00:20:13,269 --> 00:20:18,549
-And we're going to discuss in next week's lecture what these values are for lectures.
+00:12:53,532 --> 00:12:58,543
+This is also sometimes called chart junk with
 
 186
-00:20:19,710 --> 00:20:26,609
-Now there's a rule of thumb of how to do that. What about this chart?
+00:12:58,624 --> 00:13:03,394
+all the embellishments and the picturesque,
 
 187
-00:20:28,129 --> 00:20:34,129
-What do you make of it? Just as a background. This is the budget of the CBC.
+00:13:03,475 --> 00:13:05,167
+I guess, framing of the data.
 
 188
-00:20:34,690 --> 00:20:38,529
-The Canadian Broadcasting Company, uh, in two time spends.
+00:13:09,790 --> 00:13:13,270
+You should usually avoid ugly charts except for
 
 189
-00:20:40,250 --> 00:20:43,250
-Uh, and, uh, I guess it shows where their money comes from.
+00:13:13,302 --> 00:13:17,090
+one use case. There is one scenario
 
 190
-00:20:44,569 --> 00:20:49,329
-Some shape or form. I give you a moment.
+00:13:17,106 --> 00:13:20,358
+in which ugly charts outperform all
 
 191
-00:20:53,649 --> 00:21:00,129
-To think this through. Right. Don't just sit there and wait for me to give you the answer.
+00:13:20,551 --> 00:13:24,190
+other charts, and you actually might want to make
 
 192
-00:21:00,609 --> 00:21:05,049
-Imagine you're sitting in the exam right now, and I give you this chart.
+00:13:24,690 --> 00:13:28,558
+your chart a little ugly. And what scenario
 
 193
-00:21:05,409 --> 00:21:09,049
-What would be your first? Oh, my gosh, you can't do that moment.
+00:13:29,058 --> 00:13:30,176
+do you imagine would that be?
 
 194
-00:21:14,369 --> 00:21:17,529
-What would you say? Um, I think that's bad.
+00:13:35,280 --> 00:13:35,898
+What would you say?
 
 195
-00:21:18,730 --> 00:21:24,190
-Should compare each, Criteria with within each letter.
+00:13:37,600 --> 00:13:40,378
+Advertising. Advertising.
 
 196
-00:21:24,470 --> 00:21:27,829
-So just put both of the things together and both of them together.
+00:13:40,493 --> 00:13:44,244
+Advertising. Yeah, why advertising? It's not— this is
 
 197
-00:21:28,149 --> 00:21:33,749
-Again, I'm not a domain expert. I have no idea of whether the combination of the bars makes sense or not.
+00:13:44,358 --> 00:13:47,933
+very specific. I'm thinking more in abstract terms here, but it would— could be
 
 198
-00:21:34,029 --> 00:21:42,750
-I really don't know. But I know about charts. So just from a charting perspective, what makes you go like, oh no they haven't.
+00:13:48,433 --> 00:13:53,224
+an example. So why would you use that in advertising?
 
 199
-00:21:44,829 --> 00:21:51,230
-What would you say? Mm. I noticed that correctly that all things are wrong.
+00:13:54,226 --> 00:13:57,783
+It is attention-grabbing, and as a result of that,
 
 200
-00:21:52,149 --> 00:21:56,709
-Like if you take the first one is the H1 principle and why are they wrong.
+00:14:00,360 --> 00:14:03,994
+uh, it's basically propaganda. You evoke an emotional feeling.
 
 201
-00:21:56,950 --> 00:22:01,470
-What have they done. That's like yes exactly.
+00:14:05,775 --> 00:14:09,881
+It evokes feelings. And what's the
 
 202
-00:22:02,789 --> 00:22:10,910
-So this example is to show you that the cut y axis does not necessarily have to be at the bottom.
+00:14:11,132 --> 00:14:13,346
+result of that?
 
 203
-00:22:12,389 --> 00:22:16,349
-You can also have cases where they cut out an interval in between.
+00:14:13,892 --> 00:14:17,710
+Maybe interaction, have people communicate about
 
 204
-00:22:16,789 --> 00:22:18,029
-And here they cut out a full billion.
+00:14:18,210 --> 00:14:22,106
+this. What's the result of it? Having people engage with the visualization.
 
 205
-00:22:21,730 --> 00:22:34,809
-And I might be a conspiracy theorist, but it just so happens that this cut out budget is from the taxpayers money to make it appear as if,
+00:14:22,603 --> 00:14:26,196
+Exactly. It is memorable. So they have done studies.
 
 206
-00:22:34,970 --> 00:22:41,410
-you know, we are not getting that much tax money. Actually, it's mostly revenues from advertising, etc., right?
+00:14:26,469 --> 00:14:29,517
+Let me see, do I have that here? No, I don't have that. So they
 
 207
-00:22:42,009 --> 00:22:47,450
-When in reality this looks much different.
+00:14:30,017 --> 00:14:33,368
+have done studies with this chart versus the
 
 208
-00:22:49,889 --> 00:22:57,449
-Oh, I usually have. I'll be talking about this I think uh, next uh, next Monday I have a.
+00:14:33,448 --> 00:14:36,579
+plain bar graph. It just shows the data.
 
 209
-00:23:00,129 --> 00:23:03,849
-Two my my big payoff.
+00:14:38,330 --> 00:14:42,266
+And they have shown this chart to 2 different groups of participants.
 
 210
-00:23:07,169 --> 00:23:13,929
-Just in case I missed the big payoff. Um, why do I have that?
+00:14:43,069 --> 00:14:45,722
+And then 2 weeks later, they have asked them back into the lab, and they
 
 211
-00:23:14,569 --> 00:23:18,049
-I talked about this, I really fear. Yeah.
+00:14:46,222 --> 00:14:49,039
+have asked them questions about the chart that they saw 2 weeks ago.
 
 212
-00:23:27,099 --> 00:23:32,059
-Yes. No.
+00:14:49,828 --> 00:14:53,918
+The ones that saw the monster were much better at recollecting
 
 213
-00:23:42,500 --> 00:23:46,700
-So. Yeah. So.
+00:14:54,095 --> 00:14:57,668
+what they saw than those who saw the bar chart that looked like
 
 214
-00:23:50,579 --> 00:23:56,420
-But so that's the chart we just saw. And this is how the internet reacted.
+00:14:58,168 --> 00:14:59,722
+any other bar chart they had seen in their life.
 
 215
-00:23:58,019 --> 00:24:02,980
-Right. So it was actually quite the shitstorm, uh, that hit CPC over this chart.
+00:15:01,127 --> 00:15:04,607
+So, making something that sticks out, it does not have
 
 216
-00:24:05,460 --> 00:24:08,700
-In reality, it should have looked something more like this.
+00:15:05,107 --> 00:15:08,360
+to be pleasant. Yeah, if I ask you about the
 
 217
-00:24:09,939 --> 00:24:19,759
-Um, now. I understand why they have done it, and you might be tempted to do the same.
+00:15:08,860 --> 00:15:12,129
+first slide I showed you, yeah, the ugly chart will be the one that
 
 218
-00:24:20,639 --> 00:24:31,279
-If you run into a similar scenario where you have a bad graph that needs to incorporate rather small values together with rather large values,
+00:15:12,629 --> 00:15:16,347
+you remember at the exam. Yeah, with all the crazy colors
 
 219
-00:24:31,759 --> 00:24:39,559
-because then the large values will completely squish and dwarf the small values, and you can no longer see the differences among these smaller values.
+00:15:16,539 --> 00:15:19,811
+and the 3 fonts and whatnot, because it just stuck out.
 
 220
-00:24:42,000 --> 00:24:46,200
-So that's why they get this. It's still the wrong choice.
+00:15:20,452 --> 00:15:24,830
+Yeah, so there is a usefulness
 
 221
-00:24:47,119 --> 00:24:53,039
-Never cut it because what's the right choice? Here is an option that you can use.
+00:15:24,879 --> 00:15:28,504
+to ugly charts. That cannot be denied. Yeah. So again,
 
 222
-00:24:53,480 --> 00:24:57,599
-Actually make a 3D perspective distortion your friend.
+00:15:29,033 --> 00:15:32,322
+this is not to shun ugly charts. Usually, in most cases, you don't
 
 223
-00:24:58,359 --> 00:25:05,319
-Yeah. So what they have done here instead of cutting the axis, they have basically subdivided the chart in two panels.
+00:15:32,402 --> 00:15:34,825
+want an ugly chart, but in some cases you actually do.
 
 224
-00:25:06,759 --> 00:25:15,420
-They have one panel at the bottom that uses its own scale for the smaller bars, so that you can nicely compare them,
+00:15:35,691 --> 00:15:39,237
+Also, what ugly charts have is that they introduce visual
 
 225
-00:25:16,220 --> 00:25:24,940
-and those that grow out of it are slightly set into the back with a different scale, so that you can also compare them to each other.
+00:15:39,737 --> 00:15:43,632
+difficulties. So you see that the baseline is no longer straight,
 
 226
-00:25:26,220 --> 00:25:33,940
-No reader would try to compare this bar to this bar because it's obvious that they are on different panels.
+00:15:43,969 --> 00:15:47,948
+but slightly curved, which makes it hard to actually
 
 227
-00:25:34,939 --> 00:25:38,059
-Yeah, but still nothing has been hidden away.
+00:15:47,964 --> 00:15:49,793
+read off the values and compare the values.
 
 228
-00:25:38,659 --> 00:25:44,139
-And this would be one option, uh, to use for such a scenario.
+00:15:51,109 --> 00:15:55,134
+As a result, The readers have to spend time
 
 229
-00:25:44,659 --> 00:25:55,259
-Yeah, that's what CBC could have done. Now, just to give you a bit of an idea of how to resolve an issue like this, huh?
+00:15:55,198 --> 00:15:58,726
+on this chart. They have to linger on the chart. Yeah, it's kind of
 
 230
-00:25:56,779 --> 00:26:03,980
-Good. So that was my big picture. Yeah. And this is actually, uh, one of my former students in the summer course.
+00:15:59,226 --> 00:16:02,494
+a finding Waldo effect where you just have to spend time with it
 
 231
-00:26:04,659 --> 00:26:12,519
-He made his own little Python version. Uh, so, uh, if you are tempted to do something similar for your first project.
+00:16:02,994 --> 00:16:07,033
+to make sense of it. And that leaves a larger memory
 
 232
-00:26:13,759 --> 00:26:18,759
-Uh, it's doable. And others have done, uh, have done so before you.
+00:16:07,145 --> 00:16:10,288
+impression than a fleeting glance would ever do.
 
 233
-00:26:20,720 --> 00:26:25,440
-Good. Then let's move back to the actual slideshow that I had here.
+00:16:11,298 --> 00:16:15,163
+Yeah, so sometimes you do not want that automobile
 
 234
-00:26:26,960 --> 00:26:30,799
-Go away. Leave me alone. That's the one I want.
+00:16:15,663 --> 00:16:18,835
+for the mind. You want your readers to take the scenic route.
 
 235
-00:26:31,559 --> 00:26:37,599
-Uh. Good.
+00:16:19,172 --> 00:16:22,535
+So that they actually engage with the content that you have. Of course, you have
 
 236
-00:26:38,599 --> 00:26:46,039
-So next one. Before we talk about this, the.
+00:16:22,551 --> 00:16:25,721
+to make it fun, like putting in monsters or something like that,
 
 237
-00:26:46,679 --> 00:26:51,839
-What is bad about it? Let's just first talk about what kind of, uh, chart we have.
+00:16:27,002 --> 00:16:30,228
+right? Good. Now it's your turn.
 
 238
-00:26:54,279 --> 00:27:06,319
-Who knows what chart we're looking at? The chart?
+00:16:32,040 --> 00:16:33,190
+What do you make of this chart?
 
 239
-00:27:10,339 --> 00:27:13,779
-Its age distribution of the richest people. So what's. What's the.
+00:16:36,119 --> 00:16:38,952
+Ugly, bad, wrong.
 
 240
-00:27:16,220 --> 00:27:22,740
-Bar chart. I was going to say wrong. No, I'm talking about the time of the chart.
+00:16:40,840 --> 00:16:41,426
+What would you say?
 
 241
-00:27:23,139 --> 00:27:26,219
-So? So what's that chart? Histogram. Yes.
+00:16:50,209 --> 00:16:52,266
+More than 2 hands are up here.
 
 242
-00:27:27,779 --> 00:27:31,140
-So this is a histogram. This is not a biography. This is not a column.
+00:16:59,609 --> 00:17:00,929
+Yes, what would you say?
 
 243
-00:27:32,579 --> 00:27:36,460
-Who knows the difference between a column chart and a histogram.
+00:17:04,560 --> 00:17:09,920
+Somewhere between
 
 244
-00:27:38,259 --> 00:27:47,059
-Yeah. What would you say is the difference. Histogram represents the frequency of items in certain intervals on a for a variable.
+00:17:10,275 --> 00:17:13,932
+bad, right? So again, we have a cut of y-axis here
 
 245
-00:27:48,059 --> 00:27:51,140
-So it's always how many of something exists in an interval.
+00:17:14,335 --> 00:17:17,801
+basically to make their product look cheaper,
 
 246
-00:27:53,539 --> 00:27:57,299
-And where the column chart shows you something mapped to length.
+00:17:17,866 --> 00:17:21,430
+right? Theirs is the blue product. The others are the competitors. Their product
 
 247
-00:27:57,899 --> 00:28:04,419
-Like something is twice as long. That's not the distinctive feature.
+00:17:21,558 --> 00:17:24,739
+is already the cheapest, but still
 
 248
-00:28:04,779 --> 00:28:08,880
-I can also have a bar graph that counts numbers of instance.
+00:17:24,932 --> 00:17:29,045
+they could resist of making it appear even cheaper by
 
 249
-00:28:12,720 --> 00:28:18,119
-Yeah. So I can have a bar graph that looks at how many people in the audience have blue eyes.
+00:17:29,545 --> 00:17:33,435
+cutting off the y-axis so that the others in comparison appear much larger than theirs.
 
 250
-00:28:18,480 --> 00:28:23,119
-How many people have, I don't know, red eyes, brown eyes, green eyes.
+00:17:34,818 --> 00:17:38,386
+There's a question or a comment. Yeah. I think
 
 251
-00:28:23,559 --> 00:28:28,039
-Right. There would not be a histogram. That would be a bar graph even though it counts numbers.
+00:17:38,886 --> 00:17:42,249
+it was maybe it's a bad visualization because they come from different
 
 252
-00:28:28,720 --> 00:28:34,680
-So the distinction between them is the following that in a.
+00:17:42,749 --> 00:17:46,129
+size peaks. That's probably— I don't know. I don't
 
 253
-00:28:36,000 --> 00:28:40,880
-So much for that. Uh, this I come prepared.
+00:17:46,629 --> 00:17:50,104
+know anything about what's— yeah, I don't know anything about the data. I just— yeah,
 
 254
-00:28:41,480 --> 00:28:46,279
-Yeah. Uh, the bins have to be equally distanced. That's, uh, just a follow up.
+00:17:50,569 --> 00:17:53,919
+let's just assume the data is fine. I have
 
 255
-00:28:47,959 --> 00:29:01,919
-So the difference between a bar graph and a, uh, a histogram is the following that in a bar graph on this axis you have categorical.
+00:17:53,951 --> 00:17:57,590
+no domain knowledge about this, right? I mean, this is usually when
 
 256
-00:29:06,159 --> 00:29:18,059
-Values. Yeah. Like I said, I like brown, uh, green and so forth in a histogram.
+00:17:57,702 --> 00:18:01,902
+I run workshops for the whatever Danish
 
 257
-00:29:20,699 --> 00:29:26,059
-The x axis is a quantitative.
+00:18:02,030 --> 00:18:06,455
+Cardiovascular Academy or the Danish Bone Research
 
 258
-00:29:30,779 --> 00:29:36,579
-Marriage. And yes, it is. Then, uh, is subdivided in intervals.
+00:18:06,955 --> 00:18:10,254
+Society or whatever. I don't know what I'm looking at, right? I'm not an and
 
 259
-00:29:37,619 --> 00:29:45,779
-Yeah. So you go from, I don't know, maybe h 0 to 10, 10 to 20, 20 to 30, 32, 40, etc..
+00:18:10,302 --> 00:18:13,812
+whatever, but I know charts, right? And so I wouldn't
 
 260
-00:29:48,339 --> 00:29:52,140
-That's the difference between them.
+00:18:14,312 --> 00:18:17,579
+know whether things are comparable or not, but I can see a cutoff y-axis
 
 261
-00:29:53,579 --> 00:29:59,819
-I mean, leads to slightly different, um, I guess constraints for visualizing them.
+00:18:17,675 --> 00:18:20,288
+when I see one, right? And I can point it out. Yes.
 
 262
-00:30:00,579 --> 00:30:07,519
-So for a histogram you usually don't want any gaps between the bars.
+00:18:21,105 --> 00:18:24,407
+Uh, well, I think it's all 3, but I wanted to point
 
 263
-00:30:08,639 --> 00:30:13,799
-Like they have done here. Because where one interval ends, the next interval starts.
+00:18:24,471 --> 00:18:27,965
+out that they don't actually line up to the ticks,
 
 264
-00:30:14,519 --> 00:30:21,359
-There is no gap there. Here you actually want gaps in a histogram.
+00:18:28,254 --> 00:18:32,437
+like the 1,500 and the 999.
 
 265
-00:30:22,319 --> 00:30:29,359
-You cannot reorder the bars. The bars stick in that order that is given by the intervals in a bar graph.
+00:18:33,142 --> 00:18:36,556
+So I think it's objectively wrong. And also that they don't show the grid
 
 266
-00:30:29,759 --> 00:30:37,799
-You freely reorder them alphabetically or by height or whatever you, you know, kind of task you want to support there.
+00:18:36,588 --> 00:18:40,147
+lines, so the further away on the right it is, the more disconnected
 
 267
-00:30:40,759 --> 00:30:44,480
-So that's the difference between them.
+00:18:40,647 --> 00:18:43,898
+it can be from the— yeah, I'm not sure what they made there,
 
 268
-00:30:45,839 --> 00:30:52,640
-Yeah. The chords should be continuous or it's impossible to get in.
+00:18:43,915 --> 00:18:46,987
+whether it seems that the label aligns with the tick line,
 
 269
-00:30:53,480 --> 00:30:58,960
-Yeah. That's uh, now we get into the nitty gritty. Uh, ideally they are continuous.
+00:18:47,634 --> 00:18:51,162
+whatever it is. Yeah, but yes, the length
 
 270
-00:31:00,439 --> 00:31:07,019
-Uh, otherwise you run into issues there. so in the best of all cases, they have continuous.
+00:18:51,194 --> 00:18:55,227
+is not used correctly then. Yes. Okay. Yeah, I have not
 
 271
-00:31:07,500 --> 00:31:14,380
-Otherwise, you have to see how you actually show that in the visualization or deal with it.
+00:18:55,597 --> 00:18:59,037
+put a ruler to it, right? So, the thing that I want to point
 
 272
-00:31:17,379 --> 00:31:21,659
-Good. So this is a histogram even though they have put gaps in between.
+00:18:59,537 --> 00:19:01,114
+out is the cutoff y-axis. Now,
 
 273
-00:31:22,980 --> 00:31:28,579
-And now the question what's the problem with this histogram.
+00:19:06,084 --> 00:19:09,474
+Here, to remember this, in a bar
 
 274
-00:31:31,059 --> 00:31:35,259
-We already have two hands. What would you say.
+00:19:09,538 --> 00:19:13,619
+chart, or as we like to call these vertical
 
 275
-00:31:35,419 --> 00:31:40,619
-What's the problem. Maybe the overlapping ranges between the ranges are overlapping.
+00:19:13,635 --> 00:19:17,116
+bar charts, they are often called column charts if you are a newspaper,
 
 276
-00:31:41,859 --> 00:31:46,619
-Yeah. Okay. Honest mistake that happens. Uh, that's probably not what they have done.
+00:19:18,950 --> 00:19:22,428
+you never cut off the
 
 277
-00:31:46,939 --> 00:31:50,659
-I, at least I hope not. Uh, that's just a labeling issue, right?
+00:19:22,444 --> 00:19:24,940
+y-axis. Never, ever, never.
 
 278
-00:31:50,899 --> 00:31:56,219
-But usually that's what you want, right? Uh h and then it should start with, uh, 4D, etc..
+00:19:25,664 --> 00:19:28,128
+Don't do it. As much as you're tempted, don't.
 
 279
-00:31:57,500 --> 00:32:05,240
-But more egregious than that, putting the entire chart in question is which mistake?
+00:19:32,147 --> 00:19:35,622
+That's different for
 
 280
-00:32:09,759 --> 00:32:16,240
-Exactly. So we have. Don't have a subdivision into intervals that are equidistant.
+00:19:36,122 --> 00:19:39,852
+the line chart. There you
 
 281
-00:32:17,039 --> 00:32:20,599
-So you see here it goes. So here we have nine years in between.
+00:19:39,884 --> 00:19:41,879
+must cut off the y-axis,
 
 282
-00:32:21,039 --> 00:32:30,079
-Here we have nine years in between here we have nine years in between here we have ten years in between ten years, nine years, nine years.
+00:19:43,888 --> 00:19:47,857
+otherwise you can basically squish your line into any shape you want
 
 283
-00:32:30,559 --> 00:32:37,000
-So these intervals aren't on par. You cannot compare these two intervals to the other intervals.
+00:19:48,146 --> 00:19:50,982
+by putting it into the scale that you like.
 
 284
-00:32:37,839 --> 00:32:43,519
-You can compare the other intervals among each other. And you can compare these two intervals among the two of them.
+00:19:51,387 --> 00:19:55,171
+As you can see here, the rise of global temperatures— there is
 
 285
-00:32:44,000 --> 00:32:48,880
-But you cannot compare them because they are the sample of a completely different interval size.
+00:19:55,203 --> 00:19:58,639
+no rise if I look at it from a you know, at the right scale.
 
 286
-00:32:49,839 --> 00:32:55,880
-Yeah. So when you do histograms, you must make sure that you subdivide uniformly.
+00:19:59,426 --> 00:20:02,894
+So, in order to actually make best use
 
 287
-00:32:57,879 --> 00:33:01,539
-And what would be a good subdivision strategy again.
+00:20:03,006 --> 00:20:05,318
+of the drawing space you have,
 
 288
-00:33:01,859 --> 00:33:08,779
-We will be looking at on Monday. So what else do I have here?
+00:20:06,378 --> 00:20:11,934
+you cut off the y-axis at
 
 289
-00:33:09,139 --> 00:33:14,899
-I love this talking about Apple sales pitches. This one is hard to catch.
+00:20:12,434 --> 00:20:16,092
+appropriate values. And we're going to discuss in next week's Monday
 
 290
-00:33:16,819 --> 00:33:31,539
-But there is one warning sign. Which warning sign might tell you that this chart may not be entirely truthful?
+00:20:16,592 --> 00:20:19,095
+lecture what these values are for line charts.
 
 291
-00:33:34,179 --> 00:33:39,819
-What would you say? This right here can be a stylistic choice.
+00:20:19,159 --> 00:20:22,178
+Yeah, there's a rule of thumb of how to do that.
 
 292
-00:33:40,259 --> 00:33:43,460
-No, that's not the issue in the back.
+00:20:26,036 --> 00:20:28,880
+What about this chart? What do you make of that?
 
 293
-00:33:45,459 --> 00:33:52,939
-Yes, exactly. So whenever you see something that says cumulative, you need to be very, very.
+00:20:30,060 --> 00:20:33,519
+Just as a background, this is the budget of
 
 294
-00:33:54,059 --> 00:33:59,279
-Because that is where the salespeople really like to make a curve that looks like this, right?
+00:20:33,600 --> 00:20:36,599
+the CBC, the Canadian Broadcasting Company,
 
 295
-00:33:59,599 --> 00:34:02,960
-Like how they would like their stock price to look. Right?
+00:20:37,750 --> 00:20:41,550
+in 2 time spans, and I
 
 296
-00:34:04,039 --> 00:34:10,920
-That's a trick. You can almost make any kind of data look that way if you just accumulate things.
+00:20:41,599 --> 00:20:45,227
+guess it shows where their money comes from in some shape
 
 297
-00:34:11,239 --> 00:34:14,360
-And this is what they have done. And here's the actual data underneath.
+00:20:45,243 --> 00:20:45,648
+or form.
 
 298
-00:34:15,719 --> 00:34:20,440
-So here are the quarterly iPad sales as they should have been shown.
+00:20:48,753 --> 00:20:53,864
+I give you a moment to
 
 299
-00:34:21,400 --> 00:34:25,119
-You can clearly see that the last two quarters weren't that great.
+00:20:54,140 --> 00:20:56,631
+think this through, right?
 
 300
-00:34:26,039 --> 00:34:35,480
-And then you can see when you add up these bars where you land and you see that they don't even match the curve that apple put out there.
+00:20:58,078 --> 00:21:02,448
+Don't just sit there and wait for me to give you the answer. Imagine you're
 
 301
-00:34:37,199 --> 00:34:46,599
-Yeah. So whenever someone throws a cumulative chart that you will be extremely cautious, they are likely to [INAUDIBLE] you.
+00:21:02,496 --> 00:21:05,372
+sitting in the exam right now, and I give you this chart.
 
 302
-00:34:57,860 --> 00:35:03,539
-So this is a variation of the problem of the cut y axis.
+00:21:05,551 --> 00:21:09,267
+What would be your first, oh my gosh, you can't do that moment?
 
 303
-00:35:06,579 --> 00:35:13,980
-And. The question for you here now is why do you think have they cut the y axis.
+00:21:14,457 --> 00:21:18,078
+What would you say? I think that's bad.
 
 304
-00:35:16,739 --> 00:35:22,980
-Here it's not because you have values that are like on different scales like we had before, etc..
+00:21:18,783 --> 00:21:23,591
+Should compare each criteria
 
 305
-00:35:23,579 --> 00:35:29,739
-Why do you think they have cut the y axis? Yeah. The difference is actually that big.
+00:21:24,091 --> 00:21:27,277
+within each other. So just put both of the things together and both
 
 306
-00:35:30,500 --> 00:35:36,260
-I don't know how to tell the difference. Yeah. Okay. You. But but that's like there is a visual reason why they have done that.
+00:21:27,293 --> 00:21:31,139
+of them again. I'm not a domain expert. I have no idea
 
 307
-00:35:38,980 --> 00:35:46,019
-What would you say? Because area scales quadratically. So they want to make the small areas of the square root.
+00:21:31,639 --> 00:21:35,289
+of whether the combination of the bars makes sense or not. I really don't know,
 
 308
-00:35:46,739 --> 00:35:51,420
-Yes. Smaller. Exactly. So the reason is that these aren't bars.
+00:21:35,305 --> 00:21:39,151
+but I know about charts. So just from a charting perspective,
 
 309
-00:35:52,179 --> 00:35:58,639
-These are icons. So as they make them longer, these icons also grow in width.
+00:21:40,231 --> 00:21:43,103
+What makes you go like, oh no, they haven't?
 
 310
-00:35:59,960 --> 00:36:08,199
-And that becomes a problem real quickly. Yeah, because they just grow out of bounds.
+00:21:45,040 --> 00:21:48,899
+What would you say? I noticed
 
 311
-00:36:11,480 --> 00:36:16,000
-And this is not something that is like an isolated occurrence.
+00:21:49,156 --> 00:21:52,530
+that correctly that all things are wrong. Like if
 
 312
-00:36:16,759 --> 00:36:28,119
-Right. You can see this all over the web. Uh, that you have these these cut y axis where the feed started, uh, I guess, uh,
+00:21:53,030 --> 00:21:56,706
+you say the first one is the H1 principle. And why are they
 
 313
-00:36:28,799 --> 00:36:35,919
-four nine here at, uh, one foot or here a little below three foot or whatever they have done here.
+00:21:57,206 --> 00:21:59,912
+wrong? What have they done? Like, yes,
 
 314
-00:36:36,079 --> 00:36:40,920
-I have no idea. Right. It's it's complete garbage. But that's just the actual people.
+00:22:00,680 --> 00:22:05,880
+exactly. So this
 
 315
-00:36:41,400 --> 00:36:46,920
-Like, that's actually George Floyd and the guy. Yeah, but they are not standing in front of the scale, right?
+00:22:06,380 --> 00:22:09,995
+example is to show you that a cut y-axis does not necessarily
 
 316
-00:36:47,239 --> 00:36:50,880
-This is a photo montage, and they have fudged up a scale in the back end.
+00:22:10,093 --> 00:22:14,279
+have to be at the bottom. You can also have cases
 
 317
-00:36:52,799 --> 00:36:57,019
-That's the problem. So here's the issue.
+00:22:14,392 --> 00:22:17,769
+where they cut out an interval in between, and here they cut out a
 
 318
-00:36:59,819 --> 00:37:03,779
-If you use the icons, it is not the right way to scale them.
+00:22:18,269 --> 00:22:18,415
+full billion.
 
 319
-00:37:05,219 --> 00:37:10,260
-You usually want to use something like this which we sometimes call isotype.
+00:22:21,959 --> 00:22:26,024
+And I might be a conspiracy theorist,
 
 320
-00:37:10,980 --> 00:37:17,460
-So you use repetitions of the same icon and stack them up so that you avoid this issue,
+00:22:26,348 --> 00:22:31,025
+but it just so happens that this cutout is from
 
 321
-00:37:18,139 --> 00:37:25,300
-that you actually cover the area of nine times of these little icons instead of three times, which is the visual impression that you need.
+00:22:31,315 --> 00:22:34,965
+the taxpayers' money to make it appear as if,
 
 322
-00:37:32,940 --> 00:37:37,900
-There are a couple of further pointers in case you're interested to read up on this.
+00:22:34,998 --> 00:22:39,539
+you know, we are not getting that much tax money. Actually, it's mostly revenues
 
 323
-00:37:38,339 --> 00:37:44,739
-Practice this yourself. Uh, I strongly recommend this Dodge WTF tumbler.
+00:22:39,604 --> 00:22:43,343
+from advertising, etc., right? When in reality,
 
 324
-00:37:45,219 --> 00:37:50,659
-It's no longer been updated, unfortunately, but it has been a good resource for many years.
+00:22:45,172 --> 00:22:47,795
+this looks much different.
 
 325
-00:37:51,789 --> 00:37:57,349
-Uh, the data is ugly, is still very much, uh, out there and has some very nice,
+00:22:49,964 --> 00:22:53,461
+Oh, I usually have— I'll be talking
 
 326
-00:37:57,869 --> 00:38:01,710
-uh, figures, some of which you're going to see in the second half of this session.
+00:22:53,961 --> 00:22:57,607
+about this, I think, next Monday. I have a
 
 327
-00:38:03,069 --> 00:38:06,109
-Uh, there is a wonderful online course calling [INAUDIBLE].
+00:23:00,126 --> 00:23:03,912
+See my big
 
 328
-00:38:06,869 --> 00:38:13,789
-We also had a book out, uh, they have YouTube videos, short YouTube videos.
+00:23:03,928 --> 00:23:04,381
+payoff.
 
 329
-00:38:14,069 --> 00:38:18,469
-I'm going to show you one in just a moment. Uh, and they have one chapter on visualizations.
+00:23:07,247 --> 00:23:11,763
+Just in case I missed the big payoff, let me just— that would—
 
 330
-00:38:19,230 --> 00:38:23,789
-They also have other chapters, like How to Live with Big Data and how to Lie with statistics.
+00:23:12,263 --> 00:23:15,780
+where do I have that? I talked about
 
 331
-00:38:24,750 --> 00:38:35,309
-How to resolve it is very well done. Uh, if you don't want to get [INAUDIBLE], then you should take a look at these, uh, little videos.
+00:23:16,070 --> 00:23:16,785
+the cyberling fear.
 
 332
-00:38:36,029 --> 00:38:40,669
-Very, very helpful. A couple of blog articles.
+00:23:27,201 --> 00:23:27,475
+Yes.
 
 333
-00:38:42,029 --> 00:38:50,689
-Uh, and here are two, I guess, uh, links to overviews of possible mistakes more than I could cover.
+00:23:50,675 --> 00:23:54,010
+But so that's the chart we just saw, and this
 
 334
-00:38:51,049 --> 00:38:58,089
-Here. We will make our own list of mistakes in the second half of the semester, once we have seen a few more examples,
+00:23:54,204 --> 00:23:57,040
+is how the internet reacted,
 
 335
-00:38:59,889 --> 00:39:08,690
-and so that you also have a good list of, I don't know, 20 or 30 different things that usually could look out for in a in a visualization.
+00:23:58,190 --> 00:24:01,645
+right? So it was actually quite the shitstorm that
 
 336
-00:39:10,449 --> 00:39:15,650
-So before the break, let's take a look at this video.
+00:24:01,693 --> 00:24:03,324
+hit CBC over this chart.
 
 337
-00:39:16,009 --> 00:39:20,009
-And for this video, um, let's see how that works.
+00:24:05,566 --> 00:24:08,919
+In reality, it should have looked something more like this. Now,
 
 338
-00:39:32,809 --> 00:39:37,730
-There's another kind of [INAUDIBLE] that's closely related that I think deserves its own term.
+00:24:15,197 --> 00:24:18,724
+I understand why they have done it, and you might be
 
 339
-00:39:38,170 --> 00:39:41,010
-And this is what I've dubbed glass slippers.
+00:24:19,224 --> 00:24:22,587
+tempted to do the same if you run into a similar
 
 340
-00:39:41,609 --> 00:39:51,549
-So if you guys remember the the the fairy tale Cinderella in Cinderella, The there's this glass slipper that that fits on Cinderella.
+00:24:23,087 --> 00:24:26,884
+scenario where you have a bar graph that needs to incorporate
 
 341
-00:39:52,309 --> 00:39:55,469
-And and the prince wants to find Cinderella.
+00:24:27,333 --> 00:24:31,212
+rather small values together with rather large
 
 342
-00:39:56,029 --> 00:40:01,509
-And so he's going to marry whoever can fit her foot into this glass, um, slipper.
+00:24:31,324 --> 00:24:35,156
+values, because then the large values will completely squish and
 
 343
-00:40:02,150 --> 00:40:06,190
-So he goes around and he goes to the two evil,
+00:24:35,236 --> 00:24:39,115
+dwarf the small values, and you can no longer see the differences among these
 
 344
-00:40:06,630 --> 00:40:11,389
-where he sends people to the two evil stepsisters and the evil stepsisters in not in the Disney version,
+00:24:39,615 --> 00:24:42,947
+smaller values. So that's why they
 
 345
-00:40:11,630 --> 00:40:16,869
-but in the real version of the of the fairy tale, the two evil stepsisters actually mutilate their feet.
+00:24:43,012 --> 00:24:46,316
+cut this. It's still the wrong choice.
 
 346
-00:40:17,069 --> 00:40:21,869
-They cut off their toes, they cut off their heels and try to jam their bloody feet into this glass slipper.
+00:24:47,283 --> 00:24:50,958
+Never cut it. Because what's the right choice? Here is an
 
 347
-00:40:22,269 --> 00:40:28,110
-The plan fails because it's made of glass. I don't think that's in the original, but it's it is certainly, certainly a problem.
+00:24:51,539 --> 00:24:55,783
+option that you can use. Actually make 3D
 
 348
-00:40:29,309 --> 00:40:34,030
-And they're not able to to marry the prince and then eventually everything ends happy.
+00:24:55,993 --> 00:24:59,591
+perspective distortion your friend. Yeah, so what they have done
 
 349
-00:40:34,269 --> 00:40:39,550
-If I remember right. Um, this can happen with data visualization as well.
+00:24:59,623 --> 00:25:04,437
+here, instead of cutting the axis, they have basically subdivided
 
 350
-00:40:39,949 --> 00:40:47,170
-There are some really beautiful structures for visualizing very specific types of information, such as these.
+00:25:04,937 --> 00:25:09,308
+the chart in 2 panels. We have one panel at the bottom that
 
 351
-00:40:49,009 --> 00:40:54,969
-Uh, but they can be misused. People can try to shoehorn other kinds of data into those structures.
+00:25:09,808 --> 00:25:13,419
+uses its own scale for the smaller
 
 352
-00:40:55,650 --> 00:41:07,210
-So we have a periodic table. Dmitri Mendeleev beautiful design that sort of manages to integrate a large number of facts surrounding the nature of,
+00:25:13,919 --> 00:25:17,162
+bars so that you can nicely compare them. And those
 
 353
-00:41:07,609 --> 00:41:11,569
-of chemical elements and their interactions with one another and their structure.
+00:25:17,660 --> 00:25:21,049
+that grow out of it are slightly set into the
 
 354
-00:41:12,650 --> 00:41:18,010
-Um, we've got subway maps that are sort of beautiful examples of, of data design that highlight and,
+00:25:21,549 --> 00:25:25,209
+back with a different scale so that you can also compare them to each other.
 
 355
-00:41:19,049 --> 00:41:22,929
-and, and simplify the important information that they want to convey.
+00:25:26,349 --> 00:25:30,220
+No reader would try to compare this
 
 356
-00:41:23,809 --> 00:41:28,929
-We have Venn diagrams that have this very technical representation where you've got, you know, if you have a,
+00:25:30,268 --> 00:25:33,705
+bar to this bar because it's obvious that they are on
 
 357
-00:41:29,130 --> 00:41:36,010
-B, C, D, e, then each of these overlaps corresponds to an overlap of certain um, of certain segments.
+00:25:33,722 --> 00:25:37,318
+different panels. Yeah, but still nothing
 
 358
-00:41:36,849 --> 00:41:39,929
-Um, and then since this is a biology class, I'm going to throw in a phylogeny.
+00:25:37,367 --> 00:25:42,204
+has been hidden away, and this would be one option to
 
 359
-00:41:40,489 --> 00:41:47,710
-These are these are beautiful data visualizations that that help us understand the relationships, the evolutionary relationships among species.
+00:25:42,704 --> 00:25:46,331
+use for such a scenario. Yeah, that's what CBC
 
 360
-00:41:48,469 --> 00:41:52,989
-The problem comes that these are so beautiful and they're kind of cool, and designers want to be kind of clever,
+00:25:46,428 --> 00:25:49,535
+could have done. Yeah, just to give you
 
 361
-00:41:53,389 --> 00:41:56,349
-and so they take data that have nothing to do with these underlying structures,
+00:25:50,035 --> 00:25:53,428
+a bit of an idea of how to resolve an issue like this.
 
 362
-00:41:56,750 --> 00:42:00,349
-and they try to shoehorn it in to these structures, and it just plain doesn't fit.
+00:25:56,843 --> 00:26:00,288
+Good. So that was my big payoff. And this is
 
 363
-00:42:00,589 --> 00:42:04,749
-And you get [INAUDIBLE]. This is what I call a glass slipper.
+00:26:00,417 --> 00:26:04,229
+actually one of my former students, in the summer course.
 
 364
-00:42:05,150 --> 00:42:10,230
-So let me give you an example. Here's the periodic table of data science and a periodic table.
+00:26:04,683 --> 00:26:07,165
+He made his own little Python version.
 
 365
-00:42:10,469 --> 00:42:13,750
-There's a periodic table of everything because everyone tries to put these things together.
+00:26:08,346 --> 00:26:12,551
+So if you are tempted to do something similar for your course
 
 366
-00:42:14,069 --> 00:42:19,269
-I don't understand it because none of the none of the fundamental relationships that are there in the periodic table are reflected here.
+00:26:13,051 --> 00:26:18,280
+project, it's doable and others have done
 
 367
-00:42:19,670 --> 00:42:21,070
-If we zoom in, we've got different categories.
+00:26:18,780 --> 00:26:21,062
+so before you. Good,
 
 368
-00:42:22,190 --> 00:42:28,429
-We've got courses and bootcamps and conferences, and we represent everything by two letters, because that's what you do in the periodic table.
+00:26:21,744 --> 00:26:25,461
+then let's move back to the actual slideshow that I had
 
 369
-00:42:28,869 --> 00:42:35,389
-And, and and it's just pure garbage. It's just sort of a list that's been assembled in some kind of nonsense fashion.
+00:26:25,477 --> 00:26:28,853
+here. Go away. Leave me alone.
 
 370
-00:42:37,589 --> 00:42:43,009
-There's there's no rhyme or reason to the fit of these data to a periodic table.
+00:26:29,929 --> 00:26:31,104
+That's the one I want.
 
 371
-00:42:43,369 --> 00:42:47,849
-It's a glass slipper. Subway maps. Everyone loves subway maps.
+00:26:37,709 --> 00:26:40,112
+Good. So next one.
 
 372
-00:42:48,130 --> 00:42:51,690
-So here's a subway map of Microsoft's acquisitions and investments.
+00:26:43,283 --> 00:26:46,998
+Before we talk about this, the— what is
 
 373
-00:42:52,329 --> 00:42:59,329
-And so we can zoom in again. And we see, I guess the lines correspond to different technology domains or something like that.
+00:26:47,096 --> 00:26:50,535
+bad about it, let's just first talk about what kind
 
 374
-00:42:59,690 --> 00:43:02,769
-I'm not sure whether they're ordered in any sequence whatsoever.
+00:26:50,600 --> 00:26:52,076
+of chart we have.
 
 375
-00:43:03,769 --> 00:43:12,250
-I suppose if something lands in two technology domains, that's one of these, you know, places where two stops merge, but ultimately a subway map.
+00:26:54,335 --> 00:26:55,672
+Who knows what chart we're looking at?
 
 376
-00:43:12,769 --> 00:43:18,929
-What's beautiful about a subway map is that the layout on the on the map represents a layout in physical space of the city.
+00:27:06,317 --> 00:27:10,095
+Column chart.
 
 377
-00:43:19,489 --> 00:43:21,409
-There's no parallel physical space here.
+00:27:11,116 --> 00:27:14,440
+Age distribution of the richest people. So what's, what's the chart type?
 
 378
-00:43:21,849 --> 00:43:28,929
-Even if these threads are in some way consistent, it actually makes sense to sort things that way, even if these overlaps are real,
+00:27:16,460 --> 00:27:18,890
+Bar chart. Oh, I was going to say wrong.
 
 379
-00:43:29,329 --> 00:43:35,969
-even if these are ordered in some meaningful way, we still don't have data that should be arranged as a subway map.
+00:27:20,513 --> 00:27:24,137
+No, I'm talking about the type of the chart. So what's that
 
 380
-00:43:36,329 --> 00:43:39,650
-What does that curve mean? It doesn't correspond to anything.
+00:27:24,637 --> 00:27:26,037
+chart? Histogram.
 
 381
-00:43:41,150 --> 00:43:45,829
-What's this river? It's a it's a glass slipper.
+00:27:27,706 --> 00:27:31,093
+Yes. So this is a histogram. This is not a bar graph. This is not
 
 382
-00:43:47,869 --> 00:43:52,110
-This one's amazing. This is the internet marketing tree.
+00:27:31,593 --> 00:27:35,351
+a column chart. Who knows the difference between a column
 
 383
-00:43:52,629 --> 00:43:57,749
-This is a bifurcating tree. Like a phylogeny. It looks like an unrooted phylogeny for the biologists here.
+00:27:35,367 --> 00:27:38,773
+chart and a histogram? Yeah, what would
 
 384
-00:43:59,190 --> 00:44:02,710
-It's not at all clear what this thing means. So look at this. Here's strategy and strategies.
+00:27:39,273 --> 00:27:42,793
+you say is the difference? Histogram represents, uh, the frequency of
 
 385
-00:44:03,269 --> 00:44:07,750
-Nearest relatives the clade of convert and multiply. And the clade of engage and attract.
+00:27:43,293 --> 00:27:46,701
+items in certain intervals. On a—
 
 386
-00:44:09,949 --> 00:44:14,989
-Now it's interesting that those are kind of more related to strategy than to branding.
+00:27:46,831 --> 00:27:50,223
+for a variable. So it's always how many of something
 
 387
-00:44:15,469 --> 00:44:18,389
-And that multiply is more related to convert than engages, to attract,
+00:27:50,255 --> 00:27:51,716
+exists in an interval,
 
 388
-00:44:18,750 --> 00:44:23,190
-and in fact convert and multiply are more closely related to strategy than engage in attractor related to strategy.
+00:27:53,557 --> 00:27:57,758
+and where the column chart shows you something mapped to length,
 
 389
-00:44:23,909 --> 00:44:26,909
-I wouldn't have known any of that. And the reason I wouldn't have known is because it's [INAUDIBLE].
+00:27:57,953 --> 00:27:59,462
+like something is twice as long.
 
 390
-00:44:27,629 --> 00:44:32,789
-Somebody just made it up. This structure doesn't match the data.
+00:28:02,879 --> 00:28:07,183
+That's not the distinctive feature. I can also have a bar
 
 391
-00:44:33,309 --> 00:44:38,349
-They've shoehorned a bunch of words that they like onto an elegant data structure, and they end up with a glass slipper.
+00:28:07,683 --> 00:28:09,035
+graph that counts numbers of instances.
 
 392
-00:44:41,889 --> 00:44:46,329
-Venn diagrams deserve their own category all to themselves. So let's look at this.
+00:28:12,316 --> 00:28:15,742
+Yeah, so I can have a bar graph that looks
 
 393
-00:44:46,529 --> 00:44:52,449
-This is some kind of business diagram. And we've got some important things product excellence, effective branding and promotional focus.
+00:28:15,790 --> 00:28:19,233
+at how many people in the audience have blue eyes, how many people
 
 394
-00:44:52,889 --> 00:44:57,610
-And and at their intersection, industry leadership and revenue growth and demand generation when it all comes together.
+00:28:19,733 --> 00:28:23,419
+have, I don't know, red eyes, brown eyes, green eyes,
 
 395
-00:44:59,929 --> 00:45:04,090
-Profit. Okay. So that's that sounds nice I like it.
+00:28:23,614 --> 00:28:27,112
+right? That would not be a histogram. That would be a bar graph, even though
 
 396
-00:45:04,369 --> 00:45:11,489
-But but let's look at this. So why is revenue generation include promotional focus and product excellence but is independent of effective branding.
+00:28:27,177 --> 00:28:31,095
+it counts numbers. So the
 
 397
-00:45:11,929 --> 00:45:16,570
-And why does demand generation have to do with effective branding and promotional focus, but nothing to do with product excellence?
+00:28:31,595 --> 00:28:36,338
+distinction between them is the following, that in a— so
 
 398
-00:45:17,049 --> 00:45:20,369
-And why is profit a different category than all the other things that we're displaying up here?
+00:28:36,838 --> 00:28:40,532
+much for that. Uh, yes, I come
 
 399
-00:45:20,969 --> 00:45:24,050
-This is [INAUDIBLE]. This is just data [INAUDIBLE] being put, put together.
+00:28:40,548 --> 00:28:44,431
+prepared. Yeah, uh, the bins have to be equally distanced.
 
 400
-00:45:24,609 --> 00:45:30,089
-You're taking a form that means something, and they're putting data into that form without respecting that meaning.
+00:28:44,769 --> 00:28:46,509
+So that's just a follow-up.
 
 401
-00:45:31,449 --> 00:45:35,690
-Here's another one. This is the spectrum of user experience. And it's very pretty.
+00:28:48,448 --> 00:28:52,268
+So the difference between a bar graph and
 
 402
-00:45:36,009 --> 00:45:39,829
-And there's lots of nice words on it, like business analytics and visual design development and prototyping.
+00:28:52,849 --> 00:28:56,443
+a histogram is the following, that in a bar
 
 403
-00:45:40,509 --> 00:45:45,269
-And we can zoom in and we see user experience at the center and style guide and information design.
+00:28:56,540 --> 00:29:00,929
+graph on this axis you
 
 404
-00:45:45,629 --> 00:45:46,949
-And you try to figure how it all fits together.
+00:29:00,945 --> 00:29:04,798
+have categorical
 
 405
-00:45:47,429 --> 00:45:53,389
-And there seems to be no rhyme or reason to any of the arrangements, let alone to the meanings of these overlaps.
+00:29:07,614 --> 00:29:11,346
+values. Yeah, like I said, I can write
 
 406
-00:45:54,230 --> 00:46:03,750
-Another glass slipper. At the start of the class, I talked about how bad about how [INAUDIBLE] sort of reaches its apogee in the political sphere.
+00:29:12,089 --> 00:29:15,433
+brown, green,
 
 407
-00:46:04,269 --> 00:46:07,550
-Certainly true with Venn diagrams, they're used for just absolute garbage.
+00:29:16,209 --> 00:29:18,827
+and so forth. In a histogram,
 
 408
-00:46:08,190 --> 00:46:12,710
-This is something that that Mitt Romney put together or Mitt Romney's campaign put together.
+00:29:20,750 --> 00:29:25,638
+the x-axis is a
 
 409
-00:46:13,150 --> 00:46:17,349
-And and he says as a candidate, this is a middle class promise gap unemployment.
+00:29:26,156 --> 00:29:31,220
+quantitative values.
 
 410
-00:46:18,150 --> 00:46:23,550
-As a candidate, Barack Obama promised that they were going to lower the unemployment rate.
+00:29:31,767 --> 00:29:36,401
+And yes, it is then subdivided
 
 411
-00:46:24,309 --> 00:46:31,030
-Then then there's this result over here, which is the current employment unemployment rate, which is higher than what they were going to lower it to.
+00:29:36,433 --> 00:29:39,474
+in intervals. Yeah, so you go from, I don't know,
 
 412
-00:46:31,269 --> 00:46:41,250
-And then there's this gap here of 8.4 4 million fewer jobs, but these bear no relationship to a pair of overlapping things.
+00:29:39,490 --> 00:29:42,997
+maybe age 0 to 10, 10 to 20,
 
 413
-00:46:41,650 --> 00:46:48,050
-These are just three claims that have been pasted into the American the visa logo Mastercard logo.
+00:29:43,255 --> 00:29:46,247
+20 to 30, 30 to 40, etc.
 
 414
-00:46:48,489 --> 00:46:56,849
-These are three claims that have been pasted into the Mastercard logo. Um, in order to make them look kind of data graphics.
+00:29:48,418 --> 00:29:52,034
+That's the difference between
 
 415
-00:46:58,210 --> 00:47:03,289
-Trustworthy. Right. A duck. Now, I don't want you to think I'm picking on the right.
+00:29:52,534 --> 00:29:57,628
+them, and it leads to slightly different
 
 416
-00:47:04,129 --> 00:47:04,489
-Here's Hillary.
+00:29:57,943 --> 00:29:59,956
+I guess, constraints for visualizing them.
 
 417
-00:47:05,609 --> 00:47:14,729
-Hillary tweeted this out earlier last year, and so she's trying to make the point that, hey, look, most Americans support background checks.
+00:30:00,761 --> 00:30:04,272
+So for a histogram, you usually
 
 418
-00:47:15,089 --> 00:47:18,409
-And so we should get on it and have background checks for guns.
+00:30:04,384 --> 00:30:08,902
+don't want any gaps between the bars like
 
 419
-00:47:18,730 --> 00:47:22,929
-And so she puts out a nice Venn diagram and she says, look here's 90% of Americans.
+00:30:08,950 --> 00:30:12,388
+they have done here, because where one interval ends,
 
 420
-00:47:23,849 --> 00:47:29,969
-Here's 83% of gun owners. And then somehow their intersection is support supports universal background checks, which makes no sense.
+00:30:12,983 --> 00:30:15,636
+the next interval starts. There is no gap there.
 
 421
-00:47:30,289 --> 00:47:35,829
-And then I'd like to know if the majority of these 83% of gun owners aren't Americans because they're not in that.
+00:30:16,669 --> 00:30:21,287
+Here you actually want gaps in
 
 422
-00:47:38,389 --> 00:47:42,230
-Another duck, another disaster. And I'll finish with this one.
+00:30:21,787 --> 00:30:25,499
+a histogram. You cannot reorder the bars. The bars stay
 
 423
-00:47:42,349 --> 00:47:45,389
-I really have enjoyed collaborating with Thomson Reuters over the years,
+00:30:25,888 --> 00:30:29,345
+in that order that is given by the intervals. In a bar
 
 424
-00:47:45,829 --> 00:47:56,389
-but either their graphic designer doesn't understand how Venn diagrams work, or this person was having a bit too honest of a day.
+00:30:29,845 --> 00:30:33,735
+graph, you freely reorder them alphabetically or
 
 425
-00:48:06,949 --> 00:48:15,909
-Um, let's take a break. Let me first one and here actually look at 1:20.
+00:30:33,784 --> 00:30:36,995
+by height or whatever, you, you know, kind of task
 
 426
-00:48:17,670 --> 00:48:23,670
-Things are actually more tricky than I let on in the first part of today's session.
+00:30:37,495 --> 00:30:37,980
+you want to support there.
 
 427
-00:48:24,109 --> 00:48:28,509
-And I want to show you a few ways in which things can get more tricky.
+00:30:40,887 --> 00:30:44,488
+So that's the difference between
 
 428
-00:48:29,389 --> 00:48:37,090
-So here, for example, we have two charts. And these two charts are.
+00:30:44,537 --> 00:30:46,175
+them. Yeah.
 
 429
-00:48:37,809 --> 00:48:41,369
-But then there's really nothing to criticize about them.
+00:30:48,220 --> 00:30:51,845
+Should the course values be continuous, or is it possible
 
 430
-00:48:43,210 --> 00:48:51,130
-Extremely well done. Short. They actually show the same data, only that they show the opposite sides of the metal.
+00:30:52,345 --> 00:30:56,032
+for them to have gaps in them? Yeah, that's— now we get into the
 
 431
-00:48:51,489 --> 00:48:55,610
-These this chart here shows the proportion of immigrants over time.
+00:30:56,096 --> 00:30:59,673
+nitty-gritty. Ideally, they are continuous,
 
 432
-00:48:55,929 --> 00:48:59,130
-And this chart shows the proportion of non immigrants at the time.
+00:31:01,165 --> 00:31:04,534
+otherwise you run into issues there. So,
 
 433
-00:49:00,650 --> 00:49:11,610
-They add up to 100%. All is good. Depending on which of these two valid charts you choose, you can support a very different narrative.
+00:31:05,336 --> 00:31:09,426
+in the best of all cases, they are continuous, otherwise you have to see
 
 434
-00:49:13,690 --> 00:49:23,409
-Whatever we want to do with this chart. Right. So, uh, you can say, okay, you know, immigrants on the rise, or you can say, you know, look at this.
+00:31:10,068 --> 00:31:13,918
+how you actually show that in the visualization
 
 435
-00:49:24,049 --> 00:49:29,869
-How steady things. So that's something to be aware of.
+00:31:14,418 --> 00:31:17,710
+or deal with it. Good.
 
 436
-00:49:30,469 --> 00:49:37,150
-Not necessarily. If someone wants to nudge you in a particular direction of interpretation, of interpreting the data.
+00:31:18,321 --> 00:31:21,618
+So this is a histogram, even though they have put gaps in
 
 437
-00:49:38,190 --> 00:49:43,309
-They don't necessarily have to, uh, kind of fool you.
+00:31:21,683 --> 00:31:24,915
+between. And now the question,
 
 438
-00:49:43,909 --> 00:49:47,869
-It's just by making this editorial choice of which side of the data to show.
+00:31:26,631 --> 00:31:29,166
+what's the problem with this histogram?
 
 439
-00:49:49,389 --> 00:49:56,829
-They transport a very different message. But it gets even more complicated than this.
+00:31:31,223 --> 00:31:33,123
+We already have a few hands.
 
 440
-00:49:58,469 --> 00:49:59,230
-So there have been studies.
+00:31:34,830 --> 00:31:38,438
+What would you say? What's the problem? Maybe the overlapping ranges between—
 
 441
-00:50:02,109 --> 00:50:09,989
-Two groups of participants were shown this visualization, and they were asked how well they think this cluster, these two clusters are separated.
+00:31:39,597 --> 00:31:43,804
+the ranges are overlapping. Yeah, okay, honest mistake.
 
 442
-00:50:11,989 --> 00:50:20,550
-What these two groups didn't know is that one of these groups were given the same question for these two clusters up front.
+00:31:43,885 --> 00:31:45,149
+That happens. That's probably not what they have done.
 
 443
-00:50:21,629 --> 00:50:31,689
-The other group was given the same question for these two clusters, depending on which of the two clusters they saw.
+00:31:47,407 --> 00:31:50,869
+At least I hope not. That's just a labeling issue, right?
 
 444
-00:50:31,969 --> 00:50:40,489
-First, they gave a very different, statistically significant, different answer to how well they thought these two clusters are separated.
+00:31:50,965 --> 00:31:54,668
+But usually that's what you want, right? Age, and then
 
 445
-00:50:40,969 --> 00:50:51,409
-Those who had seen this cluster first, they ranked the separation lower, significantly lower than those who saw this cluster first.
+00:31:55,168 --> 00:31:58,867
+it should start with 40, etc. But more
 
 446
-00:50:52,969 --> 00:50:56,489
-This is a cognitive bias known as priming or anchoring.
+00:31:59,367 --> 00:32:02,773
+egregious than that, putting the entire chart in
 
 447
-00:50:57,409 --> 00:51:07,050
-And again, that has nothing to do with the visualization being designed in a wrong way or in a in a way that is there to manipulate you.
+00:32:02,886 --> 00:32:05,889
+question, is which mistake?
 
 448
-00:51:07,609 --> 00:51:15,169
-But of course, you know, nudge the interpretation in one way or the other, depending on what we do first.
+00:32:09,803 --> 00:32:14,216
+Exactly. So we have— don't have a subdivision
 
 449
-00:51:16,170 --> 00:51:23,010
-So whenever you have certain styles of reporting these days, these are chronicles.
+00:32:14,248 --> 00:32:18,501
+into intervals that are equidistant. So you see here it goes.
 
 450
-00:51:24,129 --> 00:51:28,589
-Yeah. These articles kind of scrolled through a very popular.
+00:32:19,002 --> 00:32:22,418
+So here we have 9 years in between. Here we have 9 years in between.
 
 451
-00:51:29,230 --> 00:51:34,110
-So you are not basically free to to go wherever you want to go in a text,
+00:32:22,896 --> 00:32:25,868
+Here we have 9 years in between. Here we have 10 years in between.
 
 452
-00:51:34,429 --> 00:51:37,989
-but you are scrolling and the content appears that you're scrolling further down
+00:32:27,580 --> 00:32:31,776
+10 years, 9 years, 9 years. So these
 
 453
-00:51:38,230 --> 00:51:42,429
-and you content appears you are railroaded down a linear path of narration.
+00:32:31,954 --> 00:32:35,391
+intervals aren't on par. You cannot compare these 2
 
 454
-00:51:43,069 --> 00:51:49,549
-And of course, that opens a lot of possibilities to infuse an effect like this,
+00:32:35,440 --> 00:32:39,486
+intervals to the other intervals. You can compare the other intervals
 
 455
-00:51:49,909 --> 00:51:54,269
-because you can make sure that your reader is seeing one chart before the other.
+00:32:39,567 --> 00:32:43,408
+among each other, and you can compare these 2 intervals among The 2
 
 456
-00:51:55,509 --> 00:51:55,509
-Yeah.
+00:32:43,908 --> 00:32:47,198
+of them, but you cannot compare them because they are sampled
 
 457
-00:51:56,269 --> 00:52:06,389
-So again, something to be aware of that things are much more complicated and oftentimes much more subtle than the examples that I have shown you.
+00:32:47,698 --> 00:32:51,150
+over completely different interval size. Yeah. So, when you
 
 458
-00:52:08,829 --> 00:52:12,230
-So now let's dig in.
+00:32:51,650 --> 00:32:55,711
+do histograms, you must make sure that you subdivide
 
 459
-00:52:14,629 --> 00:52:18,989
-I thought I had I don't see it here.
+00:32:55,937 --> 00:32:59,342
+uniformly. And what
 
 460
-00:52:19,869 --> 00:52:22,869
-Ah, it's very small here. That doesn't help.
+00:32:59,842 --> 00:33:03,567
+would be a good subdivision strategy? Again, we will be looking at
 
 461
-00:52:23,589 --> 00:52:30,119
-You can, uh, get this visualization by going to I can't even read it myself.
+00:33:03,857 --> 00:33:04,357
+on Monday.
 
 462
-00:52:30,559 --> 00:52:38,119
-Could be. Exactly. My presentation software playing tricks on me.
+00:33:07,850 --> 00:33:11,361
+So, what else do I have here? I love this, talking about Apple sales pitches.
 
 463
-00:52:39,279 --> 00:52:43,119
-Uh oh. The big yes. It's finding the PDF.
+00:33:13,364 --> 00:33:17,216
+This one is hard to catch, but there
 
 464
-00:52:43,519 --> 00:52:47,280
-Perfect. So you just opened the PDF and there it says, uh, tiny.
+00:33:17,264 --> 00:33:18,365
+is one warning sign.
 
 465
-00:52:49,199 --> 00:52:56,719
-I wish I put this on here so you can open this up to have the full res picture in front of you yourself.
+00:33:24,139 --> 00:33:27,963
+Which warning sign might tell you that this
 
 466
-00:52:57,920 --> 00:53:02,079
-Yeah. Tiny url.com slash.
+00:33:28,236 --> 00:33:32,365
+chart may not be entirely truthful?
 
 467
-00:53:05,279 --> 00:53:17,799
-Titles. And then what I want you to do is to discuss with your neighbors small groups for three minutes,
+00:33:34,330 --> 00:33:36,532
+What would you say? Scales on the right side.
 
 468
-00:53:18,319 --> 00:53:21,559
-maybe for what you think is wrong with this visualization.
+00:33:37,710 --> 00:33:41,179
+Scale can be— it's a stylistic choice. No, that's not the issue.
 
 469
-00:53:24,379 --> 00:53:31,619
-and how you would improve it. So three minutes before stopping now to discuss.
+00:33:43,239 --> 00:33:45,630
+In the back. Yes,
 
 470
-00:53:32,819 --> 00:53:38,219
-What's wrong with this visualization collection? Let's collect a few thoughts on this visualization.
+00:33:47,505 --> 00:33:51,042
+exactly. So whenever you see something that says cumulative,
 
 471
-00:53:38,980 --> 00:53:45,460
-Who has any right? Who's group has found issues with this visualization?
+00:33:51,397 --> 00:33:55,092
+you need to be very wary because that
 
 472
-00:53:49,059 --> 00:53:54,659
-And what are these? Must be more than one group. I guess.
+00:33:55,592 --> 00:33:59,077
+is where the salespeople really like to make a curve that looks like
 
 473
-00:53:57,420 --> 00:54:04,940
-What would you say? Yeah. Two things. First off, it's not obvious immediately that the timeline numbers, how long it has been the tallest.
+00:33:59,110 --> 00:34:02,275
+this, right? Like how they would like their stock price to look.
 
 474
-00:54:06,099 --> 00:54:13,579
-And secondly, more importantly, on the left side of the height, uh, it kind of the separation of blocks.
+00:34:04,122 --> 00:34:07,978
+That's a trick. You can almost make any kind of data
 
 475
-00:54:13,940 --> 00:54:16,980
-Looks like the page building is only as big as this block is.
+00:34:08,299 --> 00:34:11,629
+look that way if you just accumulate things. And this
 
 476
-00:54:17,099 --> 00:54:24,559
-Sort of the sum of everything. Mhm. So what's the the problem with this last one?
+00:34:11,677 --> 00:34:14,824
+is what they have done. And here's the actual data underneath.
 
 477
-00:54:24,960 --> 00:54:29,159
-What what design choice have they made and how would you make it.
+00:34:16,012 --> 00:34:19,786
+So here are the quarterly iPad sales as they
 
 478
-00:54:29,879 --> 00:54:34,959
-Or yeah. How would you make it differently. Well budget exercise aside.
+00:34:20,286 --> 00:34:24,169
+should have been shown. You can clearly see that the last 2
 
 479
-00:54:36,559 --> 00:54:39,880
-Yeah. So so so what's the what's the design choice that they have made here.
+00:34:24,201 --> 00:34:27,653
+quarters weren't that great. And then you can see
 
 480
-00:54:41,279 --> 00:54:44,319
-The it's all or nothing.
+00:34:27,974 --> 00:34:31,153
+when you add up these bars where you land,
 
 481
-00:54:45,879 --> 00:54:53,679
-What is it. Overlapping. Overlapping. Yes. So they have put the bars kind of behind each other.
+00:34:31,201 --> 00:34:34,750
+and you'll see that they don't even match the curve that
 
 482
-00:54:54,960 --> 00:55:04,360
-Right. So they have started drawing first largest building and the next building and so forth all the way to the smallest, largest building of them.
+00:34:34,878 --> 00:34:37,016
+Apple put out there. Yeah,
 
 483
-00:55:04,519 --> 00:55:12,000
-All right. So it looks like a stacked bar graph but it isn't.
+00:34:39,337 --> 00:34:43,188
+so whenever someone throws a cumulative chart at
 
 484
-00:55:14,199 --> 00:55:21,619
-Yeah. And it would of course have been much better if we had the bars in separated.
+00:34:43,688 --> 00:34:46,571
+you, be extremely cautious. They are likely to bullshit you.
 
 485
-00:55:22,739 --> 00:55:22,739
-Yeah.
+00:34:58,096 --> 00:35:01,421
+So this is a variation of the
 
 486
-00:55:23,019 --> 00:55:32,539
-And then we could also see whether the, um, I guess development is, uh, more exponential or whether it's, uh, it's a linear development or whatnot.
+00:35:01,453 --> 00:35:03,939
+problem of the cut y-axis.
 
 487
-00:55:33,019 --> 00:55:41,099
-Right. So that's, that's the main design issue with this part, which makes it, well,
+00:35:06,912 --> 00:35:10,387
+And the question
 
 488
-00:55:41,420 --> 00:55:46,940
-if not misleading because I, at least in first glance, would read this off as a stacked bar graph.
+00:35:10,887 --> 00:35:14,347
+to you here now is, why do you think have they cut the y-axis
 
 489
-00:55:47,980 --> 00:55:56,579
-Um, at least cumbersome to interpret. What else did you find, if anything?
+00:35:14,847 --> 00:35:18,334
+here? It's not because
 
 490
-00:55:59,940 --> 00:56:06,099
-Uh, we found that the timeline is not really interpretable, especially for the red buildings right out of the blue buildings.
+00:35:18,528 --> 00:35:21,815
+you have values that are like on different scales
 
 491
-00:56:06,500 --> 00:56:11,139
-Right. Okay. We don't know how long they've been because we can't track back to what building was.
+00:35:21,912 --> 00:35:25,378
+like we had before, etc. Why do you think they have cut
 
 492
-00:56:11,339 --> 00:56:16,499
-What block easily. Well, I guess they try with the lines, right?
+00:35:25,410 --> 00:35:26,491
+the y-axis? Yeah.
 
 493
-00:56:16,779 --> 00:56:20,599
-But, uh, carefully follow it. And you don't. Yeah. No. Okay.
+00:35:28,957 --> 00:35:32,358
+It's hard to tell the difference. Yeah.
 
 494
-00:56:22,599 --> 00:56:26,639
-Let's assume, you know if there was a direct hover over it or something like this, right?
+00:35:32,520 --> 00:35:35,809
+Okay. But, but that's like, there's a visual reason why they
 
 495
-00:56:26,839 --> 00:56:31,039
-So if that was your visualization project, that's something that you could do.
+00:35:35,987 --> 00:35:39,333
+have done that. What would
 
 496
-00:56:31,719 --> 00:56:42,719
-Yeah. Uh, also to highlight. So you hover over one of these and it automatically highlights corresponding part of the bar here.
+00:35:39,833 --> 00:35:43,133
+you say? Because area scales quadratically. So they want to
 
 497
-00:56:43,359 --> 00:56:48,759
-Yeah. And vice versa. So you could have some some nice interaction built around this.
+00:35:43,633 --> 00:35:47,480
+make the small areas the square root smaller.
 
 498
-00:56:49,239 --> 00:56:59,360
-Yeah. Other issues. Yeah. And in the timeline it's also some of them have like explicitly saying, oh it's 16 years and so on.
+00:35:47,609 --> 00:35:51,372
+Exactly. So the reason is that these aren't
 
 499
-00:56:59,559 --> 00:57:07,599
-But a lot of them are just like un labeled and could be quite hard to actually.
+00:35:51,421 --> 00:35:54,471
+bars. These are icons. So,
 
 500
-00:57:08,239 --> 00:57:13,360
-Yeah. So that's that's an issue with the labeling. Right. They don't have enough space. So they could have used eccentric labeling.
+00:35:55,296 --> 00:35:58,794
+as they make them longer, these icons also grow in width,
 
 501
-00:57:14,319 --> 00:57:19,139
-You still get labels in if they wanted to. Right. Um, depends.
+00:36:00,479 --> 00:36:03,209
+and that becomes a problem real quickly.
 
 502
-00:57:20,139 --> 00:57:25,420
-Yeah. Yes. That sometimes happens that you cannot label everything because you don't have the space.
+00:36:05,427 --> 00:36:08,621
+Yeah, because they just grow out of bounds.
 
 503
-00:57:27,500 --> 00:57:29,739
-We talked about the choice and use of color.
+00:36:11,731 --> 00:36:16,074
+And this is not something that is like an isolated
 
 504
-00:57:30,419 --> 00:57:37,899
-Yes, the use of colors seems nice because it shows that this differs from Europe to North America to Asia.
+00:36:16,574 --> 00:36:19,480
+occurrence, right? You can see this all over the web.
 
 505
-00:57:38,539 --> 00:57:45,780
-But they have chosen both red and green beside each other, which could be confusing for anybody that is very well spotted.
+00:36:20,878 --> 00:36:24,456
+That you have these cut y-axis
 
 506
-00:57:47,460 --> 00:57:56,139
-So there is, of course, a colorblindness issue here, uh, that, uh, that might occur for someone who is visually impaired.
+00:36:25,611 --> 00:36:27,970
+where the feet started, I guess,
 
 507
-00:57:58,699 --> 00:58:05,940
-Yeah. It's first of all, a y axis with the total height would have helped a lot with readability.
+00:36:28,997 --> 00:36:32,959
+4'9, or here at 1 foot, or here
 
 508
-00:58:06,779 --> 00:58:16,319
-Like that's 500m. How did they do that? Why can't they do the y axis here?
+00:36:32,991 --> 00:36:36,537
+a little below 3 foot, or whatever they have done here. I have no
 
 509
-00:58:17,319 --> 00:58:23,039
-I believe that. Labels.
+00:36:36,601 --> 00:36:39,971
+idea, right? It's complete garbage. Okay,
 
 510
-00:58:26,719 --> 00:58:30,400
-Yeah. Constraints. No, not necessarily about space constraints.
+00:36:39,987 --> 00:36:43,805
+that's just the actual people, like that's actually George Floyd and
 
 511
-00:58:30,919 --> 00:58:35,999
-It's about that they have two different y axes. One is height and the other one is time.
+00:36:43,837 --> 00:36:47,287
+the guy. Yeah, but they are not standing in front of the scale, right?
 
 512
-00:58:37,519 --> 00:58:46,760
-So that of course is a problem. Then when you put a y axis right here, you would possibly be, you know,
+00:36:47,351 --> 00:36:50,640
+This is a photomontage and they fudged up his scale in the
 
 513
-00:58:46,960 --> 00:58:51,400
-tempted to read of this as height, even though that actually is a different y axis.
+00:36:51,140 --> 00:36:53,709
+back end. That's the problem.
 
 514
-00:58:53,399 --> 00:59:03,479
-Um, isn't that. That's why they use this explicit labeling where basically they try to give every, uh, skyscraper its own little,
+00:36:56,292 --> 00:36:57,376
+So, here's the issue.
 
 515
-00:59:04,679 --> 00:59:11,960
-uh, height, uh, as a, as a label there so that you don't need a common y axis or something like that.
+00:37:00,016 --> 00:37:03,348
+If you use icons, it is not the right way
 
 516
-00:59:12,319 --> 00:59:15,669
-But couldn't it just be a dual y axis from 0 to 1?
+00:37:03,848 --> 00:37:07,909
+to scale them. You usually want to use something
 
 517
-00:59:15,899 --> 00:59:22,539
-It could be. But then you you need to. I guess you need to be careful how to design it.
+00:37:07,957 --> 00:37:10,974
+like this, which we sometimes call isotypes.
 
 518
-00:59:23,179 --> 00:59:28,539
-Yeah. So maybe you then make much clearer that these are two different by having two different background colors.
+00:37:11,022 --> 00:37:14,273
+So, you use repetitions of the same icon and stack them
 
 519
-00:59:29,500 --> 00:59:39,260
-Yeah. So having maybe here a, I don't know, a grayish blue background color that that extends to the axis here you have here a grayish, I don't know,
+00:37:14,773 --> 00:37:18,575
+up. Yeah, so that you avoid this issue that you
 
 520
-00:59:39,500 --> 00:59:46,019
-red kind of background color that extends so that it's clear that this part is completely different from this part,
+00:37:19,075 --> 00:37:23,012
+actually cover the area of 9 times of these little icons instead
 
 521
-00:59:46,259 --> 00:59:50,339
-that these are basically two different panels that have been connected with these lines.
+00:37:23,512 --> 00:37:25,434
+of 3 times, which is the visual impression that you need.
 
 522
-00:59:50,859 --> 00:59:54,139
-Yeah. So you need to be very explicit about this then. Mm.
+00:37:32,981 --> 00:37:36,410
+There are a couple of further pointers in case you're interested
 
 523
-00:59:56,019 --> 01:00:00,980
-Good. Anything else? Yeah.
+00:37:36,910 --> 00:37:39,173
+to read up on this, to practice this yourself.
 
 524
-01:00:01,819 --> 01:00:07,819
-Uh, it took me a while to figure out what the timeline means. Initially, I thought it's time it took to build it or something.
+00:37:40,416 --> 00:37:44,751
+I strongly recommend the vis.wtf
 
 525
-01:00:08,379 --> 01:00:14,439
-It doesn't actually say what the years were present. Like when when I read the URL, it's like, okay, for how long?
+00:37:44,767 --> 00:37:48,299
+Tumblr. It's no longer been updated, unfortunately, but it has been
 
 526
-01:00:14,639 --> 01:00:18,760
-It's been the longest one. But intuitively I wouldn't know what to look for.
+00:37:48,799 --> 00:37:50,964
+a good resource for many years.
 
 527
-01:00:19,559 --> 01:00:22,719
-Like timeline of what? Construction and record holding?
+00:37:52,377 --> 00:37:56,326
+The Reddit Data Is Ugly is still very much out there
 
 528
-01:00:23,960 --> 01:00:29,440
-Well, there is not much of a figure caption, right? If that was a bit more explanation on how to read this figure or whatnot, that would be helpful.
+00:37:56,826 --> 00:38:00,468
+and has some very nice figures, some of which you're going to see in
 
 529
-01:00:30,279 --> 01:00:35,799
-But in general, this is a very complicated figure. The way they constructed it and very easy to misread.
+00:38:00,484 --> 00:38:04,481
+the second half of this TA session. There is a wonderful
 
 530
-01:00:37,519 --> 01:00:41,519
-Yeah. Good. Let's move on to the next one.
+00:38:04,578 --> 00:38:08,575
+online course, Calling Bullshit, They also had a
 
 531
-01:00:42,799 --> 01:00:46,679
-And uh, also has a URL, I believe.
+00:38:09,088 --> 00:38:12,796
+book out. They have YouTube
 
 532
-01:00:47,279 --> 01:00:50,639
-And that should be. Does it have anywhere else?
+00:38:12,860 --> 00:38:15,749
+videos, short YouTube videos. I'm going to show you one in just a moment.
 
 533
-01:00:51,759 --> 01:00:56,719
-Maybe not. No, I didn't put that on. I, I don't think I have the this is not a public image.
+00:38:17,017 --> 00:38:20,388
+And they have one chapter on visualizations. They also have other
 
 534
-01:00:57,039 --> 01:01:00,639
-This one that was given to me by a student myself. So.
+00:38:20,644 --> 00:38:24,657
+chapters like how to lie with big data and how to lie with statistics,
 
 535
-01:01:08,299 --> 01:01:11,339
-However, so it basically speaks for itself.
+00:38:24,882 --> 00:38:27,353
+how to— so it is very well done.
 
 536
-01:01:12,259 --> 01:01:19,899
-They look at the screening and the votes that the eye doctors use versus the recommended screening intervals for the patients.
+00:38:28,445 --> 00:38:32,265
+If you don't want to get bullshitted, then you should
 
 537
-01:01:20,980 --> 01:01:26,980
-But the main message that the doctors usually have.
+00:38:32,764 --> 00:38:36,373
+take a look at these little videos. Very,
 
 538
-01:01:29,819 --> 01:01:34,819
-A lower interval so they screen more often than is recommended.
+00:38:37,004 --> 00:38:40,654
+very helpful. A couple of blog
 
 539
-01:01:35,500 --> 01:01:40,420
-Yeah. That's why most of the points are here in the lower half of the of the plot.
+00:38:40,734 --> 00:38:44,728
+articles, and here are 2, I guess,
 
 540
-01:01:42,819 --> 01:01:50,739
-And then. I give you again 3 or 4 minutes to look at this together with your neighbor.
+00:38:46,870 --> 00:38:50,227
+links to overviews of possible mistakes more than
 
 541
-01:01:51,339 --> 01:02:03,619
-And let's collect our ideas. So who has a who has found something with their group that they think is not as it should be in this graph?
+00:38:50,324 --> 00:38:53,689
+I could cover here. We will make our own list of visual
 
 542
-01:02:06,619 --> 01:02:12,119
-Yeah. let's start there. What do you think? They tell you why they cut off the y axis.
+00:38:54,189 --> 00:38:57,394
+mistakes in the second half of the semester once we have seen
 
 543
-01:02:12,519 --> 01:02:16,760
-Is that okay or not? I guess it's okay because there's not data.
+00:38:57,894 --> 00:39:01,231
+a few more examples, and so that
 
 544
-01:02:17,239 --> 01:02:18,079
-There's no data there, right?
+00:39:01,731 --> 00:39:05,152
+you also have list of, I don't know, 20, 30 different
 
 545
-01:02:18,519 --> 01:02:26,159
-So that's the kind you can cut off the y axis kind of matrix style display or bubble plot or whatever you want to call it.
+00:39:05,652 --> 00:39:09,375
+things that usually to look out for in a visualization.
 
 546
-01:02:26,599 --> 01:02:38,929
-Yeah. What else? Yeah. What would you say? The category is in the x axis like box for just 12 points and then a interval between 12 and 24.
+00:39:10,756 --> 00:39:14,128
+So before the break, let's take a look
 
 547
-01:02:39,399 --> 01:02:43,479
-So you should not be able to compare the categories side by side.
+00:39:14,449 --> 00:39:17,034
+at this video, and for this video,
 
 548
-01:02:44,279 --> 01:02:47,839
-Yeah. Well that is of course an issue that's in the data right.
+00:39:17,853 --> 00:39:20,326
+let's see how that works.
 
 549
-01:02:48,239 --> 01:02:58,719
-If the medical literature recommends that the patients come back in 1 to 2 years, then they have no other option than to represent it like this.
+00:39:31,799 --> 00:39:35,262
+There's another kind of bullshit that's closely related that
 
 550
-01:02:59,159 --> 01:03:05,019
-Right. If the medical literature says, okay, in certain cases, they need to come back after one year, after two years.
+00:39:35,310 --> 00:39:38,084
+I think deserves its own term.
 
 551
-01:03:05,379 --> 01:03:11,099
-Exactly. Then they can pinpoint that more precisely. But that is just what the data is.
+00:39:38,597 --> 00:39:42,476
+And this is what I've dubbed glass slippers. So if
 
 552
-01:03:11,379 --> 01:03:17,219
-There is not really it's not optimal, I agree, but there is no way to fix that, right?
+00:39:42,976 --> 00:39:46,291
+you guys remember the fairy tale Cinderella,
 
 553
-01:03:17,539 --> 01:03:20,900
-There is an inherent uncertainty in the data that's just there.
+00:39:46,388 --> 00:39:50,604
+in Cinderella, there's this glass slipper that
 
 554
-01:03:21,899 --> 01:03:26,139
-It's more like a categorical variable, right? Not categorical, but.
+00:39:50,716 --> 00:39:54,572
+fits on Cinderella. And the
 
 555
-01:03:29,980 --> 01:03:40,820
-Like it's supposed to be quantitative, but it's more interval like this wants to be like a categorical but or what's the other qualitative
+00:39:54,636 --> 00:39:57,886
+prince wants to find Cinderella, and so he's going to marry whoever can
 
 556
-01:03:42,059 --> 01:03:48,099
-data type or didn't know or know exactly because they have a clear inherent order between them.
+00:39:58,386 --> 00:40:01,086
+fit her foot into this glass slipper.
 
 557
-01:03:48,739 --> 01:03:51,340
-Right. So it's a you can see this as ordinal.
+00:40:04,106 --> 00:40:07,512
+So he goes around, and he goes to the 2 evil— or he sends people
 
 558
-01:03:51,819 --> 01:03:59,899
-And I think they made a good choice here of just spacing them out equidistant because there there is no yeah.
+00:40:07,625 --> 00:40:11,014
+to the 2 evil stepsisters. And the evil stepsisters, not in
 
 559
-01:04:00,819 --> 01:04:04,239
-Regardless of how else they would have done it would always be criticized.
+00:40:11,514 --> 00:40:15,148
+the Disney version, but in the real version of the fairy tale, the 2
 
 560
-01:04:05,119 --> 01:04:08,599
-So that's just the best they can do with this kind of data.
+00:40:15,229 --> 00:40:18,721
+evil stepsisters actually mutilate their feet. They cut off their toes. They cut off their
 
 561
-01:04:09,239 --> 01:04:12,840
-Yeah. And you will run into similar issues in your course project.
+00:40:18,802 --> 00:40:22,200
+heels. And try to jam their bloody feet into this glass slipper.
 
 562
-01:04:13,519 --> 01:04:22,159
-When you say, okay, well, in an ideal world, yeah, the data would be given as such and such, but unfortunately that's not the case here.
+00:40:22,281 --> 00:40:25,522
+The plan fails because it's made of glass. I don't think that's
 
 563
-01:04:22,359 --> 01:04:25,359
-So we have to build somehow something around that. Yeah.
+00:40:25,571 --> 00:40:28,551
+in the original, but it is certainly a problem.
 
 564
-01:04:26,759 --> 01:04:32,719
-Other problems are a bit unclear what the numbers of the circles actually mean.
+00:40:29,822 --> 00:40:33,766
+And they're not able to marry the prince. And then eventually everything
 
 565
-01:04:33,319 --> 01:04:37,039
-Yes. So that's the number of patients in group.
+00:40:33,846 --> 00:40:35,005
+ends happy, if I remember right.
 
 566
-01:04:37,480 --> 01:04:44,320
-So you see that for a lot of patients, uh, the literature recommends screening and develop 1 to 2 years,
+00:40:37,698 --> 00:40:41,951
+This can happen with data visualization as well. There are some really beautiful structures
 
 567
-01:04:44,559 --> 01:04:49,880
-but the doctors already call them back in after half a year. Yeah. So very common case.
+00:40:42,210 --> 00:40:45,445
+for visualizing very specific types of information.
 
 568
-01:04:51,559 --> 01:04:58,000
-Yeah. The background like Health Alliance. It doesn't we don't need like half steps because there's no data to have steps.
+00:40:46,790 --> 00:40:47,421
+Such as these.
 
 569
-01:04:59,559 --> 01:05:04,860
-Yes. Yeah. Well we'll spot it. Yeah. On the y axis.
+00:40:50,306 --> 00:40:53,889
+But they can be misused. People can try to shoehorn other kinds of
 
 570
-01:05:05,219 --> 01:05:09,860
-And the information given by the colored bubbles. It's the same information.
+00:40:53,938 --> 00:40:57,618
+data into those structures. So we have a periodic
 
 571
-01:05:11,099 --> 01:05:14,619
-So it's kind of the same information two times on the.
+00:40:58,118 --> 00:41:01,828
+table, Dmitri Mendeleev's beautiful design that
 
 572
-01:05:15,339 --> 01:05:20,339
-It's double encoded for no good reason. Right. While we're on the colors, what else is there?
+00:41:02,262 --> 00:41:06,472
+sort of manages to integrate a large number of facts surrounding
 
 573
-01:05:22,099 --> 01:05:26,820
-Yeah. In the back gradient. It's a gradient.
+00:41:06,520 --> 00:41:10,139
+the nature of chemical elements and their interactions
 
 574
-01:05:27,460 --> 01:05:36,539
-That's I guess. Okay. Ish. I'm not sure about the I mean, there is nothing again what's what would we say.
+00:41:10,252 --> 00:41:13,393
+with one another. And their structure. We've got
 
 575
-01:05:36,659 --> 01:05:43,179
-Let's put it like this. What would you say is the issue with being a gradient? I guess this is specific on pipe.
+00:41:13,893 --> 00:41:17,466
+subway maps that are sort of beautiful examples of data design that
 
 576
-01:05:44,339 --> 01:05:47,779
-I like the color. Yeah. So what's the what's the issue there?
+00:41:17,482 --> 00:41:21,604
+highlight and simplify the important
 
 577
-01:05:48,139 --> 01:05:57,099
-What's the term from the, um, from the lecture. What's one of the properties that we want from a good color scale?
+00:41:22,104 --> 00:41:25,613
+information that they want to convey. We have Venn diagrams that have
 
 578
-01:05:59,719 --> 01:06:07,960
-I said, what was that? It should be more perceptually different.
+00:41:26,113 --> 00:41:29,494
+this very technical representation where you've got, if you have A, B, C,
 
 579
-01:06:08,480 --> 01:06:12,639
-And hue isn't good for each be distant, equidistant, perceptually equidistant,
+00:41:29,558 --> 00:41:32,983
+D, E, then each of these overlaps corresponds to an overlap of
 
 580
-01:06:13,399 --> 01:06:20,279
-so that when we have a jump from 4 to 5, resulting in a completely different color, you.
+00:41:33,483 --> 00:41:36,101
+certain segments.
 
 581
-01:06:21,799 --> 01:06:26,029
-We want that same jump also to be true from 5 to 6.
+00:41:37,026 --> 00:41:39,798
+And then, you know, since this is a biology class, I'm going to throw in
 
 582
-01:06:26,639 --> 01:06:31,559
-Yeah, it should also result in a completely different color. You would not just be a different form of green.
+00:41:39,830 --> 00:41:44,141
+a phylogeny. These are beautiful data visualizations that
 
 583
-01:06:32,279 --> 01:06:35,399
-Yeah. So this color scale is not perceptually equidistant. What else.
+00:41:44,317 --> 00:41:48,147
+help us understand the relationships, the evolutionary relationships among species.
 
 584
-01:06:37,319 --> 01:06:41,319
-The hue isn't very good at explaining exactly. It uses mainly you.
+00:41:48,644 --> 00:41:52,410
+The problem comes that these are so beautiful, and they're kind of cool, and designers
 
 585
-01:06:41,719 --> 01:06:45,360
-There is no variation in the brightness or luminance of the color.
+00:41:52,910 --> 00:41:55,551
+want to be kind of clever. And so they take data that have nothing to
 
 586
-01:06:46,639 --> 01:06:54,119
-Yeah. So because there is nothing inherent in purple that says purple is always more than green or something like this.
+00:41:56,051 --> 00:41:59,188
+do with these underlying structures, and they try to shoehorn it into these structures.
 
 587
-01:06:54,480 --> 01:06:59,460
-So we would have to consult the Legend if it wasn't double encoded.
+00:41:59,316 --> 00:42:02,457
+And it just plain doesn't fit. And you get bullshit.
 
 588
-01:07:00,059 --> 01:07:06,699
-So it uses you in identity channel to encode a quantity the number of months.
+00:42:03,324 --> 00:42:06,231
+This is what I call a glass slipper. So let me give you an example.
 
 589
-01:07:07,339 --> 01:07:12,459
-What else? I haven't checked, but I wouldn't expect that to be colorblind.
+00:42:06,537 --> 00:42:09,909
+Here's the periodic table of data science. And a
 
 590
-01:07:13,779 --> 01:07:16,859
-It's not colorblind safe. Yeah, exactly. What else?
+00:42:10,409 --> 00:42:13,812
+periodic table— there's a periodic table of everything, because everyone tries to put these things
 
 591
-01:07:17,939 --> 01:07:26,459
-It's not scaled properly. Yes. Why? Uh, so the first ones are one unit apart, and then you have two at a random point.
+00:42:13,828 --> 00:42:17,538
+together. I don't understand it, because none of the fundamental relationships
 
 592
-01:07:26,699 --> 01:07:33,659
-Then there's six. Exactly. It's not. Yeah. Yeah. So sometimes we have jumps of one, then of two and here of six even.
+00:42:18,038 --> 00:42:20,477
+that are there in the periodic table are reflected here. If we zoom in,
 
 593
-01:07:34,500 --> 01:07:41,219
-Uh, right. So uh, that contributes additionally to the to not being perceptually equidistant.
+00:42:20,494 --> 00:42:23,947
+we've got different categories. We've got courses, and boot camps,
 
 594
-01:07:42,259 --> 01:07:46,419
-If I had to guess, I would say this happened because they treated both of them as ordinal.
+00:42:23,963 --> 00:42:27,480
+and conferences. And we represent everything by 2 letters, because that's
 
 595
-01:07:47,139 --> 01:07:50,820
-Yes, exactly. Exactly. So I ended up with stuff like this. It's parametrized.
+00:42:27,980 --> 00:42:31,798
+what you do in the periodic table. And, and, and it's just pure garbage.
 
 596
-01:07:51,539 --> 01:07:59,590
-Right. So you could even go further and say, okay, here we have a jump of one up there three to 4 to 5, resulting in a different color.
+00:42:31,879 --> 00:42:35,497
+It's just sort of a list that's been assembled in some kind of nonsense
 
 597
-01:07:59,869 --> 01:08:05,869
-You. Here we have a jump of two from 6 to 8, which still goes from green to green.
+00:42:35,997 --> 00:42:39,706
+fashion. There's, there's no rhyme or reason
 
 598
-01:08:06,389 --> 01:08:14,030
-Right. So making things even worse. So there's one more thing that no one has mentioned so far.
+00:42:40,206 --> 00:42:43,309
+to the fit of these data to a periodic table.
 
 599
-01:08:14,669 --> 01:08:18,469
-But at least for the colors, that's all I found in it. If you have more. Let me know.
+00:42:43,583 --> 00:42:47,800
+It's a glass slipper. Subway maps. Everyone loves subway
 
 600
-01:08:18,670 --> 01:08:22,630
-But there are other issues with this chart. What would you say?
+00:42:48,300 --> 00:42:51,740
+maps. So here's a subway map of Microsoft's acquisitions and
 
 601
-01:08:23,750 --> 01:08:28,789
-I am sorry. Yes, that's. A number.
+00:42:51,756 --> 00:42:55,758
+investments. And so we can zoom in again and we see, I guess the lines
 
 602
-01:08:30,029 --> 01:08:32,550
-So the area is not proportionate to the number.
+00:42:55,887 --> 00:42:59,669
+correspond to different technology domains or something like that.
 
 603
-01:08:32,989 --> 01:08:41,109
-It should represent if you take this small circle with 210 on it, and then the other circle with 1450 on it.
+00:42:59,944 --> 00:43:03,516
+I'm not sure whether they're ordered in any sequence whatsoever.
 
 604
-01:08:42,229 --> 01:08:48,949
-Then I guess this smaller circle should fit roughly seven times into this larger circle.
+00:43:03,976 --> 00:43:07,545
+I suppose if something lands in 2 technology domains, that's one of these, you know,
 
 605
-01:08:49,429 --> 01:08:53,549
-And you can see just from from here already. And that's not possible.
+00:43:07,625 --> 00:43:09,176
+places where 2 stops merge.
 
 606
-01:08:54,649 --> 01:09:01,729
-right? So they do not I don't know how they actually mapped onto the size, but it doesn't make sense.
+00:43:11,140 --> 00:43:14,931
+But ultimately, a subway map, what's beautiful about a subway map is
 
 607
-01:09:02,090 --> 01:09:06,010
-It's not proportional to the underlying data values. Yeah, it's a misrepresentation.
+00:43:14,947 --> 00:43:18,336
+that the layout on the, on the map represents a layout in physical
 
 608
-01:09:07,489 --> 01:09:12,609
-It has a minimum size I think it's clamped. It's not well scaled.
+00:43:18,352 --> 00:43:21,612
+space of the city. There's no parallel physical space here.
 
 609
-01:09:13,010 --> 01:09:17,489
-It's better than the height of women. Well it would need a legend, right?
+00:43:22,037 --> 00:43:25,757
+Even if these threads are in some way consistent, it actually
 
 610
-01:09:18,050 --> 01:09:25,649
-Usually what you have is, uh, a legend that goes either like this where you have a small circle.
+00:43:25,774 --> 00:43:29,316
+makes sense to sort things that way. Even if these overlaps are real,
 
 611
-01:09:26,090 --> 01:09:34,369
-Oh, boy. Uh, where you have a. Small circle and then a larger circle, and then.
+00:43:29,591 --> 00:43:31,859
+even if these are ordered in some meaningful way,
 
 612
-01:09:34,609 --> 01:09:39,329
-Yeah. And then you values here or what you can also see is that you have a large circle
+00:43:32,899 --> 00:43:36,248
+we still don't have data that should be arranged as a subway map.
 
 613
-01:09:39,689 --> 01:09:46,689
-at an inside that large circle you have the next and then you have the next. And you have an and then they have kind of the values associated to them.
+00:43:36,622 --> 00:43:40,023
+What does that curve mean? It doesn't correspond to anything.
 
 614
-01:09:46,889 --> 01:09:49,889
-If you are short on space then you can also use this.
+00:43:41,362 --> 00:43:41,918
+What's this river?
 
 615
-01:09:50,489 --> 01:09:55,829
-Yeah. Good. Anything else? That's basically what I had as well.
+00:43:44,698 --> 00:43:46,185
+It's a glass slipper.
 
 616
-01:09:57,789 --> 01:10:02,470
-Yeah. Size of the circle also kind of missed the y axis.
+00:43:47,975 --> 00:43:51,892
+This one's amazing. This is the internet marketing
 
 617
-01:10:03,550 --> 01:10:10,670
-Like the numbers on the y axis, the bigger circle being considerably six over seven and five also.
+00:43:52,166 --> 00:43:55,874
+tree. This is a bifurcating tree, like a phylogeny. Looks like
 
 618
-01:10:11,590 --> 01:10:16,390
-Well that's how the charts work. So you usually get rid of the center if you can make out the center.
+00:43:56,374 --> 00:44:00,082
+an unrooted phylogeny for the biologists here. It's not at all clear
 
 619
-01:10:16,750 --> 01:10:23,470
-Right here it's not a big issue because we have quite a lot of space in between the tick marks.
+00:44:00,131 --> 00:44:03,350
+what this thing means. So look at this. Here's strategy and strategy's
 
 620
-01:10:24,349 --> 01:10:32,509
-Uh, it becomes more of an issue if you have larger value ranges, and then it's very hard to actually pinpoint where that center lies.
+00:44:03,850 --> 00:44:07,459
+nearest relatives, the clade of convert and multiply and the clade of engage
 
 621
-01:10:33,389 --> 01:10:36,509
-Yeah. All right. Shall we do one quick last one.
+00:44:07,734 --> 00:44:10,337
+and attract. Now,
 
 622
-01:10:36,710 --> 01:10:42,750
-Let's see. What do I have here? Uh, no, let's not do the same sense.
+00:44:11,604 --> 00:44:14,918
+it's interesting that those are kind of more related to strategy than
 
 623
-01:10:43,149 --> 01:10:46,270
-Let's do this one. And there is a URL attached to that.
+00:44:15,418 --> 00:44:18,819
+to branding. And that multiply is more related to convert than engage is to attract.
 
 624
-01:10:46,429 --> 01:10:51,129
-And I think that. Can anyone read that? Tony Earle.
+00:44:18,883 --> 00:44:22,271
+And in fact, convert and multiply are more closely related to strategy than engage
 
 625
-01:10:53,409 --> 01:10:58,369
-Is duty this if you want to bring it up on your screen.
+00:44:22,771 --> 00:44:25,691
+and attract are related to strategy. I wouldn't have known any of that. And the
 
 626
-01:11:00,529 --> 01:11:04,850
-So I give you two minutes at most. Make up your minds quickly.
+00:44:26,191 --> 00:44:28,983
+reason I wouldn't have known it is because it's bullshit. Somebody just made it up.
 
 627
-01:11:05,729 --> 01:11:13,569
-And then we discuss this quickly. What do you think is wrong with this chart in the back?
+00:44:30,107 --> 00:44:34,201
+This structure doesn't match the data. They've shoehorned
 
 628
-01:11:13,809 --> 01:11:18,929
-Yes. No. Legend. Legend. For the percentages equal to the percentages you have.
+00:44:34,701 --> 00:44:37,830
+a bunch of words that they like onto an elegant data structure, and they end
 
 629
-01:11:19,329 --> 01:11:22,329
-Uh, Norway and Sweden, which are very close to each other in Qatar.
+00:44:38,330 --> 00:44:38,713
+up with a glass slipper.
 
 630
-01:11:22,689 --> 01:11:30,729
-But it's not often. Yeah. What do you think is the issue here?
+00:44:41,999 --> 00:44:45,368
+Venn diagrams deserve their own category all to themselves.
 
 631
-01:11:35,649 --> 01:11:39,689
-What mistake have they made? You're absolutely right.
+00:44:45,723 --> 00:44:49,043
+So let's look at this. This is some kind of business diagram, and we've got
 
 632
-01:11:39,970 --> 01:11:44,890
-Yeah. Particular with respect to Norway and Sweden. And then the mix up with the colors there.
+00:44:49,543 --> 00:44:53,004
+some important things: product excellence, effective branding and promotional focus,
 
 633
-01:11:45,889 --> 01:11:57,429
-What has gone wrong? What would be the littlest improvement to this chart?
+00:44:53,393 --> 00:44:57,056
+and at their intersection, industry leadership and revenue growth and demand generation.
 
 634
-01:11:58,109 --> 01:12:06,270
-To make it right, the tiniest thing you could improve could actually turn this into a halfway proper chart.
+00:44:57,121 --> 00:44:58,077
+When it all comes together,
 
 635
-01:12:07,429 --> 01:12:13,989
-Apart from the colorblindness, safety, and all the things that are, of course wrong with it, what would you say?
+00:45:01,689 --> 00:45:05,368
+profit. Okay, so that sounds nice, I like it, but let's look
 
 636
-01:12:14,869 --> 01:12:23,350
-Instead of having agree and disagree, the percentages would just show how many agree or disagree and then color coded accordingly.
+00:45:05,868 --> 00:45:09,154
+at this. So why is revenue generation include promotional focus
 
 637
-01:12:24,349 --> 01:12:29,669
-Well, it's pretty uh, I mean, the percentage is not at 50%, right?
+00:45:09,654 --> 00:45:12,985
+and product excellence, but is independent of effective branding? And why does demand
 
 638
-01:12:29,909 --> 01:12:33,229
-That's that's the neutral point is not at 50%, as you can see here.
+00:45:13,485 --> 00:45:16,271
+generation have to do with effective branding and promotional focus, but nothing to do with
 
 639
-01:12:33,470 --> 01:12:38,710
-That's I guess one of the issues that we have. But otherwise it is not too bad.
+00:45:16,288 --> 00:45:19,638
+product excellence? And why is profit a different category than all the other things
 
 640
-01:12:39,429 --> 01:12:48,609
-Right. So you have uh, I guess countries that I guess according to wherever they put this strange neutral point degree mostly,
+00:45:20,138 --> 00:45:23,822
+that we're displaying up here? This is bullshit. This is just data bullshit being put,
 
 641
-01:12:49,329 --> 01:12:55,850
-which seems to be not 50% because we also have countries with 43% to be green already, right?
+00:45:23,966 --> 00:45:27,669
+put together. They're taking a form that means something, and they're putting data
 
 642
-01:12:56,130 --> 01:13:03,210
-So even though it's less than 50% agreeing, uh, they, uh, they still turn up green.
+00:45:28,054 --> 00:45:32,302
+into that form without respecting that meaning. Here's another
 
 643
-01:13:04,809 --> 01:13:08,969
-But the moment we get to the 30s and 20s we had, we are in neutral territory.
+00:45:32,802 --> 00:45:36,625
+one. This is a spectrum of user experience. And it's very pretty, and there's lots
 
 644
-01:13:09,849 --> 01:13:16,409
-And then once we get to the 2311 so it goes lower the agreement all the way down to 80%.
+00:45:37,125 --> 00:45:40,437
+of nice words on it, like business analytics, and visual design development, and prototyping.
 
 645
-01:13:17,889 --> 01:13:24,489
-Uh, we get into the disagreement. So it's it's it's not it's not a switcheroo.
+00:45:40,889 --> 00:45:43,877
+And we can zoom in, and we see user experience at the center,
 
 646
-01:13:26,329 --> 01:13:29,689
-What is the mistake that they have made? That doesn't explain the 91%.
+00:45:43,942 --> 00:45:46,649
+and style guide, and information design. And you try to figure out how it all
 
 647
-01:13:30,809 --> 01:13:35,289
-Yes. So what mistake have they made? What would explain that mistake? What would explain the 91%?
+00:45:46,697 --> 00:45:50,192
+fits together, and there seems to be no rhyme
 
 648
-01:13:37,050 --> 01:13:40,890
-Yes. It should be 19%. Okay.
+00:45:50,240 --> 00:45:53,962
+or reason to any of the arrangements, let alone to the meanings of these overlaps.
 
 649
-01:13:44,050 --> 01:13:47,350
-That's the Tiniest improvement that.
+00:45:54,349 --> 00:45:58,366
+Another glass slipper. At the start of the class, I talked about
 
 650
-01:13:48,389 --> 01:13:52,069
-Yeah, the computer scientists among you think at a distance. Yeah.
+00:45:58,866 --> 00:46:02,140
+how bullshit sort of reaches
 
 651
-01:13:53,029 --> 01:13:56,470
-Uh, so if you had a spell checker for a visualization,
+00:46:02,237 --> 00:46:05,916
+its apogee in the political sphere. Certainly true with Venn diagrams.
 
 652
-01:13:57,829 --> 01:14:03,989
-that should be the recommendation it gives you as the smallest thing you can improve to make it actually halfway.
+00:46:05,964 --> 00:46:09,021
+They get used for just absolute garbage. This is something
 
 653
-01:14:04,429 --> 01:14:11,669
-Right. Besides red, green, besides the missing legend, besides the strange neutral point not being 50%, etc., right?
+00:46:09,118 --> 00:46:13,178
+that Mitt Romney put together, or Mitt Romney's campaign put together.
 
 654
-01:14:11,869 --> 01:14:18,590
-I mean, there are other issues here, but that's really the tiny mistake they made that completely throws us off.
+00:46:14,711 --> 00:46:18,441
+And he says, as a candidate— this is middle class promise gap unemployment. As a
 
 655
-01:14:19,630 --> 01:14:23,149
-Yeah. So labeling what part?
+00:46:18,941 --> 00:46:22,364
+candidate, Barack Obama promised that they were going
 
 656
-01:14:25,069 --> 01:14:28,989
-And with that I thank you very much for today. That was fun.
+00:46:22,380 --> 00:46:25,695
+to lower the unemployment rate. Then there's
 
 657
-01:14:29,670 --> 01:14:32,869
-We will have much more of these coming your way over the course of this semester.
+00:46:26,195 --> 00:46:29,586
+this result over here, which is the current unemployment rate,
 
 658
-01:14:33,989 --> 01:14:40,590
-We'll see each other back at Nano on Monday and we'll be looking at different chart types.
+00:46:29,634 --> 00:46:31,854
+which is higher than what they were going to lower it to. And then there's
 
 659
-01:14:41,710 --> 01:14:42,630
-See you then. Bye bye.
+00:46:31,886 --> 00:46:35,726
+this gap here of 8.4 million
+
+660
+00:46:35,985 --> 00:46:39,486
+fewer jobs. But these bear no relationship
+
+661
+00:46:39,986 --> 00:46:43,059
+to a pair of overlapping things. These are just 3 claims
+
+662
+00:46:43,091 --> 00:46:46,706
+that have been pasted into the American— is it Visa?
+
+663
+00:46:46,947 --> 00:46:50,515
+What logo? MasterCard logo. These are 3 claims that have been pasted into
+
+664
+00:46:50,564 --> 00:46:54,178
+the MasterCard logo in
+
+665
+00:46:54,275 --> 00:46:56,479
+order to make them look kind of data-y.
+
+666
+00:46:58,360 --> 00:47:00,168
+Graphic-y, trustworthy, right? A duck.
+
+667
+00:47:01,779 --> 00:47:04,824
+Now, I don't want you to think I'm picking on the right. Here's Hillary.
+
+668
+00:47:05,824 --> 00:47:09,729
+Hillary tweeted this out earlier last year.
+
+669
+00:47:11,052 --> 00:47:14,696
+And so she's trying to make the point that, hey, look, most Americans support background
+
+670
+00:47:15,196 --> 00:47:18,685
+checks. And so we should get on it and have background checks for guns.
+
+671
+00:47:19,199 --> 00:47:22,577
+And so she puts out a nice Venn diagram. And she says, look, here's 90%
+
+672
+00:47:22,899 --> 00:47:27,895
+of Americans. Here's 83% of gun owners, and then somehow their intersection supports
+
+673
+00:47:28,395 --> 00:47:32,073
+universal background checks, which makes no sense. And then I'd like to know if
+
+674
+00:47:32,573 --> 00:47:36,034
+the majority of these 83% of gun owners aren't Americans, because they're not in that.
+
+675
+00:47:38,548 --> 00:47:41,901
+Another duck, another disaster. And I'll finish
+
+676
+00:47:41,965 --> 00:47:45,513
+with this one. I really have enjoyed collaborating with Thomson Reuters over the
+
+677
+00:47:46,013 --> 00:47:49,848
+years. But either their graphic designer
+
+678
+00:47:49,995 --> 00:47:52,587
+doesn't understand how Venn diagrams work,
+
+679
+00:47:53,564 --> 00:47:56,675
+or this person was having a bit too honest of a day.
+
+680
+00:48:07,104 --> 00:48:11,152
+Um, let's take a break. 20 past 1, and meet
+
+681
+00:48:11,379 --> 00:48:15,903
+here to actually look at—
+
+682
+00:48:16,017 --> 00:48:19,619
+20 past 1. Things are actually more tricky
+
+683
+00:48:19,651 --> 00:48:23,635
+than I let on in the first part of today's
+
+684
+00:48:23,732 --> 00:48:27,010
+session. And I want to show you a few ways
+
+685
+00:48:27,042 --> 00:48:30,920
+in which things can get more tricky. So here, for example,
+
+686
+00:48:31,523 --> 00:48:32,419
+we have 2 charts.
+
+687
+00:48:35,030 --> 00:48:38,449
+And these 2 charts are well done.
+
+688
+00:48:38,629 --> 00:48:41,576
+There's really nothing to criticize about them.
+
+689
+00:48:43,109 --> 00:48:46,617
+Extremely well-done charts. They actually show the same
+
+690
+00:48:46,714 --> 00:48:50,514
+data, only that they show the opposite
+
+691
+00:48:51,014 --> 00:48:55,310
+sides of the medal. These— this chart here shows the proportion of immigrants
+
+692
+00:48:55,374 --> 00:48:58,795
+over time, and this chart shows the proportion of non-immigrants
+
+693
+00:48:59,295 --> 00:49:02,738
+over time. They add up to 100%. All is good.
+
+694
+00:49:04,330 --> 00:49:08,336
+Depending on which of these 2 valid charts
+
+695
+00:49:08,787 --> 00:49:12,284
+you choose, you can support a very different narrative,
+
+696
+00:49:13,850 --> 00:49:17,255
+whatever you want to do with this chart, right? So,
+
+697
+00:49:17,901 --> 00:49:21,613
+uh, you can say, okay, you know, immigrants on the
+
+698
+00:49:22,113 --> 00:49:25,063
+rise, or you can say, you know, look at this, how steady things.
+
+699
+00:49:27,295 --> 00:49:30,137
+So that's something to be aware of.
+
+700
+00:49:30,654 --> 00:49:35,191
+Not necessarily if someone wants to nudge you in a particular direction
+
+701
+00:49:35,272 --> 00:49:38,697
+of interpretation, of interpreting the data, they don't
+
+702
+00:49:39,197 --> 00:49:43,387
+necessarily have to kind of fool
+
+703
+00:49:43,436 --> 00:49:46,727
+you. It's just by making this editorial choice of which
+
+704
+00:49:46,823 --> 00:49:51,405
+side of the data to show, they transport
+
+705
+00:49:51,905 --> 00:49:55,482
+a very different message. But it gets
+
+706
+00:49:55,547 --> 00:49:59,232
+even more complicated than this. So there have been
+
+707
+00:49:59,732 --> 00:50:03,457
+studies 2 groups of participants
+
+708
+00:50:04,153 --> 00:50:08,526
+were shown this visualization, and they were asked how well they think this
+
+709
+00:50:09,026 --> 00:50:12,864
+cluster— these 2 clusters are separated. What these 2
+
+710
+00:50:12,993 --> 00:50:17,132
+groups didn't know is that one of these groups were given
+
+711
+00:50:17,632 --> 00:50:20,899
+the same question for these 2 clusters up front.
+
+712
+00:50:21,821 --> 00:50:25,427
+The other group was given the same question for these 2 clusters.
+
+713
+00:50:26,992 --> 00:50:31,215
+Depending on which of the 2 clusters
+
+714
+00:50:31,407 --> 00:50:34,940
+they saw first, they gave a very different,
+
+715
+00:50:35,116 --> 00:50:38,874
+statistically significant different answer for how well
+
+716
+00:50:39,374 --> 00:50:43,337
+they thought these 2 clusters are separated. Those who had seen this cluster
+
+717
+00:50:43,434 --> 00:50:47,480
+first, they ranked the separation lower,
+
+718
+00:50:47,640 --> 00:50:50,996
+significantly lower than those who saw this
+
+719
+00:50:51,496 --> 00:50:54,962
+cluster first. This is a cognitive bias
+
+720
+00:50:55,235 --> 00:50:58,912
+known as priming or anchoring. And again, that has nothing
+
+721
+00:50:58,944 --> 00:51:02,316
+to do with the visualization being designed
+
+722
+00:51:02,816 --> 00:51:07,133
+in a wrong way or in a, in a way that is there to manipulate
+
+723
+00:51:07,633 --> 00:51:11,934
+you. But of course, you know, nudge the
+
+724
+00:51:12,434 --> 00:51:15,579
+interpretation in one way or the other, depending on what you show first.
+
+725
+00:51:16,462 --> 00:51:20,346
+So whenever you have certain styles
+
+726
+00:51:20,442 --> 00:51:23,714
+of reporting these days. These chronicles,
+
+727
+00:51:24,388 --> 00:51:26,778
+these articles where you kind of scroll through,
+
+728
+00:51:27,500 --> 00:51:31,061
+are very popular. So you are not basically
+
+729
+00:51:31,109 --> 00:51:34,815
+free to go wherever you want to go in a text, but you
+
+730
+00:51:35,315 --> 00:51:38,553
+are scrolling and the content appears, and you're scrolling further down and new
+
+731
+00:51:38,729 --> 00:51:42,002
+content appears. You are railroaded down a linear
+
+732
+00:51:42,018 --> 00:51:46,077
+path of narration, and of course that opens a
+
+733
+00:51:46,141 --> 00:51:49,892
+lot of possibilities to infuse an effect like this
+
+734
+00:51:50,005 --> 00:51:53,128
+because you can make sure that your reader is seeing
+
+735
+00:51:53,240 --> 00:51:54,528
+one chart before the other.
+
+736
+00:51:56,526 --> 00:52:00,173
+Yeah, so again, something to be aware of, that things are
+
+737
+00:52:00,317 --> 00:52:04,045
+much more complicated and oftentimes much more subtle
+
+738
+00:52:04,655 --> 00:52:06,466
+than the examples that I have shown you.
+
+739
+00:52:09,050 --> 00:52:12,358
+So now, Let's dig in.
+
+740
+00:52:14,789 --> 00:52:18,524
+I thought I had— I
+
+741
+00:52:18,540 --> 00:52:21,413
+don't see it here. Ah, it's too small here.
+
+742
+00:52:22,446 --> 00:52:26,451
+That doesn't help. You can get this visualization
+
+743
+00:52:27,210 --> 00:52:30,496
+by going to— I can't even read it myself.
+
+744
+00:52:30,643 --> 00:52:31,479
+Give me a sec.
+
+745
+00:52:36,046 --> 00:52:38,226
+My presentation software playing tricks on me.
+
+746
+00:52:40,585 --> 00:52:43,434
+Uh, it's fine in the PDF.
+
+747
+00:52:43,515 --> 00:52:47,383
+Perfect. So you just open the PDF and there it says tinyurl.com/heightwiz.
+
+748
+00:52:51,512 --> 00:52:55,116
+I put this on here so you can open this up to have the full-res
+
+749
+00:52:55,697 --> 00:52:59,398
+picture in front of you yourself. Yeah, tinyurl.com/heightwiz.
+
+750
+00:53:10,510 --> 00:53:13,593
+And then what I want you to do is to discuss
+
+751
+00:53:14,093 --> 00:53:17,732
+with your neighbors, small groups, for 3
+
+752
+00:53:17,797 --> 00:53:21,436
+minutes, maybe 4, what you think is wrong with
+
+753
+00:53:21,936 --> 00:53:25,566
+this visualization and how you would improve
+
+754
+00:53:26,066 --> 00:53:29,338
+it. So 3 minutes, maybe 4,
+
+755
+00:53:29,420 --> 00:53:33,049
+starting now. To discuss what's
+
+756
+00:53:33,243 --> 00:53:37,177
+wrong with this visualization. Collect— let's collect
+
+757
+00:53:37,677 --> 00:53:40,790
+a few thoughts on this visualization. Who has any?
+
+758
+00:53:41,049 --> 00:53:44,985
+Whose group has found issues
+
+759
+00:53:45,098 --> 00:53:46,321
+with this visualization,
+
+760
+00:53:49,261 --> 00:53:52,073
+and what are these? Must be more than one group,
+
+761
+00:53:54,580 --> 00:53:58,121
+I guess. What would you say?
+
+762
+00:53:58,266 --> 00:54:01,593
+Yeah, 2 things. Maybe first off, it's not obvious
+
+763
+00:54:01,657 --> 00:54:04,823
+that immediately that the timeline numbers how long it has been
+
+764
+00:54:04,840 --> 00:54:07,912
+that all last. And second, more importantly,
+
+765
+00:54:08,321 --> 00:54:10,648
+on the left side of the height, uh,
+
+766
+00:54:11,602 --> 00:54:14,835
+it kind of— the separation of blocks looks like each
+
+767
+00:54:14,899 --> 00:54:18,278
+building is only as big as this block instead of the sum of everything.
+
+768
+00:54:21,115 --> 00:54:24,553
+So what's the The problem with this last
+
+769
+00:54:24,617 --> 00:54:28,563
+one? What, what design choice have they made, and how would
+
+770
+00:54:29,063 --> 00:54:32,050
+you make it? Or yeah, how would you make it differently?
+
+771
+00:54:36,662 --> 00:54:40,078
+Yeah. So, so, so what's the, what's the design choice that they have made here?
+
+772
+00:54:43,288 --> 00:54:46,319
+Overlapping. What is it?
+
+773
+00:54:46,916 --> 00:54:52,736
+Overlapping. Yes. So they have put the bars kind
+
+774
+00:54:53,236 --> 00:54:56,806
+of behind each other, right? So they have started
+
+775
+00:54:56,822 --> 00:55:00,617
+drawing first largest building and then the next building and
+
+776
+00:55:01,117 --> 00:55:04,709
+so forth all the way to the smallest largest building of them all,
+
+777
+00:55:04,822 --> 00:55:08,802
+right? So it looks like a stacked
+
+778
+00:55:09,302 --> 00:55:12,408
+bar graph, but it isn't.
+
+779
+00:55:14,260 --> 00:55:18,027
+Yeah, and it would of course have been much
+
+780
+00:55:18,124 --> 00:55:22,310
+better we had the bars being separated.
+
+781
+00:55:22,807 --> 00:55:26,193
+Yeah, and then we could also see whether the, I guess,
+
+782
+00:55:26,257 --> 00:55:30,027
+development is going more exponential
+
+783
+00:55:30,527 --> 00:55:33,348
+or whether it's a linear development or whatnot, right?
+
+784
+00:55:33,910 --> 00:55:37,472
+So that's the main design
+
+785
+00:55:37,648 --> 00:55:40,392
+issue with this chart, which makes it,
+
+786
+00:55:41,274 --> 00:55:44,483
+well, if not misleading, because I at
+
+787
+00:55:44,983 --> 00:55:47,339
+least at first glance would read this off as a stacked bar graph,
+
+788
+00:55:48,070 --> 00:55:50,617
+At least cumbersome to interpret.
+
+789
+00:55:53,940 --> 00:55:57,087
+What else did you find, if anything?
+
+790
+00:56:00,494 --> 00:56:03,921
+We found that the timeline is not really interpretable, especially for
+
+791
+00:56:03,953 --> 00:56:07,138
+the red buildings, right? Or the blue buildings, right? Okay,
+
+792
+00:56:07,591 --> 00:56:11,150
+we don't know how long they've been because we can't track back to what building
+
+793
+00:56:11,183 --> 00:56:14,148
+is what. Block easily.
+
+794
+00:56:14,937 --> 00:56:18,318
+Well, I guess they try with the lines, right? But then you have to carefully
+
+795
+00:56:18,818 --> 00:56:20,009
+follow it and you don't— yeah, no.
+
+796
+00:56:22,682 --> 00:56:25,935
+Let's assume, you know, if that was interactive, hover over it or
+
+797
+00:56:26,435 --> 00:56:29,527
+something like this, right? So if that was your visualization project,
+
+798
+00:56:29,930 --> 00:56:32,989
+that's something that you could do. Yeah,
+
+799
+00:56:33,879 --> 00:56:37,815
+also to highlight, so you hover over one of these and
+
+800
+00:56:37,831 --> 00:56:41,578
+it automatically highlights corresponding part of
+
+801
+00:56:41,626 --> 00:56:45,400
+the bar here. Yeah. And vice versa. So you
+
+802
+00:56:45,448 --> 00:56:48,901
+could have some, some nice interaction built around this.
+
+803
+00:56:49,078 --> 00:56:52,274
+Yeah. Other issues? Yeah.
+
+804
+00:56:52,772 --> 00:56:57,028
+In the timeline, it's also some of them have like explicitly
+
+805
+00:56:57,429 --> 00:57:01,187
+saying, oh, it's 16 years and so on. But a lot
+
+806
+00:57:01,687 --> 00:57:05,829
+of them are just like unlabeled and
+
+807
+00:57:06,345 --> 00:57:09,653
+Could be quite hard to actually— so that's, that's an issue with the
+
+808
+00:57:10,153 --> 00:57:13,429
+labeling, right? They don't have enough space. They could have used eccentric
+
+809
+00:57:13,929 --> 00:57:17,112
+labeling to still get labels in if they wanted to, right?
+
+810
+00:57:19,262 --> 00:57:22,947
+Depends. Yeah. Yes, that sometimes happens
+
+811
+00:57:22,963 --> 00:57:25,697
+that you cannot label everything because you don't have the space.
+
+812
+00:57:26,443 --> 00:57:29,639
+You talked about the choice and use
+
+813
+00:57:30,139 --> 00:57:33,528
+of color. Yes, the use of color seems Nice,
+
+814
+00:57:33,544 --> 00:57:37,000
+because it shows that this differs from Europe
+
+815
+00:57:37,500 --> 00:57:41,597
+to North America to Asia, but they have chosen both red and green beside
+
+816
+00:57:42,097 --> 00:57:45,047
+each other, which could be confusing for anybody that is colorblind.
+
+817
+00:57:45,307 --> 00:57:48,581
+Very well spotted. So there is, of course,
+
+818
+00:57:48,613 --> 00:57:51,763
+a colorblindness issue here, uh, that,
+
+819
+00:57:51,942 --> 00:57:55,095
+uh, that might occur for
+
+820
+00:57:55,111 --> 00:57:56,476
+someone who is vision impaired.
+
+821
+00:57:58,806 --> 00:58:01,995
+Yeah, it's— first of all,
+
+822
+00:58:02,445 --> 00:58:05,981
+a y-axis with the total height would have helped a lot with
+
+823
+00:58:06,481 --> 00:58:09,259
+readability. Like, that's 500 meters. Why can't they do that?
+
+824
+00:58:14,314 --> 00:58:17,814
+Why can't they do a y-axis here? I believe
+
+825
+00:58:18,314 --> 00:58:18,652
+that would be labels.
+
+826
+00:58:26,755 --> 00:58:30,448
+Yeah, no, it's not necessarily about space
+
+827
+00:58:30,948 --> 00:58:33,594
+constraints. It's about that they have 2 different y-axis.
+
+828
+00:58:34,638 --> 00:58:36,966
+One is height and the other one is time. Yeah,
+
+829
+00:58:37,833 --> 00:58:41,750
+so that of course is a problem. Then when
+
+830
+00:58:41,782 --> 00:58:46,005
+you put a y-axis with height here, you would possibly
+
+831
+00:58:46,117 --> 00:58:49,151
+be, you know, tempted to read of this as height,
+
+832
+00:58:49,231 --> 00:58:51,701
+even though that actually is a different y-axis.
+
+833
+00:58:54,231 --> 00:58:58,104
+Um, isn't that a dual? That's why they use this explicit labeling where basically
+
+834
+00:58:58,604 --> 00:59:02,380
+they try to give every skyscraper its
+
+835
+00:59:02,461 --> 00:59:05,720
+own little height
+
+836
+00:59:06,833 --> 00:59:10,673
+as a label there so that you don't need a common
+
+837
+00:59:10,770 --> 00:59:14,451
+y-axis or something like that. But couldn't it just be a dual y-axis
+
+838
+00:59:15,165 --> 00:59:19,269
+from 0 to 1? It could be, but then you You need to, I guess,
+
+839
+00:59:21,025 --> 00:59:24,515
+you need to be careful how to design it. Yeah, so maybe
+
+840
+00:59:25,015 --> 00:59:28,534
+you then make much clearer that these are 2 different by having 2 different background
+
+841
+00:59:28,566 --> 00:59:31,916
+colors. Yeah, so having maybe here a, I don't
+
+842
+00:59:32,077 --> 00:59:35,699
+know, grayish blue background color that
+
+843
+00:59:36,199 --> 00:59:39,370
+extends to the axis here. You have here a grayish, I don't
+
+844
+00:59:39,870 --> 00:59:43,997
+know, red kind of background color that extends so that it's clear. That this
+
+845
+00:59:44,497 --> 00:59:48,708
+part is completely different from this part, that these are basically 2 different panels that
+
+846
+00:59:48,741 --> 00:59:52,388
+have been connected with these lines. Yeah, so you need to be very
+
+847
+00:59:52,452 --> 00:59:53,786
+explicit about this then.
+
+848
+00:59:56,156 --> 00:59:57,302
+Good. Anything else?
+
+849
+01:00:01,061 --> 01:00:04,950
+Yeah, it took me a while to figure out what the timeline means. Initially,
+
+850
+01:00:05,031 --> 01:00:08,254
+I thought it's time it took to build it or something.
+
+851
+01:00:08,515 --> 01:00:10,729
+It doesn't actually say what years represent.
+
+852
+01:00:11,979 --> 01:00:14,687
+Like, when, when I read the URL, I was like, okay, for how long has
+
+853
+01:00:14,735 --> 01:00:18,084
+it been the longest one? But intuitively, I wouldn't
+
+854
+01:00:18,584 --> 01:00:20,872
+know what to look for. Like, timeline of what?
+
+855
+01:00:21,674 --> 01:00:25,295
+Construction, record holding? Well, there is not much of a figure
+
+856
+01:00:25,359 --> 01:00:28,564
+caption, right? If there was a bit more explanation on how to read this figure
+
+857
+01:00:28,644 --> 01:00:32,266
+or whatnot, that would be helpful. But, uh, in general, this is a very
+
+858
+01:00:32,766 --> 01:00:37,743
+complicated figure, uh, the way they constructed it, and very easy to miss Yeah,
+
+859
+01:00:38,949 --> 01:00:41,884
+good. Let's move on to the next one.
+
+860
+01:00:43,316 --> 01:00:47,192
+And also has a URL, I believe,
+
+861
+01:00:47,514 --> 01:00:50,811
+and that should be— does it have any URL?
+
+862
+01:00:51,861 --> 01:00:55,353
+Maybe not. No, I didn't put that online. I don't think I
+
+863
+01:00:55,853 --> 01:00:59,313
+have the— this is not a public image, this one that was given to me
+
+864
+01:00:59,813 --> 01:01:10,230
+by a student once. So So
+
+865
+01:01:10,311 --> 01:01:14,279
+it basically speaks for itself. They look at the screening intervals
+
+866
+01:01:14,393 --> 01:01:17,972
+that the eye doctors use versus the recommended
+
+867
+01:01:18,472 --> 01:01:23,394
+screening intervals for the patients. But the main message that
+
+868
+01:01:23,925 --> 01:01:29,873
+the doctors usually have a
+
+869
+01:01:30,019 --> 01:01:33,334
+lower interval, so they screen
+
+870
+01:01:33,834 --> 01:01:37,699
+more often than is recommended. Yeah, that's why most of the points are here
+
+871
+01:01:38,199 --> 01:01:40,692
+in the lower half of the plot.
+
+872
+01:01:45,707 --> 01:01:49,305
+Good. I give you again 3-4 minutes to
+
+873
+01:01:49,321 --> 01:01:52,743
+look at this together with your neighbor. Let's collect our ideas.
+
+874
+01:01:53,482 --> 01:01:57,230
+So, Who has a—
+
+875
+01:01:57,665 --> 01:02:01,566
+who has found something with their group that they think
+
+876
+01:02:02,066 --> 01:02:04,065
+is not as it should be in this graph?
+
+877
+01:02:06,728 --> 01:02:09,822
+Yeah, let's start there. What do you think?
+
+878
+01:02:11,263 --> 01:02:15,055
+They cut off the y-axis. Is that okay or not? I guess it's okay because
+
+879
+01:02:15,087 --> 01:02:18,520
+there's no data there, right?
+
+880
+01:02:18,585 --> 01:02:21,334
+So that's fine. You can cut off the y-axis.
+
+881
+01:02:21,560 --> 01:02:25,583
+Kind of matrix-style display or bubble plot or whatever
+
+882
+01:02:26,083 --> 01:02:29,767
+you want to call it. Yeah, what else? Yeah, what would you say?
+
+883
+01:02:29,991 --> 01:02:33,967
+The categories in x-axis have like box for
+
+884
+01:02:34,159 --> 01:02:38,311
+just 12 months and then an interval between 12
+
+885
+01:02:38,407 --> 01:02:42,656
+and 24, so you should not be able to compare the
+
+886
+01:02:43,156 --> 01:02:47,160
+categories side by side. Yeah, well, that is of course an issue that's
+
+887
+01:02:47,660 --> 01:02:51,665
+in the data, right? Right? If the medical literature recommends
+
+888
+01:02:51,793 --> 01:02:55,881
+that the patients come back in 1 to 2 years, then they
+
+889
+01:02:56,381 --> 01:02:59,985
+have no other option than to represent it like this, right? If the
+
+890
+01:03:00,485 --> 01:03:04,249
+medical literature says, okay, in certain cases they need to come back after 1 year,
+
+891
+01:03:04,457 --> 01:03:08,160
+after 2 years exactly, then they can pinpoint that more precisely.
+
+892
+01:03:08,705 --> 01:03:12,088
+But that is just what the data is. There is not
+
+893
+01:03:12,588 --> 01:03:16,124
+really— it's not optimal, I agree. But there is no way to
+
+894
+01:03:16,624 --> 01:03:20,025
+fix that, right? That is an inherent uncertainty in the data.
+
+895
+01:03:20,611 --> 01:03:23,687
+It's just there. It's more like a categorical variable,
+
+896
+01:03:23,703 --> 01:03:30,279
+right? Not categorical, but like,
+
+897
+01:03:30,295 --> 01:03:33,523
+it's supposed to be quantitative, but it's
+
+898
+01:03:34,023 --> 01:03:35,964
+more interval-like.
+
+899
+01:03:36,933 --> 01:03:40,134
+This wants to be like a 2D histogram. It's not categorical, but what was
+
+900
+01:03:40,166 --> 01:03:42,664
+the other? Qualitative data type,
+
+901
+01:03:43,627 --> 01:03:48,075
+or didn't know? Ordinal. Exactly, because they have a clear inherent order between
+
+902
+01:03:48,107 --> 01:03:51,286
+them, right? So it's in a— you can see this as
+
+903
+01:03:51,463 --> 01:03:55,942
+ordinal, and I think they made a good choice here of just spacing
+
+904
+01:03:55,974 --> 01:04:00,406
+them out equidistantly because there is no— yeah,
+
+905
+01:04:00,952 --> 01:04:04,243
+regardless of how else they would have done it, would always be, uh,
+
+906
+01:04:04,323 --> 01:04:07,725
+criticizable. So that's just the best they can do
+
+907
+01:04:07,853 --> 01:04:12,067
+with this kind of data. Yeah. And you will run into similar issues
+
+908
+01:04:12,260 --> 01:04:14,439
+in your course project where you say, okay, well,
+
+909
+01:04:15,704 --> 01:04:18,877
+in an ideal world, yeah, the data would
+
+910
+01:04:18,973 --> 01:04:22,322
+be given as such and such, but unfortunately that's not the case here.
+
+911
+01:04:22,370 --> 01:04:25,655
+So we have to build somehow something around that. Yeah.
+
+912
+01:04:26,920 --> 01:04:30,750
+Other problems? A bit unclear what
+
+913
+01:04:31,250 --> 01:04:34,275
+the numbers of the circles actually mean. Yes. So that's
+
+914
+01:04:34,775 --> 01:04:38,436
+the number of patients in group. So we see that for
+
+915
+01:04:38,936 --> 01:04:43,049
+a lot of patients, uh, the literature recommends screening
+
+916
+01:04:43,081 --> 01:04:46,254
+interval of 1 to 2 years, but the doctors already call them back
+
+917
+01:04:46,754 --> 01:04:50,237
+in after half a year. Yeah, so very common case.
+
+918
+01:04:51,645 --> 01:04:55,790
+Yeah, uh, the background, like health compliance, we doesn't— we don't
+
+919
+01:04:56,290 --> 01:04:58,312
+need like half steps because there's no data to half steps.
+
+920
+01:04:59,696 --> 01:05:04,452
+Yes, Yeah, well, well spotted. Yeah, the information
+
+921
+01:05:04,952 --> 01:05:08,534
+on the y-axis and the information given by the colored bubbles,
+
+922
+01:05:08,808 --> 01:05:12,117
+it's the same information. So it's kind of the
+
+923
+01:05:12,617 --> 01:05:16,451
+same information put 2 times on the— it's double encoded
+
+924
+01:05:16,467 --> 01:05:20,220
+for no good reason, right? While we're on the colors, what else
+
+925
+01:05:20,720 --> 01:05:22,824
+is there? Yeah, in the back.
+
+926
+01:05:26,542 --> 01:05:30,427
+It's a gradient. That's, I guess, okay-ish.
+
+927
+01:05:31,359 --> 01:05:35,421
+I'm not sure about the— I mean, there is nothing— again,
+
+928
+01:05:35,453 --> 01:05:38,424
+what would you say? Let's put it like this. What would you say is the
+
+929
+01:05:38,924 --> 01:05:41,330
+issue with being a gradient? Okay,
+
+930
+01:05:42,213 --> 01:05:45,248
+specific font type, like the color.
+
+931
+01:05:46,211 --> 01:05:50,643
+Yeah, so what's the issue there? What's the term from
+
+932
+01:05:51,012 --> 01:05:51,574
+the lecture?
+
+933
+01:05:54,500 --> 01:05:57,463
+What's one of the properties that we want from a good color scale?
+
+934
+01:06:01,054 --> 01:06:01,533
+What was that?
+
+935
+01:06:06,676 --> 01:06:12,637
+It should be more perceptually different, and hue isn't good for— perceptually
+
+936
+01:06:13,137 --> 01:06:16,655
+equidistant, so that when we have a jump from
+
+937
+01:06:16,672 --> 01:06:20,279
+4 to 5, resulting in a completely different color
+
+938
+01:06:20,779 --> 01:06:24,647
+hue. We want that same jump also to
+
+939
+01:06:24,711 --> 01:06:28,408
+be true from 5 to 6. Yeah, it should also result in a
+
+940
+01:06:28,908 --> 01:06:31,930
+completely different color hue and not just be a different form of green.
+
+941
+01:06:32,401 --> 01:06:35,706
+Yeah, so this color scale is not perceptually equidistant. What else?
+
+942
+01:06:37,418 --> 01:06:40,615
+Hue isn't very good at explaining exactly. It uses
+
+943
+01:06:40,712 --> 01:06:44,286
+mainly hue. There is no variation brightness
+
+944
+01:06:44,479 --> 01:06:48,557
+or luminance of the color. Yeah, so because there is nothing
+
+945
+01:06:48,734 --> 01:06:52,491
+inherent in purple that says purple is always
+
+946
+01:06:52,603 --> 01:06:56,232
+more than green or something like this, so we will have to
+
+947
+01:06:56,377 --> 01:06:59,973
+consult the legend if it wasn't double encoded.
+
+948
+01:07:00,134 --> 01:07:02,831
+So it uses hue, an identity channel,
+
+949
+01:07:03,442 --> 01:07:07,022
+to encode a quantity, the number of months.
+
+950
+01:07:07,536 --> 01:07:10,747
+What else? I haven't checked,
+
+951
+01:07:10,827 --> 01:07:13,203
+but I wouldn't expect that to be colorblind.
+
+952
+01:07:13,878 --> 01:07:17,185
+It's not colorblind safe. Yeah, exactly. What else?
+
+953
+01:07:17,666 --> 01:07:20,941
+It's not scaled properly. Yes. Why?
+
+954
+01:07:22,129 --> 01:07:25,934
+Uh, so the first ones are 1 unit apart, and then you have 2
+
+955
+01:07:25,998 --> 01:07:29,193
+at a random point, then there's 6. Exactly. It's not—
+
+956
+01:07:29,693 --> 01:07:32,870
+yeah. So sometimes we have jumps of 1, then of 2, then here of
+
+957
+01:07:33,158 --> 01:07:37,795
+6 even. Uh, right. So So, that contributes
+
+958
+01:07:37,875 --> 01:07:41,176
+additionally to the— to not being perceptually
+
+959
+01:07:41,676 --> 01:07:44,926
+equidistant. If I had to guess, I would say this happened
+
+960
+01:07:45,426 --> 01:07:48,756
+because they treated both of them as ordinal. Yes, exactly, exactly.
+
+961
+01:07:48,868 --> 01:07:51,704
+So, I've ended up with stuff like this. It's parameterized, right?
+
+962
+01:07:51,800 --> 01:07:55,150
+So, you could even go further and say, okay, here we have a jump of
+
+963
+01:07:55,262 --> 01:07:58,627
+1 up there, 3 to 4 to 5,
+
+964
+01:07:58,643 --> 01:08:01,836
+resulting in a different color hue. Here we have a jump of 2,
+
+965
+01:08:02,643 --> 01:08:06,164
+from 6 to 8, which still goes from green to green,
+
+966
+01:08:06,519 --> 01:08:08,377
+right? So making things even worse.
+
+967
+01:08:10,920 --> 01:08:14,278
+So there's one more thing that no one has mentioned so far,
+
+968
+01:08:14,728 --> 01:08:17,862
+but at least for the colors, that's all I found. If you have more,
+
+969
+01:08:17,942 --> 01:08:21,921
+let me know. But there are other issues with this chart.
+
+970
+01:08:22,167 --> 01:08:24,678
+What would you say? Yes.
+
+971
+01:08:30,011 --> 01:08:33,927
+So the area is not proportionate to the number it should represent.
+
+972
+01:08:34,023 --> 01:08:37,586
+If you take this small circle here with 210
+
+973
+01:08:37,618 --> 01:08:41,085
+on it and then the other circle with 1,450 on
+
+974
+01:08:41,585 --> 01:08:44,921
+it, then I guess this smaller circle should
+
+975
+01:08:45,421 --> 01:08:48,949
+fit roughly 7 times into this larger
+
+976
+01:08:49,449 --> 01:08:53,302
+circle. And you can see just from, from here already That's
+
+977
+01:08:53,802 --> 01:08:57,490
+not possible, right? So they do not— I don't know how they
+
+978
+01:08:57,990 --> 01:09:01,128
+actually mapped onto the size, but it
+
+979
+01:09:01,628 --> 01:09:05,181
+doesn't make sense. It's not proportional to the underlying data values. Yeah,
+
+980
+01:09:05,713 --> 01:09:09,457
+it's a misrepresentation. It has a minimum size. I think it's clamped.
+
+981
+01:09:11,126 --> 01:09:14,539
+It's not well scaled. It's better than the height of
+
+982
+01:09:14,603 --> 01:09:17,208
+women. Well, it would need a legend,
+
+983
+01:09:17,612 --> 01:09:22,442
+right? Usually What you have is a legend
+
+984
+01:09:23,023 --> 01:09:26,349
+that goes either like this, where you have a small circle— oh
+
+985
+01:09:26,849 --> 01:09:31,578
+boy— where you have a small
+
+986
+01:09:32,078 --> 01:09:35,273
+circle, then a larger circle, and then, yeah, and then you
+
+987
+01:09:35,418 --> 01:09:38,486
+have values here. Or what you can also see is that
+
+988
+01:09:38,986 --> 01:09:41,780
+you have a large circle, and then inside that large circle you have the next,
+
+989
+01:09:41,860 --> 01:09:45,121
+and then you have the next, and you have— and then they have kind of
+
+990
+01:09:45,153 --> 01:09:48,395
+the values associated to them. If you are short on
+
+991
+01:09:48,895 --> 01:09:50,065
+space, then you can also use this.
+
+992
+01:09:52,678 --> 01:09:56,064
+Yeah, good. Anything else? That's basically what I had as well.
+
+993
+01:09:57,899 --> 01:10:01,216
+Yeah, size of the circle also kind of misleading,
+
+994
+01:10:01,556 --> 01:10:05,424
+uh, y-axis, like the numbers on the y-axis,
+
+995
+01:10:05,602 --> 01:10:09,252
+bigger circle being considered 6,
+
+996
+01:10:09,720 --> 01:10:13,592
+almost 7, and 5 also. Well, that's how bubble charts work,
+
+997
+01:10:13,624 --> 01:10:16,660
+so you usually get rid of the center if you can make out center,
+
+998
+01:10:16,741 --> 01:10:20,661
+right? Here it's not a big issue because we
+
+999
+01:10:21,161 --> 01:10:25,242
+have quite a lot of space in between the tick marks. It becomes
+
+1000
+01:10:25,274 --> 01:10:28,897
+more of an issue if you have larger value
+
+1001
+01:10:29,397 --> 01:10:32,846
+ranges, and then it's very hard to actually pinpoint where that center lies.
+
+1002
+01:10:34,193 --> 01:10:37,677
+Yeah. All right, should we do one quick last one? Let's see, what do I
+
+1003
+01:10:37,792 --> 01:10:38,315
+have here?
+
+1004
+01:10:41,384 --> 01:10:43,916
+No, let's not do The Simpsons. Let's do this one.
+
+1005
+01:10:44,750 --> 01:10:48,153
+And there is a URL attached to that, and I think, uh, can anyone
+
+1006
+01:10:50,820 --> 01:10:53,907
+tinyurl.com/dutyvis,
+
+1007
+01:10:55,097 --> 01:10:58,635
+dutyvis, if you want to bring it up on your screen.
+
+1008
+01:11:00,760 --> 01:11:04,603
+So I give you 2 minutes at most. Make up your
+
+1009
+01:11:05,103 --> 01:11:07,926
+minds quickly, and then we discuss this quickly.
+
+1010
+01:11:08,482 --> 01:11:11,274
+What do you think is wrong with this chart?
+
+1011
+01:11:13,450 --> 01:11:17,042
+In the back, yes. No legend for the percentages. Like,
+
+1012
+01:11:17,106 --> 01:11:20,780
+what are the percentages? You have Norway and Sweden
+
+1013
+01:11:21,295 --> 01:11:24,829
+which are very close to each other in color, but it's not even—
+
+1014
+01:11:25,024 --> 01:11:25,836
+Yeah,
+
+1015
+01:11:29,410 --> 01:11:31,049
+what do you think is the issue here?
+
+1016
+01:11:35,781 --> 01:11:39,617
+What mistake have they made? You're absolutely
+
+1017
+01:11:39,682 --> 01:11:43,761
+right. Yeah, in particular with respect to Norway and Sweden, and then
+
+1018
+01:11:43,826 --> 01:11:46,852
+the mix-up with the colors there. What has gone wrong?
+
+1019
+01:11:50,056 --> 01:11:54,036
+What would be the littlest
+
+1020
+01:11:55,557 --> 01:11:58,857
+improvement to this chart to make it right?
+
+1021
+01:12:00,635 --> 01:12:04,871
+The tiniest thing you could improve to actually turn this
+
+1022
+01:12:05,371 --> 01:12:09,183
+into a halfway proper chart apart from the colorblindness safety
+
+1023
+01:12:09,215 --> 01:12:11,596
+and all the things that are of course wrong with it?
+
+1024
+01:12:13,652 --> 01:12:17,105
+What would you say? Instead of having agree and disagree,
+
+1025
+01:12:17,444 --> 01:12:21,510
+the percentages could just show how many agree or disagree
+
+1026
+01:12:21,962 --> 01:12:25,076
+and then color code it accordingly. Well, it's pretty,
+
+1027
+01:12:26,721 --> 01:12:29,351
+I mean, the percentage is not at 50%,
+
+1028
+01:12:29,770 --> 01:12:32,303
+right? That's, that's the neutral point is not at 50%, as you can see here.
+
+1029
+01:12:32,368 --> 01:12:35,526
+That's, I guess, One of the issues that
+
+1030
+01:12:36,026 --> 01:12:39,588
+we have, but otherwise it is not too bad, right?
+
+1031
+01:12:39,700 --> 01:12:43,313
+So you have, I guess, countries that,
+
+1032
+01:12:44,116 --> 01:12:47,648
+I guess, according to wherever they put this strange neutral point,
+
+1033
+01:12:48,194 --> 01:12:52,000
+agree mostly, which seems to be not 50% because we
+
+1034
+01:12:52,064 --> 01:12:55,885
+also have countries with 43% to be green already,
+
+1035
+01:12:55,934 --> 01:12:59,578
+right? So even though it's less than 50% agreeing,
+
+1036
+01:13:00,700 --> 01:13:03,487
+Uh, they, uh, they still turn up green.
+
+1037
+01:13:05,172 --> 01:13:08,430
+But the moment we get to the 30s and 20s, we have— we are
+
+1038
+01:13:08,930 --> 01:13:12,610
+in neutral territory. And then once we get to 23,
+
+1039
+01:13:13,093 --> 01:13:16,606
+11, so it goes lower, the agreement all the way down to 80%,
+
+1040
+01:13:17,105 --> 01:13:19,845
+uh, we get into the disagreement.
+
+1041
+01:13:21,120 --> 01:13:25,046
+So it's, it's, it's not, it's not a switcheroo.
+
+1042
+01:13:26,508 --> 01:13:29,545
+What is the mistake that they have made? That doesn't explain
+
+1043
+01:13:29,577 --> 01:13:33,032
+the 91%. Yes. So what mistake have they made? What would
+
+1044
+01:13:33,532 --> 01:13:37,314
+explain that mistake? What would explain the 91%? Yes,
+
+1045
+01:13:38,484 --> 01:13:41,163
+that should be 19%. Oh,
+
+1046
+01:13:44,150 --> 01:13:47,641
+that's the tiniest improvement that—
+
+1047
+01:13:48,469 --> 01:13:52,350
+yeah, the computer scientists among you, think at a distance. Yeah,
+
+1048
+01:13:53,344 --> 01:13:57,398
+so if you had a spell checker for a visualization,
+
+1049
+01:13:58,055 --> 01:14:01,997
+that should be the recommendation it gives you as the smallest
+
+1050
+01:14:02,497 --> 01:14:06,932
+thing you can improve to make it actually halfway right. Besides red-green,
+
+1051
+01:14:06,964 --> 01:14:10,346
+besides the missing legend, besides the strange neutral point not being
+
+1052
+01:14:10,394 --> 01:14:13,358
+50%, et cetera, right? I mean, there are other issues here,
+
+1053
+01:14:13,614 --> 01:14:16,883
+but that's really the tiny mistake they made that
+
+1054
+01:14:16,899 --> 01:14:21,096
+completely throws As of— yeah,
+
+1055
+01:14:21,321 --> 01:14:23,495
+so labeling, important part.
+
+1056
+01:14:25,412 --> 01:14:28,955
+And with that, I thank you very much for today. That was
+
+1057
+01:14:29,053 --> 01:14:32,314
+fun. We will have much more of these coming your way over
+
+1058
+01:14:32,814 --> 01:14:36,398
+the course of the semester. We'll see each other back at
+
+1059
+01:14:36,704 --> 01:14:40,247
+iNano on Monday, where we will be looking at different
+
+1060
+01:14:40,747 --> 01:14:42,293
+chart types. See you then.
 

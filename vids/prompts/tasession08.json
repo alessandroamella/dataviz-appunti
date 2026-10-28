@@ -1,0 +1,25 @@
+{
+  "prompt": "Recorded university class session of the course Data Visualization (DataVis), Fall 2026, at Aarhus University, taught by Hans-Jörg Schulz. The lecturer speaks English about data visualization.",
+  "keyterms": [
+    "Hans-Jörg Schulz",
+    "Aarhus University",
+    "data visualization",
+    "DataVis",
+    "Brightspace",
+    "vis critique",
+    "Tamara Munzner",
+    "visual encoding",
+    "mark",
+    "channel",
+    "pre-attentive",
+    "Gestalt",
+    "scatterplot",
+    "colormap"
+  ],
+  "recording": "tasession08",
+  "decks": [],
+  "model": null,
+  "transcript_id": "fe6745ba-f4ba-442d-9530-93ab47b555f9",
+  "asr_model": "universal-3-5-pro",
+  "audio_duration": 4326
+}

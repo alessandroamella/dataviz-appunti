@@ -1,941 +1,1536 @@
 1
-00:00:00,000 --> 00:00:03,720
-[Auto-generated transcript. Edits may have been applied for clarity.]
-All right. Good. So, two visualization critiques.
+00:00:00,112 --> 00:00:04,290
+All right, good. So, 2 visualization critiques.
 
 2
-00:00:04,840 --> 00:00:16,200
-Uh, and as always, you can find the visualization critiques here on the bright space to this week time with here and then third hour.
+00:00:05,801 --> 00:00:09,759
+And as always, you can find the visualization critiques
 
 3
-00:00:17,000 --> 00:00:20,120
-And the first one is America's religious landscape.
+00:00:10,163 --> 00:00:13,885
+here on the Brightspace, today's week,
 
 4
-00:00:23,200 --> 00:00:32,760
-That you can access here. It's pretty self explanatory.
+00:00:13,965 --> 00:00:16,554
+TimeWiz here, and then 3rd hour.
 
 5
-00:00:35,200 --> 00:00:39,160
-Um, there is one additional little tidbit I want to add to this.
+00:00:17,282 --> 00:00:20,748
+And the first one is America's Religious Landscape
 
 6
-00:00:40,200 --> 00:00:44,080
-And this is from the text that the company, this um, chart.
+00:00:23,340 --> 00:00:26,175
+that you can access here.
 
 7
-00:00:45,200 --> 00:00:48,640
-And there they wrote. Let me just bring that up real quick.
+00:00:30,906 --> 00:00:33,120
+It's pretty self-explanatory.
 
 8
-00:00:50,760 --> 00:00:54,080
-Yeah. Religion USA. Come on.
+00:00:35,578 --> 00:00:39,113
+There is one additional little tidbit I want to add to
 
 9
-00:00:55,520 --> 00:01:00,490
-Let's maybe I move over to this anyway. So same chart.
+00:00:39,146 --> 00:00:43,069
+this, and this is from the text that accompanied
 
 10
-00:01:01,370 --> 00:01:06,170
-They use this chart to bolster their claim.
+00:00:43,101 --> 00:00:46,445
+this chart. And there they
 
 11
-00:01:07,050 --> 00:01:12,770
-No religious group is larger than those who are unaffiliated from religion.
+00:00:46,945 --> 00:00:48,993
+wrote— let me just bring that up real quick.
 
 12
-00:01:15,730 --> 00:01:19,410
-So that's basically their takeaway message from that chart.
+00:00:50,842 --> 00:00:54,309
+Yeah, religion in the US. Come on,
 
 13
-00:01:20,890 --> 00:01:28,090
-So as always, you have five minutes to discuss with your neighbor.
+00:00:54,994 --> 00:00:57,568
+let's— maybe I move over to this anyway.
 
 14
-00:01:29,450 --> 00:01:39,930
-And we want to find out what's the one thing that sinks the boat that makes this chart like other garbage?
+00:01:00,090 --> 00:01:04,798
+So same chart. They use this chart to bolster
 
 15
-00:01:40,730 --> 00:01:44,450
-And then of course, there is more to find than just one thing.
+00:01:05,730 --> 00:01:09,916
+their claim: no religious group is larger than
 
 16
-00:01:45,410 --> 00:01:49,250
-Uh, what else is in there? So five minutes starting now.
+00:01:10,014 --> 00:01:13,235
+those who are unaffiliated from religion.
 
 17
-00:01:50,170 --> 00:01:54,610
-Uh, start discussing with your neighbor, and then we'll collect our thoughts. Then let's collect.
+00:01:15,663 --> 00:01:19,217
+So that's basically their takeaway message from
 
 18
-00:01:55,850 --> 00:02:04,500
-So. What issue with this visualization sinks the boat?
+00:01:19,717 --> 00:01:22,757
+that chart. So, as always,
 
 19
-00:02:04,820 --> 00:02:11,820
-What disqualifies this visualization from the get go?
+00:01:23,816 --> 00:01:27,521
+you have 5 minutes to discuss
 
 20
-00:02:23,140 --> 00:02:28,020
-I see the hands. I would like to see from some people who have never spoken before.
+00:01:28,021 --> 00:01:31,949
+with your neighbor. And we want
 
 21
-00:02:31,380 --> 00:02:37,620
-I know. So who has never raised the hand?
+00:01:32,029 --> 00:01:35,702
+to find out what's the one thing that sinks
 
 22
-00:02:38,180 --> 00:02:49,900
-Now is your chance. Why is this visualization not just utter garbage, but actually unethical?
+00:01:36,202 --> 00:01:39,953
+the boat, that makes this chart like utter
 
 23
-00:02:56,100 --> 00:02:59,230
-Yeah. In the in the corner there. What would you say? Yeah. You. Yes. Glasses.
+00:01:40,017 --> 00:01:43,835
+garbage. And then, of course, there is more to find
 
 24
-00:03:21,430 --> 00:03:26,150
-Yes. So they are mixing ethnicity and religion.
+00:01:43,883 --> 00:01:46,915
+than just one thing. What else is in there?
 
 25
-00:03:27,230 --> 00:03:40,270
-And what's the effect of that? About representation.
+00:01:47,458 --> 00:01:49,438
+So, 5 minutes starting now.
 
 26
-00:03:40,870 --> 00:03:56,870
-Look at the claim that they are making up there. Anyone?
+00:01:50,372 --> 00:01:53,286
+Start discussing with your neighbor, and then we'll collect our thoughts.
 
 27
-00:03:57,390 --> 00:04:04,930
-Yeah. Yes, exactly.
+00:01:54,235 --> 00:01:55,121
+Then let's collect.
 
 28
-00:04:06,050 --> 00:04:17,530
-Yeah. So it seems almost artificially, they sliced and diced the data until all the pie slices are magically smaller than the unaffiliated one.
+00:02:00,365 --> 00:02:04,453
+So, what issue with this visualization sinks
 
 29
-00:04:17,970 --> 00:04:25,330
-I don't know why they have not. I mean, you also have white, unaffiliated and Hispanic, unaffiliated and black unaffiliated.
+00:02:04,953 --> 00:02:09,056
+the boat? What disqualifies this
 
 30
-00:04:25,970 --> 00:04:28,850
-Why didn't they subdivide that one? Right.
+00:02:09,556 --> 00:02:11,990
+visualization from the get-go?
 
 31
-00:04:30,130 --> 00:04:42,370
-So this is how they manipulated the data and threw that the pie chart to get their message across, which is, of course, bullcrap.
+00:02:22,706 --> 00:02:26,721
+I see the hands. I would like to see from some people
 
 32
-00:04:44,050 --> 00:04:50,730
-Yeah. Yes. Very good.
+00:02:27,221 --> 00:02:28,350
+who have never spoken before.
 
 33
-00:04:51,090 --> 00:04:58,100
-Yes. The value is equal 102. Yeah. That is something that you may or may not spot.
+00:02:31,527 --> 00:02:31,834
+I know.
 
 34
-00:04:59,020 --> 00:05:02,940
-Uh, how shall I say? It's not something that should happen.
+00:02:36,270 --> 00:02:38,943
+So, who has never raised their hand? Now is your chance.
 
 35
-00:05:03,340 --> 00:05:10,940
-You will see this quite often when they round values. For some reason, they don't expect us to know about fractions.
+00:02:43,640 --> 00:02:47,389
+Why is this visualization not just utter garbage,
 
 36
-00:05:12,500 --> 00:05:21,900
-Yeah. So you will see a lot of pie charts and other charts where they, for some reason feel compelled to round to whole numbers.
+00:02:48,741 --> 00:02:50,752
+but actually unethical?
 
 37
-00:05:23,140 --> 00:05:31,780
-I don't know why. I mean, even my mom can read fractions. I mean, putting instead of 10.7, there wouldn't really be a big problem, right?
+00:02:56,182 --> 00:02:59,674
+Yeah, in the corner there. What would you say? Yeah, you. Yes, glasses.
 
 38
-00:05:32,260 --> 00:05:35,500
-It's not that they have counts. They're like, how many people or something like this.
+00:03:21,484 --> 00:03:24,663
+Yes. So, they are mixing ethnicity
 
 39
-00:05:35,700 --> 00:05:42,420
-There's percentages so they can be fractions. Uh, so and that leads to this, uh, to this overall 102%.
+00:03:25,401 --> 00:03:28,757
+and religion. And what's the effect of
 
 40
-00:05:44,380 --> 00:05:47,020
-Right. So it is just something that, that you will see a lot.
+00:03:28,789 --> 00:03:28,998
+that?
 
 41
-00:05:48,060 --> 00:05:53,940
-Um, it shouldn't happen, but it's also not like the one that really breaks these visualizations back.
+00:03:39,957 --> 00:03:42,772
+And about representation, look at the claim that they are making up there.
 
 42
-00:05:54,580 --> 00:06:18,350
-Uh, it's easy to fix. Yeah. No the gradient is not meaningful.
+00:04:04,398 --> 00:04:08,263
+Anyone? Yeah, yes, exactly. Yeah, so it seems almost artificially
 
 43
-00:06:18,950 --> 00:06:28,230
-Again I, I if I mean setting everything else aside, if you have that many uh,
+00:04:08,681 --> 00:04:12,082
+they sliced and diced the data until all the
 
 44
-00:06:28,550 --> 00:06:33,310
-categories, you need to find a way to somehow make them discernable in the legend.
+00:04:12,582 --> 00:04:16,247
+pie slices are magically smaller
 
 45
-00:06:33,950 --> 00:06:41,110
-I mean, of course, we know, um, direct labeling would have been even better then they wouldn't need, uh, colors at all.
+00:04:16,505 --> 00:04:20,544
+than the unaffiliated one. I don't know why they have not— I mean,
 
 46
-00:06:41,550 --> 00:06:51,310
-Right. But if you feel compelled to put a legend, then that's their way of, I guess, making them somewhat discernable, if you would.
+00:04:20,659 --> 00:04:24,955
+you You also have white unaffiliated and Hispanic unaffiliated
 
 47
-00:06:51,830 --> 00:06:55,390
-There is no way, I think I mean, there is this category 20, uh,
+00:04:24,971 --> 00:04:27,621
+and Black unaffiliated. Why didn't they subdivide that one?
 
 48
-00:06:55,560 --> 00:07:04,120
-color scale from Tableau that supposedly allows you to tell 20 different categorical color colors apart.
+00:04:29,040 --> 00:04:33,826
+Right? So, this is how they manipulated
 
 49
-00:07:05,240 --> 00:07:07,760
-Uh, it doesn't quite work that way.
+00:04:34,569 --> 00:04:38,450
+the data and through that, the pie chart to
 
 50
-00:07:08,360 --> 00:07:20,960
-Uh, so I would not I think it's it's otherwise really hard if you choose, uh, a, an identity channel here, uh, to, to to map this in a proper way.
+00:04:38,950 --> 00:04:42,898
+get their message across, which is of course bullcrap.
 
 51
-00:07:21,800 --> 00:07:35,360
-So. There are different ways I looked this up on Wikipedia.
+00:04:44,262 --> 00:04:44,846
+Yeah? Yes.
 
 52
-00:07:36,000 --> 00:07:40,880
-There are different ways in which I guess religions are usually clustered together if you want to do that.
+00:04:50,430 --> 00:04:53,296
+Very good. Yes, the value is equal to 102.
 
 53
-00:07:41,720 --> 00:07:45,040
-Uh, but then again, religion is a bit of a touchy subject, right?
+00:04:53,814 --> 00:04:57,462
+Yeah, that is something that you may
 
 54
-00:07:45,280 --> 00:07:51,640
-So I if it was me, I would probably just go try to work with direct labels,
+00:04:57,593 --> 00:05:01,308
+or may not spot. How shall I say?
 
 55
-00:07:52,720 --> 00:07:59,530
-maybe eccentric labels with little Leda lines there, where I have a lot of small veggies and not have any colors at all.
+00:05:01,923 --> 00:05:05,695
+It's not something that should happen. You will see this quite often when they round
 
 56
-00:08:00,450 --> 00:08:06,370
-Uh, just, you know, to be on the safe side, because otherwise the pie chart we have discussed, this is the right choice here, right?
+00:05:06,035 --> 00:05:09,908
+values. For some reason, they don't expect
 
 57
-00:08:06,570 --> 00:08:13,650
-Because you don't have a, uh, like some if you start reading from left to right, there is an inherent order here.
+00:05:10,023 --> 00:05:12,904
+us to know about fractions. Yeah.
 
 58
-00:08:13,850 --> 00:08:18,650
-There is no inherent order unless you put an inherent order by using different shades of colors.
+00:05:13,690 --> 00:05:17,477
+So, you will see a lot of pie charts and other charts
 
 59
-00:08:19,090 --> 00:08:22,410
-Right. So but that's that may just be me.
+00:05:17,718 --> 00:05:21,440
+where they, for some reason, feel compelled to round
 
 60
-00:08:22,850 --> 00:08:35,690
-Yeah. Yeah.
+00:05:21,488 --> 00:05:24,793
+to whole numbers. I don't know why. I mean, even my
 
 61
-00:08:36,450 --> 00:08:40,850
-I guess that's better for this.
+00:05:25,293 --> 00:05:27,777
+mom can read fractions. I mean, putting instead of 1,
 
 62
-00:08:46,850 --> 00:08:48,970
-No, I have I have a different solution in just a moment.
+00:05:28,259 --> 00:05:31,836
+0.7 there wouldn't really be a big problem,
 
 63
-00:08:49,610 --> 00:08:56,940
-I have a different solution that I want to pitch to you for this, which is kind of a Picardy thing, but a little more tweaked to.
+00:05:31,901 --> 00:05:35,158
+right? It's not that they have counts there, like how many people or
 
 64
-00:08:58,060 --> 00:09:06,620
-Yeah, if you even want to put, uh, race and or ethnicity and religion in one chart, which I, you know,
+00:05:35,658 --> 00:05:38,992
+something like this. It's percentages. So, they can be fractions. So,
 
 65
-00:09:06,820 --> 00:09:11,860
-but apparently we will see in the next Monday in the lecture there is another chart that does that.
+00:05:39,056 --> 00:05:42,386
+and that leads to this, to this overall
 
 66
-00:09:12,060 --> 00:09:16,060
-So for some reason that seems to be a thing in the US. Uh, yeah.
+00:05:42,419 --> 00:05:46,067
+102%, right? So it is just something that,
 
 67
-00:09:16,460 --> 00:09:19,620
-Don't ask me why. Um, but yeah.
+00:05:46,390 --> 00:05:49,464
+that you will see a lot. Um, it shouldn't happen,
 
 68
-00:09:20,300 --> 00:09:25,980
-Good. Anything else you found? There's more, if you care to look.
+00:05:49,805 --> 00:05:53,328
+but it's also not like the one that really breaks this
 
 69
-00:09:36,620 --> 00:09:40,300
-Good. Then let's go through my list here. Um.
+00:05:53,828 --> 00:05:56,251
+visualization's back. It's easy to fix. Yeah.
 
 70
-00:09:43,020 --> 00:10:01,710
-Yeah. They are definitely other because they are affiliated with Shinto.
+00:06:17,084 --> 00:06:19,308
+No, the gradient is not meaningful. Again,
 
 71
-00:10:03,070 --> 00:10:13,630
-I don't know. Who cares? Uh, there is a I give you the the link to the to this pamphlet where I took this from, if you care to, to read up on this.
+00:06:23,773 --> 00:06:27,209
+I mean, setting everything else aside, if you have that many
 
 72
-00:10:14,550 --> 00:10:21,470
-Um, so chart type is clear as a pie chart data grouped categories and their respective percentages.
+00:06:28,695 --> 00:06:31,749
+categories, you need to find a way to somehow make
 
 73
-00:10:22,430 --> 00:10:26,230
-The task will is any pie chart. Uh, definitely.
+00:06:32,249 --> 00:06:36,732
+them discernible. In the legend. I mean, of course we know direct
 
 74
-00:10:26,750 --> 00:10:32,670
-Overview. They want us to compare, which I guess is possible by giving us the numbers.
+00:06:36,764 --> 00:06:40,997
+labeling would have been even better, then they wouldn't need colors
 
 75
-00:10:33,310 --> 00:10:39,430
-Right. But it's not a visual comparison in that sense, because we know that these pie chart slices are extremely hard to compare to each other.
+00:06:41,093 --> 00:06:44,316
+at all, right? But if you feel compelled
 
 76
-00:10:40,630 --> 00:10:44,510
-Um, expressiveness. Is it expressive?
+00:06:44,816 --> 00:06:48,149
+to put a legend, then that's their way of,
 
 77
-00:10:45,150 --> 00:10:51,310
-No. Yeah. Uh, the visualization makes the data appear more complex by mixing ethnicity and religion.
+00:06:48,710 --> 00:06:52,222
+I guess, making them somewhat discernible. If you would— there is
 
 78
-00:10:53,120 --> 00:11:01,960
-Um. Yeah. So I have here a breakdown, uh, that I took from, uh, from Wikipedia.
+00:06:52,318 --> 00:06:56,246
+no way, I think. I mean, there is this Category 20 color scale
 
 79
-00:11:03,000 --> 00:11:11,840
-Yeah. Where you would anyhow. Uh, they could have done any, uh, any other thing that would have worked better.
+00:06:56,746 --> 00:06:59,998
+from Tableau that supposedly allows you to
 
 80
-00:11:12,880 --> 00:11:17,000
-So we've discussed this, which is also what makes this chart extremely misleading.
+00:07:00,031 --> 00:07:02,760
+tell 20 different categorical color,
 
 81
-00:11:17,560 --> 00:11:26,600
-So they basically massaged the data and the chart until they're take away that they want to get out comes out.
+00:07:03,546 --> 00:07:07,304
+uh, colors apart. Uh, it, it doesn't quite
 
 82
-00:11:27,400 --> 00:11:36,000
-Yeah. Um, so it appears that the data was deliberately broken up into smaller categories to support the conclusion.
+00:07:07,336 --> 00:07:11,189
+work that way. Uh, so I would not— I
 
 83
-00:11:37,680 --> 00:11:45,560
-Uh, if you sum up all the Protestants, for example, you get, uh, 245%, which is much larger than the unaffiliated one.
+00:07:11,253 --> 00:07:14,722
+think it's, it's otherwise really hard if you choose, uh, a,
 
 84
-00:11:46,680 --> 00:11:54,580
-Yeah. If you want to enable a fair comparison, you at least need to break up the unaffiliated by ethnicity as well.
+00:07:15,428 --> 00:07:19,089
+an identity channel here, uh, to,
 
 85
-00:11:55,620 --> 00:12:05,580
-Yeah. Otherwise it's of course completely. You're comparing apples with oranges. Rounding of the numbers leads to a 102%.
+00:07:19,394 --> 00:07:33,870
+to, to map this in a proper way. So There
 
 86
-00:12:06,700 --> 00:12:10,780
-Overall. We've discussed this. You found this effectiveness.
+00:07:33,918 --> 00:07:36,998
+are different ways. I looked this up on Wikipedia. There are different ways in which
 
 87
-00:12:12,020 --> 00:12:16,020
-Well, the first one is, of course, that the colors aren't colorblind safe.
+00:07:37,736 --> 00:07:41,137
+I guess religions are usually clustered together if you want to do that.
 
 88
-00:12:18,100 --> 00:12:22,940
-The green and orange. If you put this in the colorblindness simulator, here's the result.
+00:07:42,083 --> 00:07:46,848
+But then again, religion is a bit of a touchy subject, right? So I—
 
 89
-00:12:24,340 --> 00:12:28,860
-Um. Ah, yeah. Hard to discern.
+00:07:46,960 --> 00:07:50,923
+if it was me, I would probably just go try to work
 
 90
-00:12:30,100 --> 00:12:38,420
-Another reason for using direct labeling. So colorblind safe.
+00:07:50,987 --> 00:07:55,315
+with direct labels. Maybe eccentric labels with little leader
 
 91
-00:12:39,060 --> 00:12:43,380
-We have this very awkward ordering. If you look down at the green.
+00:07:55,815 --> 00:07:59,369
+lines there where I have a lot of small wedges and not have any colors
 
 92
-00:12:44,540 --> 00:12:50,100
-Uh, where's my cursor? Here. The green's right where you usually it's ordered descending.
+00:07:59,481 --> 00:08:03,135
+at all, just, you know, to be on the safe side. Because otherwise
 
 93
-00:12:50,740 --> 00:12:53,870
-So you have the largest wedge up here, and then it goes all the way to the smaller.
+00:08:03,231 --> 00:08:06,628
+the pie chart, we have discussed this, is the right choice here, right?
 
 94
-00:12:54,230 --> 00:12:57,590
-But then you have here eight. What is that.
+00:08:06,692 --> 00:08:10,282
+Because you don't have a, like, something— if
 
 95
-00:12:57,870 --> 00:13:06,630
-Eight for one. And then it starts rising again. Three and seven which makes for, for a very, very awkward I don't know why.
+00:08:10,782 --> 00:08:14,015
+you start reading from left to right, there is an inherent order. Here there
 
 96
-00:13:07,950 --> 00:13:27,030
-Yeah I. I don't know.
+00:08:14,063 --> 00:08:17,428
+is no inherent order unless you put an inherent order
 
 97
-00:13:30,590 --> 00:13:34,750
-Yeah. It's not the only awkward thing so.
+00:08:17,928 --> 00:08:21,312
+by using different shades of colors, right? So, but that's,
 
 98
-00:13:37,550 --> 00:13:49,670
-So this is my suggestion. So if you actually want to, uh, show ethnicity and religion together, then you are better served with these,
+00:08:21,721 --> 00:08:22,687
+that may just be me.
 
 99
-00:13:51,200 --> 00:13:58,280
-two level pie chart or sunburst, where you would have as the inner level, you would then maybe have the ethnicity.
+00:08:33,822 --> 00:08:38,946
+Yeah. Yeah, I guess that's—
 
 100
-00:13:59,480 --> 00:14:04,680
-Yeah. So you have the whites and you have the Orthodox, you have the blacks and you have whatever.
+00:08:46,926 --> 00:08:49,275
+No, I have a different solution in just a moment.
 
 101
-00:14:05,240 --> 00:14:11,160
-And then you have as a secondary subdivision, you have the religions on the outside, or you do it the other way around.
+00:08:49,988 --> 00:08:52,759
+I have a different solution that I want to pitch to you for this,
 
 102
-00:14:11,520 --> 00:14:18,960
-You subdivide by religion in the middle, and then you have the secondary subdivision being the ethnicity if you want to add that on.
+00:08:53,550 --> 00:08:56,567
+which is kind of a pie chart-y thing, but a little more tweaked too.
 
 103
-00:14:19,400 --> 00:14:24,840
-So that allows you or the reader to make the comparison on both levels,
+00:08:58,667 --> 00:09:02,354
+If you even want to put race
 
 104
-00:14:25,240 --> 00:14:32,800
-if they are interested in how the religions are actually distributed across the different ethnicities, they can look at the outer ring.
+00:09:02,710 --> 00:09:05,378
+and/or ethnicity and religion in one chart,
 
 105
-00:14:33,240 --> 00:14:40,720
-But if they just want to look at the different religions Protestants, Catholics, unaffiliated, whatever, they just look at the inner ring.
+00:09:05,880 --> 00:09:09,655
+which I, you know, but apparently we will see next Monday
 
 106
-00:14:41,360 --> 00:14:50,170
-Yeah. So that would be my suggestion, which would, I guess still mix these two categories in my opinion, unnecessarily.
+00:09:09,688 --> 00:09:12,921
+in the lecture, there is another chart that does that. So, for some reason,
 
 107
-00:14:51,730 --> 00:14:56,570
-Uh, but, um. That would at least clean up this mess a little.
+00:09:12,937 --> 00:09:14,448
+that seems to be a thing in the US.
 
 108
-00:14:58,410 --> 00:15:02,930
-Appropriateness and or efficiency. Uh, is it appropriate?
+00:09:15,850 --> 00:09:17,300
+Yeah, don't ask me why.
 
 109
-00:15:04,050 --> 00:15:04,970
-I don't think it's appropriate.
+00:09:19,580 --> 00:09:21,867
+But yeah, good. Anything else you found?
 
 110
-00:15:05,490 --> 00:15:13,570
-Actually, even though it does not take a lot of effort to create this chart, but it creates a lot of effort to to read the correct data of.
+00:09:23,560 --> 00:09:26,216
+There's more if you care to look.
 
 111
-00:15:13,970 --> 00:15:22,170
-Right. And if you are interested in the Protestants, for example, you have to go do some mental gymnastics to add these numbers in your head,
+00:09:36,700 --> 00:09:39,471
+Good. Then let's go through my list here.
 
 112
-00:15:22,690 --> 00:15:26,130
-which is exactly the opposite of what the visualization should do for us.
+00:09:43,155 --> 00:09:43,265
+Yeah,
 
 113
-00:15:26,650 --> 00:15:30,090
-Yeah. So this is not an automobile for the mind anymore.
+00:09:57,444 --> 00:10:01,176
+they are definitely other because they are affiliated
 
 114
-00:15:31,210 --> 00:15:37,650
-Yeah. This is uh uh, clearly, uh, not an efficient visualization.
+00:10:01,562 --> 00:10:05,373
+with Shinto. I don't know,
 
 115
-00:15:39,450 --> 00:15:44,850
-So you can find the, um, you can find the source of the image here on this website.
+00:10:05,844 --> 00:10:09,347
+who cares. Uh, there is a— I give you the, the link to the,
 
 116
-00:15:46,370 --> 00:15:53,740
-Uh, there's also if you're interested in this multi-level pie chart visualization, there is a link for that and a if.
+00:10:09,396 --> 00:10:12,941
+to this pamphlet where I took this from if you care to to,
 
 117
-00:15:54,380 --> 00:15:57,940
-Maybe as a as an optional pointer. There is this wonderful.
+00:10:12,957 --> 00:10:16,963
+to read up on this. So chart type,
 
 118
-00:15:59,820 --> 00:16:08,220
-Yeah. It's a I think a slide deck from a lecture or talk or something like this on what is ethical data visualization,
+00:10:16,979 --> 00:10:20,743
+it's clear, is a pie chart. Data, grouped categories and
 
 119
-00:16:08,980 --> 00:16:17,180
-where Michael collects a lot of different examples of unethical visualizations and what to watch out for,
+00:10:20,840 --> 00:10:24,716
+their respective percentages. The task, well, as any pie chart,
 
 120
-00:16:17,460 --> 00:16:24,180
-might also be a good preparation for the Ta session on Wednesday to maybe at least browse through that.
+00:10:25,264 --> 00:10:28,587
+uh, definitely overview. They want
 
 121
-00:16:25,420 --> 00:16:31,700
-Good. Any more questions? Then let's move on to the next one.
+00:10:29,087 --> 00:10:32,604
+us to compare, which I guess is possible by giving us
 
 122
-00:16:34,060 --> 00:16:39,740
-And the next one is the bivariate map of Wisconsin.
+00:10:32,621 --> 00:10:36,158
+the numbers, right? But it's not a visual comparison in that sense because
 
 123
-00:16:41,820 --> 00:16:45,220
-So again rather self explanatory.
+00:10:36,190 --> 00:10:39,593
+we know that these pie chart slices are extremely hard to compare to each
 
 124
-00:16:47,060 --> 00:16:49,950
-It says see the number of residents with a high school degree or equivalent,
+00:10:40,093 --> 00:10:43,065
+other. Um,
 
 125
-00:16:50,630 --> 00:16:55,710
-and the median household income and the number of residents is encoded here in this,
+00:10:43,565 --> 00:10:45,389
+expressiveness. Is it expressive? No.
 
 126
-00:16:56,470 --> 00:17:04,670
-in the size of the bubble and the median household income is encoded here in the in the choropleth map in the back.
+00:10:46,374 --> 00:10:50,183
+Yeah, the visualization makes the data appear more complex
 
 127
-00:17:05,270 --> 00:17:11,110
-So for each county in Wisconsin, you can see, um, what's the median household income?
+00:10:50,683 --> 00:10:53,453
+by mixing ethnicity and religion. Um,
 
 128
-00:17:11,950 --> 00:17:20,870
-That's the color of the county. And the bubble placed on top of that is the number of people with a high school diploma.
+00:10:56,322 --> 00:10:59,450
+yeah, so I have here a breakdown, uh,
 
 129
-00:17:22,350 --> 00:17:26,470
-So five minutes. Time starts now.
+00:10:59,985 --> 00:11:03,410
+that I took from, uh, from Wikipedia. Yeah,
 
 130
-00:17:26,750 --> 00:17:30,670
-Discuss with your neighbor. All right. So.
+00:11:03,573 --> 00:11:07,203
+where you would anyhow They could
 
 131
-00:17:34,230 --> 00:17:38,430
-What is the one which which issue is the one that sinks the boat?
+00:11:07,703 --> 00:11:11,137
+have done any, any other thing that
 
 132
-00:17:39,310 --> 00:17:55,560
-Yeah. Let's see. What would you say?
+00:11:11,170 --> 00:11:14,348
+would have worked better. So, we've discussed this,
 
 133
-00:17:55,760 --> 00:18:01,800
-Yeah. Normalized by.
+00:11:14,558 --> 00:11:17,790
+which is also what makes this chart extremely misleading. So,
 
 134
-00:18:04,160 --> 00:18:07,280
-Yes, by the population. Count in that. In that count. Exactly.
+00:11:17,806 --> 00:11:20,973
+they basically massaged the data and
 
 135
-00:18:08,240 --> 00:18:14,600
-So that is, uh, of course, the the biggest mistake that renders this chart completely useless.
+00:11:21,022 --> 00:11:24,709
+the chart until their takeaway that
 
 136
-00:18:15,880 --> 00:18:20,720
-Yeah. What else did you find?
+00:11:24,758 --> 00:11:27,798
+they want to get out comes out. Yeah.
 
 137
-00:18:23,440 --> 00:18:28,080
-Yeah. Yeah.
+00:11:31,370 --> 00:11:35,303
+So, it appears that the data was deliberately broken up into smaller categories
 
 138
-00:18:28,840 --> 00:18:33,160
-There are different sized bins. There is one justification.
+00:11:35,335 --> 00:11:38,790
+to support the conclusion. If you sum up
 
 139
-00:18:34,960 --> 00:18:42,240
-One could try here. So what might they have done? Exactly.
+00:11:38,919 --> 00:11:42,520
+all the Protestants, for example, you get to 45%,
 
 140
-00:18:43,240 --> 00:18:50,660
-Have used quintiles or something like this. Say, okay. The, lowest 20% of counties are in the first bin.
+00:11:43,115 --> 00:11:45,816
+which is much larger than the unaffiliated one.
 
 141
-00:18:50,940 --> 00:18:59,260
-And then have they done this? I can tell you already that they did not.
+00:11:47,499 --> 00:11:50,376
+If you want to enable a fair comparison,
 
 142
-00:18:59,740 --> 00:19:04,980
-And you can find out. So we can, for example, just count the counties in the lowest bin.
+00:11:50,810 --> 00:11:54,426
+you at least need to break up the unaffiliated by ethnicity
 
 143
-00:19:05,180 --> 00:19:15,260
-So there's the with the very light blue here. So there would be 123456789 1011 counties in this lowest bin.
+00:11:54,926 --> 00:11:58,047
+as well. Otherwise, it's of course completely— you're comparing
 
 144
-00:19:16,580 --> 00:19:23,300
-Uh and then we take uh, the, the next bin here the next.
+00:11:58,144 --> 00:11:58,938
+apples with oranges.
 
 145
-00:19:24,220 --> 00:19:33,140
-And there we get one, 234567, eight, nine, ten, 11, 12, 13, 14, 15, 16, 17 counties.
+00:12:03,448 --> 00:12:07,071
+Rounding of the numbers leads to 102% overall.
 
 146
-00:19:34,060 --> 00:19:38,780
-Right. So there's not I mean, there might be it might be one off due to rounding.
+00:12:07,168 --> 00:12:08,730
+We've discussed this, you found this.
 
 147
-00:19:39,180 --> 00:19:47,790
-Right. Sometimes when you subdivide into one fifth, one fifth, one fifth, it might not always kind of, but they are completely off in that sense.
+00:12:11,096 --> 00:12:14,807
+Effectiveness— well, the first one is of course that
 
 148
-00:19:48,030 --> 00:19:51,510
-So it's not that either. Right. I don't know what they have done here.
+00:12:14,856 --> 00:12:18,585
+the colors aren't colorblind-safe. The green
 
 149
-00:19:51,950 --> 00:19:58,830
-Yeah. Yeah.
+00:12:18,602 --> 00:12:22,499
+and orange, if you put this in the colorblindness simulator,
 
 150
-00:20:02,750 --> 00:20:10,870
-Oh it's a yeah, it's a, it's a, I mean if I, if I, you know, had to choose a state to move to in the US,
+00:12:22,515 --> 00:12:23,376
+here's the result.
 
 151
-00:20:11,230 --> 00:20:15,150
-uh, that would be uh, I mean, there's a lot of Germans there.
+00:12:25,970 --> 00:12:29,365
+Yeah, hard to discern.
 
 152
-00:20:15,390 --> 00:20:19,350
-Right. That that helps. Uh, but otherwise, uh.
+00:12:30,351 --> 00:12:32,873
+Another reason for using direct labeling.
 
 153
-00:20:19,670 --> 00:20:22,870
-So I've lived in Wisconsin. It's a it's really it's a good state.
+00:12:37,640 --> 00:12:40,771
+So, colorblind-safe. We have this very awkward ordering.
 
 154
-00:20:23,230 --> 00:20:27,070
-It's a good state to be a it's a I would say it's a rich state to a certain degree,
+00:12:41,288 --> 00:12:45,711
+If you look down at the green— where's
 
 155
-00:20:27,750 --> 00:20:32,190
-not like Silicon Valley rich, but, uh, it's a it's good living there.
+00:12:45,824 --> 00:12:49,750
+my cursor here? The greens, right? Where you usually— it's
 
 156
-00:20:32,950 --> 00:20:49,160
-Uh. Again.
+00:12:49,830 --> 00:12:53,447
+ordered descending, so you have the largest wedge up here and then it goes all
 
 157
-00:20:49,920 --> 00:21:00,520
-I think you are. Okay.
+00:12:53,947 --> 00:12:57,272
+the way to the smaller. But then you have here
 
 158
-00:21:01,120 --> 00:21:04,320
-The the subdivision there. Yeah. Well, that is at least roughly.
+00:12:57,772 --> 00:13:00,998
+8, what is that, 8, 4, 1, and then it starts rising again,
 
 159
-00:21:05,760 --> 00:21:12,360
-Um, you could say logarithmic, right? So, I mean, at least this is exactly ten times that number.
+00:13:01,126 --> 00:13:04,418
+3 and 7, which makes for a
 
 160
-00:21:13,520 --> 00:21:19,960
-Uh, and then they have made some form of subdivision in between so I can at least see a little bit of a.
+00:13:04,918 --> 00:13:08,239
+very, very awkward, I don't know why. Yeah?
 
 161
-00:21:22,120 --> 00:21:27,520
-Yeah method to the madness here. Uh, but yeah, there is more.
+00:13:26,864 --> 00:13:27,347
+I don't know.
 
 162
-00:21:28,360 --> 00:21:31,600
-Anyone? Yeah.
+00:13:30,727 --> 00:13:34,141
+Yeah. It's not the only awkward
 
 163
-00:21:37,160 --> 00:21:41,320
-Yeah. Well, that comes with the, um, with the chart they have chosen.
+00:13:34,447 --> 00:13:38,247
+thing, so it— So, this is
 
 164
-00:21:41,680 --> 00:21:43,930
-Right. That's that's kind of. You get this over plotting.
+00:13:38,295 --> 00:13:43,704
+my suggestion. So, if you actually want to show
 
 165
-00:21:44,650 --> 00:21:52,010
-You could do like we saw last time in this educational investment map where they kind of moved this a little outwards right to.
+00:13:43,866 --> 00:13:45,547
+ethnicity and religion together,
 
 166
-00:21:52,330 --> 00:21:53,130
-But but that's gone.
+00:13:47,513 --> 00:13:52,037
+then you are better served with this 2-level
 
 167
-00:21:53,330 --> 00:22:03,610
-But is there is a like a, like a mistake like not just something that is not optimal but really a mistake that has not been mentioned yet.
+00:13:52,085 --> 00:13:55,855
+pie chart or sunburst where you would have as the inner
 
 168
-00:22:09,210 --> 00:22:13,650
-No. What would you say?
+00:13:56,355 --> 00:13:58,870
+level, you would then maybe have the ethnicity.
 
 169
-00:22:18,850 --> 00:22:22,050
-Yes. They mapped onto the diameter and not onto the area. Yeah.
+00:13:59,544 --> 00:14:02,560
+Yeah, so you have the whites and you have the Orthodox,
 
 170
-00:22:23,010 --> 00:22:27,370
-So let's take a look. Well, are we good?
+00:14:02,913 --> 00:14:06,650
+you have the blacks and you have whatever. And then you have as
 
 171
-00:22:28,290 --> 00:22:32,130
-So bivariate map of Wisconsin. Here is the beauty though.
+00:14:06,827 --> 00:14:10,532
+a secondary subdivision, you have the religions on the outside, or you
 
 172
-00:22:32,450 --> 00:22:36,210
-So we have not talked about the maps. We talk about maps next Monday.
+00:14:11,032 --> 00:14:14,558
+do it the other way around. You subdivide by religion in the middle And then
 
 173
-00:22:36,490 --> 00:22:42,210
-But this is a choropleth map with overlaid bubbles. Um, here's the data.
+00:14:14,606 --> 00:14:18,293
+you have the secondary subdivision being the ethnicity, if you
 
 174
-00:22:42,810 --> 00:22:46,140
-It's a And the task, I guess, is, of course, an overview task.
+00:14:18,793 --> 00:14:21,772
+want to add that on. So, that allows you,
 
 175
-00:22:46,420 --> 00:22:54,620
-So you get this geospatial overview that you can see. Okay. Are there certain regions of Wisconsin that are, I guess, richer than others?
+00:14:22,477 --> 00:14:26,308
+or the reader, to make the comparison on both levels. If they are interested
 
 176
-00:22:55,420 --> 00:22:58,380
-And also for comparing these two attributes with each other. Right.
+00:14:26,808 --> 00:14:30,492
+in how the religions are actually distributed across
 
 177
-00:22:58,700 --> 00:23:05,540
-Is there a certain correlation or not, between, uh, the household income and the number of high school degrees?
+00:14:30,992 --> 00:14:34,403
+the different ethnicities, they can look at the outer ring, but if they just want
 
 178
-00:23:07,060 --> 00:23:10,500
-Expressiveness in principle? Yes.
+00:14:34,903 --> 00:14:37,817
+to look at the different religions, Protestants, Catholics,
 
 179
-00:23:11,780 --> 00:23:16,780
-Yeah. So we have two quantities and they are mapped onto two magnitude channels.
+00:14:38,090 --> 00:14:41,635
+unaffiliated, whatever, they just look at the inner ring. Yeah,
 
 180
-00:23:17,740 --> 00:23:22,460
-Yeah. So we have the color and we have the size. The concrete realization.
+00:14:42,746 --> 00:14:46,436
+so that would be my suggestion, which would, I guess,
 
 181
-00:23:23,340 --> 00:23:28,340
-No. Because they use the absolute number of high school degrees which makes the bubbles completely meaningless.
+00:14:46,775 --> 00:14:50,063
+still mix these 2 categories, in my opinion,
 
 182
-00:23:29,260 --> 00:23:36,500
-Yeah. So here is, uh, a map of Wisconsin showing the, uh, the inhabitants.
+00:14:50,176 --> 00:14:54,601
+unnecessarily. But that
 
 183
-00:23:37,220 --> 00:23:43,310
-Right. And you can clearly see that we have certain places here, like green Bay, Milwaukee and Madison.
+00:14:55,101 --> 00:14:56,765
+would at least clean up this mess a little.
 
 184
-00:23:44,430 --> 00:23:51,150
-The the three big cities that also, of course, light up as three big bubbles simply because there's a lot of people living there.
+00:14:58,968 --> 00:15:01,102
+Appropriateness and/or efficiency.
 
 185
-00:23:51,350 --> 00:23:56,510
-So there's also a lot of people with high school degrees there, right? Doesn't mean that the percentage is necessarily higher.
+00:15:02,751 --> 00:15:05,823
+Is it appropriate? I don't think it's appropriate, actually,
 
 186
-00:23:59,270 --> 00:24:05,990
-Um, yes. And then they map the high school degree not onto the area, but onto the diameter,
+00:15:05,903 --> 00:15:08,555
+even though it does not take a lot of effort to create this chart.
 
 187
-00:24:06,550 --> 00:24:12,110
-which introduces this live factor, which we will hopefully have time to talk about on Wednesday.
+00:15:09,100 --> 00:15:12,527
+But it creates a lot of effort to read the
 
 188
-00:24:13,390 --> 00:24:21,350
-So here is this would be the smallest one if I just take this and then you'll see this is exactly ten times in diameter.
+00:15:13,027 --> 00:15:17,055
+correct data off, right? And if you are interested in the
 
 189
-00:24:22,310 --> 00:24:26,630
-Yeah. Even though the area is much larger, if they had mapped to area,
+00:15:17,555 --> 00:15:20,909
+Protestants, for example, you have to go do some mental gymnastics to
 
 190
-00:24:27,270 --> 00:24:31,110
-that would also alleviate the over plotting a bit because it would make the bubble smaller.
+00:15:20,990 --> 00:15:24,226
+add these numbers in your head, which is exactly the opposite
 
 191
-00:24:34,870 --> 00:24:43,480
-Effectiveness. Uh, you can kind of say, okay, there is no better way than a map to show spatial distribution.
+00:15:24,290 --> 00:15:26,302
+of what the visualization should do for us.
 
 192
-00:24:44,160 --> 00:24:49,960
-So if you want to show. Geospatial distribution then yes, a map is exactly the way to go.
+00:15:27,448 --> 00:15:30,440
+So, this is not an automobile for the mind anymore.
 
 193
-00:24:50,960 --> 00:24:54,680
-Yeah, they need to finesse the details a little because they botch those.
+00:15:31,614 --> 00:15:34,798
+This is clearly not.
 
 194
-00:24:54,960 --> 00:24:58,320
-But in principle, using a map is not a bad idea.
+00:15:36,438 --> 00:15:38,432
+Not an efficient visualization.
 
 195
-00:24:59,760 --> 00:25:01,480
-Now, if you want to show the spatial distribution,
+00:15:39,735 --> 00:15:43,130
+So, you can find the
 
 196
-00:25:02,120 --> 00:25:11,840
-if you want to show how these two attributes relate or correlate to each other, then you might want to use a different chart.
+00:15:43,630 --> 00:15:47,300
+source of the image here on this website. There's also,
 
 197
-00:25:12,400 --> 00:25:18,360
-Then you might want to actually plot them on a in a scatter plot to kind of see whether there is a correlation
+00:15:47,382 --> 00:15:50,930
+if you're interested in this multi-level pie chart visualization,
 
 198
-00:25:18,840 --> 00:25:23,880
-or you use a parallel coordinates to see whether there's a correlation coming up or something like this.
+00:15:50,963 --> 00:15:54,743
+there's a link for that. And if maybe
 
 199
-00:25:25,320 --> 00:25:32,080
-Yeah, the chart is hard to read, though, because we have this awkward binning for household incomes.
+00:15:55,408 --> 00:15:58,393
+as an optional pointer, there is this wonderful,
 
 200
-00:25:33,720 --> 00:25:41,130
-Um, and also this awkward stepping of the size legend. Now, income levels are not tolerably hard to bin.
+00:15:59,871 --> 00:16:04,014
+yeah, I think a slide deck from a lecture or
 
 201
-00:25:42,290 --> 00:25:45,570
-Um, and the reason is that we have this long tail, right?
+00:16:04,030 --> 00:16:07,865
+talk or something like this on What is ethical
 
 202
-00:25:45,810 --> 00:25:48,890
-So we have a lot of people with low incomes.
+00:16:07,945 --> 00:16:11,925
+data visualization? where Michael collects
 
 203
-00:25:49,650 --> 00:25:54,970
-And then the moment it gets into the millionaires and billionaires, uh, it's not so many anymore.
+00:16:12,038 --> 00:16:16,194
+a lot of different examples of unethical visualizations
 
 204
-00:25:55,570 --> 00:26:01,370
-And that makes for, makes it hard to, to actually come up with a good binning.
+00:16:16,226 --> 00:16:19,837
+and what to watch out for. Might also be a good preparation for the TA
 
 205
-00:26:02,090 --> 00:26:06,290
-So we've tested of whether they have used quintiles. That was not the case.
+00:16:19,853 --> 00:16:23,528
+session on Wednesday to maybe at least
 
 206
-00:26:07,570 --> 00:26:13,770
-If you look at what others are doing, and that's probably how I would go about this to say, okay, you know,
+00:16:24,028 --> 00:16:27,636
+browse through that. Good. Any more questions?
 
 207
-00:26:13,970 --> 00:26:19,170
-we used the binning from the World Economic Forum or we use the binning that is also used by statistics,
+00:16:30,342 --> 00:16:31,933
+Then let's move on to the next one.
 
 208
-00:26:20,250 --> 00:26:26,890
-etc., just so that you can say, okay, we know it's not optimal, but at least it's comparable to their binning.
+00:16:34,726 --> 00:16:39,483
+And the next one is the bivariate map
 
 209
-00:26:27,210 --> 00:26:33,490
-So you can take their data and you can take our data and you can readily compare the different bins with each other.
+00:16:39,564 --> 00:16:44,127
+of Wisconsin. So again,
 
 210
-00:26:34,250 --> 00:26:43,110
-But you cannot compare the bins among each other because they are, of course drawn over the over different sizes of of of populations there.
+00:16:44,483 --> 00:16:48,107
+rather self-explanatory. It says here the number
 
 211
-00:26:43,510 --> 00:26:47,990
-Yeah. So here are two common examples um to do that.
+00:16:48,123 --> 00:16:51,650
+of residents with a high school degree or equivalent and the median
 
 212
-00:26:48,830 --> 00:26:52,670
-Yeah. Um, in particular to deal with this long tail.
+00:16:52,150 --> 00:16:56,781
+household income. And the number of residents is encoded here in this in
 
 213
-00:26:55,510 --> 00:27:16,550
-There was a hand in the back. Yeah. Yes.
+00:16:56,813 --> 00:17:01,036
+the size of the bubble, and the median household income is
 
 214
-00:27:17,270 --> 00:27:25,030
-Yeah. You could, you could do that. Yeah yeah yeah. Yeah, yeah.
+00:17:01,389 --> 00:17:04,793
+encoded here in the choropleth map in the back.
 
 215
-00:27:30,270 --> 00:27:34,470
-Yes. The placement of the circles, uh, is awkward.
+00:17:05,259 --> 00:17:10,301
+So, for each county in Wisconsin, you can see what's
 
 216
-00:27:35,630 --> 00:27:43,120
-So I'm not saying that, you know, placing circles in a map is not necessarily an easy task algorithmically,
+00:17:10,801 --> 00:17:14,122
+the median household income. That's the color of the county,
 
 217
-00:27:44,200 --> 00:27:48,240
-but you can see that some of these circles are definitely off center.
+00:17:14,861 --> 00:17:19,132
+and the bubble placed on top of that is the number of people
 
 218
-00:27:49,160 --> 00:27:57,280
-Yeah. So if I take a look at this circle here, there is no reason why it should overlap with this area and actually push out this here.
+00:17:19,632 --> 00:17:21,476
+with a high school diploma.
 
 219
-00:27:57,480 --> 00:28:00,480
-It could easily be actually placed on I don't know what they did here.
+00:17:23,788 --> 00:17:27,410
+So, 5 minutes. Time starts now. Discuss with your
 
 220
-00:28:00,720 --> 00:28:07,840
-Right. So so there are, I guess, some, uh, algorithmic issues here in placing these circles, uh, that, uh,
+00:17:27,910 --> 00:17:31,196
+neighbor. All right. So,
 
 221
-00:28:08,040 --> 00:28:15,160
-that could be improved or fixed, uh, and that could already take care of some of the overlap and some of the.
+00:17:34,491 --> 00:17:38,288
+what is the one— which issue is the one that sinks
 
 222
-00:28:15,880 --> 00:28:19,440
-Yeah, visual complexity of this chart. Mhm.
+00:17:38,788 --> 00:17:41,526
+the boat? Yeah? Let's see.
 
 223
-00:28:26,880 --> 00:28:30,800
-Yes they could. Or at least I mean there is something like a geometric center.
+00:17:55,153 --> 00:17:55,944
+What would you say? Yeah,
 
 224
-00:28:31,160 --> 00:28:34,560
-I mean there is a little bit of computational geometry. Come on. I mean it's a.
+00:18:01,221 --> 00:18:04,561
+normalized by— yes,
 
 225
-00:28:35,680 --> 00:28:39,770
-Yeah. Ask someone who knows this stuff. Uh, it's not not a hard thing.
+00:18:04,770 --> 00:18:07,698
+by the population count in that, in that county. Exactly.
 
 226
-00:28:41,730 --> 00:28:45,250
-Yes, some of them, I guess. Maybe even most of them have.
+00:18:08,733 --> 00:18:12,454
+So that is, of course, the, the biggest mistake
 
 227
-00:28:46,410 --> 00:28:50,050
-Yeah. Possibly. Good. So.
+00:18:12,954 --> 00:18:14,912
+that renders this chart completely useless.
 
 228
-00:28:51,650 --> 00:29:02,170
-Image source. In case you want to take a look. Yourself, uh, and, uh, a link to this, uh, quintile thing and, uh, the the two.
+00:18:16,573 --> 00:18:20,601
+Yeah, what else did
 
 229
-00:29:03,010 --> 00:29:08,050
-Subdivisions from the World Economic Forum and Statista. Should you deal with income levels?
+00:18:21,101 --> 00:18:21,183
+you find?
 
 230
-00:29:09,090 --> 00:29:12,250
-Uh, yeah, you might want to use something similar.
+00:18:27,278 --> 00:18:30,288
+Yeah, yeah, there are different sized bins.
 
 231
-00:29:13,490 --> 00:29:19,010
-Good. Any questions? Anything else you've seen that I didn't notice?
+00:18:30,981 --> 00:18:34,571
+There is one justification
 
 232
-00:29:20,970 --> 00:29:24,210
-All right, if that's not the case, then thank you very much for today.
+00:18:35,102 --> 00:18:37,968
+one could try here. So what might they have done?
 
 233
-00:29:24,890 --> 00:29:32,210
-I'll be in the office in just a moment when I walk over. So feel free to come by the office hour if you have a question about your project.
+00:18:42,612 --> 00:18:45,608
+Exactly, have used quintiles or something like this. Say, okay,
 
 234
-00:29:33,250 --> 00:29:36,530
-Otherwise, we'll see each other on Wednesday for some more visualization. Critiquing.
+00:18:46,239 --> 00:18:50,028
+the lowest 20% of counties
 
 235
-00:29:37,570 --> 00:29:38,810
-Have a nice day. Bye bye.
+00:18:50,142 --> 00:18:53,152
+are in the first bin. And then have they done this?
+
+236
+00:18:57,067 --> 00:19:00,306
+I can tell you already that they did not, and you can
+
+237
+00:19:00,806 --> 00:19:04,014
+find out. So we can, for example, just count the
+
+238
+00:19:04,514 --> 00:19:07,525
+counties in the lowest bin. So there's the— with the very light blue here,
+
+239
+00:19:07,542 --> 00:19:10,950
+so that would be 1, 2, 3, 4,
+
+240
+00:19:11,094 --> 00:19:14,601
+5, 6, 7, 8, 9, 10, 11 counties
+
+241
+00:19:14,633 --> 00:19:15,405
+in this lowest bin.
+
+242
+00:19:18,107 --> 00:19:21,482
+And then we take the
+
+243
+00:19:21,982 --> 00:19:25,242
+next bin here, the next, and there we get 1,
+
+244
+00:19:25,515 --> 00:19:28,779
+2, 3, 4, 5, 6, 7, 8, 9,
+
+245
+00:19:28,956 --> 00:19:32,157
+10, 11, 12, 13, 14, 15, 16,
+
+246
+00:19:32,254 --> 00:19:34,377
+17 counties, right?
+
+247
+00:19:35,393 --> 00:19:38,742
+There's not— it— I mean, there might be— it might be one off due to
+
+248
+00:19:38,758 --> 00:19:42,606
+rounding, right? Sometimes when you subdivide into 1/5,
+
+249
+00:19:42,783 --> 00:19:46,282
+1/5, 1/5, it might not always kind of— but they are
+
+250
+00:19:46,330 --> 00:19:50,124
+completely off in that sense. So, it's not that either,
+
+251
+00:19:50,140 --> 00:19:52,141
+right? I don't know what they have done here. Yeah.
+
+252
+00:20:02,914 --> 00:20:06,431
+Oh, it's, uh, yeah, it's a, it's a— I mean,
+
+253
+00:20:06,704 --> 00:20:10,253
+if I, if I, you know, had to choose a state to
+
+254
+00:20:10,753 --> 00:20:14,589
+move to in the US, that would be, uh, I mean, there's a
+
+255
+00:20:15,089 --> 00:20:17,576
+lot of Germans there, right? That, that helps. Uh,
+
+256
+00:20:18,427 --> 00:20:21,848
+but otherwise, uh, so I've lived in Wisconsin. It's, it's really,
+
+257
+00:20:22,186 --> 00:20:24,370
+uh, it's, it's a good state. It's a good state to be in. Uh,
+
+258
+00:20:24,611 --> 00:20:28,403
+it's a— I would say it's a rich state to a certain degree. Not like
+
+259
+00:20:28,854 --> 00:20:32,415
+Silicon Valley rich, but it's good living there.
+
+260
+00:20:39,320 --> 00:20:40,561
+Yeah.
+
+261
+00:20:49,310 --> 00:21:01,667
+Again, I think you want to— Okay,
+
+262
+00:21:01,748 --> 00:21:04,861
+the subdivision there, yeah. Well, that is at least roughly,
+
+263
+00:21:06,990 --> 00:21:11,072
+you could say logarithmic, right? So, I mean, at least this is exactly
+
+264
+00:21:11,120 --> 00:21:14,831
+10 times that number. And then they have made
+
+265
+00:21:14,976 --> 00:21:18,267
+some form of subdivision in between. So, I can at
+
+266
+00:21:18,767 --> 00:21:22,400
+least see a little bit of Yeah,
+
+267
+00:21:23,362 --> 00:21:27,210
+method to the madness here. But yeah,
+
+268
+00:21:27,357 --> 00:21:29,341
+there is more. Anyone?
+
+269
+00:21:31,704 --> 00:21:31,961
+Yeah.
+
+270
+00:21:37,233 --> 00:21:40,695
+Yeah, well, that comes with the
+
+271
+00:21:41,195 --> 00:21:45,124
+chart they have chosen, right? That's kind of— you get this overplotting. You could
+
+272
+00:21:45,220 --> 00:21:48,872
+do like we saw last time in this educational investment
+
+273
+00:21:49,372 --> 00:21:53,162
+map where they kind of moved This is a little outwards, right? But that's
+
+274
+00:21:53,662 --> 00:21:54,709
+kind of— but no, there is a mistake,
+
+275
+00:21:57,088 --> 00:22:02,764
+not just something that is not optimal, but really a mistake that
+
+276
+00:22:03,264 --> 00:22:03,851
+has not been mentioned yet.
+
+277
+00:22:09,395 --> 00:22:09,541
+No?
+
+278
+00:22:10,206 --> 00:22:13,921
+What would you say?
+
+279
+00:22:19,007 --> 00:22:21,848
+Yes, they mapped onto the diameter and not onto the area.
+
+280
+00:22:22,172 --> 00:22:24,689
+Yeah, so let's take a look.
+
+281
+00:22:26,040 --> 00:22:28,888
+Ah, where are we here? Good. So,
+
+282
+00:22:29,309 --> 00:22:32,384
+bivariate map of Wisconsin. Here is the beauty though.
+
+283
+00:22:32,481 --> 00:22:36,208
+So we have not talked about the maps. We talk about maps next
+
+284
+00:22:36,708 --> 00:22:39,635
+Monday, but this is a choropleth map with overlaid bubbles.
+
+285
+00:22:41,609 --> 00:22:45,046
+Um, here's the data. It's, uh, and the task I guess
+
+286
+00:22:45,546 --> 00:22:48,733
+is of course an overview task, so you get this geospatial overview that you can
+
+287
+00:22:49,233 --> 00:22:52,386
+see, okay, are there certain regions of Wisconsin that are, I guess,
+
+288
+00:22:53,123 --> 00:22:56,552
+richer than others? And also for comparing
+
+289
+00:22:56,664 --> 00:23:00,045
+these 2 attributes with each other, right? Is there a certain correlation or
+
+290
+00:23:00,545 --> 00:23:03,698
+not between the household income and the number
+
+291
+00:23:04,259 --> 00:23:05,925
+of high school degrees?
+
+292
+00:23:07,223 --> 00:23:10,091
+Expressiveness, in principle,
+
+293
+00:23:10,844 --> 00:23:14,337
+yes. Yeah, so we have 2 quantities and
+
+294
+00:23:14,369 --> 00:23:17,234
+they are mapped onto 2 Magnitude channels.
+
+295
+00:23:18,089 --> 00:23:22,499
+So, we have the colour, and we have the size. The concrete
+
+296
+00:23:22,999 --> 00:23:26,426
+realization? No, because they use the absolute number of high school
+
+297
+00:23:26,459 --> 00:23:28,877
+degrees, which makes the bubbles completely meaningless.
+
+298
+00:23:30,316 --> 00:23:34,093
+So, here is a map of Wisconsin
+
+299
+00:23:34,125 --> 00:23:37,192
+showing the inhabitants,
+
+300
+00:23:37,337 --> 00:23:41,374
+right? And you can clearly see that we have certain places here,
+
+301
+00:23:41,390 --> 00:23:45,207
+like Green Bay, Milwaukee, and Madison, the 3
+
+302
+00:23:45,707 --> 00:23:49,711
+big cities that also, of course, light up as 3 big bubbles simply
+
+303
+00:23:50,211 --> 00:23:52,607
+because there's a lot of people living there. So, there's also a lot of people
+
+304
+00:23:53,107 --> 00:23:56,560
+with high school degrees there. It doesn't mean that the percentage is necessarily
+
+305
+00:23:56,576 --> 00:23:56,854
+higher.
+
+306
+00:24:01,946 --> 00:24:05,076
+Yes, and then they map the high school degree not onto the area but
+
+307
+00:24:05,157 --> 00:24:08,303
+onto the diameter, which introduces this lie factor,
+
+308
+00:24:08,400 --> 00:24:12,031
+which we will hopefully have time to talk about on
+
+309
+00:24:12,143 --> 00:24:15,817
+Wednesday. So here is— this would be, yeah,
+
+310
+00:24:15,849 --> 00:24:19,201
+the smallest one if I just take this, and then
+
+311
+00:24:19,233 --> 00:24:22,704
+you see this is exactly 10 times in diameter, yeah,
+
+312
+00:24:23,108 --> 00:24:27,150
+even though the area is much larger. If they had mapped to area,
+
+313
+00:24:27,473 --> 00:24:31,464
+that would also alleviate the overplotting a bit because it would make the bubbles smaller.
+
+314
+00:24:34,924 --> 00:24:35,775
+Effectiveness, uh,
+
+315
+00:24:38,212 --> 00:24:41,465
+You can kind of say, okay, there is no better way than
+
+316
+00:24:41,561 --> 00:24:45,006
+a map to show spatial distribution. So if you want to
+
+317
+00:24:45,506 --> 00:24:48,996
+show geospatial distribution, then yes, a map is
+
+318
+00:24:49,044 --> 00:24:52,185
+exactly the way to go. Yeah, they need to finesse
+
+319
+00:24:52,393 --> 00:24:55,982
+the details a little because they botched those, but in principle,
+
+320
+00:24:56,783 --> 00:24:58,706
+using a map is not a bad idea.
+
+321
+00:24:59,908 --> 00:25:03,802
+Yeah, if you want to show the spatial distribution, if you want to show how
+
+322
+00:25:04,010 --> 00:25:08,294
+these 2 attributes relate
+
+323
+00:25:08,794 --> 00:25:12,252
+or correlate to each other, then you might want to use a different chart.
+
+324
+00:25:12,495 --> 00:25:16,757
+Then you might want to actually plot them on a— in a scatterplot
+
+325
+00:25:16,999 --> 00:25:20,791
+to kind of see whether there is a correlation, or you use parallel
+
+326
+00:25:20,807 --> 00:25:24,034
+coordinates to see whether there's a correlation coming up or something like this.
+
+327
+00:25:25,470 --> 00:25:29,809
+Yeah, the chart is hard to read though because
+
+328
+00:25:29,841 --> 00:25:32,587
+we have this awkward binning. For household incomes,
+
+329
+00:25:34,656 --> 00:25:37,149
+and also this awkward stepping of the size legend. Now,
+
+330
+00:25:38,033 --> 00:25:41,314
+income levels are notoriously hard to bin,
+
+331
+00:25:43,220 --> 00:25:47,192
+and the reason is that we have this long tail, right? So, we have
+
+332
+00:25:47,614 --> 00:25:51,328
+a lot of people with low incomes, and then the moment it gets
+
+333
+00:25:51,441 --> 00:25:54,958
+into the millionaires and billionaires, it's not so many
+
+334
+00:25:54,990 --> 00:25:59,141
+anymore. And that makes for a makes
+
+335
+00:25:59,641 --> 00:26:03,460
+it hard to, to actually come up with a good binning. So we've
+
+336
+00:26:03,960 --> 00:26:06,752
+tested of whether they have used quintiles. That was not the case.
+
+337
+00:26:07,731 --> 00:26:11,216
+If you look at what others are doing, and that's probably
+
+338
+00:26:11,248 --> 00:26:14,523
+how I would go about this, to say, okay, you know, we use
+
+339
+00:26:14,539 --> 00:26:18,072
+the binning from the World Economic Forum, or we use the binning that
+
+340
+00:26:18,393 --> 00:26:21,781
+is also used by statista.com, etc., just so
+
+341
+00:26:22,281 --> 00:26:25,714
+that you can say, okay, We know it's not optimal, but at least
+
+342
+00:26:26,214 --> 00:26:29,775
+it's comparable to their binning. So you can take their data and you can take
+
+343
+00:26:30,275 --> 00:26:33,787
+our data and you can readily compare the different bins with each other.
+
+344
+00:26:34,188 --> 00:26:37,816
+Yeah, but you cannot compare the bins among each other because they are
+
+345
+00:26:38,316 --> 00:26:41,876
+of course drawn over different sizes of
+
+346
+00:26:42,390 --> 00:26:45,873
+populations there. Yeah, so here are 2 common
+
+347
+00:26:45,921 --> 00:26:49,211
+examples to do that. Yeah.
+
+348
+00:26:50,953 --> 00:26:52,875
+In particular to deal with this long tail.
+
+349
+00:26:55,617 --> 00:26:57,055
+There was a hand in the back. Yeah.
+
+350
+00:27:16,660 --> 00:27:19,932
+Yes, yeah, you could, you could do that. Yeah, yeah, yeah,
+
+351
+00:27:20,157 --> 00:27:23,284
+yeah,
+
+352
+00:27:24,574 --> 00:27:24,735
+yeah.
+
+353
+00:27:30,377 --> 00:27:33,480
+Yes, the placement of the circles, uh,
+
+354
+00:27:34,171 --> 00:27:37,897
+is awkward. So I'm not
+
+355
+00:27:38,397 --> 00:27:42,308
+saying that, you know, placing circles in a map is not necessarily
+
+356
+00:27:42,340 --> 00:27:46,298
+an easy task algorithmically. But you can see that some
+
+357
+00:27:46,798 --> 00:27:50,503
+of these circles are definitely off-center. Yeah, so if I
+
+358
+00:27:50,551 --> 00:27:54,403
+take a look at this circle here, there is no reason why it should overlap
+
+359
+00:27:54,903 --> 00:27:58,784
+with this area and actually push out this here. It could easily be actually
+
+360
+00:27:58,880 --> 00:28:02,154
+placed on— I don't know what they did here, right? So there are, I guess,
+
+361
+00:28:02,267 --> 00:28:05,846
+some algorithmic issues here in placing these circles
+
+362
+00:28:07,065 --> 00:28:10,147
+that could be improved or fixed.
+
+363
+00:28:10,436 --> 00:28:13,637
+And that could already take care of some
+
+364
+00:28:13,766 --> 00:28:17,856
+of the overlap and some of the visual complexity
+
+365
+00:28:18,276 --> 00:28:19,020
+of this chart.
+
+366
+00:28:26,971 --> 00:28:30,755
+Yes, they could. Or at least, I mean, there is something like a geometric
+
+367
+00:28:31,255 --> 00:28:34,301
+center. I mean, there's a little bit of computational geometry. Come on. I mean,
+
+368
+00:28:34,350 --> 00:28:37,314
+it's a— yeah, ask someone who knows this stuff.
+
+369
+00:28:37,977 --> 00:28:39,933
+It's not a hard thing.
+
+370
+00:28:42,220 --> 00:28:45,032
+Yeah, some of them, I guess, maybe even most of them.
+
+371
+00:28:46,500 --> 00:28:49,492
+Yeah, possibly. Good.
+
+372
+00:28:50,233 --> 00:28:53,998
+So, image source in case
+
+373
+00:28:54,498 --> 00:28:58,088
+you want to take a look yourself, and a
+
+374
+00:28:58,331 --> 00:29:02,132
+link to this quintile thing and the
+
+375
+00:29:02,213 --> 00:29:06,046
+2 subdivisions from the World Economic Forum and Statista
+
+376
+00:29:06,263 --> 00:29:09,834
+should you deal with income levels. Yeah,
+
+377
+00:29:09,915 --> 00:29:12,762
+you might want to use something similar.
+
+378
+00:29:13,733 --> 00:29:14,994
+Good. Any questions?
+
+379
+00:29:17,275 --> 00:29:19,380
+Anything else you've seen that I didn't notice?
+
+380
+00:29:21,150 --> 00:29:24,563
+All right. If that's not the case, then thank you very much for today.
+
+381
+00:29:25,271 --> 00:29:28,572
+I'll be in the office in just a moment when I walk over, so feel
+
+382
+00:29:29,072 --> 00:29:32,868
+free to come by the office hour if you have a question about your project.
+
+383
+00:29:33,435 --> 00:29:37,049
+Otherwise, we'll see each other on Wednesday for some more visualization critiquing.
+
+384
+00:29:37,730 --> 00:29:38,313
+Have a nice day.
 

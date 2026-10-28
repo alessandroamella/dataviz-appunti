@@ -1,2260 +1,3600 @@
 1
-00:00:00,279 --> 00:00:05,519
-All right. Welcome. Welcome, everybody, to today's tea session.
+00:00:00,356 --> 00:00:04,817
+All right. Welcome. Welcome, everybody, to today's
 
 2
-00:00:06,199 --> 00:00:14,879
-Our first today session. Before we start, uh, doing our thing here, any questions left over from Monday?
+00:00:04,882 --> 00:00:07,721
+TA session, our first TA session.
 
 3
-00:00:15,519 --> 00:00:26,559
-Anything that you forgot to ask? What time was short? Uh, organizational issues, anything that would be a good time to get this out of the way.
+00:00:08,700 --> 00:00:11,927
+Before we start doing our thing
 
 4
-00:00:29,599 --> 00:00:34,359
-That doesn't seem to be the case. Uh, so I saw that in the discussion board.
+00:00:12,185 --> 00:00:15,412
+here, any questions left over from Monday?
 
 5
-00:00:34,799 --> 00:00:37,840
-Some of you already. Some of you already posted. Yeah, yeah.
+00:00:15,509 --> 00:00:18,750
+Anything that you forgot to ask or when time was too short?
 
 6
-00:00:38,439 --> 00:00:42,200
-Your request was for for project groups. Uh, please do so.
+00:00:19,361 --> 00:00:21,917
+Organizational issues,
 
 7
-00:00:42,519 --> 00:00:49,879
-Find together as quickly as possible and then agree on the data set, because I believe.
+00:00:22,174 --> 00:00:25,212
+anything? Now would be a good
 
 8
-00:00:50,359 --> 00:00:56,039
-Let me look at the, uh, schedule of the lecture at the very latest in week.
+00:00:25,244 --> 00:00:26,659
+time to get this out of the way.
 
 9
-00:00:57,599 --> 00:01:01,869
-Where are we here first half of the semester in week five.
+00:00:29,734 --> 00:00:33,682
+That doesn't seem to be the case. Yeah, so I saw that
 
 10
-00:01:03,390 --> 00:01:12,870
-Yeah. Where we do visualization design week 39, you should have your group form and you should know what data set you are working on,
+00:00:34,182 --> 00:00:38,321
+in the discussion board, some of you already, some of you already posted
 
 11
-00:01:13,109 --> 00:01:21,909
-because then we are going to do a big design exercise. And for that big design exercise, it would of course make most sense.
+00:00:38,482 --> 00:00:42,174
+a request for project groups. Please do
 
 12
-00:01:22,189 --> 00:01:30,709
-You don't do that on just some random data, but already on the data that you want to use for your control project together with your project group.
+00:00:42,674 --> 00:00:45,673
+so, find together as quickly as possible,
 
 13
-00:01:31,030 --> 00:01:38,590
-Yeah. So that's kind of the, I guess, the deadline for, for forming a project group.
+00:00:46,186 --> 00:00:49,541
+and then agree on a dataset because
 
 14
-00:01:39,349 --> 00:01:42,870
-Yeah. So based on that. Yes, yes. Yeah.
+00:00:49,734 --> 00:00:53,570
+I believe, let me look at the schedule for lecture,
 
 15
-00:01:43,069 --> 00:01:47,030
-I have a question about, um, the language of the library of choice.
+00:00:53,650 --> 00:00:57,997
+at the very latest In week— where
 
 16
-00:01:47,469 --> 00:01:54,590
-Should we we should make independent like tutorial progress to learn it properly if we want to learn JavaScript.
+00:00:58,497 --> 00:01:02,325
+are we here? First half of the semester. In week 5.
 
 17
-00:01:55,349 --> 00:02:02,450
-Yeah. This is not a coding workshop. Here I tell you everything there is to learn all about data visualization and then some.
+00:01:03,511 --> 00:01:07,438
+Yeah, where we do visualization design. Calendar week 39.
 
 18
-00:02:03,609 --> 00:02:06,689
-But how to actually turn it into a prototype?
+00:01:08,560 --> 00:01:12,327
+You should have your group forms and you should know what dataset
 
 19
-00:02:07,329 --> 00:02:14,289
-That's why, you know, at least most of the year, your students and some very talented bachelors, like a handful or so in between.
+00:01:12,827 --> 00:01:16,287
+you are working on because then we are going to do a big design exercise.
 
 20
-00:02:15,370 --> 00:02:22,090
-Uh, but, uh, that's what, uh, Claude coach and YouTube tutorials and books and whatnot are for.
+00:01:17,217 --> 00:01:21,064
+And for that big design exercise, it would
 
 21
-00:02:22,689 --> 00:02:31,810
-If you want pointers, uh, how to learn any of the libraries, how to get a JavaScript, uh, ask me or at the page they will let you know.
+00:01:21,564 --> 00:01:24,446
+of course make most sense you don't do that on just some random data,
 
 22
-00:02:32,530 --> 00:02:36,569
-Yeah. Um, but again, we are not going to have the actual coding.
+00:01:24,607 --> 00:01:28,059
+but already on the data that you want to use For your course
 
 23
-00:02:37,289 --> 00:02:41,889
-Right? Right. That's first, first of all, boring, second of all, outdated super quickly.
+00:01:28,559 --> 00:01:32,206
+project together with your project group. Yeah. So that's
 
 24
-00:02:42,530 --> 00:02:48,490
-Right. So I know lecturers to actually say, well, in order to be in, I don't know,
+00:01:32,255 --> 00:01:37,669
+kind of the, I guess, hard deadline for
 
 25
-00:02:48,650 --> 00:02:54,050
-probably you have to make the following function call and have the parameters present that way.
+00:01:38,169 --> 00:01:41,632
+forming a project group. Yeah. So make haste
 
 26
-00:02:54,409 --> 00:02:59,960
-And then half a year later, they have a new version of everything necessary to slide the new.
+00:01:42,132 --> 00:01:45,344
+on that. Yes. I have a question about the
 
 27
-00:03:00,280 --> 00:03:03,479
-All the knowledge you have from the slides is gone because it's moved.
+00:01:45,747 --> 00:01:49,757
+language and library of choice. Should we—
 
 28
-00:03:03,919 --> 00:03:05,439
-Yeah. It's [INAUDIBLE]. Right, right.
+00:01:49,773 --> 00:01:53,279
+we should make independent tutorial progress to learn it properly
 
 29
-00:03:05,679 --> 00:03:15,999
-So what you are going to learn here is sometimes, uh, concepts that are decade old that will still last a couple more decades.
+00:01:53,394 --> 00:01:56,921
+if we want to learn D3 JavaScript. Yeah, this is not
 
 30
-00:03:16,639 --> 00:03:20,879
-Right. So I hope it will last until you retire.
+00:01:57,421 --> 00:02:01,353
+a coding workshop here. I tell you everything there is to know about data
 
 31
-00:03:22,319 --> 00:03:28,719
-Yeah. I mean, what's there to change about our eyes and how we actually perceive living?
+00:02:01,853 --> 00:02:05,047
+visualization and then some. But how to actually turn
 
 32
-00:03:29,000 --> 00:03:34,240
-Visualization. And what does that mean for designing visualization? That's not going to change anytime soon.
+00:02:05,547 --> 00:02:09,158
+that into a running prototype, that's why, you know, at least
 
 33
-00:03:34,799 --> 00:03:41,039
-Right. So that is what we are focusing on that that you get knowledge that lasts you for everything else.
+00:02:09,658 --> 00:02:13,076
+most of you here are master's students and some very talented bachelor's,
 
 34
-00:03:41,560 --> 00:03:45,680
-There are tools out there that are out there that are your peers out there to learn from.
+00:02:13,237 --> 00:02:16,834
+like a handful or so in between. But that's
 
 35
-00:03:46,439 --> 00:03:49,680
-Yeah. Other questions? Yeah.
+00:02:17,334 --> 00:02:20,832
+what Claude Coach and YouTube tutorials and
 
 36
-00:03:50,239 --> 00:03:53,339
-Do we need to sign up for our group somewhere? Yes, please. yes yes.
+00:02:20,945 --> 00:02:24,380
+books and whatnot are for. If you want pointers,
 
 37
-00:03:53,539 --> 00:04:02,580
-In space under I think my course you will find groups and you just, uh, either if you're the first one from your group,
+00:02:24,860 --> 00:02:29,060
+uh, how to learn any of the libraries, how to get it, just ask
 
 38
-00:04:02,819 --> 00:04:07,819
-you choose one where, uh, a number where there's no one in there yet, and the other stand alone.
+00:02:29,560 --> 00:02:32,840
+me or ask the TAs. They will let you know.
 
 39
-00:04:09,259 --> 00:04:14,139
-Um, even if you are just a one person group, you need to sign up a group,
+00:02:32,900 --> 00:02:36,200
+Yeah. But again, we are not going to cover the
 
 40
-00:04:14,419 --> 00:04:19,740
-because otherwise you cannot hand in the assignment because the assignment is a group assignment.
+00:02:36,700 --> 00:02:40,120
+actual coding part, right? That's, first of all,
 
 41
-00:04:20,379 --> 00:04:28,860
-And, uh, if you are just a single person, you still need to grab a group number, uh, so that you can hand in it at the end of the semester.
+00:02:40,620 --> 00:02:44,300
+boring. Second of all, it updates super quickly, right? So I know lecturers
 
 42
-00:04:29,459 --> 00:04:32,980
-Yeah, I have made a bunch of groups.
+00:02:44,800 --> 00:02:48,400
+who actually say, well, in order to build a pie chart in,
 
 43
-00:04:33,420 --> 00:04:37,779
-If we need more groups, I'm happy to extend the list, but for now, I think we are good.
+00:02:48,900 --> 00:02:52,615
+I don't know, Plotly, you have to make the following function call and have
 
 44
-00:04:38,860 --> 00:04:43,060
-So once all the letters are filled up, I'm happy to add more. Good, good.
+00:02:53,115 --> 00:02:56,479
+the parameters this and that way. And then half a year later they have a
 
 45
-00:04:43,300 --> 00:04:52,850
-More questions? Uh, yeah. The report survey that just for the, educators through analyzer.
+00:02:56,979 --> 00:03:00,216
+new version out and everything. He has to redo all his slides and you,
 
 46
-00:04:53,250 --> 00:05:03,569
-Are we going to see kind of where we are publicly? Um, it is first and foremost for me to get a feel of where you said what what the expectations are.
+00:03:00,376 --> 00:03:03,840
+all the knowledge you have from the slides is gone because it's moved.
 
 47
-00:05:04,610 --> 00:05:09,370
-Um, when I check last week, I prepare the slides for Monday.
+00:03:03,984 --> 00:03:07,176
+Yeah, it's bullshit, right? So what you are going
 
 48
-00:05:10,569 --> 00:05:15,930
-Uh, we did not have a sample size that was large enough to actually draw something from it.
+00:03:07,208 --> 00:03:11,024
+to learn here is sometimes
 
 49
-00:05:16,289 --> 00:05:19,329
-I think maybe, maybe 12 or so had filled out the survey.
+00:03:12,163 --> 00:03:15,851
+concepts that are decades old that will still last a couple
 
 50
-00:05:20,329 --> 00:05:26,930
-Uh, should we someone reach a sizable number and there is anything interesting to share from there?
+00:03:16,351 --> 00:03:19,880
+more decades, right? So I hope it will last them
 
 51
-00:05:27,729 --> 00:05:32,249
-Uh, I would certainly do. So. Be sure that I'm reading everything right.
+00:03:20,380 --> 00:03:21,660
+until you retire.
 
 52
-00:05:32,689 --> 00:05:36,850
-So that was one of you? Put it in. You are mainly here to have a lot of fun.
+00:03:22,620 --> 00:03:26,720
+Yeah. I mean, what's there to change about how our
 
 53
-00:05:37,289 --> 00:05:43,369
-That's great. I support that fully. Right. Uh, and I'll make sure if you are not having enough, um,
+00:03:27,220 --> 00:03:30,460
+eyes are built and how we are actually perceiving visualization and what does that
 
 54
-00:05:43,649 --> 00:05:48,610
-come to me in the office hours and complain and make sure to ramp up the fun, the ramp up, the fun level.
+00:03:30,960 --> 00:03:34,840
+mean for designing visualization? That's not going to change anytime soon.
 
 55
-00:05:49,149 --> 00:06:00,550
-Speaking of. Yeah, yeah, we have, uh, feedback. Do we stand by email or we say, like, you mean for for both the courses and sessions?
+00:03:35,000 --> 00:03:38,700
+Right. So that is what we are focusing on, that you get
 
 56
-00:06:01,389 --> 00:06:06,269
-Yeah. So any shape or form, you can use the debug the course, uh, forum.
+00:03:39,200 --> 00:03:42,800
+knowledge that lasts you. And for everything else, there are tools out there,
 
 57
-00:06:07,389 --> 00:06:15,509
-Um, yeah. And make an anonymous post there. If you don't want to give your name, you can just tell me, uh, you can send me an email, whatever it is.
+00:03:43,300 --> 00:03:46,864
+there's YouTube out there, there are your peers out there to learn from. Yeah,
 
 58
-00:06:15,750 --> 00:06:22,230
-Right, right. Uh, don't be shy. I'm dishing out a lot of criticism over the course of this semester, as you will see.
+00:03:47,736 --> 00:03:51,368
+other good questions. Yeah, do we need to sign up
 
 59
-00:06:22,389 --> 00:06:26,550
-Right? Right. When you come with your first design. And you know, when I tell you what garbage it is.
+00:03:51,868 --> 00:03:55,281
+for our group somewhere? Yes, yes, yes. Under, I think,
 
 60
-00:06:27,310 --> 00:06:30,350
-Uh, so please don't shy to return the favor. Yeah.
+00:03:55,361 --> 00:03:57,423
+my course, you will find groups.
 
 61
-00:06:30,990 --> 00:06:37,990
-Uh, that's that's how this course works. Yeah. I don't have time for kind of, you know, salami tactics and, uh, being.
+00:03:58,550 --> 00:04:02,336
+And you just, uh, either if you're the first
 
 62
-00:06:38,430 --> 00:06:41,550
-Just tell me what doesn't work for you, and then we'll work it out. Yeah.
+00:04:02,836 --> 00:04:05,762
+one from your group, you choose one where, uh, a number where there's no one
 
 63
-00:06:42,549 --> 00:06:51,339
-Thank you. Good. Anything else? Alrighty, so today's session.
+00:04:06,262 --> 00:04:08,341
+in there yet, and the others then pile on.
 
 64
-00:06:52,219 --> 00:06:54,979
-If you are going to design your first visualization,
+00:04:10,219 --> 00:04:14,082
+Um, even if you are just a 1-person group, you need to sign up
 
 65
-00:06:57,539 --> 00:07:01,979
-you can work in groups where you sitting together makes more sense so that you can discuss a little.
+00:04:14,098 --> 00:04:15,989
+for a group because otherwise you cannot hand in the assignment.
 
 66
-00:07:03,019 --> 00:07:11,939
-Uh, this is a dry run for a very similar today's session that we will be having in the second half of the semester,
+00:04:18,258 --> 00:04:22,237
+Because the assignment is a group assignment, and even
 
 67
-00:07:12,859 --> 00:07:17,219
-only there it won't be RTA avant who is going to play our part,
+00:04:22,737 --> 00:04:25,456
+if you are just a single person, you still need to grab a group number
 
 68
-00:07:18,019 --> 00:07:27,339
-but we will actually have a customer from industry hoping to build a visualization or design a visualization in that today's session.
+00:04:26,038 --> 00:04:29,352
+so that you can hand it in at the end of the semester.
 
 69
-00:07:27,699 --> 00:07:33,339
-Right. So of course, uh, making sure that by then we know how to do that.
+00:04:29,497 --> 00:04:33,457
+Yeah. I have made a bunch of groups.
 
 70
-00:07:34,180 --> 00:07:39,860
-Uh, we are going to test this out first on the to so we do that with the road created today.
+00:04:33,538 --> 00:04:36,943
+If we need more groups, I'm happy to extend this, but for
 
 71
-00:07:41,259 --> 00:07:44,259
-Uh, your name today is Jimi.
+00:04:37,443 --> 00:04:40,793
+now, I think we are good. So, once all the numbers are filled up,
 
 72
-00:07:44,779 --> 00:07:50,040
-All right. So I will play Jimmy. And the G is an ice cream truck driver.
+00:04:40,889 --> 00:04:43,998
+I'm happy to add more. Good. More questions.
 
 73
-00:07:50,560 --> 00:07:53,879
-He will explain to you his visualization in just a second.
+00:04:46,216 --> 00:04:49,263
+Yeah, the pre-course survey,
 
 74
-00:07:54,719 --> 00:07:59,599
-The Ta session will run the following way. He is going to give you a very brief introduction.
+00:04:49,343 --> 00:04:52,791
+that just for the educators to
 
 75
-00:08:00,959 --> 00:08:05,480
-Jimmy is, of course, not a computer scientist. Uh, he is an ice cream truck driver, right?
+00:04:53,291 --> 00:04:55,662
+analyze, or are we going to see kind of where we are publicly?
 
 76
-00:08:05,679 --> 00:08:07,439
-He knows everything about the flavors and whatnot.
+00:04:56,704 --> 00:04:59,863
+Um, it is first and foremost for
 
 77
-00:08:08,319 --> 00:08:17,439
-Uh, but, uh, it's your job as expert to build a visualization to help him with whatever, uh, questions he has their decisions to make.
+00:05:00,363 --> 00:05:03,953
+me to get a feel of where you stand and what your expectations are.
 
 78
-00:08:18,959 --> 00:08:23,120
-Once he has done his introduction, we have some time for questions.
+00:05:04,642 --> 00:05:08,107
+Um, when I checked last week and
 
 79
-00:08:23,719 --> 00:08:29,519
-That's the most important part where you actually ask the customer requirements engineering.
+00:05:08,607 --> 00:05:12,320
+when preparing the slides for Monday, Uh, we did not have
 
 80
-00:08:30,239 --> 00:08:39,919
-You need to find out what we actually want, uh, so that you are not investing time building something that is completely beside the point.
+00:05:12,820 --> 00:05:16,560
+a sample size that was large enough to actually draw something from it.
 
 81
-00:08:40,840 --> 00:08:46,110
-Sometimes the customer doesn't know themselves and you need to help them along the way a little to make up their minds.
+00:05:17,060 --> 00:05:20,170
+I think maybe 12 students or so had filled out the survey.
 
 82
-00:08:46,789 --> 00:08:50,590
-What is actually the most pressing problem that they have?
+00:05:20,900 --> 00:05:24,340
+Uh, should we at some point reach a sizable number
 
 83
-00:08:51,230 --> 00:08:58,830
-So we have around 15, maybe 20 minutes for that. And then you're going to be sketching by yourself.
+00:05:24,840 --> 00:05:27,660
+and there is anything interesting to share from there,
 
 84
-00:08:59,470 --> 00:09:04,269
-Drawing some designs for for Jimmy can be a dashboard can be a singular visualization.
+00:05:27,680 --> 00:05:31,140
+uh, I will certainly do so. Be assured that
 
 85
-00:09:05,590 --> 00:09:09,070
-Uh, hopefully with a bit of, uh, interaction as well.
+00:05:31,640 --> 00:05:35,120
+I'm reading everything, right? So, uh, there was one of you who put in,
 
 86
-00:09:09,389 --> 00:09:11,950
-You click here, something pops up there, etc.. Right, right.
+00:05:35,620 --> 00:05:38,996
+you are mainly here to have a lot of fun. That's great. I support that
 
 87
-00:09:12,350 --> 00:09:20,230
-And uh, then there will be I think we usually have ten, ten panels here on the whiteboard,
+00:05:39,044 --> 00:05:42,474
+fully. Right. And I'll make sure if
 
 88
-00:09:20,829 --> 00:09:24,469
-and I brought plenty of, uh, colorful, uh, whiteboard markers with me.
+00:05:42,974 --> 00:05:45,920
+you're not having enough fun, come to me in the office hours and complain and
 
 89
-00:09:25,029 --> 00:09:29,230
-So ten groups have that chance to put their design on here.
+00:05:46,420 --> 00:05:50,263
+make sure to ramp up the fun level. Yeah. Yeah.
 
 90
-00:09:30,149 --> 00:09:38,629
-Then there will be a session of, uh, usually not more than one minute, maybe even less for each panel.
+00:05:50,808 --> 00:05:54,110
+If we have feedback, do we send it by email or we
 
 91
-00:09:39,110 --> 00:09:43,809
-So each group comes up and explains a little bit what is it about and how is it supposed to function?
+00:05:54,610 --> 00:05:58,469
+say— you mean for
 
 92
-00:09:44,409 --> 00:09:50,049
-And then comes Jimmy and says, okay, this was the winner because.
+00:05:59,559 --> 00:06:02,973
+both the courses and TA sessions? Yeah. So any
 
 93
-00:09:50,769 --> 00:09:56,009
-And then it becomes interesting. Why is that? What did they do differently than others, etc.?
+00:06:03,165 --> 00:06:06,835
+shape or form, you can use the debug the course forum.
 
 94
-00:09:56,610 --> 00:10:03,850
-Yeah. So what what did they get to or heard from the interviewing questions that no one has heard,
+00:06:08,215 --> 00:06:11,137
+Yeah, and make an anonymous post there if you don't want to give your name.
 
 95
-00:10:04,250 --> 00:10:09,529
-what they want and how we fit into the long way of making the rounds?
+00:06:11,426 --> 00:06:14,732
+You can just tell me, you can send me an email,
 
 96
-00:10:09,889 --> 00:10:17,889
-Of course you can ask questions. Yeah. So right from the start, designing a visualization, uh, don't hold.
+00:06:14,941 --> 00:06:17,879
+whatever it is, right? Don't be shy.
 
 97
-00:10:18,209 --> 00:10:23,729
-You know, there is no rules. Uh, this is, in that sense, not an academic exercise.
+00:06:18,473 --> 00:06:21,779
+I'm dishing out a lot of criticism over the course of the semester,
 
 98
-00:10:24,289 --> 00:10:30,210
-You are building something for a customer so you can, you know, use anything for inspiration that you want.
+00:06:21,844 --> 00:06:24,813
+as you will see, right? When you come with your first designs, you know,
 
 99
-00:10:30,649 --> 00:10:34,289
-Use Google image search. Uh, knock the [INAUDIBLE] out of your AI.
+00:06:24,893 --> 00:06:28,409
+when I tell you what garbage it is. So please
 
 100
-00:10:34,610 --> 00:10:39,879
-Whatever. I don't care, right? But what matters is what is on the whiteboard at the end.
+00:06:28,505 --> 00:06:32,037
+don't be shy to return the favor. Yeah, that's,
 
 101
-00:10:40,199 --> 00:10:43,839
-And what you explain about that solution? Yeah.
+00:06:32,133 --> 00:06:35,233
+that's how this course works. Yeah, I don't have time for kind of,
 
 102
-00:10:44,279 --> 00:10:45,679
-Also a dry run, by the way,
+00:06:35,572 --> 00:06:39,218
+you know, salami tactics and being just tell me what
 
 103
-00:10:46,319 --> 00:10:53,959
-for this first part of your exam where you have three minutes to present your course project a little longer than a minute or 30s,
+00:06:39,718 --> 00:06:43,089
+doesn't work for you and then we work it out. Yeah.
 
 104
-00:10:54,600 --> 00:11:00,200
-but still, you know, it's good to know how to actually get to the point that you want to get across.
+00:06:43,331 --> 00:06:45,609
+Good. Anything else?
 
 105
-00:11:01,559 --> 00:11:06,519
-All right. Without further ado, Jimmy, welcome to today's session.
+00:06:48,084 --> 00:06:52,566
+Alrighty. So, so today's session is
 
 106
-00:11:11,240 --> 00:11:16,080
-Alrighty, then. The stage is yours. What, uh, what is the issue you have?
+00:06:52,615 --> 00:06:55,829
+you are going to design your first visualization.
 
 107
-00:11:17,199 --> 00:11:24,159
-Uh, the before. Let me just give you a small background on what the, uh, I do.
+00:06:57,641 --> 00:07:01,433
+You can work in groups, whatever you're sitting together makes more sense so that you
 
 108
-00:11:24,600 --> 00:11:31,440
-I'm just a, uh, ice cream truck driver, and I've been doing this, uh, since the end of my kitchen job.
+00:07:01,933 --> 00:07:05,578
+can discuss a little. This is a dry run
 
 109
-00:11:32,000 --> 00:11:36,440
-Uh, uh, 2021 Covid hit, so decided to start a food truck.
+00:07:05,691 --> 00:07:09,269
+for a very similar TA session that we will be having
 
 110
-00:11:36,959 --> 00:11:44,059
-Uh, with my partner, and he, uh, he was pretty helpful with setting up a lot of things for me.
+00:07:09,446 --> 00:07:12,607
+in the 2nd half of the semester.
 
 111
-00:11:45,299 --> 00:11:50,779
-Yeah. All right. Can you hear me? Yeah. The folks are doing all the recording, right?
+00:07:13,057 --> 00:07:16,266
+Only there it won't be our TA Arvind who
 
 112
-00:11:51,100 --> 00:11:56,259
-It's not so much for the room, but it's more for the posterity. So, uh.
+00:07:16,282 --> 00:07:20,021
+is going to play our customer, but there we will actually have
 
 113
-00:11:56,939 --> 00:12:05,579
-Yeah, I, um, I just, uh, started, uh, on 21, then, um, um, sort of new for me,
+00:07:20,053 --> 00:07:23,840
+a customer from industry for whom to
 
 114
-00:12:05,740 --> 00:12:08,899
-but, uh, I got the hang of it pretty quickly since I was doing a kitchen job.
+00:07:24,340 --> 00:07:27,644
+build a visualization or design a visualization in that TA session,
 
 115
-00:12:09,299 --> 00:12:17,659
-Uh, and, um, usually I, um, uh, my typical day would look something like, um, I think the weather.
+00:07:27,836 --> 00:07:31,665
+right? So, of course, Uh, making sure that
 
 116
-00:12:18,459 --> 00:12:22,379
-Um, uh, look at how good, uh, the temperature is.
+00:07:31,859 --> 00:07:35,306
+by then we know how to do that. Uh, we are going
 
 117
-00:12:22,579 --> 00:12:25,899
-And then, um, does it look like good weather with a lot of customers?
+00:07:35,403 --> 00:07:38,963
+to test this out first on the TA. So we do a bit
 
 118
-00:12:26,699 --> 00:12:32,099
-Okay, then, uh, and then afterwards, I just go and, uh, uh, pack my stuff, check the freezer.
+00:07:39,463 --> 00:07:42,904
+of role-playing today. Uh, your name today is
 
 119
-00:12:32,779 --> 00:12:43,370
-Uh, stock that I have is enough. And it's not just do a order and then get myself some, uh, restocking set up.
+00:07:44,374 --> 00:07:48,410
+Jimmy. All right, so Arvind will play Jimmy, and traditionally
 
 120
-00:12:43,889 --> 00:12:46,450
-Uh, so that I don't have any issues with that.
+00:07:48,910 --> 00:07:52,833
+Jimmy is an ice cream truck driver. He will explain to you his visualization
 
 121
-00:12:46,849 --> 00:12:59,009
-And, of course, I, um, go around, uh, usually in the area, uh, so that, uh, I could I get some students and sometimes,
+00:07:53,333 --> 00:07:57,300
+problem in just a second. The TA session will run the following
 
 122
-00:12:59,610 --> 00:13:06,730
-uh, I also go to the hardware area, uh, where there's also a lot of, um, um, a lot of people going around.
+00:07:57,412 --> 00:08:00,296
+way. He is going to give you a very brief introduction.
 
 123
-00:13:07,129 --> 00:13:11,529
-So those two are my primary spots where I just, uh, go around, uh.
+00:08:01,017 --> 00:08:04,398
+Jimmy is, of course, not a computer scientist. He is
 
 124
-00:13:12,169 --> 00:13:12,610
-Uh, in a circuit.
+00:08:04,898 --> 00:08:07,938
+an ice cream truck driver, right? He knows everything about the flavors and whatnot.
 
 125
-00:13:13,089 --> 00:13:19,409
-But there are some other places that, if I'm feeling inventive, I just try it out, and I feel like I'm really good that day to do it.
+00:08:08,932 --> 00:08:12,392
+But it's your job as experts to build
 
 126
-00:13:19,809 --> 00:13:26,009
-So, um. Um, I sell, uh, uh, I sell a lot of, uh.
+00:08:12,892 --> 00:08:16,414
+a visualization to help him with whatever questions he has
 
 127
-00:13:26,209 --> 00:13:29,289
-But the problem I have right now is like, um.
+00:08:16,494 --> 00:08:20,035
+there, decisions to make. Once he
 
 128
-00:13:30,370 --> 00:13:40,750
-I have to want a good day. Everything goes well. I just don't have to worry about, uh, um, stalking or like, uh, underselling things like that.
+00:08:20,067 --> 00:08:23,656
+has done his introduction, we have some time for questions.
 
 129
-00:13:41,110 --> 00:13:47,230
-So, uh, I can just, uh, get what I want and then sell everything, and it'll be a really good day when I.
+00:08:23,768 --> 00:08:27,454
+That's the most important part where you actually Ask
 
 130
-00:13:47,469 --> 00:13:53,989
-It's end to end. But there are some days, especially when the weather suddenly goes bad all of a sudden or, uh, especially during festivals.
+00:08:27,954 --> 00:08:31,355
+the customer requirements engineering. You need to find out
 
 131
-00:13:54,469 --> 00:13:59,829
-There was this one time where, uh, I usually go to, uh, the hardware for the first time.
+00:08:31,531 --> 00:08:35,303
+what does he actually want. Yeah. So that
 
 132
-00:14:00,069 --> 00:14:08,229
-And, uh, there was some other guy who was, uh, blocking places, and, uh, I lost most of the sales that I could have on that day.
+00:08:35,803 --> 00:08:39,220
+you are not investing time building something that is completely
 
 133
-00:14:08,429 --> 00:14:12,230
-So it was really, um, uh, depressing.
+00:08:39,252 --> 00:08:43,072
+beside the point. Sometimes the customer doesn't know themselves
 
 134
-00:14:12,990 --> 00:14:22,750
-So I just remember that, uh, but. Yeah. So, uh, honestly, yeah, I would really like to stop guessing, uh, how much to buy this?
+00:08:43,184 --> 00:08:46,106
+and you need to help them along the way a little to make up their
 
 135
-00:14:23,229 --> 00:14:35,379
-Uh, uh, of course, uh, I came here because my son saw me, uh, fumbling around, uh, not having, uh, not not making proper use of the inventory.
+00:08:46,606 --> 00:08:50,327
+minds what is actually the most pressing problem
 
 136
-00:14:36,259 --> 00:14:40,139
-So you said maybe you did. So that's why I came here.
+00:08:50,827 --> 00:08:54,196
+that they have. So we have around 15, maybe 20 minutes for that.
 
 137
-00:14:40,339 --> 00:14:44,699
-So maybe you can all help me with this.
+00:08:54,967 --> 00:08:58,414
+And then you're going to be sketching
 
 138
-00:14:45,459 --> 00:14:50,219
-Thank you. All right. Thank you very much. Back into the man.
+00:08:58,687 --> 00:09:02,328
+by yourself, drawing some designs for Jimmy.
 
 139
-00:14:50,939 --> 00:14:57,139
-Good. Now, who has a good question for our client here.
+00:09:02,392 --> 00:09:04,796
+Can be a dashboard, can be a singular visualization,
 
 140
-00:14:57,379 --> 00:15:00,379
-So has any good client. His time is precious.
+00:09:05,986 --> 00:09:09,263
+hopefully with a bit of interaction as well.
 
 141
-00:15:00,899 --> 00:15:07,179
-He won't be around for the entire session. And his testimony, of course, will be not leaving the room.
+00:09:09,456 --> 00:09:12,216
+You click here, something pops up there, et cetera, right?
 
 142
-00:15:07,419 --> 00:15:10,539
-Anything. But you know, you have. Now you have to make a count.
+00:09:12,927 --> 00:09:16,348
+And then there will be— I
 
 143
-00:15:10,899 --> 00:15:14,899
-You have 15 minutes, uh, to to ask the most pressing questions.
+00:09:16,413 --> 00:09:19,849
+think we usually have 10 panels
 
 144
-00:15:15,259 --> 00:15:24,419
-What do you need to know to build a visualization solution for Jaime that solves his problems?
+00:09:19,881 --> 00:09:23,915
+here on the whiteboard, and I brought plenty of colorful whiteboard
 
 145
-00:15:28,059 --> 00:15:36,889
-Yes. Professional. Do you have a calendar listing the festivals or events in the city or just by memory?
+00:09:24,415 --> 00:09:28,061
+markers with me. So, 10 groups have their chance to put their
 
 146
-00:15:37,490 --> 00:15:45,570
-Uh, I just, uh, look up the menus and there are some, uh, events that'll be there on the web, so I'll just keep track of that in my mind.
+00:09:28,433 --> 00:09:31,879
+design on here. Then there will be a pitch session
 
 147
-00:15:46,049 --> 00:15:55,330
-Yeah. Okay. Yeah. Uh, do you have days when you're under stock and you you wish you had more stock?
+00:09:32,332 --> 00:09:35,598
+of, um, probably usually not more than
 
 148
-00:15:55,689 --> 00:15:57,609
-Would you run up? Yeah. Yeah, yeah.
+00:09:35,631 --> 00:09:39,124
+1 minute, maybe even less for each panel.
 
 149
-00:15:57,929 --> 00:16:07,929
-I mean, like, for some days I'll get a really good, uh, customers, um, and they'll order a lot and, um, they'll order a lot, and then I sleep.
+00:09:39,204 --> 00:09:42,669
+So each group comes up and explains a little bit what this is about
 
 150
-00:16:08,209 --> 00:16:17,329
-I happened, I think actually happened actually, where I actually, uh, had to restock and go back to restock and kind of like, uh, I mean, lost a lot.
+00:09:43,169 --> 00:09:46,631
+and how this is supposed to function. And then comes Jimmy and says,
 
 151
-00:16:17,569 --> 00:16:20,609
-I mean, lost a lot potential customers that have customers that have gotten if I hadn't,
+00:09:47,650 --> 00:09:51,214
+okay, this was the winner because— and then
 
 152
-00:16:20,969 --> 00:16:24,929
-if I had more stocks for that, if they were like under stocking and Overstock has problems.
+00:09:51,714 --> 00:09:55,266
+it becomes interesting. Why is that? What did they do differently
 
 153
-00:16:25,529 --> 00:16:28,710
-Yeah. Okay. I can say that I guess. Yeah.
+00:09:55,766 --> 00:09:59,191
+than others, et cetera? Yeah. So what did they get to
 
 154
-00:16:29,750 --> 00:16:33,669
-Could you explain, uh, based on what you choose, how much you've got?
+00:09:59,896 --> 00:10:03,438
+or heard from the interviewing questions that no
 
 155
-00:16:35,069 --> 00:16:39,789
-I mean, uh, I usually, um, eyeball, uh, eyeball it, of course.
+00:10:04,383 --> 00:10:08,533
+one else heard? And I'll be pitching in along
 
 156
-00:16:40,709 --> 00:16:49,069
-Um, there are some decimals and there are some. So based on that, I eyeball how much I would need, uh, for that.
+00:10:08,549 --> 00:10:11,337
+the way and making my rounds. And of course, you can ask questions.
 
 157
-00:16:49,909 --> 00:16:54,389
-Uh, but, yeah, I, uh, it's not really like a science to it.
+00:10:11,674 --> 00:10:14,846
+Yeah. So right from the start,
 
 158
-00:16:55,549 --> 00:16:58,710
-Yeah. Yes. Yeah. Yeah.
+00:10:15,055 --> 00:10:18,500
+designing a visualization. Uh, don't hold— you know,
 
 159
-00:16:59,029 --> 00:17:05,910
-Yeah. Up here. Uh, do you keep track of days, of the weeks, or maybe seasons when you do have, uh, under stocking or over stocking?
+00:10:18,580 --> 00:10:22,913
+there is no rules. This is in a sense not
 
 160
-00:17:06,349 --> 00:17:11,950
-I mean, uh, I do have some, uh, I do have a diary with me.
+00:10:23,413 --> 00:10:27,089
+an academic exercise. You are building something for a customer, so you
 
 161
-00:17:12,109 --> 00:17:18,150
-So sometimes, uh, uh, if there are anything, if there's anything interesting that I just take note of it.
+00:10:27,589 --> 00:10:30,622
+can, you know, use anything for inspiration that you want.
 
 162
-00:17:18,269 --> 00:17:22,670
-So, uh, but it's not really, like, structured like, like say. Oh, yeah, this day was free.
+00:10:30,703 --> 00:10:33,899
+Use Google image search, knock the hell
 
 163
-00:17:23,190 --> 00:17:30,339
-But of course, there's also the emotion involved in it. So Yeah, I do have some stuff written down when I read, but not really.
+00:10:34,399 --> 00:10:38,524
+out of your AI, whatever. I don't care, right? But what matters is what
 
 164
-00:17:31,180 --> 00:17:34,220
-Uh, maybe about overtaking and maybe it could be there.
+00:10:38,637 --> 00:10:42,025
+is on the whiteboard at the end and what you explain
 
 165
-00:17:34,339 --> 00:17:37,339
-I'm not sure. Uh, did you see a pattern in it?
+00:10:42,525 --> 00:10:46,056
+about that solution. Yeah, also a dry run, by the way,
 
 166
-00:17:37,539 --> 00:17:41,059
-Like, which days you do over stocking and which days you do under stocking?
+00:10:46,523 --> 00:10:49,694
+For this first part of your exam where you have
 
 167
-00:17:41,500 --> 00:17:43,619
-I mean, uh, I mean, I did.
+00:10:49,807 --> 00:10:53,364
+3 minutes to present your course project, a little longer than
 
 168
-00:17:44,099 --> 00:17:53,460
-Now that you say, uh, I think I did find some interesting, uh, times where I could sell most of the stuff that I got around the campus.
+00:10:53,864 --> 00:10:57,592
+a minute or 30 seconds, but still, you know, it's good to know how
 
 169
-00:17:54,099 --> 00:17:58,940
-Uh, campus area. Um, uh, especially around the exam times, maybe.
+00:10:57,722 --> 00:11:00,544
+to actually get to the points that you want to get across.
 
 170
-00:17:59,460 --> 00:18:07,740
-I'm not sure. Uh, but. Yeah. Um, but, of course, my, uh, son helps me with the, uh, stuff during that time.
+00:11:01,910 --> 00:11:03,684
+All right, without further ado, Jimmy,
 
 171
-00:18:08,099 --> 00:18:14,460
-And it is difficult on, uh, because he he also has to go to his, uh, um, school.
+00:11:04,845 --> 00:11:08,167
+welcome to today's session. All righty.
 
 172
-00:18:14,859 --> 00:18:22,740
-And so it's kind of difficult. But, uh, those days, sometimes when there is a lot of rush around, they seem to be a really good date for me.
+00:11:12,166 --> 00:11:15,779
+Dan, the stage is yours. What, uh, what is the issue
 
 173
-00:18:23,259 --> 00:18:29,200
-Yeah. mentioned the sun. Um, he helps during high periods of stress.
+00:11:16,279 --> 00:11:19,857
+you have? Uh, well, uh, before, let me just give you
 
 174
-00:18:29,599 --> 00:18:36,400
-Aw, yeah. I mean, uh, I usually don't call it much, but if there is, uh, uh, a lot of people coming,
+00:11:19,873 --> 00:11:22,956
+a, uh, a small background on what, uh,
 
 175
-00:18:36,960 --> 00:18:39,920
-uh, I'll just give him a call, and then he just, uh, drop by if he can.
+00:11:23,566 --> 00:11:26,954
+um, I do. I'm, I'm just an ice cream
 
 176
-00:18:40,399 --> 00:18:45,839
-So you could say that the transition is mainly for you, and maybe also sometimes for your son.
+00:11:27,454 --> 00:11:31,514
+truck driver, and I've been doing this since I was laid off my kitchen
 
 177
-00:18:46,639 --> 00:18:47,599
-Yeah. Yeah, I mean, yeah.
+00:11:32,014 --> 00:11:35,432
+job, uh, around 2021 when COVID hit. So decided
 
 178
-00:18:50,240 --> 00:18:58,880
-Honestly, like, uh, if he can use it, uh, uh, that'll be even better, I would say, because I don't I don't want to fiddle around a lot.
+00:11:35,544 --> 00:11:38,884
+to start a food truck, uh, with my son,
 
 179
-00:18:59,440 --> 00:19:02,720
-Yeah. Um, yeah.
+00:11:38,996 --> 00:11:42,609
+and he was pretty helpful with
 
 180
-00:19:06,240 --> 00:19:10,759
-Stock or. Um, prices or.
+00:11:42,785 --> 00:11:46,542
+setting up a lot of things for me. Yeah. All right.
 
 181
-00:19:11,279 --> 00:19:12,480
-I mean, you have to consider.
+00:11:47,184 --> 00:11:50,716
+Can you hear me? Yeah. The folks on Zoom are on the recording,
 
 182
-00:19:13,359 --> 00:19:22,789
-I mean, uh, we do offer discounts, uh, of course, to, uh, towards the end, uh, if there is anything, uh, leftover, we try to sell as much as we can.
+00:11:50,813 --> 00:11:54,618
+right? It's not so much for the room here, but it's more for the posterity.
 
 183
-00:19:23,829 --> 00:19:30,309
-Um, yeah, we do that already. Yeah. So. But of course, it's a loss at the end of the day.
+00:11:55,854 --> 00:12:00,077
+So, yeah, I just started
 
 184
-00:19:30,669 --> 00:19:34,189
-Like, if you sell it at a low price. Right. So, uh.
+00:12:01,393 --> 00:12:04,402
+on 2021 and Food trucks,
 
 185
-00:19:34,829 --> 00:19:37,869
-Yeah. Yeah. Yeah. You first and then.
+00:12:04,792 --> 00:12:08,105
+sort of new for me, but I got the hang of it pretty quickly since
 
 186
-00:19:38,230 --> 00:19:50,109
-Yeah, I'm just talking. It's worth it. But what's the main problem with Overstock is, I mean, uh, I mean, again, here's this next thing.
+00:12:08,605 --> 00:12:12,321
+I was doing a kitchen job. And usually I—
 
 187
-00:19:51,750 --> 00:19:56,589
-You mean. You mean. You mean this is just a problem that I have? It's actually a problem.
+00:12:13,856 --> 00:12:17,735
+my typical day would look something like I check the
 
 188
-00:19:57,789 --> 00:20:08,789
-I mean, if I if I have a lot, I waste, um, uh, some of the ice cream because some of them are like, uh, really, uh, only last two days.
+00:12:18,235 --> 00:12:21,940
+weather, look at how good the
 
 189
-00:20:09,069 --> 00:20:12,589
-So if I can last beyond a day, then I can't keep it.
+00:12:21,988 --> 00:12:25,976
+temperature is, and then does it look like good weather? A lot of
 
 190
-00:20:12,750 --> 00:20:22,250
-Right. So. Yeah. Mhm. Over there. Uh, there's the the house that we just.
+00:12:26,476 --> 00:12:29,226
+customers. Okay, then, and then afterwards I just go in.
 
 191
-00:20:26,569 --> 00:20:29,890
-Used to work with.
+00:12:30,880 --> 00:12:34,541
+Pack my stuff, check the freezer if the stock that I have is
 
 192
-00:20:32,649 --> 00:20:45,209
-Uh, well, um, actually, um, um, I, I actually have a supplier that I contact weekly, so, uh, you know, uh, kind of help me get some stuff.
+00:12:35,041 --> 00:12:38,507
+enough, and if it's not, just do an order and then
 
 193
-00:20:46,409 --> 00:20:52,729
-Uh, when I ask for them in the in the my messengers. So, like, we do some regular weekly chats and then.
+00:12:39,182 --> 00:12:43,004
+get myself some restocking
 
 194
-00:20:53,250 --> 00:20:59,369
-Yeah. Like, what do you want to just give them a list that I want, and then, uh, um, he just brings it to me, and, uh,
+00:12:43,116 --> 00:12:46,730
+set up so that I don't have any issues with that.
 
 195
-00:20:59,569 --> 00:21:03,769
-if there is anything else that that, uh, it's kind of like lost in the middle of the day, then I have to do a run.
+00:12:46,954 --> 00:12:50,568
+And of course, then I go
 
 196
-00:21:04,009 --> 00:21:08,890
-Of course. And of course, that takes a long period of time to go there.
+00:12:50,584 --> 00:12:54,759
+around, usually in the university area,
 
 197
-00:21:09,169 --> 00:21:13,089
-And, uh, I honestly feel like I would lose half of the day.
+00:12:55,257 --> 00:12:59,471
+so that I could get some students, and sometimes
 
 198
-00:21:13,690 --> 00:21:17,289
-Uh, if I have to. I have to do a quick run. A quick run.
+00:12:59,988 --> 00:13:05,209
+I also go to the harbor area where there's also a
 
 199
-00:21:18,799 --> 00:21:24,640
-Yeah. Over there. Was there ever a time where your supplier ran out of stock?
+00:13:05,823 --> 00:13:09,301
+lot of people going around. So those 2 are my primary
 
 200
-00:21:25,919 --> 00:21:29,079
-Um, honestly, like I it has never happened to me.
+00:13:09,801 --> 00:13:13,103
+spots where I just go around and circuit,
 
 201
-00:21:29,519 --> 00:21:33,279
-Uh, so, uh. Yeah. Yeah.
+00:13:13,168 --> 00:13:16,798
+but there are some other places that if I'm feeling inventive, I just try it
 
 202
-00:21:33,720 --> 00:21:42,559
-Yeah. Uh, do we have the actual profit margins per day or like.
+00:13:16,863 --> 00:13:19,515
+out and I feel like I'm feeling good that day, just do it.
 
 203
-00:21:43,919 --> 00:21:47,839
-Because we there can be a loss profit because of overstock and under stocking.
+00:13:20,029 --> 00:13:23,629
+So I sell
 
 204
-00:21:48,159 --> 00:21:52,759
-So do we. Do we have the data for like how much money is made per day and spent per day?
+00:13:24,129 --> 00:13:27,500
+a I sell a lot of flavors, but the problem I have right
 
 205
-00:21:53,279 --> 00:21:56,680
-I mean, you mean how much customers I have or. No.
+00:13:28,000 --> 00:13:31,640
+now is like, I have to—
 
 206
-00:21:57,039 --> 00:22:01,519
-It's like like, oh, we made 200 crowns today. We lost 50 crowns yesterday.
+00:13:32,140 --> 00:13:36,660
+on a good day, everything goes well. I just don't have to worry about
 
 207
-00:22:02,599 --> 00:22:08,559
-The actual, like input and output. Oh oh, oh. Uh, I mean, we do have, uh.
+00:13:37,160 --> 00:13:39,600
+overstocking or like underselling,
 
 208
-00:22:08,679 --> 00:22:15,799
-I don't know if this would help you have, uh, the usual inventory system that we have for practical maintenance and stuff.
+00:13:40,220 --> 00:13:43,500
+things like that. So I can just get
 
 209
-00:22:17,339 --> 00:22:24,859
-So we have a record of payments and stuff. So at the end of the month or week I can see, uh, like how much we earn.
+00:13:44,000 --> 00:13:46,760
+what I want and then sell everything. And it will just be a really good
 
 210
-00:22:25,139 --> 00:22:31,099
-And it's better than the last, you know, of course it's a better week, but you know what I mean.
+00:13:47,260 --> 00:13:50,380
+day when it's end-to-end. But there are some days, especially when
 
 211
-00:22:31,619 --> 00:22:39,539
-Exactly. That's kind of what I mean. Okay. Okay. In the back. Yeah. So you have a value for do you have an annual report?
+00:13:50,880 --> 00:13:54,464
+the weather suddenly goes bad, all of a sudden, Or especially during festivals,
 
 212
-00:22:40,659 --> 00:22:43,699
-Uh, annual bookkeeping?
+00:13:54,496 --> 00:13:58,514
+there was this one time where I used to go to the
 
 213
-00:22:44,659 --> 00:22:48,139
-Uh, well, um, I mean, I noticed that there were not a lot.
+00:13:59,014 --> 00:14:02,370
+hardware for the fishmonger time, and there was some other guy
 
 214
-00:22:48,859 --> 00:23:00,299
-Um, when we when we first started, I tried to have something, uh, around, uh, um, this past month after a lot of resistance.
+00:14:02,870 --> 00:14:06,364
+who was blocking my place, and then I lost most of
 
 215
-00:23:01,220 --> 00:23:04,660
-So, yeah, it is. It's still not a lot. Uh, so.
+00:14:06,526 --> 00:14:10,536
+the sales that I could have gotten that day. So it was really depressing.
 
 216
-00:23:05,059 --> 00:23:09,579
-But we have started doing something like that. But, uh, how far back does it go?
+00:14:13,250 --> 00:14:16,889
+So I just remember that. But yeah, so honestly,
 
 217
-00:23:10,099 --> 00:23:15,130
-Um, probably, uh, six months or so. Mhm.
+00:14:17,730 --> 00:14:21,145
+I would really like to Stop guessing, uh,
 
 218
-00:23:18,609 --> 00:23:20,890
-Yeah. Yeah. Yeah.
+00:14:21,947 --> 00:14:25,153
+how much to buy. Because, uh,
 
 219
-00:23:21,250 --> 00:23:31,170
-Um, now that the user is for you and your son, um, like, how old is your son and how used are you and your son to like, use apps or technology.
+00:14:25,634 --> 00:14:28,295
+of course, uh, my son saw me,
 
 220
-00:23:32,049 --> 00:23:35,049
-I mean, he's super savvy, uh, with it.
+00:14:28,904 --> 00:14:32,351
+uh, fumbling around, uh, not having, uh,
 
 221
-00:23:35,529 --> 00:23:45,049
-Um, but of course he's, he's doing an, uh, he's actually in high school, and so, uh, he can only kind of like, come,
+00:14:33,088 --> 00:14:37,240
+not, not making proper use of the inventory resource. So he
 
 222
-00:23:45,889 --> 00:23:55,089
-uh, whenever, uh, he has the time and also so it's like like when, when I feel like I have to reset the processor.
+00:14:37,740 --> 00:14:41,088
+said maybe, uh, you guys can help. So that's why I came here. So maybe
 
 223
-00:23:55,609 --> 00:23:58,809
-So, um, it is a mixed bag, but.
+00:14:41,588 --> 00:14:44,951
+you can all, uh, help me with this.
 
 224
-00:23:59,210 --> 00:24:04,930
-Yeah. Uh, it'll be nice if both of us can use, uh, without the kids.
+00:14:45,582 --> 00:14:49,334
+Thank you. All right. Thank you very much. Back into the—
 
 225
-00:24:06,929 --> 00:24:10,929
-Yeah. You can change your price based on the events or the season.
+00:14:51,039 --> 00:14:52,696
+good. Now,
 
 226
-00:24:11,289 --> 00:24:22,589
-Or do you have constant present. Oh, I usually have, uh, fixed prices for my, uh, um, ice cream, but, of course, uh, regular customers have.
+00:14:54,669 --> 00:14:57,676
+who has a good question for our client here? So,
 
 227
-00:24:23,789 --> 00:24:27,269
-Of course, I keep my mind, like there are people that regularly come.
+00:14:58,226 --> 00:15:01,572
+as any good client, his time is precious. He won't
 
 228
-00:24:27,789 --> 00:24:31,390
-So, uh, I do note whether they are regulars or not.
+00:15:02,072 --> 00:15:05,261
+be around for the entire session. And this is not Jimmy.
 
 229
-00:24:31,549 --> 00:24:41,069
-So based on that, I do give them a little bit of, uh, roundabout, uh, like, uh, stuff like that, but, um, not really not not really a lot of offers.
+00:15:05,325 --> 00:15:08,623
+Of course, he will be in the room, I think. But, you know,
 
 230
-00:24:41,389 --> 00:24:48,549
-But of course, if I am at a company with a lot of food trucks, uh, I'll put some offers, especially during festival time.
+00:15:08,848 --> 00:15:12,097
+you have now— you have to make it count. You have 15 minutes.
 
 231
-00:24:49,509 --> 00:24:54,430
-Um, but yeah, besides that, uh, not a lot of regular offers that I give besides regulars.
+00:15:12,567 --> 00:15:16,217
+Uh, to, to ask the most pressing questions. What do
 
 232
-00:24:55,309 --> 00:25:06,230
-Yeah. Uh, yeah. Because you've mentioned that during the festival in the harbor, some other guys, other guys broke in yours.
+00:15:16,442 --> 00:15:21,075
+you need to know to build a visualization
 
 233
-00:25:06,629 --> 00:25:10,619
-Yeah. Have, like, any way to communicate between the food trucks, the ice trucks.
+00:15:21,091 --> 00:15:24,218
+solution for Jimmy that solves
 
 234
-00:25:11,299 --> 00:25:19,140
-I mean, of course I could put some ice cream, but of course, besides that, I do.
+00:15:24,250 --> 00:15:25,024
+his problems?
 
 235
-00:25:19,699 --> 00:25:24,379
-Uh, um, try to communicate the this in Football Association.
+00:15:28,229 --> 00:15:31,742
+Yes, let's start in the back. Do you
 
 236
-00:25:24,939 --> 00:25:28,459
-It's kind of like keeping, uh, especially around the area.
+00:15:32,242 --> 00:15:35,429
+have a calendar listing the festivals or events in the city,
 
 237
-00:25:28,779 --> 00:25:33,259
-So we have a group and we have like the squad we would like to take in more time.
+00:15:35,654 --> 00:15:39,921
+or do you just by memory? Uh, I just, uh, look up the
 
 238
-00:25:33,500 --> 00:25:38,099
-So, um, sometimes, uh, someone else say this beforehand.
+00:15:40,421 --> 00:15:42,406
+news and there are some, uh, uh, events that will be there. So I just
 
 239
-00:25:38,619 --> 00:25:45,380
-So it's kind of like I get, uh, I use it, uh, to, to the other person, but, yeah, that's how we actually communicate.
+00:15:44,172 --> 00:15:49,096
+keep track of that in my mind. Yep. Uh, do you
 
 240
-00:25:45,779 --> 00:25:49,980
-And I kind of look like at this point over here. Yeah. Do you have, like, discounts?
+00:15:49,193 --> 00:15:52,696
+have days when you're understocked
 
 241
-00:25:50,859 --> 00:25:54,740
-And if you do, how is that? Uh, yeah.
+00:15:52,954 --> 00:15:56,623
+and you, you wish you had more stock but you run out?
 
 242
-00:25:55,059 --> 00:26:04,819
-I mean, uh, we do have uh, uh, discounts and uh, uh, as I mentioned before, like the those discounts are like, uh, just just on a personal basis.
+00:15:57,334 --> 00:16:00,502
+Yeah, yeah, yeah. I mean, like, for some days I'll get
 
 243
-00:26:05,740 --> 00:26:11,000
-Uh, if, uh, if I see some customers who are coming regularly and, uh, uh, I kind of, uh.
+00:16:00,550 --> 00:16:04,098
+really good customers, um, and they'll
 
 244
-00:26:11,679 --> 00:26:16,719
-Uh, try to sell more to them. So I kind of, like, give them a discount. Uh, and most of the times it works.
+00:16:04,276 --> 00:16:08,280
+order a lot, and, um, they'll order a lot, and then I sleep.
 
 245
-00:26:17,159 --> 00:26:21,719
-Uh, they like it because we, uh, we do really good, but.
+00:16:08,409 --> 00:16:12,597
+It happened actually recently where I actually had to restock and go
 
 246
-00:26:22,119 --> 00:26:27,720
-Yeah. Um, that's, uh, that's again just coming out, of course, but the festival time,
+00:16:13,097 --> 00:16:16,960
+back to restock and kind of like I mean,
 
 247
-00:26:28,039 --> 00:26:33,200
-uh, that's going to give those are like, uh, based on the competitive, uh, price,
+00:16:17,041 --> 00:16:20,286
+lost a lot. I mean, lost a lot of potential customers that I would have
 
 248
-00:26:33,480 --> 00:26:39,200
-just like our gift shop, if I can see, like, how much, uh, someone is paying for the thing that I'm selling,
+00:16:20,351 --> 00:16:24,097
+gotten if I had more stock for that. There's both like understocking
 
 249
-00:26:39,599 --> 00:26:44,680
-and I kind of like, uh, do some balancing act on that, and not really.
+00:16:24,146 --> 00:16:27,180
+and overstocking as problems. Yeah. Okay. You can say that, I guess.
 
 250
-00:26:45,919 --> 00:26:49,759
-I don't really have a good idea of, like, what should what is the ideal price?
+00:16:28,891 --> 00:16:32,715
+Yeah. Could you explain, uh, based on what you choose,
 
 251
-00:26:50,639 --> 00:26:57,079
-Uh, that could, uh, get me the most, but I just do it by just listening to other food trucks.
+00:16:33,006 --> 00:16:36,512
+how much you stock? I mean, uh, I usually,
 
 252
-00:26:57,599 --> 00:27:03,200
-Uh, okay. Last question. Yeah. Are there some flavors that tend to run out more than others?
+00:16:37,094 --> 00:16:40,179
+um, eyeball, uh, eyeball it. Of course,
 
 253
-00:27:04,199 --> 00:27:11,029
-Oh, yeah. Uh, actually we have, a really good, uh, uh, flavors especially.
+00:16:40,728 --> 00:16:44,349
+um, there are some bestsellers and there are some bestsellers.
 
 254
-00:27:11,429 --> 00:27:20,309
-They really like, uh, uh, pistachio and, uh, caramel and, uh, strawberry flavors and, uh, other flavors, uh,
+00:16:44,413 --> 00:16:49,068
+So based on that, I eyeball how much I would need for
 
 255
-00:27:20,789 --> 00:27:29,789
-that are less selling or like, um, uh, mint and the like, they tend to be brought together, um, you know,
+00:16:49,568 --> 00:16:53,979
+that. But yeah, it's not really like a science
 
 256
-00:27:29,949 --> 00:27:37,389
-that, you know, if they tend to be bought together like mint and chocolate or, uh, I mean, like, um, um, they,
+00:16:54,284 --> 00:16:57,526
+to it. Yeah, yeah, yeah,
 
 257
-00:27:37,750 --> 00:27:43,230
-they could actually add some something that they want, but, uh, the toppings, toppings inside the base.
+00:16:58,923 --> 00:17:02,550
+yeah. Up here. Do you keep track of the days of the weeks or maybe
 
 258
-00:27:43,750 --> 00:27:50,069
-Yeah. I mean, like one bowl of mint and one bowl of chocolate, like, that's if people tend to buy flavors together.
+00:17:03,050 --> 00:17:06,771
+seasons when you do have understocking or overstocking? I mean,
 
 259
-00:27:50,629 --> 00:27:56,909
-Uh oh. Oh, I mean, like, they, uh, I mean, when there's a pretty safe flavor that goes well with anything.
+00:17:07,830 --> 00:17:11,180
+I do have some Uh, I do
 
 260
-00:27:57,230 --> 00:28:03,630
-So I do, I do a lot of, uh, because, uh, that is something that they all, uh,
+00:17:11,680 --> 00:17:15,180
+have a diary with me, so sometimes if there are anything—
 
 261
-00:28:04,189 --> 00:28:10,209
-mostly gets news out after that following, followed by chocolate and the other flavors.
+00:17:15,680 --> 00:17:19,040
+if there's anything interesting that day, just take a note of it. So,
 
 262
-00:28:10,689 --> 00:28:14,529
-But in the purchase log do we see like two balls of ice cream?
+00:17:19,540 --> 00:17:23,200
+uh, but it's not really like structured, like, say, oh yeah, this day was really—
 
 263
-00:28:14,730 --> 00:28:21,329
-Or do we see whenever in chocolate? Do we see which flavors actually get bought in the same transaction?
+00:17:23,700 --> 00:17:27,140
+but of course there's also some emotion involved in it. So yeah, I do have
 
 264
-00:28:22,689 --> 00:28:29,809
-I mean, yeah, I mean, of course, if you're talking about the like, they pay for what they buy, like chocolate.
+00:17:27,640 --> 00:17:31,100
+some stuff written down, but not really,
 
 265
-00:28:30,649 --> 00:28:35,449
-Yeah. Yeah, it should be. It should be the other system. Okay, cool. I have a question there, I think.
+00:17:31,600 --> 00:17:34,970
+uh, maybe about overstocking and stocking. Maybe it could be there, I'm not sure.
 
 266
-00:28:35,769 --> 00:28:40,170
-Yeah. All right. Thank you very much, Jimmy.
+00:17:35,492 --> 00:17:39,020
+Did you see a pattern in it, like which days you
 
 267
-00:28:41,369 --> 00:28:50,289
-For this first generation. Jimmy, we'll be back in half an hour for now.
+00:17:39,520 --> 00:17:41,955
+do overstocking and which days you do understocking? I mean,
 
 268
-00:28:50,929 --> 00:28:55,969
-But he's busy now. Of course. Uh, so, uh, he wants you now to develop, uh.
+00:17:42,853 --> 00:17:46,156
+I mean, I did. Now that you say that, I think I
 
 269
-00:28:58,490 --> 00:29:02,450
-To develop a first visualization prototype for it.
+00:17:46,656 --> 00:17:50,325
+did find some interesting times where I could
 
 270
-00:29:03,240 --> 00:29:08,359
-Um, what you want to do is you're going to find yourself together in the groups where you're sitting or whatever,
+00:17:50,405 --> 00:17:53,708
+sell most of the stuff that I got
 
 271
-00:29:08,720 --> 00:29:12,839
-you know, just too long to sit together as you see fit and, uh,
+00:17:54,208 --> 00:17:58,214
+around the campus area, especially around the
 
 272
-00:29:13,199 --> 00:29:19,479
-bring out, I don't know, a piece of paper, scribble whatever you have and, uh,
+00:17:58,246 --> 00:18:01,694
+exam times, maybe. I'm not sure. But yeah.
 
 273
-00:29:19,720 --> 00:29:28,920
-start discussing the problem and try to develop the visualization that helps me with this problem.
+00:18:02,512 --> 00:18:07,406
+But of course, my son helps me with stuff
 
 274
-00:29:30,119 --> 00:29:36,279
-Or, you know, this problem here. I'm still not sure, but, uh, that's your question, right?
+00:18:07,422 --> 00:18:11,302
+during that time, and it is difficult because he also
 
 275
-00:29:37,079 --> 00:29:45,960
-So my first now, uh, and we'll first, uh, work in a first, I guess, uh, in a first big stride until the break.
+00:18:11,351 --> 00:18:13,396
+has to go to his school.
 
 276
-00:29:47,119 --> 00:29:50,200
-And, uh, then when we go into the break, I get the same words.
+00:18:15,296 --> 00:18:18,987
+And so it's kind of difficult, but those days, sometimes when
 
 277
-00:29:50,839 --> 00:29:56,519
-And after the break, they will come and be available, maybe for five more minutes.
+00:18:19,020 --> 00:18:22,308
+there is a lot of rush around the house, they seem to be really
 
 278
-00:29:56,959 --> 00:30:01,709
-To clarify that, I think that you forgot to answer to ask this time around,
+00:18:22,324 --> 00:18:26,060
+good dates for me. Yeah. You mentioned your son.
 
 279
-00:30:02,429 --> 00:30:06,589
-and then it's time to finalize your visualizations and put them on the whiteboard.
+00:18:26,730 --> 00:18:30,384
+He helps during high periods of Yeah,
 
 280
-00:30:07,389 --> 00:30:20,549
-All right, now please get visualized. I press run into issues already not knowing exactly what you want to do because you forgot to ask a question.
+00:18:30,400 --> 00:18:33,387
+I mean, I usually don't call him much,
 
 281
-00:30:23,230 --> 00:30:27,309
-Yes. I don't know how good this would like technology, I think.
+00:18:33,403 --> 00:18:36,780
+but if there is a lot of people coming,
 
 282
-00:30:27,789 --> 00:30:33,589
-Well, we covered that a little bit, right? So his son is the technology savvy guy?
+00:18:36,910 --> 00:18:40,089
+I'll just give him a call and then he just drop by if he can.
 
 283
-00:30:33,869 --> 00:30:38,710
-He not so much. He doesn't want to interact too much. Right. So we have a little bit of information on that.
+00:18:40,543 --> 00:18:44,046
+So you could say that the visualization is mainly for you
 
 284
-00:30:38,909 --> 00:30:45,349
-That was a very good question. I went into this direction. But but the other things that are still completely left in the clouds, what would you say?
+00:18:44,192 --> 00:18:47,924
+and maybe also sometimes for yourself. Yeah, yeah, I mean, yeah.
 
 285
-00:30:46,269 --> 00:30:52,029
-I don't know exactly what kind of display size are we talking about?
+00:18:50,401 --> 00:18:52,652
+Honestly, like, if he can use it,
 
 286
-00:30:52,429 --> 00:30:56,509
-Does he want that information on his smartwatch? Does he want that on his phone?
+00:18:52,767 --> 00:18:55,855
+that'll be even better. I would say,
 
 287
-00:30:57,149 --> 00:31:02,289
-Does he have a tap? Does he have the desktop PC in front of his big freezer in the.
+00:18:56,404 --> 00:18:59,064
+because I don't want to fiddle around a lot.
 
 288
-00:31:02,609 --> 00:31:08,490
-When he does the. I mean, you can build a big dashboard for a smartwatch, right?
+00:19:02,868 --> 00:19:03,110
+Yeah.
 
 289
-00:31:09,009 --> 00:31:15,930
-You need to of course know how he wants to use it on which kind of display size, what display size we are talking about.
+00:19:04,143 --> 00:19:06,921
+Yeah.
 
 290
-00:31:16,569 --> 00:31:22,849
-Yeah. And of course that also limits interaction possibilities. What other questions did we forget to ask.
+00:19:11,573 --> 00:19:15,792
+I mean, I mean, we do offer discounts,
 
 291
-00:31:23,569 --> 00:31:27,890
-Okay. The stock issues. He talked about how much to buy and how much to pack into the value.
+00:19:16,115 --> 00:19:18,589
+of course, towards the end.
 
 292
-00:31:28,169 --> 00:31:31,329
-Yeah. But that also kind of to do with that. There is some kind of where much.
+00:19:19,526 --> 00:19:22,681
+If there is anything left over, we try to sell as much as
 
 293
-00:31:31,889 --> 00:31:35,689
-But we didn't get a confirmation if you both have stuff in the past or.
+00:19:23,181 --> 00:19:26,534
+we can. Yeah, we do that already. Yeah.
 
 294
-00:31:36,730 --> 00:31:36,730
-Yes.
+00:19:26,903 --> 00:19:30,190
+So, but of course it's a loss at the end of
 
 295
-00:31:37,569 --> 00:31:47,890
-So I think that was kind of implicit, but it was never really clear how setup is and how large his stock is and what constraints he needs to fulfill.
+00:19:30,690 --> 00:19:35,097
+the day, like if you sell it at a low price. And so,
 
 296
-00:31:48,529 --> 00:31:51,529
-Right. And the best before dates he needs to be aware of.
+00:19:35,899 --> 00:19:39,202
+yeah, yeah, you first and then— yeah.
 
 297
-00:31:51,889 --> 00:31:56,649
-But when a certain ice cream has to be sold, otherwise he has to throw it out.
+00:19:39,491 --> 00:19:44,478
+But what's the main problem with overstocking?
 
 298
-00:31:58,079 --> 00:32:01,359
-all of this information. We don't even know whether he has data on that. Right.
+00:19:45,921 --> 00:19:49,240
+I mean, I mean,
 
 299
-00:32:01,599 --> 00:32:09,960
-Right. We didn't ask about that. What else are we missing? Um, how big the loss margins are for stalking or stalking?
+00:19:51,839 --> 00:19:54,585
+You mean, you mean, you mean, is this a problem that I have?
 
 300
-00:32:11,480 --> 00:32:16,039
-Right. Which leader? I'm not sure.
+00:19:55,067 --> 00:19:59,691
+Is overstruggling actually a problem? I mean, if I overstruggle
 
 301
-00:32:16,480 --> 00:32:21,880
-I mean, whether that is. That could be one of the parameters that are interactively adjustable.
+00:19:59,787 --> 00:20:02,902
+a lot, I do waste some of
 
 302
-00:32:22,759 --> 00:32:29,720
-Right. Depending on how much of a margin he actually puts on the extreme cells.
+00:20:02,918 --> 00:20:06,997
+the ice creams because some of them are like really
 
 303
-00:32:30,719 --> 00:32:36,159
-Yeah. So, uh, there are times where he has to give big discounts to make a buck.
+00:20:07,976 --> 00:20:11,958
+only last a day. So if it can't last beyond a day, then I can't
 
 304
-00:32:36,919 --> 00:32:42,879
-Uh, then, of course, he he is on a tighter schedule then at times where he actually can charge premium,
+00:20:12,472 --> 00:20:15,635
+keep it, right? So yeah, over there.
 
 305
-00:32:43,919 --> 00:32:47,279
-uh, because it's super hot and he's the only ice cream truck out there.
+00:20:32,970 --> 00:20:34,448
+Well, actually,
 
 306
-00:32:47,759 --> 00:32:54,160
-Nothing else? No competition inside. Right. Uh, so so this is something that, I guess.
+00:20:37,004 --> 00:20:40,973
+I actually have a supplier that I contact weekly,
 
 307
-00:32:54,279 --> 00:33:00,980
-I guess it's hard to know globally. It's kind of a fixed threshold or anything, but that might be something that you want to.
+00:20:41,118 --> 00:20:45,150
+so They do kind of help me get some
 
 308
-00:33:01,339 --> 00:33:08,059
-It may make it adjustable for him or his son to actually fiddle around or to find out, okay,
+00:20:45,650 --> 00:20:49,890
+stuff when I ask for them in the Messenger.
 
 309
-00:33:08,339 --> 00:33:13,779
-there is a certain loss I can't prevent, but what kind of margin do I need to maintain to save?
+00:20:49,910 --> 00:20:53,430
+So like we do some regular weekly chats and then
 
 310
-00:33:14,740 --> 00:33:17,700
-You know, make ends meet and not go beyond that?
+00:20:53,930 --> 00:20:55,350
+he asks me like, what do you want? I just give him a list that
 
 311
-00:33:18,059 --> 00:33:24,220
-Yeah, I cannot sell my ice cream cheaper than this because then, together with the loss I'm making of from,
+00:20:55,850 --> 00:20:59,260
+I want and then he just brings it to me.
 
 312
-00:33:24,659 --> 00:33:30,859
-you know, spillage and restocking, etc., uh, I'm not going to survive last one.
+00:20:59,670 --> 00:21:02,390
+And if there is anything else that I just kind of like lost in the
 
 313
-00:33:31,659 --> 00:33:37,339
-Uh, does he want the son to handle the entirely, or does he also want to check on the app?
+00:21:02,890 --> 00:21:05,330
+middle of the day, then I have to do a run. And of course that
 
 314
-00:33:37,939 --> 00:33:41,899
-And does he want to just like, use it once a day or is it something that's live updating?
+00:21:05,830 --> 00:21:09,109
+takes a long period of time to go there.
 
 315
-00:33:42,539 --> 00:33:44,819
-Yeah. So again, that was what I asked.
+00:21:09,559 --> 00:21:13,059
+And honestly, like, I would lose half of the
 
 316
-00:33:45,219 --> 00:33:53,089
-But I guess from what he said, his son in high school and has like a, you know, you know, he's only helping out on the weekends or occasionally so.
+00:21:13,107 --> 00:21:16,640
+day if I have to do a
 
 317
-00:33:54,049 --> 00:34:01,009
-And in the end, its son is. I mean, he is responsible for running his business, uh, and not his son is making the,
+00:21:17,121 --> 00:21:21,216
+quick run. Yeah. Over there.
 
 318
-00:34:01,490 --> 00:34:05,890
-uh, choices of what to stock up, its choices of what to stock up, etc..
+00:21:21,938 --> 00:21:24,925
+Was there ever a time where your supplier ran out of stock?
 
 319
-00:34:06,449 --> 00:34:12,769
-I so strongly suspect, I strongly suspect that he is going to be the main user and that you should design for him.
+00:21:26,097 --> 00:21:29,244
+Honestly, like, it has never happened to me.
 
 320
-00:34:13,250 --> 00:34:19,610
-Yeah. Uh, I don't want to hold you out. I don't want to hold you up. We have 15 minutes of break now until 1:18.
+00:21:29,902 --> 00:21:33,660
+So yeah.
 
 321
-00:34:21,409 --> 00:34:24,849
-Uh, we believe he wants to continue scribbling and sketching.
+00:21:34,943 --> 00:21:38,724
+Do we have the actual profit
 
 322
-00:34:25,489 --> 00:34:33,090
-That's fine. Uh, at 18.1, Jimmy is coming back in, answering in five minutes on most pressing questions that we may have.
+00:21:39,253 --> 00:21:42,730
+margins per day? Or like,
 
 323
-00:34:33,650 --> 00:34:41,369
-And then we will go on to sprint, finalizing designs and putting them on to the whiteboard.
+00:21:43,995 --> 00:21:47,440
+because we— there can be a lost profit because of overstocking
 
 324
-00:34:42,449 --> 00:34:45,809
-Yeah. 15 minute break. Uh, see you back here.
+00:21:47,940 --> 00:21:50,517
+and understocking. So do we, do we have the data for like how much money
 
 325
-00:34:46,329 --> 00:34:57,550
-18 part one. And so five more minutes to squeeze the remaining information out of Jimmy that you need to make the best visualization possible for him.
+00:21:50,549 --> 00:21:53,817
+is made per day and spent per day? I mean,
 
 326
-00:34:57,829 --> 00:35:01,110
-Let's start here. How many different flavors do you have?
+00:21:54,234 --> 00:21:57,551
+you mean how much customers I have? No, it's just like,
 
 327
-00:35:01,869 --> 00:35:04,989
-Oh, yeah, um, I have, um, let's see.
+00:21:57,695 --> 00:22:01,941
+like, oh, we made 200 crowns today, we lost 50 crowns yesterday.
 
 328
-00:35:05,750 --> 00:35:10,750
-I should have some somewhere, but I think I have, uh, almost, uh, 14 different flavors.
+00:22:02,390 --> 00:22:05,430
+The actual, like, input and output. Oh, oh,
 
 329
-00:35:11,349 --> 00:35:15,309
-14? Yeah. One for, one for. Yeah. Okay. 14.
+00:22:05,930 --> 00:22:09,030
+oh. I mean, we do have— I don't
 
 330
-00:35:16,069 --> 00:35:20,549
-14 flavors. Okay. Yes. That was the first important question.
+00:22:09,530 --> 00:22:12,950
+know if this would help. We do have the usual inventory
 
 331
-00:35:20,869 --> 00:35:29,590
-Next one. Question. Next one. Will I be working or only like in the evening when you have to, uh, look at what you want to store?
+00:22:13,450 --> 00:22:16,710
+system that we have for tracking the payments and stuff.
 
 332
-00:35:30,509 --> 00:35:39,349
-I mean, uh, I think maybe when I, uh, I'm not sure, but the, I mean, you know, my routine,
+00:22:17,370 --> 00:22:20,710
+So we do have a record of payments and stuff. So at the end of
 
 333
-00:35:39,909 --> 00:35:46,829
-like I told you before, like, I like to look at the maps and kind of like, look at the what?
+00:22:21,210 --> 00:22:24,990
+the month or week, I can see how much we
 
 334
-00:35:47,110 --> 00:35:51,460
-What might be nice for the day, and, uh, uh, what could be, uh.
+00:22:25,490 --> 00:22:29,130
+earned. And if it's better than last week, then of course it's a better week.
 
 335
-00:35:51,900 --> 00:35:57,699
-Uh, how's the weather? Kind of, like, eyeball it and then, like, just maybe that that could be made easier.
+00:22:29,470 --> 00:22:32,841
+But beyond that, I don't know what you mean. That's kind of what I mean.
 
 336
-00:35:58,420 --> 00:36:01,500
-That could maybe help, I guess. And towards the end. And I.
+00:22:32,955 --> 00:22:36,761
+Okay. Okay. In the back. Yeah. Do you have an
 
 337
-00:36:01,739 --> 00:36:10,980
-Since July, since I do the picnic, uh, um, just to, uh, see if I have enough or if I'm, um, running out or if,
+00:22:37,261 --> 00:22:39,985
+annual report? Pardon? Do you have an annual report?
 
 338
-00:36:11,219 --> 00:36:18,380
-uh, I'm over, over Overstock then, uh, um, getting a sense of that would also be nice to have, I guess.
+00:22:41,748 --> 00:22:44,224
+Annual— like accounting and bookkeeping?
 
 339
-00:36:19,059 --> 00:36:29,699
-Okay. Okay. Next one. Yeah. So inventory are you buying, like, new stock from day to day or week to week or month to month?
+00:22:45,221 --> 00:22:49,842
+Well, I mean, at least there was not a lot when
 
 340
-00:36:30,579 --> 00:36:39,780
-I mean, uh, as I mentioned before, like I have a weekly, uh, uh, restocking orders, but if there is, uh, um, there is some,
+00:22:49,973 --> 00:22:53,658
+we first started, but I tried to have
 
 341
-00:36:40,099 --> 00:36:49,239
-some, some parts that run out, then basically I, uh, do a run and get it raised up again, But mostly I do it weekly.
+00:22:54,158 --> 00:22:58,741
+something around This past
 
 342
-00:36:49,839 --> 00:36:53,359
-Once. Uh, yeah.
+00:22:58,950 --> 00:23:02,584
+month after a lot of assistance from us. So, yeah, it's still
 
 343
-00:36:53,639 --> 00:36:58,159
-Next one. Uh, how much is the festival's worth?
+00:23:02,600 --> 00:23:06,181
+patchy, not a lot. So, but we have started
 
 344
-00:36:59,599 --> 00:37:03,559
-The price? Uh, pricing. Is that different?
+00:23:06,681 --> 00:23:09,841
+doing something like that. But how far back does this go?
 
 345
-00:37:04,279 --> 00:37:09,559
-Random fees? Yeah, it depends on, like, um, um, my, um, as I told you before, like,
+00:23:10,615 --> 00:23:13,268
+Probably 6 months or so.
 
 346
-00:37:10,880 --> 00:37:16,920
-how I can how much I can guess, uh, the same that I'm selling, how much they are selling.
+00:23:19,100 --> 00:23:22,849
+Yeah. Now that the
 
 347
-00:37:17,199 --> 00:37:20,800
-So I can just make a, uh, guess, educated guess what?
+00:23:22,914 --> 00:23:26,568
+user is for you and your son, Like, how old is your son and how
 
 348
-00:37:21,000 --> 00:37:25,559
-That that particular t for the. Next one.
+00:23:26,649 --> 00:23:30,248
+used are you and your son to, like, use apps
 
 349
-00:37:26,480 --> 00:37:29,800
-What device are you using? I use a iPhone watch.
+00:23:30,329 --> 00:23:33,848
+or technology? I mean, he's super savvy
 
 350
-00:37:30,400 --> 00:37:35,719
-Uh, yeah, I use my iPhone. My phone for everything. Uh, no iPad on hold.
+00:23:34,848 --> 00:23:38,513
+with it, but of course he's not
 
 351
-00:37:36,279 --> 00:37:43,799
-Um, I mean, my, uh, my my truck has an iPad. Um, because I, uh, I use a proxy for the inventory system.
+00:23:39,013 --> 00:23:42,357
+there always. He's doing his work. He's actually in high school,
 
 352
-00:37:44,480 --> 00:37:47,590
-Like, I use it for, I think that. Yeah. Yeah.
+00:23:42,373 --> 00:23:46,748
+and so he can only kind of, like, come whenever
 
 353
-00:37:47,789 --> 00:37:52,349
-Yeah. When you buy the 14 ice cream flavors, do you always buy the same amount for each flavor?
+00:23:47,850 --> 00:23:52,454
+he has the time. And also, so it's like
 
 354
-00:37:52,750 --> 00:37:56,030
-Or do you look to maybe buy more for the more popular ones?
+00:23:52,954 --> 00:23:55,537
+I have, when I call, yes, it is a mixed bag,
 
 355
-00:37:56,309 --> 00:37:59,949
-Of course. Yeah. Buy more for the more popular. Yes. Yeah. All right.
+00:23:59,070 --> 00:24:04,177
+but yeah, it'll be nice if both of us can use without
 
 356
-00:38:00,109 --> 00:38:05,269
-Next one. So the iPad has a link to the inventory system automatically.
+00:24:04,677 --> 00:24:08,500
+each other's help. Yeah. Do you
 
 357
-00:38:06,150 --> 00:38:09,309
-Yeah. Um, I mean, my friend set it up. Yeah. So. Yeah.
+00:24:08,565 --> 00:24:11,899
+change your price based on the events or the season, or do you have
 
 358
-00:38:09,670 --> 00:38:12,789
-Interesting. I just had to tap into it. Yeah.
+00:24:12,399 --> 00:24:16,545
+constant price? Oh, I usually have fixed
 
 359
-00:38:15,589 --> 00:38:21,909
-Something about. The data science unit.
+00:24:17,045 --> 00:24:20,176
+prices for my Uh, ice cream,
 
 360
-00:38:22,429 --> 00:38:28,670
-So. I mean, I don't have it like that.
+00:24:20,257 --> 00:24:23,764
+but of course, regular customers, if I see people,
 
 361
-00:38:29,069 --> 00:38:33,629
-Probably, I think, but as I said before, I have the, the the transaction information.
+00:24:23,877 --> 00:24:27,625
+of course, I keep my mind on like, there are people that regularly come.
 
 362
-00:38:34,710 --> 00:38:41,429
-So those those are you need to keep it in the system before the six months.
+00:24:27,818 --> 00:24:31,614
+So, uh, I, I do note whether they are regulars or not.
 
 363
-00:38:42,190 --> 00:38:47,010
-All of those were in books. So, um, I think those I have the books.
+00:24:31,663 --> 00:24:34,869
+So based on that, I do give them a little bit of, uh, round of
 
 364
-00:38:47,929 --> 00:38:54,530
-Uh, but for the system side of things, I only have, like, for like six months, you know?
+00:24:34,901 --> 00:24:37,459
+talk or like, uh, stuff like that. But,
 
 365
-00:38:54,690 --> 00:38:58,130
-So. Uh, pardon.
+00:24:38,285 --> 00:24:41,506
+um, not really, not really a lot of offers.
 
 366
-00:39:02,449 --> 00:39:12,289
-Which, I mean, like, uh, at the end of the day, I mean, how much I, uh, started, and again, I don't actually do it.
+00:24:41,620 --> 00:24:44,729
+But of course, if I am at an event where I'm competing
 
 367
-00:39:12,889 --> 00:39:17,809
-Uh, my last question. Where do you store your stuff?
+00:24:44,761 --> 00:24:48,471
+with a lot of products, I'll put some offers, especially during festival
 
 368
-00:39:18,089 --> 00:39:27,969
-You order. Right? Yeah. Uh, I have a store that I rented, like a cold store that I, uh, keep the stuff temporarily.
+00:24:48,618 --> 00:24:51,243
+time. But yeah, besides that,
 
 369
-00:39:28,569 --> 00:39:39,089
-Like I have a store for that. So I get into that, and then from there, I start getting my food truck, uh, whenever I am leaving for the run.
+00:24:51,815 --> 00:24:54,971
+not a lot of regular offers besides regulars.
 
 370
-00:39:41,400 --> 00:39:44,599
-So. Yeah. All right. Then now we know everything.
+00:24:56,210 --> 00:24:58,248
+Yeah. Yeah.
 
 371
-00:39:45,279 --> 00:39:48,319
-I know at least it has to do.
+00:24:59,866 --> 00:25:03,101
+Because you've mentioned that during the festival in the
 
 372
-00:39:48,719 --> 00:39:53,639
-We know? No. Maybe. Uh. So. No, no, he has to run.
+00:25:03,601 --> 00:25:06,770
+harbor, some other guys put trucks blocking yours. Yeah.
 
 373
-00:39:54,000 --> 00:39:58,360
-Sorry. The ice cream is melting. It's, uh. It's a shame.
+00:25:06,835 --> 00:25:10,565
+Do you have like any way to communicate between the food trucks, the ice cream
 
 374
-00:40:00,199 --> 00:40:04,960
-Yeah. Okay. The ice cream. Stay in the warehouse. Uh, at the warehouse.
+00:25:10,613 --> 00:25:15,280
+trucks? I mean, Of course,
 
 375
-00:40:05,719 --> 00:40:10,239
-Uh, it's not about the length. It can stay like I have a small container, so I don't.
+00:25:15,780 --> 00:25:19,200
+I compare them with some ice cream, but of course, besides that,
 
 376
-00:40:10,639 --> 00:40:14,039
-It's about stop talking. So it's not.
+00:25:19,700 --> 00:25:24,140
+I do try to communicate this in
 
 377
-00:40:14,159 --> 00:40:18,000
-It's not a matter of how long blocking. That's. That's why I do the weekly thing.
+00:25:24,640 --> 00:25:25,980
+food truck association. It's kind of like keeping,
 
 378
-00:40:18,279 --> 00:40:21,319
-But I can buy a lot and store it up. Everything there?
+00:25:27,240 --> 00:25:30,720
+especially around the area. So we have a group and we
 
 379
-00:40:22,679 --> 00:40:26,320
-Okay, good. So I give you 5 to 10 more minutes.
+00:25:31,220 --> 00:25:33,660
+kind of like say which spot we would like to take and what time.
 
 380
-00:40:27,199 --> 00:40:30,719
-Uh, I'll be coming around if you are already done or done earlier.
+00:25:34,260 --> 00:25:38,000
+So sometimes someone else says
 
 381
-00:40:31,359 --> 00:40:34,479
-Then when I say when I put it out, time to put it out.
+00:25:38,500 --> 00:25:42,500
+it beforehand. So it's kind of like I get I use it to
 
 382
-00:40:34,799 --> 00:40:43,219
-Come, just grab a pencil, sketch your solution. Uh, And that we have enough time to discuss the different solutions as well.
+00:25:43,000 --> 00:25:46,420
+do the conversation. But yeah, that's how we actually communicate and kind of look
 
 383
-00:40:43,500 --> 00:40:49,380
-So get going, put in the new information you have gathered and, uh, once you're done.
+00:25:46,920 --> 00:25:50,770
+at it at this point. Over here. Yeah. Do you have like discounts?
 
 384
-00:40:52,739 --> 00:41:00,940
-So we will start pitching from the end. So we start with number 12 and work our way upwards to number one or downwards actually
+00:25:51,300 --> 00:25:54,460
+And if you do, how is that an impact for you?
 
 385
-00:41:01,739 --> 00:41:05,139
-basically so that the group who is still sketching has a little more time to finish theirs.
+00:25:54,800 --> 00:25:57,460
+Yeah, I mean, we do have discounts.
 
 386
-00:41:06,059 --> 00:41:09,739
-Uh, very pragmatic about this. And, uh, let's take a look at the time.
+00:25:58,580 --> 00:26:01,840
+And as I mentioned before, like those
 
 387
-00:41:10,579 --> 00:41:15,739
-Uh, let's do a 32nd pitch. I give you 40, 42nd pitch.
+00:26:02,340 --> 00:26:05,970
+discounts are like just on a personal basis.
 
 388
-00:41:16,219 --> 00:41:23,579
-Yeah, I will cut you off after 40s. Uh, so yeah, that gives then the next group a bit of time to.
+00:26:06,140 --> 00:26:10,070
+If I see some customers who are coming regularly and Uh,
 
 389
-00:41:24,179 --> 00:41:27,659
-You can also of course already you here then that saves some time.
+00:26:10,570 --> 00:26:13,529
+I kind of, uh, uh, try to sell more to them, so kind of like
 
 390
-00:41:27,819 --> 00:41:30,099
-And we have a little more time to discuss in the end. Yeah.
+00:26:14,029 --> 00:26:17,490
+give them a discount. Uh, and most of the times it works, uh,
 
 391
-00:41:30,779 --> 00:41:36,259
-So group number 12 is starting and group number 11 can already, uh, can already queue here.
+00:26:17,990 --> 00:26:21,890
+and they like it because we, uh, we do really good ice creams.
 
 392
-00:41:37,019 --> 00:41:40,929
-Uh, it's you can either present together or just one of you.
+00:26:22,390 --> 00:26:26,170
+But yeah, um, that's, uh, that's again discounts.
 
 393
-00:41:41,130 --> 00:41:44,570
-Whatever. It works best for 30s and I will.
+00:26:26,670 --> 00:26:30,410
+Of course, for the festival time, uh, discounts I give, those are like,
 
 394
-00:41:45,369 --> 00:41:51,329
-I'll tell you when seconds. We can fit more than one person, I think. Oh, you have no idea what what what people have done in the past here.
+00:26:30,910 --> 00:26:33,910
+uh, based on the competitive, uh, prices.
 
 395
-00:41:52,089 --> 00:41:56,849
-Um. Kind of. I mean, it's, uh, it's 12 seconds each or something like that, right?
+00:26:34,410 --> 00:26:37,430
+Like, if I can see like how much, uh,
 
 396
-00:41:57,089 --> 00:42:00,929
-So that's perfect. All right, so group number 12, please.
+00:26:37,680 --> 00:26:39,550
+someone's paying for the same thing that I'm selling, then I kind of like,
 
 397
-00:42:01,929 --> 00:42:07,570
-All right, so what we have is something that takes in data from the inventory represented graphically.
+00:26:40,050 --> 00:26:43,550
+uh, do some balancing act
 
 398
-00:42:08,089 --> 00:42:13,489
-These are your ice cream tubs. And it shows you what level you should have for today based on previous data.
+00:26:44,050 --> 00:26:48,076
+on that and not really— I don't really have a good idea
 
 399
-00:42:13,730 --> 00:42:17,409
-Like if you have five liters of strawberry ice cream, that's been more than you need.
+00:26:48,576 --> 00:26:52,527
+of like what's the ideal price that could
 
 400
-00:42:17,889 --> 00:42:24,969
-You have to avoid spoilage. Uh, frequently bought combos. The location you currently are, these are going to be a really simple interface.
+00:26:53,027 --> 00:26:56,825
+sell me the most, but I just do it by just listening to other
 
 401
-00:42:26,089 --> 00:42:34,849
-And the main feature is a report for what you need to stock up for every day you can, uh, there will be a thing here for tomorrow.
+00:26:56,971 --> 00:27:00,415
+food trucks. Okay, last question. Yeah,
 
 402
-00:42:35,369 --> 00:42:40,829
-We say like. Based on what we know. Tomorrow you're going to need this much of each flavor of ice cream.
+00:27:00,738 --> 00:27:03,607
+are there some flavors that tend to run out more than others?
 
 403
-00:42:41,389 --> 00:42:47,989
-That's wonderful. Yes. And fruit number ten, please.
+00:27:04,349 --> 00:27:07,597
+Oh yeah, actually you have are
 
 404
-00:42:48,429 --> 00:42:52,510
-You already. Yes. Time starts now. Okay. We have kind of two visualizations.
+00:27:08,097 --> 00:27:12,289
+really good flavors, especially they really like
 
 405
-00:42:53,269 --> 00:42:57,150
-One that's going to help you for the weekly stock up where you see your freezers and it's going to split by.
+00:27:13,704 --> 00:27:16,838
+pistachio and caramel and
 
 406
-00:42:57,349 --> 00:43:01,510
-If, you know in the past you've sold 50% of all the ice cream sold was pistachio.
+00:27:17,416 --> 00:27:21,018
+strawberry flavors. And the other flavors that
 
 407
-00:43:02,069 --> 00:43:07,429
-Then you want to fill your freezer freezer with that, and you see how much you still have and how much you want to stock up that you can see there.
+00:27:21,518 --> 00:27:24,587
+are less selling are like, um, what do you call it,
 
 408
-00:43:08,269 --> 00:43:11,550
-Uh, you will get warnings of anything for the daily one.
+00:27:25,893 --> 00:27:29,041
+mint and chocolate. And those are like— do they tend to be bought together?
 
 409
-00:43:11,869 --> 00:43:17,190
-You have a list of all the flavors that you want to stock up, expected colored where you're going to sell it.
+00:27:29,429 --> 00:27:32,528
+Um, you know that— do you know if they tend to
 
 410
-00:43:17,309 --> 00:43:21,349
-And you can base that on past data, we guess and estimate from the books.
+00:27:33,028 --> 00:27:35,857
+be bought together like mint and chocolate or I mean,
 
 411
-00:43:21,589 --> 00:43:27,149
-And you can say, well, today I want to ignore the weather because there's maybe a couple surveys and students are going to need a lot.
+00:27:35,938 --> 00:27:39,546
+like, they could actually add some toppings if
 
 412
-00:43:27,349 --> 00:43:33,190
-Anyways, then you can click. I don't want to have a based on the weather today, and you can skip through the dates to check tomorrow.
+00:27:40,046 --> 00:27:44,020
+they want, but toppings aside, the base—
 
 413
-00:43:34,739 --> 00:43:37,739
-Thank you all. With number ten and goodbye.
+00:27:44,052 --> 00:27:47,404
+I mean, like, one ball of mint and one ball of chocolate,
 
 414
-00:43:38,339 --> 00:43:43,059
-Please queue up. No. Give me. You are the algorithm. You need to have the information.
+00:27:47,420 --> 00:27:50,547
+like, that's a— if people tend to buy flavors together.
 
 415
-00:43:43,659 --> 00:43:48,780
-So up here we have the as well for the day temperature and the amount of rain.
+00:27:51,413 --> 00:27:54,925
+Oh, I mean, like, they— I mean, vanilla is a pretty
 
 416
-00:43:49,900 --> 00:43:53,539
-Here we have the activity calendar for from Google Maps.
+00:27:55,278 --> 00:27:58,822
+safe flavor that goes well with anything. So I do stock a lot
 
 417
-00:43:53,980 --> 00:43:57,380
-And you can see it at this stage would be at university.
+00:27:59,322 --> 00:28:03,560
+of vanilla because That is something that they all
 
 418
-00:43:58,259 --> 00:44:03,259
-And then you should shift to the hub. And if there is an event in the city it will appear here.
+00:28:04,060 --> 00:28:07,640
+mostly get used up. After that,
 
 419
-00:44:03,779 --> 00:44:09,419
-So you can see if the event should be. If Google predicts the event, it will be back down here.
+00:28:08,140 --> 00:28:12,200
+followed by chocolate and the other flavors. But in the purchase
 
 420
-00:44:09,779 --> 00:44:17,619
-This is your stock and you have based on the sales data for the last six months, you have the minimum and maximum amount of sales.
+00:28:12,700 --> 00:28:15,660
+logs, do we see like 2 bottles of ice cream, or do we see vanilla
 
 421
-00:44:18,099 --> 00:44:23,059
-And this read if you need to buy the specific items.
+00:28:16,160 --> 00:28:20,060
+and chocolate? Do we see which flavors
 
 422
-00:44:24,219 --> 00:44:30,340
-Thank you so much. Room number nine you are already yes yes yes.
+00:28:20,560 --> 00:28:23,720
+actually get bought in the same transaction? I mean, yeah,
 
 423
-00:44:30,980 --> 00:44:36,480
-So it's a heatmap, because there's a correlation between the temperature and how much ice cream results.
+00:28:24,220 --> 00:28:28,000
+of course. If you're talking about the receipt, yeah, the receipt do have like—
 
 424
-00:44:37,119 --> 00:44:40,880
-So I would just tell you the temperature of each hour at each location.
+00:28:28,500 --> 00:28:31,908
+they do pay for vanilla and chocolate. Yeah, it should be
 
 425
-00:44:41,799 --> 00:44:47,639
-And then you can plan your day accordingly. And it also includes the minutes and will be highlighted in some sort of way.
+00:28:32,408 --> 00:28:35,727
+there. Okay, cool. I have to check it, but it should be there, I think.
 
 426
-00:44:48,039 --> 00:44:55,519
-So this day maybe it's a harder age 40 canvas, but then you should probably move to the harbor because that's an event.
+00:28:35,791 --> 00:28:38,704
+Yeah. All right,
 
 427
-00:44:56,039 --> 00:45:02,519
-It's really hard. Yeah. Cool. Thank you so much. Group number eight.
+00:28:39,108 --> 00:28:43,058
+thank you very much, Jimmy, for this first iteration.
 
 428
-00:45:02,920 --> 00:45:09,159
-And group number 15. So basically we try to cram up as much irrelevant data into this as we could.
+00:28:46,944 --> 00:28:50,435
+Jimmy will be back in around half an hour for now,
 
 429
-00:45:10,119 --> 00:45:15,639
-So you should know the average temperature. Because when the temperature is high people tend to eat more ice cream.
+00:28:51,111 --> 00:28:55,084
+but he's busy now, of course. So he wants you now to
 
 430
-00:45:16,359 --> 00:45:24,399
-You should see what the distribution of your ice cream. So what flavors that you can see how many areas of every flavor.
+00:28:55,213 --> 00:28:59,326
+develop to develop
 
 431
-00:45:24,759 --> 00:45:28,639
-And also you have the average monument for each day of the week.
+00:29:00,166 --> 00:29:03,818
+a first visualization prototype for it.
 
 432
-00:45:29,279 --> 00:45:30,949
-Also, you have the event that week.
+00:29:04,222 --> 00:29:07,373
+Um, what you're gonna do is you're gonna find yourself together in the groups
 
 433
-00:45:31,190 --> 00:45:38,710
-So you know that usually when there are events, people will ask where they were and what kind of people are basically those kinds of events.
+00:29:07,873 --> 00:29:11,153
+where you're sitting or whatever, you know, just to clump yourself together as you see
 
 434
-00:45:40,549 --> 00:45:48,749
-Thank you. And group number seven.
+00:29:11,653 --> 00:29:15,546
+fit and, uh, bring out, I don't know, a piece of paper,
 
 435
-00:45:49,190 --> 00:45:53,909
-It is a group of six. So why here is our solution.
+00:29:16,253 --> 00:29:20,696
+a tab on which you can scribble, whatever you have, and, uh, start discussing
 
 436
-00:45:54,670 --> 00:46:00,070
-We have a simple graph where you can see and see the weeks of what you saw.
+00:29:20,810 --> 00:29:24,999
+Jimmy's problem and Try to develop
 
 437
-00:46:01,069 --> 00:46:05,669
-And because they compare with the heat of the days and how much it rained.
+00:29:25,512 --> 00:29:28,831
+the visualization. Jimmy, that's Jimmy's
 
 438
-00:46:06,190 --> 00:46:10,030
-When you click on it, it will show you the flavors and how much you sold of each flavor.
+00:29:29,331 --> 00:29:32,615
+problem. Oh, I just don't know this problem yet. I'm still
 
 439
-00:46:10,989 --> 00:46:14,710
-Um, on the stopping and stopping. Yeah.
+00:29:32,743 --> 00:29:36,223
+not sure, but that's up to you and your questioning,
 
 440
-00:46:15,069 --> 00:46:18,189
-Thank you. Europe.
+00:29:36,351 --> 00:29:40,199
+right? So, time starts now, and we'll
 
 441
-00:46:18,509 --> 00:46:21,669
-Number six. Group number five, please. All right.
+00:29:40,699 --> 00:29:44,432
+first work in a first, I guess, in a first big
 
 442
-00:46:22,670 --> 00:46:28,539
-So you can have a map. And then the circles are going to be the places where you will want to go usually.
+00:29:45,009 --> 00:29:48,408
+stride until the break. And then
 
 443
-00:46:29,339 --> 00:46:35,539
-Now, by clicking the circle, you'll be able to see the expected sales at a certain amount of time.
+00:29:48,456 --> 00:29:51,954
+when we go into the break, I would say a few more words. And then
 
 444
-00:46:36,539 --> 00:46:47,940
-Other than that, you're also going to have, uh, places and the times for the best route that you'd want to take in order to maximize your profit.
+00:29:52,050 --> 00:29:56,082
+after the break, Jimmy will come and be available maybe for
 
 445
-00:46:49,019 --> 00:46:55,539
-And we're also going to have an inventory of our current stock and what we recommend you to stock for the day.
+00:29:56,582 --> 00:30:00,532
+5 more minutes to clarify this, that, or the other thing that you forgot
 
 446
-00:46:56,099 --> 00:46:59,619
-Given the previous historical data that we have.
+00:30:00,597 --> 00:30:03,938
+to ask this time around. And then it's go time.
 
 447
-00:47:02,500 --> 00:47:08,099
-Okay. You're right on time. Number five.
+00:30:04,115 --> 00:30:07,248
+Finalize your visualizations and put them on the whiteboard.
 
 448
-00:47:08,659 --> 00:47:12,340
-Number four as well. So this is your iPad.
+00:30:07,553 --> 00:30:11,601
+All right, time starts now. Please get visualizing.
 
 449
-00:47:12,699 --> 00:47:16,780
-This is the map. It shows your plan for the day. It shows you the time which you are.
+00:30:11,971 --> 00:30:15,087
+Who has run into issues
 
 450
-00:47:17,339 --> 00:47:20,619
-All right. Your destination. It shows you the events that are planned for the day.
+00:30:15,120 --> 00:30:17,883
+already not knowing exactly what you want to do?
 
 451
-00:47:21,539 --> 00:47:24,539
-Here's. This is from the Lone Star.
+00:30:18,260 --> 00:30:22,190
+Because you forgot to ask a question.
 
 452
-00:47:25,400 --> 00:47:29,159
-So. Okay, go to the warehouse.
+00:30:23,520 --> 00:30:26,580
+Yes. I don't know how good he is with technology.
 
 453
-00:47:29,920 --> 00:47:35,960
-You've got revenue data. So, you know, you have to have some kind of incentive to move your truck around if it's not profitable.
+00:30:27,660 --> 00:30:30,040
+Well, we covered that a little bit, right?
 
 454
-00:47:36,879 --> 00:47:39,359
-And you've got push notifications, for example,
+00:30:30,680 --> 00:30:34,360
+So his son is the technology savvy guy. He not so
 
 455
-00:47:39,759 --> 00:47:49,039
-whether events change or like new destinations that will be on the map will change constantly during some kind of new stuff.
+00:30:34,860 --> 00:30:38,040
+much. He doesn't want to interact too much, right? So we have a little bit
 
 456
-00:47:50,400 --> 00:47:55,400
-Yeah, yeah. Perfect. Thank you. Group number four.
+00:30:38,540 --> 00:30:41,480
+of information on that. That was a very good question that went into this direction.
 
 457
-00:47:55,559 --> 00:47:58,920
-Group number three. Please queue out all the data.
+00:30:41,520 --> 00:30:45,120
+But there are other things that are still completely left in the clouds. What would
 
 458
-00:47:59,239 --> 00:48:06,840
-Scientists will try to do this because you can understand this is basically telling you what you should stock inside of your event.
+00:30:45,620 --> 00:30:48,352
+you say? Exactly.
 
 459
-00:48:07,239 --> 00:48:12,679
-So don't use different flavors and how much you should add from your storage facility.
+00:30:49,621 --> 00:30:54,022
+What kind of display size are we talking about? Does he want that information
 
 460
-00:48:13,440 --> 00:48:14,920
-And now here we have a weather forecast.
+00:30:54,119 --> 00:30:58,328
+on his smartwatch? Does he want that on his phone? Does he have a tab?
 
 461
-00:48:15,359 --> 00:48:23,359
-And you can give you an estimate of how well you're going to celebrate it, depending on where you go and what how many people are going to be there.
+00:30:58,392 --> 00:31:02,151
+Does he have that desktop PC in front of his big freezer
 
 462
-00:48:23,829 --> 00:48:28,389
-And the suggestions on what you should discount with your picture with the new plan.
+00:31:02,167 --> 00:31:04,898
+in the— when he does the— I mean,
 
 463
-00:48:28,750 --> 00:48:36,670
-And don't do that for the big story. You have to tell you what to restart in an arc, and this is all using text data.
+00:31:05,364 --> 00:31:08,512
+you can build a big dashboard for a smartwatch,
 
 464
-00:48:37,109 --> 00:48:40,629
-So it is wonderful.
+00:31:08,592 --> 00:31:11,805
+right? You need to of course know how he wants to use
 
 465
-00:48:42,989 --> 00:48:47,869
-Group number three. Group number two. Queue up. Objection.
+00:31:12,305 --> 00:31:15,949
+it, on which kind of display size, what display size we are talking
 
 466
-00:48:48,389 --> 00:48:51,469
-Insulting the customer. Yeah, we talk about that.
+00:31:15,981 --> 00:31:19,193
+about. Yeah. And of course, that also limits interaction
 
 467
-00:48:52,549 --> 00:49:03,389
-Uh, yes. Time is short. So we made this syntax and we could see, like, the connections between different data points.
+00:31:19,693 --> 00:31:23,128
+possibilities. What other questions did we forget to ask?
 
 468
-00:49:04,109 --> 00:49:08,749
-So like if the weather is nice, then we would also see like.
+00:31:24,011 --> 00:31:27,030
+Some of the stock issues, he talked about how much to buy and how much
 
 469
-00:49:12,869 --> 00:49:16,309
-What's on the axis on your sketch. On the paper you have labels on the axis.
+00:31:27,063 --> 00:31:30,564
+to pack into the van. Yeah. But that also implies that there is
 
 470
-00:49:17,589 --> 00:49:21,069
-Um, it was um, like the match.
+00:31:30,676 --> 00:31:34,498
+some kind of warehouse, but we didn't get a confirmation if you both have
 
 471
-00:49:21,549 --> 00:49:27,889
-Okay. All right. Thank you. Number two.
+00:31:34,771 --> 00:31:37,180
+stock in the town. Yes.
 
 472
-00:49:28,210 --> 00:49:31,690
-Rule number one is we all know the maps on our phone.
+00:31:37,887 --> 00:31:41,931
+So I think that was kind of implicit. But it was never really clear
 
 473
-00:49:32,049 --> 00:49:38,009
-We need to know the weather app. On the map, you see highlights on specific popular areas of events.
+00:31:42,460 --> 00:31:46,563
+how his setup is and how large his stock is and what
 
 474
-00:49:38,769 --> 00:49:41,329
-Maybe we click here first. Right here.
+00:31:47,063 --> 00:31:50,475
+constraints he needs to fulfill there, right? Any best before dates
 
 475
-00:49:42,089 --> 00:49:49,969
-Here you can see throughout the day what we estimate would be the highest popular, most popular one in the specific hour.
+00:31:50,975 --> 00:31:54,402
+he needs to be aware of, by when a certain ice cream has to be
 
 476
-00:49:50,409 --> 00:49:58,090
-And here you can see the expected sales where we look at the previous data together to see overall what you would expect to buy.
+00:31:54,723 --> 00:31:58,394
+sold, otherwise he has to throw it out, right? All of
 
 477
-00:49:58,329 --> 00:50:04,929
-So you don't buy too much or too little, and what other vendors there might be in that specific area and that day.
+00:31:58,426 --> 00:32:02,497
+this information, we don't even know whether he has data on that, right? We didn't
 
 478
-00:50:05,529 --> 00:50:15,049
-So yeah. Thank you, thank you. And last we assume that he's selling it so he's not too tech savvy.
+00:32:02,578 --> 00:32:06,954
+ask about that. What else are we missing? How big the
 
 479
-00:50:15,489 --> 00:50:17,289
-And there's a maximum wine capacity.
+00:32:06,988 --> 00:32:10,375
+loss margins are for understocking or overstocking,
 
 480
-00:50:18,449 --> 00:50:26,519
-We see the percentage of flavors sold based on the data that we have, which tells us how much we want to sell today, it gives us an estimation.
+00:32:11,542 --> 00:32:14,329
+right, for each leader?
 
 481
-00:50:27,480 --> 00:50:36,119
-The percentages also implicitly capture their temperature because they come from like the time axis implicitly captures the temperature,
+00:32:15,882 --> 00:32:19,320
+I'm not sure whether that is— that
 
 482
-00:50:36,639 --> 00:50:43,880
-which gives us an idea of which flavors are sold most when and we only care about what we were going to sell today and how much capacity we have.
+00:32:19,336 --> 00:32:22,710
+could be one of the parameters that are interactively adjustable,
 
 483
-00:50:44,839 --> 00:50:49,999
-All right. Thank you. Good.
+00:32:22,871 --> 00:32:26,722
+right, depending on how much of a margin he
 
 484
-00:50:50,960 --> 00:51:02,920
-Now we give our, uh, our customer a few minutes to just pop this, uh, while I share a few observations with you.
+00:32:27,222 --> 00:32:30,268
+actually puts on the ice cream he sells.
 
 485
-00:51:03,599 --> 00:51:13,559
-So the first thing, since you are not a data scientist, you layperson, you back in the dirt.
+00:32:30,867 --> 00:32:34,381
+Yeah, so, When there are times where he has to
 
 486
-00:51:14,319 --> 00:51:21,819
-Right. That's not a That's not the right way of thinking about the customer,
+00:32:34,429 --> 00:32:37,861
+give discounts to make a buck, then of
 
 487
-00:51:22,659 --> 00:51:27,739
-and certainly not talking with the customer or about the customer in particular, his presence.
+00:32:37,893 --> 00:32:41,566
+course he is on a tighter schedule than at times where he
 
 488
-00:51:28,579 --> 00:51:38,900
-Right. I have launched a highly successful ice cream salesperson, probably more about this thing than you will your whole life.
+00:32:41,582 --> 00:32:45,591
+actually can charge premium because it's super hot
 
 489
-00:51:39,500 --> 00:51:50,619
-He's actually so successful that he has handed over to pay your outrageous hourly consultancy fee for building this visualization for him.
+00:32:46,091 --> 00:32:49,905
+and he's the only ice cream truck out there. Nothing else, no competition in sight,
 
 490
-00:51:50,899 --> 00:52:03,179
-Right. Uh, so it usually goes a long way to to kind of bow your head and say what you have built without any tech support is amazing.
+00:32:49,985 --> 00:32:53,289
+right? So this is something that
 
 491
-00:52:03,899 --> 00:52:08,939
-And now let's take your business to the next level together. Yeah, that's the first thing.
+00:32:54,090 --> 00:32:57,378
+I guess is hard to know globally as kind of a
 
 492
-00:52:09,179 --> 00:52:19,929
-The second thing. Uh, many of you are very close to the, uh, to the border of actually telling Jimmy what to do.
+00:32:57,878 --> 00:33:00,930
+fixed threshold or anything. But that might be something that you want
 
 493
-00:52:21,449 --> 00:52:24,929
-We have, uh, where was it? I have to quickly find this again.
+00:33:01,430 --> 00:33:05,390
+to make adjustable for him or his
 
 494
-00:52:25,969 --> 00:52:32,170
-Um, what to start when recommend to start.
+00:33:05,890 --> 00:33:09,170
+son to actually fiddle around with to find out, okay, there is a certain
 
 495
-00:52:33,089 --> 00:52:41,409
-Yeah. So we have, I guess, some kind of machine learning or whatever is built in that tells Jimmy what to do.
+00:33:09,670 --> 00:33:13,230
+loss I cannot prevent, but what kind of margin do I need to maintain
 
 496
-00:52:42,129 --> 00:52:48,689
-And that's not what visualization is about. Visualization is about letting Jimmy make his own decisions.
+00:33:13,730 --> 00:33:17,030
+to still, you know, make ends meet and not
 
 497
-00:52:50,250 --> 00:52:51,769
-He has the background knowledge.
+00:33:17,530 --> 00:33:21,250
+go beyond that? I cannot sell my ice cream cheaper than this because
 
 498
-00:52:54,170 --> 00:53:02,690
-Yeah, only to present the information in a way that he can make his decisions in a more informed manner than he currently does.
+00:33:21,750 --> 00:33:25,890
+then together with the loss I'm making from spillage
 
 499
-00:53:03,250 --> 00:53:10,329
-Currently, he is eyeballing it. Let's try to, you know, provide Jimmy with the necessary information.
+00:33:26,390 --> 00:33:30,036
+and overstocking, etc. I'm not gonna survive.
 
 500
-00:53:12,170 --> 00:53:15,349
-Not necessarily prediction, but what has worked in the past?
+00:33:30,405 --> 00:33:34,005
+Last one. Does he want the son to
 
 501
-00:53:15,789 --> 00:53:21,030
-On a day like this is summer day not too hot? Uh, it's already school break.
+00:33:34,021 --> 00:33:37,202
+handle the app entirely, or does he also want to check on
 
 502
-00:53:21,509 --> 00:53:25,269
-Doesn't make sense to really park the van in front of a high school because everyone's out.
+00:33:37,250 --> 00:33:40,609
+the app? And does he want to just like use it once a day,
 
 503
-00:53:25,710 --> 00:53:30,750
-Right, right. Uh, looking at your inventory. So I really have to get rid of those things, right?
+00:33:40,625 --> 00:33:44,208
+or is this something that's live updating? Yeah. So again,
 
 504
-00:53:30,949 --> 00:53:35,030
-Right. So what has worked in the past under these particular conditions?
+00:33:44,256 --> 00:33:47,342
+that was not asked, but I guess the difference from what he said, his son
 
 505
-00:53:35,670 --> 00:53:45,309
-Where did Jimmy have the best revenue? Uh, given these exact conditions and then show this past information to him and say,
+00:33:47,358 --> 00:33:50,989
+is in high school and has like a, you know, is only
 
 506
-00:53:45,469 --> 00:53:49,230
-you know, that has worked in the past under similar conditions than we have today.
+00:33:51,489 --> 00:33:54,699
+helping out on the weekends occasionally. So And then in the
 
 507
-00:53:49,869 --> 00:53:54,909
-Maybe that's a good choice also for today. Then the decision lies with him.
+00:33:54,827 --> 00:33:58,658
+end, his son is— I mean, he is responsible for running his business,
 
 508
-00:53:55,429 --> 00:53:59,150
-If that decision is bad, that's on him.
+00:33:59,396 --> 00:34:02,906
+uh, and not his son is making the choices of
 
 509
-00:54:00,069 --> 00:54:08,189
-If you are making the decision for him, if you are saying, I predict this and that and you should do such and such and his company goes broke.
+00:34:03,002 --> 00:34:06,224
+what to stock up, et cetera, choices of what to stock up,
 
 510
-00:54:08,710 --> 00:54:12,070
-Guess who is he going to shoot? You don't want that, right?
+00:34:06,304 --> 00:34:10,215
+et cetera. I strongly suspect that
 
 511
-00:54:12,699 --> 00:54:16,059
-You are only presenting his own data to himself.
+00:34:10,715 --> 00:34:12,924
+he's going to be the main user and that you should design for him.
 
 512
-00:54:16,579 --> 00:54:21,460
-And if that data is faulty. That's his problem. Yeah, it's not that symmetrical.
+00:34:12,972 --> 00:34:16,050
+Yeah. Uh, I don't want to hold you up. I don't want to hold you
 
 513
-00:54:22,099 --> 00:54:25,460
-The recommendation appears and he just has to follow it.
+00:34:16,146 --> 00:34:21,067
+up. We have 15 minutes of break now until 1:15.
 
 514
-00:54:25,619 --> 00:54:31,539
-That's a fine line between visualizing the data to enable the human user to make better decisions.
+00:34:21,435 --> 00:34:25,432
+Uh, we need to have here— if you want to continue scribbling and sketching,
 
 515
-00:54:32,859 --> 00:54:39,779
-Apart from actually, I guess, suggesting suggestions or even in an objective way, already making suggestions.
+00:34:25,528 --> 00:34:28,641
+that's fine. Uh, at 18 past 1, Jimmy is
 
 516
-00:54:40,460 --> 00:54:46,860
-I already put the order in. You don't have to do anything right. So try to dial it back.
+00:34:28,673 --> 00:34:32,605
+coming back in answering in 5 minutes the most pressing questions
 
 517
-00:54:47,259 --> 00:54:50,899
-I know that a particular data scientist, also the business intelligence folks.
+00:34:32,670 --> 00:34:36,072
+that we may have. And then we go
 
 518
-00:54:51,259 --> 00:54:53,299
-You really like your machine learning models. That's wonderful.
+00:34:36,441 --> 00:34:40,678
+on to the sprint of finalizing designs and putting them onto
 
 519
-00:54:54,460 --> 00:54:59,059
-Uh, but this here is really about the human letting the human user make their decisions.
+00:34:41,432 --> 00:34:44,594
+the whiteboard. Yeah, 15 minutes of break. Uh,
 
 520
-00:55:01,059 --> 00:55:05,980
-Good. Now we come back to our customer. Please have it.
+00:34:44,963 --> 00:34:47,194
+see each other back here, 18 past 1.
 
 521
-00:55:06,339 --> 00:55:12,159
-We have not much time, I believe. Four minutes. Yes. Um, first, I would like to announce the winner.
+00:34:47,998 --> 00:34:51,801
+And so 5 more minutes to squeeze
 
 522
-00:55:13,199 --> 00:55:16,239
-Should I? Yes. The winner? Yeah. It's five. Okay.
+00:34:51,866 --> 00:34:55,509
+the remaining information out of Jimmy that you need to
 
 523
-00:55:16,879 --> 00:55:21,239
-Interesting. Yeah. Yeah. Yeah. Yeah. So block five. Can you just wait five?
+00:34:55,621 --> 00:34:58,462
+make the best visualization possible for him. Let's start here.
 
 524
-00:55:21,559 --> 00:55:26,239
-Yeah. Okay. Congrats. Yeah. So why is that the winner?
+00:34:59,489 --> 00:35:02,860
+How many different flavors do you have? Oh yeah,
 
 525
-00:55:27,119 --> 00:55:31,000
-This is a very difficult decision because, uh, a lot of, uh.
+00:35:03,566 --> 00:35:07,980
+I have— let's see, should have some somewhere,
 
 526
-00:55:34,480 --> 00:55:43,239
-Decisions have a lot of parts that I wanted to have, but, uh, there are other things that are kind of hard to pass.
+00:35:07,996 --> 00:35:11,093
+but I think I have almost 40 different flavors.
 
 527
-00:55:43,679 --> 00:55:49,159
-For example, like when I started with this, this had a lot of, uh, things going on.
+00:35:13,020 --> 00:35:17,100
+1 of 4. Yeah, 14 flavors.
 
 528
-00:55:49,599 --> 00:55:53,239
-It was very busy. So I was not really, uh, finding, uh.
+00:35:17,640 --> 00:35:21,059
+Okay. Yes, that was the first important question.
 
 529
-00:55:53,960 --> 00:56:00,280
-Um, I mean, I did notice. Uh, but I can look at the chocolate and I can see the temperature, whether it looks nice.
+00:35:21,559 --> 00:35:24,800
+Next one. Important question. Next one. Visualization is something you want to constantly look at
 
 530
-00:56:00,559 --> 00:56:03,800
-But, uh, this present is also really. Well.
+00:35:25,300 --> 00:35:28,440
+while you're working or only like in the evening when you have to
 
 531
-00:56:04,039 --> 00:56:07,599
-But, uh. Exactly in what order? Like, what should I see?
+00:35:28,940 --> 00:35:33,100
+look at what you want to restore? I mean,
 
 532
-00:56:07,960 --> 00:56:17,630
-And what is this about on board? Um, that was a little bit about, uh, a little bit confusing, uh, for me to, uh, take it all in.
+00:35:33,600 --> 00:35:37,100
+I honestly, maybe when I leave,
 
 533
-00:56:18,389 --> 00:56:23,989
-Maybe I could have done better if I, uh, delve deep into it, but not really.
+00:35:37,600 --> 00:35:41,060
+I'm not sure. But I mean, you know my routine, right? Like I told you
 
 534
-00:56:24,909 --> 00:56:28,670
-Uh. Of course. Uh, here, uh, I really like the freezer.
+00:35:41,560 --> 00:35:45,106
+before, like I Like, uh, to look at the maps
 
 535
-00:56:29,509 --> 00:56:39,709
-Uh, the, um, ice cream selection. There was a really nice, um, the grass was also nice, but, uh, here, talking about the weather calendar.
+00:35:45,606 --> 00:35:49,015
+and kind of like look at the— what might be nice for
 
 536
-00:56:40,429 --> 00:56:42,110
-Uh, not really. Get get it.
+00:35:49,515 --> 00:35:52,973
+the day and, uh, what could be, uh, how's the weather,
 
 537
-00:56:42,829 --> 00:56:53,349
-Um, also, like, uh, uh, I have no on the location itself, so, uh, so I can, I could not make any decision on, like, offers could be.
+00:35:53,037 --> 00:35:56,851
+kind of like eyeball it and then like just go. So maybe that
 
 538
-00:56:53,469 --> 00:56:58,190
-Maybe it's written in the access, but I don't know, like and I can't see anything actually regards to that.
+00:35:57,268 --> 00:36:00,617
+could be made easier, that could maybe help, I guess. And towards
 
 539
-00:56:58,589 --> 00:57:07,249
-So on that note, like, um, here the maps were the things that are sort of missing because, uh,
+00:36:00,649 --> 00:36:03,853
+the end, and I still— since I do the
 
 540
-00:57:07,409 --> 00:57:15,969
-I drive around the track and maps are kind of like the primary way I use my, uh, the iPad over there.
+00:36:04,030 --> 00:36:06,978
+inventory check, uh, um, just to, uh,
 
 541
-00:57:16,210 --> 00:57:26,010
-So, as I mentioned before. So, um, and this is, this was nice and like, uh, but this was limiting to what I want to get.
+00:36:07,395 --> 00:36:10,522
+see if I have enough or if I'm running
 
 542
-00:57:26,369 --> 00:57:31,369
-So. But that was nice to see that, like a map of the temperature.
+00:36:10,570 --> 00:36:13,797
+out or if I'm overstocked,
 
 543
-00:57:33,449 --> 00:57:36,329
-And, uh, here it was for me.
+00:36:13,862 --> 00:36:17,009
+then getting a sense of that will also
 
 544
-00:57:37,009 --> 00:57:48,729
-Uh, um, I mean, a lot of rocks, uh, and, uh, from from what it looks like, like with the dot and, uh, maybe, you know, maybe I can use it.
+00:36:17,509 --> 00:36:20,220
+be nice to have, I guess. Okay,
 
 545
-00:57:48,969 --> 00:57:53,329
-Uh, but, yeah, maybe. Here, uh, this was this was the scene.
+00:36:20,943 --> 00:36:24,202
+next one. Yeah. So in terms of your inventory,
 
 546
-00:57:53,569 --> 00:57:57,809
-Interesting, but. Yeah, trying to use it.
+00:36:24,860 --> 00:36:28,409
+are you buying like new stock from day to day or week
 
 547
-00:57:57,929 --> 00:58:02,369
-Well. But. Yeah. One more minute. Yeah. Uh, this was nice.
+00:36:28,553 --> 00:36:32,214
+to week or month to month? I mean, as I mentioned before,
 
 548
-00:58:02,889 --> 00:58:11,760
-Uh, from here, I had some trouble to select, which was useful because this was really nice to see the map,
+00:36:32,407 --> 00:36:36,766
+like I have the weekly restocking
 
 549
-00:58:12,279 --> 00:58:17,759
-the sales, and also the, uh, route and time. Uh, and also some information about the inventory.
+00:36:36,830 --> 00:36:40,054
+orders. But if there is, there is some,
 
 550
-00:58:18,799 --> 00:58:20,359
-Uh, it is also placed nicely.
+00:36:40,070 --> 00:36:44,212
+some, some parts that run out, then basically
 
 551
-00:58:21,319 --> 00:58:29,599
-Uh, the uh, only thing that, uh, kind of like I mean, also here to the the graphs was nice and the led to come to an end piece.
+00:36:44,551 --> 00:36:48,985
+I do a run and get it restocked again. But mostly I
 
 552
-00:58:30,039 --> 00:58:39,199
-Yeah. Uh, so the only thing, the main reason why I chose this is because, uh, it had the, uh, the condition, what I had in my, uh, draft.
+00:36:49,034 --> 00:36:50,275
+do it weekly once.
 
 553
-00:58:40,480 --> 00:58:45,360
-So in order to do the condition, what I had, uh, like, my phone and, uh,
+00:36:53,446 --> 00:36:57,401
+Yeah, next one. How much do you get during
 
 554
-00:58:45,519 --> 00:58:51,519
-kind of told me the story of, like, how I'll use it on a daily basis, and I have importance by that.
+00:36:57,498 --> 00:37:00,108
+festivals when the prices increase?
 
 555
-00:58:51,799 --> 00:58:57,479
-And, uh, the features about that. All right. And thank you very much for playing, Jimmy.
+00:37:00,877 --> 00:37:04,964
+Um, yeah, it depends
 
 556
-00:59:02,119 --> 00:59:07,739
-So why take away the maps? I was surprised how few maps there were this year.
+00:37:06,444 --> 00:37:09,581
+on like, um, my, um, as I told you before,
 
 557
-00:59:08,059 --> 00:59:12,019
-Usually the whiteboard is full with maps. My dad can use maps.
+00:37:10,346 --> 00:37:13,450
+like how I can, how much I can guess,
 
 558
-00:59:12,779 --> 00:59:16,459
-He doesn't know the chart is right. But maps he knows, right?
+00:37:13,819 --> 00:37:17,164
+um, the same thing I'm selling, how much they are selling.
 
 559
-00:59:16,739 --> 00:59:23,500
-Anyone can use maps. Maps as a common denominator that you can easily use and that you can tag on to.
+00:37:17,212 --> 00:37:20,920
+So I can just make a, uh, guess, educated guess
 
 560
-00:59:23,899 --> 00:59:32,179
-You can actually put little information onto the map, uh, show things and someone like Jimmy Bloomfield right at home.
+00:37:21,420 --> 00:37:23,079
+for that particular day. Next one.
 
 561
-00:59:33,019 --> 00:59:36,659
-Yeah. So maybe as a as an idea.
+00:37:26,160 --> 00:37:30,300
+What device are you using? Are you using iPhone?
 
 562
-00:59:37,019 --> 00:59:41,380
-So thank you for playing along. And congratulations to your first visualization design.
+00:37:30,800 --> 00:37:33,350
+Sure. Oh yeah, I use my iPhone for everything.
 
 563
-00:59:42,139 --> 00:59:51,099
-We will be revisiting Jimmy. Throughout the semester. It will kind of serve as a frame of reference for future sessions that we will be
+00:37:34,540 --> 00:37:38,220
+Uh, I mean, my, uh, my truck
 
 564
-00:59:51,219 --> 00:59:57,340
-talking about this again and again and again until we have looked at it from all of us.
+00:37:38,720 --> 00:37:41,940
+has an iPad because I use
 
 565
-00:59:57,659 --> 01:00:01,300
-Thank you very much. See you on Monday for the lecture. I.
+00:37:42,440 --> 00:37:46,220
+a proxy for the inventory system. Like, I use it for managing
+
+566
+00:37:46,720 --> 00:37:50,940
+that. Yeah, good. Yeah, yeah. When you buy the 14 ice cream flavors,
+
+567
+00:37:50,960 --> 00:37:54,200
+do you always buy the same amount for each flavor, or do you look to
+
+568
+00:37:54,390 --> 00:37:57,464
+maybe buy more for the more popular ones. Of course. Yeah,
+
+569
+00:37:57,642 --> 00:38:00,636
+buy more for the more popular. Yes. Yeah, they do that. All right, next one.
+
+570
+00:38:01,248 --> 00:38:04,806
+So the iPad has a link to the inventory
+
+571
+00:38:05,306 --> 00:38:08,492
+system automatically? Yeah, um, um, I mean, my son set it up. Yeah,
+
+572
+00:38:08,508 --> 00:38:11,744
+so yeah, interesting. I just have to tap on
+
+573
+00:38:12,244 --> 00:38:13,644
+it to do it, so that's not— yeah, in the back.
+
+574
+00:38:24,800 --> 00:38:28,220
+I mean, I don't have it
+
+575
+00:38:28,720 --> 00:38:32,080
+like that, probably, I think. But as I said before, I have the
+
+576
+00:38:32,580 --> 00:38:34,490
+receipts and the transaction information.
+
+577
+00:38:36,220 --> 00:38:39,980
+Those, those I need to keep it in the system.
+
+578
+00:38:40,480 --> 00:38:44,390
+And before the 6 months, all of those were in books.
+
+579
+00:38:44,720 --> 00:38:48,800
+So I think those— I have the books, but for
+
+580
+00:38:49,300 --> 00:38:52,470
+the system side of things, I only have like for like 6 months.
+
+581
+00:38:54,351 --> 00:38:58,234
+Given us—
+
+582
+00:38:58,250 --> 00:38:58,542
+pardon?
+
+583
+00:39:04,733 --> 00:39:08,662
+I mean, like, at the end of the day, I know how much I stock.
+
+584
+00:39:10,978 --> 00:39:12,371
+I don't actually do it.
+
+585
+00:39:13,651 --> 00:39:16,033
+Last question.
+
+586
+00:39:17,070 --> 00:39:20,991
+Where do you store the stuff you order? Yeah, I have
+
+587
+00:39:22,023 --> 00:39:23,285
+a warehouse that I did.
+
+588
+00:39:25,863 --> 00:39:29,901
+Then I keep the stuff temporarily, like I have a storeroom
+
+589
+00:39:30,510 --> 00:39:34,308
+for that. So I restock it into there. And then from there,
+
+590
+00:39:34,420 --> 00:39:38,009
+I start my food prep whenever
+
+591
+00:39:38,025 --> 00:39:41,727
+I am leaving for the run. Start the day. So yeah.
+
+592
+00:39:42,672 --> 00:39:46,357
+All right. Then now we know everything. I hope at
+
+593
+00:39:46,534 --> 00:39:49,418
+least to do what we know now.
+
+594
+00:39:49,738 --> 00:39:53,417
+Maybe one more. So. No, he has
+
+595
+00:39:53,450 --> 00:39:57,728
+to run. Sorry, the ice cream is melting. It's a
+
+596
+00:39:58,357 --> 00:40:01,489
+shame. That was my follow-up question. How long can the ice
+
+597
+00:40:01,570 --> 00:40:05,565
+cream stay in the warehouse for? The warehouse,
+
+598
+00:40:05,678 --> 00:40:09,191
+it's not about the length. It can stay like— I have a
+
+599
+00:40:09,691 --> 00:40:14,112
+small container, so I don't— it's about how much I can stock it. So it's
+
+600
+00:40:14,612 --> 00:40:18,226
+not a matter of how long. That's why I do the weekly thing,
+
+601
+00:40:18,346 --> 00:40:21,462
+but I can buy a lot and store everything there.
+
+602
+00:40:22,728 --> 00:40:26,157
+Okay, good. So I give you 5 to 10
+
+603
+00:40:26,657 --> 00:40:30,323
+more minutes. I'll be coming around. If you are already done
+
+604
+00:40:30,823 --> 00:40:34,442
+or done earlier than when I— let's say when I say it's time to put
+
+605
+00:40:34,942 --> 00:40:38,640
+it out there, just come, just grab a panel, sketch your solution,
+
+606
+00:40:38,816 --> 00:40:42,678
+and we have enough time at the end to discuss the different
+
+607
+00:40:43,178 --> 00:40:46,813
+solutions as well. So get going. Put in the new information you've gathered,
+
+608
+00:40:47,310 --> 00:40:49,665
+and once you're done,
+
+609
+00:40:50,130 --> 00:40:53,896
+whiteboard. So we will
+
+610
+00:40:54,396 --> 00:40:57,966
+start pitching from the end. So we start with number 12 and work
+
+611
+00:40:58,046 --> 00:41:01,315
+our way upwards to number 1, or downwards actually,
+
+612
+00:41:01,892 --> 00:41:05,129
+basically so that the group who's still sketching has a little more time to finish
+
+613
+00:41:05,629 --> 00:41:09,360
+theirs. Very pragmatic about this. And let's take
+
+614
+00:41:09,860 --> 00:41:12,695
+a look at the time. Uh, let's do a 30-second pitch.
+
+615
+00:41:13,753 --> 00:41:17,185
+I give you 40, 40-second pitch. Yeah, I will cut you
+
+616
+00:41:17,201 --> 00:41:19,494
+off after 40 seconds. Uh,
+
+617
+00:41:20,088 --> 00:41:24,418
+so yeah, that gives then the next group a bit of time to— you
+
+618
+00:41:24,918 --> 00:41:28,218
+can also, of course, already queue here, then that saves some time and we have
+
+619
+00:41:28,718 --> 00:41:32,099
+a little more time to discuss in the end. Yeah. So group number 12 is
+
+620
+00:41:32,131 --> 00:41:34,729
+starting and group number 11 can already, uh,
+
+621
+00:41:35,322 --> 00:41:39,191
+can already queue here. Uh, it's— you can either present
+
+622
+00:41:39,691 --> 00:41:43,334
+together or just, uh, one of you, whatever works best. 40 seconds.
+
+623
+00:41:44,233 --> 00:41:47,863
+And I will tell you why, because we can't fit more than one person,
+
+624
+00:41:47,879 --> 00:41:51,460
+I think. Ah, you have no idea what, what people have done in the past
+
+625
+00:41:51,960 --> 00:41:55,507
+here. I mean, it's, uh, it's 12
+
+626
+00:41:56,007 --> 00:41:59,506
+seconds each or something like that, right? So that's perfect. All right, so group number
+
+627
+00:42:00,006 --> 00:42:03,971
+12, please. All right, so what we have is
+
+628
+00:42:04,003 --> 00:42:07,580
+something that takes in data from the inventory, represents it
+
+629
+00:42:07,596 --> 00:42:11,366
+graphically. These are your ice cream tubs, and it shows you what
+
+630
+00:42:11,446 --> 00:42:14,397
+level you should have for today based on previous data. Like, if you have 5
+
+631
+00:42:14,429 --> 00:42:17,702
+liters of strawberry ice cream, that's a bit more than you need.
+
+632
+00:42:17,942 --> 00:42:21,455
+You want to avoid spoilage. Frequently bought combos,
+
+633
+00:42:21,872 --> 00:42:25,770
+the location you currently are— these are going to be a really simple interface,
+
+634
+00:42:26,765 --> 00:42:30,727
+and the main feature is a report for what you need to stock up.
+
+635
+00:42:31,032 --> 00:42:34,160
+For every day. You can, uh, there'll be
+
+636
+00:42:34,660 --> 00:42:37,770
+a thing here for tomorrow. We say like, based on what we know, tomorrow you're
+
+637
+00:42:38,270 --> 00:42:42,182
+going to need this much of each flavor of ice cream. That's wonderful.
+
+638
+00:42:42,503 --> 00:42:46,722
+Thanks a lot. Yes, group number
+
+639
+00:42:46,818 --> 00:42:49,835
+11 and group number 10, please queue already. Yes,
+
+640
+00:42:50,043 --> 00:42:53,733
+time starts now. Okay, we have kind of 2 visualizations. Once it's
+
+641
+00:42:54,233 --> 00:42:56,621
+going to help you for the weekly stockup where you see your freezers, and it's
+
+642
+00:42:57,121 --> 00:43:00,411
+going to split by if you know in the past you've sold, uh, 50% of
+
+643
+00:43:00,459 --> 00:43:03,527
+all the ice cream you sold was pistachio, then you want to fill your freezer
+
+644
+00:43:03,592 --> 00:43:05,696
+with that and you see how much you still have and how much you want
+
+645
+00:43:06,196 --> 00:43:09,776
+to stock up that you can see there. Uh, and you will get warnings
+
+646
+00:43:10,276 --> 00:43:13,550
+if anything. And then for the daily one, you have a list of all the
+
+647
+00:43:14,050 --> 00:43:17,213
+flavors that you want to stock up, expected, uh, colored where you're going to sell
+
+648
+00:43:17,277 --> 00:43:20,554
+it. And you can base that on past data we guess and, uh,
+
+649
+00:43:20,618 --> 00:43:23,750
+estimate from the books that you can say Well, today I want to ignore the
+
+650
+00:43:24,250 --> 00:43:27,571
+weather because there's maybe cups of ice and students are gonna eat a lot anyways.
+
+651
+00:43:27,619 --> 00:43:30,445
+Then you can click, I don't want to have a based on the weather today,
+
+652
+00:43:30,815 --> 00:43:33,641
+and you can skip through the dates to check tomorrow.
+
+653
+00:43:34,122 --> 00:43:37,623
+Thank you. Group number 10 and
+
+654
+00:43:38,123 --> 00:43:41,685
+group number 9, please queue up. So, Jimmy, you are the algorithm. You need
+
+655
+00:43:42,185 --> 00:43:45,828
+to have the correct information. So up here we have the weather for
+
+656
+00:43:46,328 --> 00:43:50,280
+today, temperature and the amount of rain. Here we
+
+657
+00:43:50,780 --> 00:43:54,050
+have the activity calendar for like from Google Maps,
+
+658
+00:43:54,100 --> 00:43:57,200
+and you can see at this day you should be
+
+659
+00:43:57,700 --> 00:44:00,160
+at the university at the start, and then you should shift to the harbor.
+
+660
+00:44:00,440 --> 00:44:03,860
+And if there's an event in the city, it will appear here.
+
+661
+00:44:04,360 --> 00:44:07,700
+So you can see if the event should be— if Google predicts the
+
+662
+00:44:08,200 --> 00:44:12,160
+event, it will be large. Down here is your stock, and you have based on
+
+663
+00:44:12,660 --> 00:44:16,420
+the sales data for the last 6 months, you have a minimum and maximum like
+
+664
+00:44:16,920 --> 00:44:20,617
+amount of sales, and each bar will bring Red
+
+665
+00:44:21,117 --> 00:44:24,789
+if you need to buy the specific ice cream. It's a
+
+666
+00:44:25,608 --> 00:44:29,314
+UV light cursor! Group number 9! Group number
+
+667
+00:44:29,378 --> 00:44:33,117
+9! Yes! Yes, so it's a heatmap, and it's because
+
+668
+00:44:33,149 --> 00:44:36,888
+there's a correlation between the temperature and how much ice cream is sold.
+
+669
+00:44:37,385 --> 00:44:40,899
+So it would just tell you the temperature of each hour at each
+
+670
+00:44:40,963 --> 00:44:43,900
+location, and then you can plan your day accordingly.
+
+671
+00:44:44,766 --> 00:44:47,911
+And it also includes events and would be highlighted in some sort of way.
+
+672
+00:44:48,248 --> 00:44:51,877
+So this day, maybe it's hotter from 8 to 14
+
+673
+00:44:51,909 --> 00:44:55,201
+at the campus, but then you should probably move to the harbor because there's an
+
+674
+00:44:55,701 --> 00:44:58,990
+event and it's really hot. Wonderful. Thank you so much.
+
+675
+00:45:00,339 --> 00:45:03,566
+Group number 8 and group number
+
+676
+00:45:04,066 --> 00:45:07,966
+7, please queue up. So basically, we tried to cram up as much relevant
+
+677
+00:45:08,466 --> 00:45:11,755
+data into this as we could. So you should know the
+
+678
+00:45:11,916 --> 00:45:15,047
+average temperature because when the temperature is high, people tend
+
+679
+00:45:15,547 --> 00:45:18,933
+to eat more ice cream. You should see what's the distribution of your ice cream.
+
+680
+00:45:19,061 --> 00:45:22,754
+So what flavors you got, you should see how
+
+681
+00:45:23,254 --> 00:45:27,346
+many there is of every flavor. Also, you have the average money made
+
+682
+00:45:27,395 --> 00:45:31,264
+for each day of the week. Also, you have the event that week.
+
+683
+00:45:31,345 --> 00:45:34,379
+So you know that usually when there are events, people go out more, they eat
+
+684
+00:45:34,879 --> 00:45:38,698
+more, and what kind of flavors they like based on those kinds of
+
+685
+00:45:38,827 --> 00:45:41,155
+events. Thank you.
+
+686
+00:45:45,692 --> 00:45:49,212
+And group number 7.
+
+687
+00:45:49,907 --> 00:45:53,315
+So right here
+
+688
+00:45:53,460 --> 00:45:56,692
+is our solution. We have a simple graph where you can see,
+
+689
+00:45:56,838 --> 00:46:00,009
+zoom and see the weeks of what you
+
+690
+00:46:00,509 --> 00:46:03,148
+sold. And you can compare with the heat,
+
+691
+00:46:03,779 --> 00:46:06,849
+how warm it was the days and how much it rained. When you click on
+
+692
+00:46:07,349 --> 00:46:10,404
+it, it will show you the flavors and how much you sold of each flavor.
+
+693
+00:46:10,990 --> 00:46:13,209
+Um, other stuff and cool stuff.
+
+694
+00:46:14,830 --> 00:46:18,680
+Yeah, thank you. Group number
+
+695
+00:46:19,180 --> 00:46:22,199
+6, group number 5, please queue up. All right,
+
+696
+00:46:22,845 --> 00:46:26,332
+so you have a map and then the circles are
+
+697
+00:46:26,832 --> 00:46:30,441
+going to be the places where you will want to go usually. Now by clicking
+
+698
+00:46:30,941 --> 00:46:33,210
+the circle, you'll be able to see the expected, uh,
+
+699
+00:46:33,999 --> 00:46:37,207
+sales at a certain amount of time. Other than that,
+
+700
+00:46:37,224 --> 00:46:40,818
+you're also going to have places
+
+701
+00:46:41,012 --> 00:46:44,985
+and the times for the best route that
+
+702
+00:46:45,373 --> 00:46:48,522
+you'd want to take in order to maximize your profit.
+
+703
+00:46:49,313 --> 00:46:52,920
+And we're also going to have an inventory of our current stock and
+
+704
+00:46:53,017 --> 00:46:56,896
+what we recommend you to stock for the day given the
+
+705
+00:46:56,961 --> 00:46:59,866
+previous historical data that we have.
+
+706
+00:47:02,558 --> 00:47:04,661
+Okay, thank you. Right on time.
+
+707
+00:47:07,570 --> 00:47:09,890
+Room number 5. Number 4, please fill up.
+
+708
+00:47:11,155 --> 00:47:15,065
+So this is your iPad. This is the map. It shows your plan for the
+
+709
+00:47:15,565 --> 00:47:19,342
+day. It shows you the time which you arrive at your destination. It shows you
+
+710
+00:47:19,842 --> 00:47:22,901
+the events that are planned for the day. Here you got the truck stop.
+
+711
+00:47:23,207 --> 00:47:26,576
+The truck from low stock. The truck stop. Okay.
+
+712
+00:47:29,620 --> 00:47:33,040
+You've got revenue daily, so you know you have to have some kind of incentive
+
+713
+00:47:33,540 --> 00:47:37,460
+to move your truck around if it's not profitable. And you've
+
+714
+00:47:37,960 --> 00:47:41,540
+got push notifications that report things, for example, whether events change or
+
+715
+00:47:42,040 --> 00:47:46,120
+like new destinations that will be mapped on top of the map will change constantly
+
+716
+00:47:46,620 --> 00:47:49,410
+during the day if some kind of new event comes up.
+
+717
+00:47:50,420 --> 00:47:54,680
+Yeah, perfect. Thank you.
+
+718
+00:47:55,180 --> 00:47:58,800
+Group number 4, group number 3, please queue up. Since you're not
+
+719
+00:47:59,300 --> 00:48:02,260
+a data scientist, we try to do it a bit simplistic so you can understand
+
+720
+00:48:02,760 --> 00:48:06,560
+it. The top part is basically telling you what you should stock inside
+
+721
+00:48:07,060 --> 00:48:10,360
+of your van. So down here is different flavors and how much you should
+
+722
+00:48:10,860 --> 00:48:14,420
+add from your storage facility. And up here we
+
+723
+00:48:14,920 --> 00:48:18,190
+have the weather forecast, and you can kind of give an estimate of how well
+
+724
+00:48:18,740 --> 00:48:22,540
+you're going to sell that day depending on where you go and how
+
+725
+00:48:23,040 --> 00:48:26,415
+many people are going to be there. Suggestions on what
+
+726
+00:48:26,915 --> 00:48:29,323
+you should discount if you have too much of it in your hand. And down
+
+727
+00:48:29,823 --> 00:48:33,870
+here, that's for the big stores you have, telling you what you restore
+
+728
+00:48:34,033 --> 00:48:37,785
+in bulk. And this is all using test
+
+729
+00:48:38,581 --> 00:48:42,323
+data. So thank you so much. Wonderful. Thank you.
+
+730
+00:48:43,049 --> 00:48:46,031
+Group number 3, group number 2, please queue up.
+
+731
+00:48:48,119 --> 00:48:51,557
+Objection, insulting the customer. Yeah, we talked about
+
+732
+00:48:51,589 --> 00:48:54,580
+that. Yes, time is yours.
+
+733
+00:48:56,162 --> 00:48:59,891
+So we made a simple diagram where
+
+734
+00:48:59,907 --> 00:49:03,326
+you could see like the connections between different data
+
+735
+00:49:03,826 --> 00:49:07,670
+points. So like if the weather is nice, then you would
+
+736
+00:49:08,170 --> 00:49:12,625
+also see like the—
+
+737
+00:49:12,997 --> 00:49:16,413
+What's on the axis on your sketch on the paper you had? Labels on the
+
+738
+00:49:16,913 --> 00:49:20,468
+axis? Um, it was, um, the month.
+
+739
+00:49:20,983 --> 00:49:23,638
+The month. Okay. All right, thank you.
+
+740
+00:49:29,886 --> 00:49:33,042
+We all know the maps on our phone, and we need to know the weather
+
+741
+00:49:33,867 --> 00:49:37,492
+app. On the map, you see highlights on specific popular
+
+742
+00:49:37,573 --> 00:49:41,544
+areas and events. Maybe we click here and festiv— Here,
+
+743
+00:49:42,074 --> 00:49:46,004
+here you can see throughout the day what flavor we estimate would be the
+
+744
+00:49:46,504 --> 00:49:49,934
+highest popular, most popular one in the specific
+
+745
+00:49:50,079 --> 00:49:53,592
+hour. And here you can see the expected sales where we look at the previous
+
+746
+00:49:53,688 --> 00:49:57,122
+data that we gathered to see overall what you
+
+747
+00:49:57,314 --> 00:50:00,908
+would expect to buy so you don't buy too much or too little and what
+
+748
+00:50:01,408 --> 00:50:04,806
+other vendors there might be in that specific area and that
+
+749
+00:50:04,999 --> 00:50:07,357
+day. So yeah, thank you. Thank you.
+
+750
+00:50:10,369 --> 00:50:14,006
+And last group, group number 1. We assume that he's selling
+
+751
+00:50:14,070 --> 00:50:17,242
+it, so he's not too tech savvy, and there's a maximum van
+
+752
+00:50:17,274 --> 00:50:20,655
+capacity. We see, um, the percentage
+
+753
+00:50:20,719 --> 00:50:24,227
+of flavors sold based on the data that we have, which tells us
+
+754
+00:50:24,727 --> 00:50:28,377
+how much we want to sell today. It gives us an estimation. The percentages
+
+755
+00:50:28,633 --> 00:50:32,302
+also implicitly capture the temperature because
+
+756
+00:50:32,574 --> 00:50:36,163
+they come from, uh, like the, the time axis implicitly captures the
+
+757
+00:50:36,663 --> 00:50:39,908
+temperature, which gives us an idea of which flavors are sold most when,
+
+758
+00:50:40,424 --> 00:50:43,136
+and we only care about what we were going to sell today and how much
+
+759
+00:50:43,184 --> 00:50:45,831
+capacity we have. All right, thank you.
+
+760
+00:50:50,072 --> 00:50:53,864
+Good. Now we give our,
+
+761
+00:50:54,394 --> 00:50:57,885
+uh, our customer a few minutes
+
+762
+00:50:58,095 --> 00:51:01,811
+to just ponder this, uh, while I share
+
+763
+00:51:02,311 --> 00:51:05,676
+a few observations with you. So the first thing,
+
+764
+00:51:07,513 --> 00:51:09,687
+since you are not a data scientist,
+
+765
+00:51:11,160 --> 00:51:14,727
+you layperson, you're back in the dirt, right?
+
+766
+00:51:15,515 --> 00:51:19,420
+That's not a— that's not the
+
+767
+00:51:19,468 --> 00:51:22,623
+right way of thinking about the customer
+
+768
+00:51:22,849 --> 00:51:26,054
+and certainly not talking with the customer or
+
+769
+00:51:26,554 --> 00:51:29,018
+about the customer, particularly his presence, right?
+
+770
+00:51:29,482 --> 00:51:33,714
+After all, Jimmy is a highly successful ice
+
+771
+00:51:34,214 --> 00:51:37,513
+cream salesperson, knows probably more about this thing than
+
+772
+00:51:38,013 --> 00:51:41,345
+you will ever learn in your whole life. He's actually so successful
+
+773
+00:51:41,845 --> 00:51:46,603
+that he has money left over to pay your outrageous hourly
+
+774
+00:51:46,795 --> 00:51:50,787
+consultancy fee for building this visualization for him,
+
+775
+00:51:50,867 --> 00:51:54,233
+right? So it usually
+
+776
+00:51:54,733 --> 00:51:58,711
+goes a long way. To, to kind of bow your head and
+
+777
+00:51:58,727 --> 00:52:02,998
+say, what you have built here without any tech support
+
+778
+00:52:03,498 --> 00:52:07,173
+is amazing. And now let's take your business to the next level together.
+
+779
+00:52:07,414 --> 00:52:10,561
+Yeah, that's the first thing. The second thing, uh,
+
+780
+00:52:11,171 --> 00:52:14,736
+many of you are stretching very close to
+
+781
+00:52:15,041 --> 00:52:18,942
+the, um, to the border of actually telling
+
+782
+00:52:19,119 --> 00:52:22,394
+Jimmy what to do. We have,
+
+783
+00:52:22,730 --> 00:52:25,249
+uh, where was it? I have to quickly find this again.
+
+784
+00:52:26,100 --> 00:52:28,699
+Um, what to stock,
+
+785
+00:52:30,047 --> 00:52:32,710
+when recommend to stock.
+
+786
+00:52:33,192 --> 00:52:37,042
+Yeah. So we have, I guess, some kind of machine
+
+787
+00:52:37,542 --> 00:52:41,214
+learning or whatever is built in that tells Jimmy what
+
+788
+00:52:41,262 --> 00:52:45,209
+to do. And that's not what visualization is about.
+
+789
+00:52:45,674 --> 00:52:49,429
+Visualization is about letting Jimmy make his own decisions.
+
+790
+00:52:50,413 --> 00:52:52,353
+He has the background knowledge.
+
+791
+00:52:54,294 --> 00:52:57,560
+Yeah, only to present the information in
+
+792
+00:52:58,060 --> 00:53:02,060
+a way that he can make his decisions in a more informed manner than
+
+793
+00:53:02,560 --> 00:53:05,683
+he currently does. Currently, he is eyeballing it.
+
+794
+00:53:06,392 --> 00:53:10,349
+Let's try to, you know, provide Jimmy with the necessary
+
+795
+00:53:10,849 --> 00:53:13,692
+information. Not necessarily predictions,
+
+796
+00:53:14,109 --> 00:53:17,500
+but what has worked in the past on a day like this, a summer
+
+797
+00:53:17,564 --> 00:53:21,018
+day. Not too hot. Uh, it's already school
+
+798
+00:53:21,115 --> 00:53:24,420
+break. Doesn't make sense to really park the van in front of a high school
+
+799
+00:53:24,920 --> 00:53:28,544
+because everyone's out, right? Uh, looking at your inventory, say,
+
+800
+00:53:28,576 --> 00:53:32,443
+I really have to get rid of those shopping things, right? So what has worked
+
+801
+00:53:32,943 --> 00:53:36,904
+in the past under these particular conditions? Where did Jimmy have
+
+802
+00:53:36,936 --> 00:53:41,108
+the best revenue, uh, given these exact
+
+803
+00:53:41,608 --> 00:53:45,280
+conditions? And then show this past information to him
+
+804
+00:53:45,780 --> 00:53:49,034
+and say, you know, That has worked in the past under similar conditions than we
+
+805
+00:53:49,534 --> 00:53:52,531
+have today. Maybe that's a good choice also for today.
+
+806
+00:53:53,462 --> 00:53:56,719
+Then the decision lies with him. If that decision is
+
+807
+00:53:57,232 --> 00:54:01,002
+bad, that's on him. If you are
+
+808
+00:54:01,502 --> 00:54:04,660
+making the decision for him, if you are saying, I predict this and that and
+
+809
+00:54:04,676 --> 00:54:08,190
+you should do such and such, and his company goes
+
+810
+00:54:08,286 --> 00:54:11,719
+broke, guess who he's going to sue? You don't want that.
+
+811
+00:54:12,072 --> 00:54:16,082
+Right? You are only presenting his own data to
+
+812
+00:54:16,582 --> 00:54:19,610
+himself, and if that data is faulty, that's his problem.
+
+813
+00:54:19,931 --> 00:54:23,507
+Yeah, it's not that some magical recommendation appears,
+
+814
+00:54:24,005 --> 00:54:27,549
+uh, and he just has to follow it. There's a fine line between
+
+815
+00:54:27,693 --> 00:54:30,997
+visualizing the data to enable the human user
+
+816
+00:54:31,497 --> 00:54:35,344
+to make better decisions apart from actually, I guess,
+
+817
+00:54:35,568 --> 00:54:39,321
+suggesting suggestions or even in an agentic way already
+
+818
+00:54:39,821 --> 00:54:43,330
+making suggestions. Yeah, I already to order it. You don't have to do anything,
+
+819
+00:54:43,830 --> 00:54:47,470
+right? So, uh, try to dial it back.
+
+820
+00:54:47,970 --> 00:54:51,350
+I know that in particular the data scientists, but also the business intelligence folks,
+
+821
+00:54:51,430 --> 00:54:54,330
+you really like your machine learning models. That's wonderful.
+
+822
+00:54:54,830 --> 00:54:58,850
+Uh, but this here is really about the human, letting the human user make
+
+823
+00:54:59,350 --> 00:55:00,020
+their decisions.
+
+824
+00:55:01,110 --> 00:55:03,840
+Good. Now we come back to our customer.
+
+825
+00:55:05,290 --> 00:55:08,550
+Please, we have not much time, I believe.
+
+826
+00:55:09,050 --> 00:55:12,130
+4 minutes. Yes. Well, first I would like to announce the
+
+827
+00:55:12,630 --> 00:55:16,310
+winner. Should I? Yes, please. The winner is 5.
+
+828
+00:55:16,810 --> 00:55:19,390
+Okay. Interesting. Yeah. Yeah. Yeah. So,
+
+829
+00:55:19,890 --> 00:55:22,430
+5, can you just— where's 5? There. Okay.
+
+830
+00:55:22,930 --> 00:55:26,770
+Congrats. Yeah. So why is that the winner?
+
+831
+00:55:26,850 --> 00:55:30,210
+Just a very, very quick addition, because a lot
+
+832
+00:55:30,710 --> 00:55:35,270
+of— I mean, a lot of the visualizations had
+
+833
+00:55:35,770 --> 00:55:39,267
+a lot of parts that I wanted to have, but There
+
+834
+00:55:39,331 --> 00:55:42,883
+were other things that kind of were hard
+
+835
+00:55:43,383 --> 00:55:46,724
+to parse. For example, like when I started with this, this had a
+
+836
+00:55:47,224 --> 00:55:50,412
+lot of things going on. It was very busy,
+
+837
+00:55:50,525 --> 00:55:54,406
+so I was not really finding— I
+
+838
+00:55:54,906 --> 00:55:58,273
+mean, I did notice that I can look at the chocolate and
+
+839
+00:55:58,773 --> 00:56:02,704
+I can see the temperature, weather. It looks nice, but it
+
+840
+00:56:03,204 --> 00:56:06,778
+is presented also really well, but Exactly in what order, like,
+
+841
+00:56:06,923 --> 00:56:10,025
+what should I see? And what is this about combo?
+
+842
+00:56:11,220 --> 00:56:14,705
+That was a little bit about— a little bit confusing for
+
+843
+00:56:15,574 --> 00:56:19,406
+me to take it all in. Maybe I could have
+
+844
+00:56:19,438 --> 00:56:23,076
+done better if I delve deep
+
+845
+00:56:23,576 --> 00:56:27,605
+into it, but not really. Of course, here I
+
+846
+00:56:27,621 --> 00:56:29,153
+really like the freezer.
+
+847
+00:56:31,780 --> 00:56:33,775
+Ice cream installation, that was really nice.
+
+848
+00:56:35,610 --> 00:56:39,280
+The graphs were also nice, but here talking about
+
+849
+00:56:39,780 --> 00:56:42,288
+the weather and calendar, I did not really get it.
+
+850
+00:56:43,507 --> 00:56:47,418
+Also, like, I had no view
+
+851
+00:56:47,451 --> 00:56:50,992
+on the location itself, so I couldn't make
+
+852
+00:56:51,492 --> 00:56:55,287
+any decision on, like, of course it could be, maybe it's written in the axis,
+
+853
+00:56:55,303 --> 00:56:58,243
+but I don't know, like, I can't see anything visually. With regards to that.
+
+854
+00:56:58,775 --> 00:57:02,178
+So on that note, like, here the maps
+
+855
+00:57:02,678 --> 00:57:06,342
+were these things that were sort of missing
+
+856
+00:57:06,375 --> 00:57:10,240
+because I drive around with a truck and maps are kind
+
+857
+00:57:10,740 --> 00:57:14,476
+of like the primary way I use my— the car places
+
+858
+00:57:14,976 --> 00:57:19,934
+on the iPad over there. So as I mentioned before, so— and
+
+859
+00:57:20,434 --> 00:57:23,525
+this was nice, but this was too limiting
+
+860
+00:57:23,621 --> 00:57:26,773
+to what I Um, once again. So,
+
+861
+00:57:27,178 --> 00:57:30,835
+but that was nice to see that, like, a heat map
+
+862
+00:57:31,143 --> 00:57:34,671
+of the temperature, which will be helpful. And,
+
+863
+00:57:34,736 --> 00:57:37,078
+uh, here it was too technical for me. Uh,
+
+864
+00:57:38,030 --> 00:57:41,099
+um, I mean, a lot of graphs, and, uh,
+
+865
+00:57:42,020 --> 00:57:46,390
+from what it looks like, I have to interact with it a lot. And maybe
+
+866
+00:57:46,890 --> 00:57:50,021
+Mikkel could use it, but yeah,
+
+867
+00:57:50,038 --> 00:57:53,543
+maybe here Uh, this was— this seemed
+
+868
+00:57:54,043 --> 00:57:57,457
+interesting, but yeah, I should
+
+869
+00:57:57,733 --> 00:57:59,796
+use it well. But yeah, one more minute.
+
+870
+00:58:01,690 --> 00:58:05,274
+Yeah, uh, this was nice. Uh, from here I had some trouble,
+
+871
+00:58:05,804 --> 00:58:10,014
+uh, to select which was, uh, most useful because
+
+872
+00:58:10,078 --> 00:58:13,656
+this was really nice to see the map, the sales, and also the,
+
+873
+00:58:14,253 --> 00:58:17,640
+uh, route and time. Uh, and also some information about
+
+874
+00:58:17,657 --> 00:58:20,764
+the inventory. Uh, it was also placed nicely.
+
+875
+00:58:21,261 --> 00:58:25,044
+Uh, the, uh, only thing that, uh, kind of like— and
+
+876
+00:58:25,544 --> 00:58:29,821
+also here too, the, the graphs was nice and the continent.
+
+877
+00:58:30,157 --> 00:58:33,748
+Yeah. Uh, so the only thing, the main reason why I chose this is
+
+878
+00:58:33,764 --> 00:58:37,708
+because, uh, it had, uh, taken into consideration what
+
+879
+00:58:38,208 --> 00:58:42,308
+I had in my, uh, draft, which is iPad. So it also took into consideration
+
+880
+00:58:42,420 --> 00:58:45,710
+what I had, uh, like just my phone, and it Kind
+
+881
+00:58:46,210 --> 00:58:48,515
+of like sold me the story of like how I'll use it on a daily
+
+882
+00:58:49,515 --> 00:58:53,029
+basis. And I was more convinced by that than the features
+
+883
+00:58:53,142 --> 00:58:56,274
+of the tool. All right. And thank you very much,
+
+884
+00:58:56,355 --> 00:58:58,033
+Arvind, for playing with me.
+
+885
+00:59:02,265 --> 00:59:05,240
+So one takeaway, maps.
+
+886
+00:59:05,466 --> 00:59:09,201
+I was surprised how few maps there were this year. Usually the whiteboard
+
+887
+00:59:09,701 --> 00:59:13,458
+is full with maps. My dad can use maps. He doesn't know
+
+888
+00:59:13,958 --> 00:59:17,452
+what a line chart is, right? But maps, he knows, right? Anyone can
+
+889
+00:59:17,468 --> 00:59:21,062
+use maps. Maps is a common denominator that you
+
+890
+00:59:21,158 --> 00:59:24,784
+can easily use and that you can tag onto. You can actually
+
+891
+00:59:25,284 --> 00:59:28,794
+put little information onto the map to show
+
+892
+00:59:29,294 --> 00:59:32,340
+things, and someone like Jimmy will feel right at home.
+
+893
+00:59:33,110 --> 00:59:36,655
+Yeah. So maybe as an
+
+894
+00:59:37,155 --> 00:59:40,730
+idea. So thank you for playing along. And congratulations to your first
+
+895
+00:59:41,230 --> 00:59:44,532
+visualization design. We will be revisiting Jimmy throughout
+
+896
+00:59:45,032 --> 00:59:49,664
+the semester. It will kind of serve as a frame of reference for future
+
+897
+00:59:49,729 --> 00:59:53,306
+TA sessions where we will be talking about this again and again
+
+898
+00:59:53,658 --> 00:59:56,722
+and again until we have looked at it from
+
+899
+00:59:56,786 --> 01:00:00,267
+all angles. Thank you very much. See you on Monday
+
+900
+01:00:00,767 --> 01:00:01,630
+for the lecture down in Einar.
 

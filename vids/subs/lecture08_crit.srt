@@ -1,989 +1,1572 @@
 1
-00:00:00,160 --> 00:00:04,000
-[Auto-generated transcript. Edits may have been applied for clarity.]
-Then let's, uh, continue with the third hour.
+00:00:00,337 --> 00:00:03,933
+Then let's continue with the 3rd
 
 2
-00:00:05,280 --> 00:00:14,200
-As usual, you can find the images. I mean, I will bring them up here as well, but if you want to take a closer look on the bright space, uh,
+00:00:04,110 --> 00:00:08,188
+hour. As usual, you can find the images—
 
 3
-00:00:14,520 --> 00:00:20,560
-under this week, if you scroll down, you will see third hour, and then you will see exercise seven and eight.
+00:00:08,285 --> 00:00:10,613
+I mean, I will bring them up here as well, but if you want to
 
 4
-00:00:21,480 --> 00:00:26,400
-We start here with the wireless signal map. So let's bring that up.
+00:00:11,113 --> 00:00:14,980
+take a closer look on the Brightspace under
 
 5
-00:00:28,480 --> 00:00:33,320
-So this is yeah. Well it doesn't even enlarge that much.
+00:00:15,350 --> 00:00:18,898
+this week, if you scroll down, you will see 3rd hour, and there you
 
 6
-00:00:33,640 --> 00:00:36,920
-But uh I guess we could, we could zoom in a little.
+00:00:19,398 --> 00:00:22,720
+will see exercise 7 and 8. We start here with the
 
 7
-00:00:37,320 --> 00:00:47,080
-So what this image, basically this visualization shows us for a building, uh, the wireless signal strength in that building on each floor.
+00:00:22,816 --> 00:00:26,480
+wireless signal map. So let's bring that
 
 8
-00:00:47,680 --> 00:00:56,800
-So you can see, um, I think this is, uh, actually, this is high a good signal.
+00:00:26,546 --> 00:00:30,821
+up. So this is— yeah,
 
 9
-00:00:57,160 --> 00:01:01,990
-This is a low signal. Uh, it could be the other way around. It doesn't really matter for the visualization critique.
+00:00:31,048 --> 00:00:35,236
+well, it doesn't even enlarge that much, but I guess
 
 10
-00:01:02,350 --> 00:01:06,670
-I'm not a wireless signal guy. Uh, but, uh, this is the visualization.
+00:00:36,157 --> 00:00:39,639
+we could zoom in a little. So what this image basically,
 
 11
-00:01:08,230 --> 00:01:12,990
-And, uh, yeah, if you have any questions, let me know.
+00:00:39,704 --> 00:00:41,858
+this visualization shows is for a building,
 
 12
-00:01:13,190 --> 00:01:15,550
-Otherwise, the idea is, as always,
+00:00:43,270 --> 00:00:46,785
+the wireless signal strength in that building on
 
 13
-00:01:16,030 --> 00:01:25,230
-to find or to criticize this visualization first to identify what kind of visualization is it that we're looking at,
+00:00:46,850 --> 00:00:49,043
+each floor. So you can see,
 
 14
-00:01:25,390 --> 00:01:34,830
-what might be the task that they want us to perform with this kind of visualization, and then to think about, okay, is it expressive?
+00:00:50,963 --> 00:00:53,536
+I think this is— Actually,
 
 15
-00:01:35,950 --> 00:01:45,150
-Is it effective and is it efficient? And you can, uh, talk about this with, with your neighbor.
+00:00:55,201 --> 00:00:58,188
+this is high, a good signal. This is a low signal.
 
 16
-00:01:45,790 --> 00:01:52,670
-Right. My question in the end will always be, you know, if there is at least here for the sake of this exercise,
+00:00:59,036 --> 00:01:02,372
+It could be the other way around. It doesn't really matter for the visualization critique.
 
 17
-00:01:53,750 --> 00:01:57,870
-like, what is the one thing that sinks the boat?
+00:01:02,420 --> 00:01:06,530
+I'm not a wireless signal guy, but this
 
 18
-00:01:58,110 --> 00:02:03,420
-What do you think is the most egregious error that they made? Because there are multiple things in this, in this visualization.
+00:01:07,030 --> 00:01:07,158
+is the visualization.
 
 19
-00:02:04,140 --> 00:02:07,860
-But, you know, which one do you think is the the most problematic?
+00:01:09,486 --> 00:01:12,751
+And yeah, if you have any questions,
 
 20
-00:02:10,580 --> 00:02:16,620
-So I give you, I don't know, five minutes to discuss with your neighbor and then we'll collect,
+00:01:12,815 --> 00:01:15,934
+let me know. Otherwise, the idea is, as always,
 
 21
-00:02:17,580 --> 00:02:22,460
-uh, your thoughts and I'll give you my thoughts on the visualization as well.
+00:01:16,047 --> 00:01:19,240
+to find or to
 
 22
-00:02:23,020 --> 00:02:29,220
-Five minutes starting now. All right. So then let's collect what you have.
+00:01:19,272 --> 00:01:23,302
+criticize this visualization. First, to identify what
 
 23
-00:02:30,500 --> 00:02:33,820
-First of all, the question what visualization are we looking at?
+00:01:23,318 --> 00:01:26,976
+kind of visualization is it that we're looking at, what might be the task
 
 24
-00:02:33,980 --> 00:02:37,140
-How would you classify this visualization. How would you name that visualization.
+00:01:27,607 --> 00:01:30,876
+that they want us to perform with this kind of visualization,
 
 25
-00:02:38,660 --> 00:02:42,620
-If you got this visualization exam what would you say? What kind of visualization do we have here?
+00:01:31,937 --> 00:01:35,171
+and then to think about, okay, is it expressive,
 
 26
-00:02:43,180 --> 00:02:47,500
-Yeah. A heatmap.
+00:01:36,136 --> 00:01:38,923
+is it effective, and is it efficient?
 
 27
-00:02:47,940 --> 00:02:51,940
-Yeah. Yeah.
+00:01:40,996 --> 00:01:44,397
+And you can talk about this with,
 
 28
-00:02:53,140 --> 00:03:00,530
-Good enough? Yeah. If you are tempted to say two and a half D, I think you're wrong, but I would still give you full points.
+00:01:44,756 --> 00:01:48,250
+with your neighbor. Right? My question in
 
 29
-00:03:01,370 --> 00:03:06,530
-Uh, I think it's kind of up for debate. Debate whether this is two and a half D or not.
+00:01:48,348 --> 00:01:51,764
+the end will always be, you know, if there is at least here for the
 
 30
-00:03:07,490 --> 00:03:11,970
-Uh, so, uh, yeah, at least two and a half.
+00:01:51,990 --> 00:01:55,263
+sake of this exercise, like, what is the one thing
 
 31
-00:03:12,210 --> 00:03:20,650
-D if you recall, we either need a 2D based visualization, which then has 3D objects, which is clearly not what we have here.
+00:01:57,015 --> 00:02:00,469
+that sinks the boat? What do you think is the most egregious error that
 
 32
-00:03:21,170 --> 00:03:27,250
-Or you have a 3D based visualization, which is what we have here, and then you have 2D objects in there.
+00:02:00,969 --> 00:02:04,313
+they made? Because there are multiple things in this, in this visualization, but,
 
 33
-00:03:27,370 --> 00:03:33,650
-But these were these billboards, right? This is not really that you have like the full 3D space filled out.
+00:02:05,280 --> 00:02:08,345
+you know, which one do you think is the most problematic?
 
 34
-00:03:33,970 --> 00:03:38,410
-But I guess you could also argue that way because it's not a solid volume that we are looking at here.
+00:02:10,732 --> 00:02:14,283
+So, I give you I don't know, 5 minutes to
 
 35
-00:03:38,650 --> 00:03:42,770
-Yeah, because we have these slices. So, uh, it's also okay.
+00:02:14,783 --> 00:02:19,020
+discuss with your neighbor, and then we'll collect your thoughts,
 
 36
-00:03:43,490 --> 00:03:52,570
-Yeah. Good. What do you think is the task that, uh, this visualization supports first and foremost?
+00:02:19,165 --> 00:02:22,424
+and I'll give you my thoughts on the visualization as
 
 37
-00:03:58,170 --> 00:04:02,850
-Yeah. Yes, exactly.
+00:02:22,536 --> 00:02:25,812
+well. 5 minutes starting now. All right,
 
 38
-00:04:03,450 --> 00:04:07,530
-So how would you abstract that task?
+00:02:26,647 --> 00:02:29,457
+so then let's collect what you have.
 
 39
-00:04:14,410 --> 00:04:17,810
-Anyone else? If I asked you to do a task.
+00:02:30,645 --> 00:02:33,808
+First of all, the question: what visualization are we looking
 
 40
-00:04:18,050 --> 00:04:47,090
-Abstraction for finding dead zones. Try to practice this.
+00:02:33,921 --> 00:02:37,919
+at? How would you classify this visualization? How would you name that visualization?
 
 41
-00:04:47,530 --> 00:04:53,610
-Right. This is important. You, as graduates from the first half of this semester, should know.
+00:02:38,785 --> 00:02:41,648
+If you got this visualization in the exam, what would you say? What kind of
 
 42
-00:04:54,210 --> 00:04:58,560
-Know everything about tasks and how to abstract them. This is an inverse lookup task.
+00:02:41,680 --> 00:02:43,466
+visualization do we have here? Yeah,
 
 43
-00:05:00,760 --> 00:05:04,120
-Finding dead zones means I'm looking at the value range.
+00:02:47,440 --> 00:02:48,438
+a heatmap. Yeah,
 
 44
-00:05:05,120 --> 00:05:09,440
-Yeah looking at the signal strength in that value range.
+00:02:51,982 --> 00:02:54,317
+yeah, good enough. Yeah,
 
 45
-00:05:09,680 --> 00:05:13,520
-And then I try to identify those points in the data context,
+00:02:55,042 --> 00:02:57,557
+if you are tempted to say 2.5D,
 
 46
-00:05:14,320 --> 00:05:22,480
-which in this case is the building which gives us our frame of reference where certain values are not met or are being met or whatever.
+00:02:58,429 --> 00:03:01,448
+I think you're wrong, but I would still give you full points. Uh,
 
 47
-00:05:23,080 --> 00:05:27,480
-Right. So I'm. Yeah, looking for a certain part of the value range.
+00:03:01,980 --> 00:03:06,440
+I think it's kind of up for debate whether this is 2.5D
 
 48
-00:05:27,720 --> 00:05:34,560
-And I want to try to identify regions in the context that, uh, for that, that, that exhibit this characteristic.
+00:03:06,524 --> 00:03:10,356
+or not. So yeah,
 
 49
-00:05:35,800 --> 00:05:42,440
-So I'm looking from the right potato back into the left inverse lookup.
+00:03:10,821 --> 00:03:13,032
+at least 2.5D, if you recall,
 
 50
-00:05:46,080 --> 00:05:52,840
-We can discuss whether this is a synoptic task or an elementary task because we're talking about regions, etc., but that's beside the point.
+00:03:13,881 --> 00:03:17,775
+we either need a 2D-based visualization which then
 
 51
-00:05:53,160 --> 00:05:57,310
-Yeah. Inverse lookup. Good. Now, what's the one that sinks the boat?
+00:03:17,791 --> 00:03:21,028
+has 3D objects, which is clearly not what we have here,
 
 52
-00:05:57,990 --> 00:06:10,950
-What's your main criticism about this chart? Yes.
+00:03:21,476 --> 00:03:24,937
+or you have a 3D-based visualization, which is what we have here,
 
 53
-00:06:14,070 --> 00:06:19,590
-So we cannot actually perform that task that it's made to help us with.
+00:03:25,338 --> 00:03:28,879
+and then you have 2D objects in there. But these were these billboards,
 
 54
-00:06:20,710 --> 00:06:24,750
-And now comes the crucial question. How would you solve that issue?
+00:03:29,007 --> 00:03:32,741
+right? This is not really that you have like the full 3D
 
 55
-00:06:29,110 --> 00:06:33,310
-Yeah. Small multiples possible.
+00:03:32,885 --> 00:03:36,167
+space filled out, but I guess you could also argue that way
 
 56
-00:06:33,710 --> 00:06:39,030
-But then we lose our 3D frame of reference. I mean, that's that's kind of nice about this visualization, right?
+00:03:36,667 --> 00:03:39,299
+because it's not a solid volume that we are looking at here. Yeah, because we
 
 57
-00:06:39,190 --> 00:06:47,470
-I have my CAD model. This is the way I used to look as an architect or someone who, who's building these things or planning these things.
+00:03:39,799 --> 00:03:43,128
+have these slices. So it's also okay.
 
 58
-00:06:48,470 --> 00:06:52,310
-Uh, it's, uh, it's it's very comes, very natural.
+00:03:43,565 --> 00:03:47,871
+Yeah. Good. What do you think is the task that
 
 59
-00:06:53,230 --> 00:06:58,100
-Yeah. To to look at it this way. So yes, I can of course put them side by side.
+00:03:48,114 --> 00:03:52,433
+this visualization supports first
 
 60
-00:06:59,260 --> 00:07:06,500
-Not. Is there a more elegant solution you could come up with a little more minimally invasive.
+00:03:52,933 --> 00:03:53,119
+and foremost? Yeah.
 
 61
-00:07:11,380 --> 00:07:16,140
-Interaction would be another option. Yeah. Even less invasive.
+00:04:02,199 --> 00:04:05,869
+Yes, exactly. So how would
 
 62
-00:07:28,940 --> 00:07:32,300
-Yeah. No.
+00:04:06,369 --> 00:04:08,045
+you abstract that task?
 
 63
-00:07:46,460 --> 00:07:51,340
-So the right answer to that question would be we are only interested.
+00:04:14,557 --> 00:04:18,092
+Anyone else? If I asked you to do a task
 
 64
-00:07:51,900 --> 00:07:53,530
-And that now depends a little of uh.
+00:04:18,592 --> 00:04:19,860
+abstraction for finding dead zones.
 
 65
-00:07:53,770 --> 00:07:59,090
-Again, I'm not an expert, but I'm pretty sure that these are the dead zones and that this is where the Wi-Fi signal is strong.
+00:04:46,266 --> 00:04:48,781
+Try to practice this, right? This is important.
 
 66
-00:08:00,330 --> 00:08:03,810
-Uh, it doesn't really matter for our case. Let's just assume it's the other way around.
+00:04:49,871 --> 00:04:52,755
+You as graduates from the first half of the semester,
 
 67
-00:08:04,810 --> 00:08:09,330
-Uh. For now. Right. Which would mean that these would be the crucial zones.
+00:04:53,337 --> 00:04:56,637
+should know everything about tasks and how to abstract them.
 
 68
-00:08:10,850 --> 00:08:14,130
-Everything else down here is really of not of big interest to us.
+00:04:57,466 --> 00:04:59,011
+This is an inverse lookup task.
 
 69
-00:08:15,170 --> 00:08:21,130
-So we could also add an alpha value to that and make this transparent because we don't care.
+00:05:00,916 --> 00:05:04,402
+Finding dead zones means I'm looking at the value range,
 
 70
-00:08:22,210 --> 00:08:26,130
-We don't care about the regions where the signal is already good.
+00:05:05,238 --> 00:05:08,837
+yeah, looking at the signal strength in
 
 71
-00:08:26,370 --> 00:08:30,690
-We want to see only the regions coming up where the signal is bad.
+00:05:08,966 --> 00:05:12,835
+that value range, and then I try to identify those points
 
 72
-00:08:30,970 --> 00:08:36,130
-And then we get a visualization. I'm going to show you an example of it later, not for this building,
+00:05:12,980 --> 00:05:16,695
+in the data context, which in this case is the building, which gives us
 
 73
-00:08:36,450 --> 00:08:42,330
-but a different one where you can actually see through the layers and only the spots that where there are issues,
+00:05:16,711 --> 00:05:17,761
+our frame of reference,
 
 74
-00:08:42,850 --> 00:08:48,090
-they are then obfuscating the view in the same way as we did in this stacked view.
+00:05:18,553 --> 00:05:21,741
+where certain values are not met or are
 
 75
-00:08:48,290 --> 00:08:53,120
-With the trajectories that I showed you, there's two and a half D where we had the map at the bottom.
+00:05:22,241 --> 00:05:26,172
+being met or whatever, right? So I'm, yeah, looking for
 
 76
-00:08:53,440 --> 00:08:57,960
-And then we had the trajectories that the car took every day.
+00:05:26,397 --> 00:05:29,769
+a certain part of the value range, and I want to try to identify regions
 
 77
-00:08:58,440 --> 00:09:05,120
-And then at some point the person said, okay, I'm only interested in those spots of these trajectories where the car slowed down.
+00:05:29,930 --> 00:05:33,590
+in the context that, uh, for that,
 
 78
-00:09:06,080 --> 00:09:12,480
-So he removed, made everything transparent, where the car was fast, and then we could see only the crucial parts,
+00:05:33,623 --> 00:05:37,251
+that exhibit this characteristic. Yeah, so I'm looking from
 
 79
-00:09:13,320 --> 00:09:19,600
-the uh, intersections and, uh, steep curves, etc., where the car had to slow down.
+00:05:37,316 --> 00:05:41,057
+the right potato back into
 
 80
-00:09:20,040 --> 00:09:26,920
-And that's the right answer here as well. So that's, I agree, the most crucial aspect.
+00:05:41,073 --> 00:05:42,839
+the left. Inverse lookup.
 
 81
-00:09:27,440 --> 00:09:34,240
-What else could you find beside that. So that would get you passed in the exam.
+00:05:46,211 --> 00:05:50,000
+We can discuss whether this is a synoptic task or an elementary task
 
 82
-00:09:34,600 --> 00:09:42,000
-Right now the question is getting it up to a 12. Yeah.
+00:05:50,500 --> 00:05:54,079
+because we're talking about regions, etc., but that's beside the point. Yeah, inverse lookup.
 
 83
-00:09:44,600 --> 00:09:45,400
-Rainbow color scale.
+00:05:54,320 --> 00:05:57,659
+Good. Now, what's the one that sinks the boat?
 
 84
-00:09:46,040 --> 00:09:55,590
-And you rattle down not perceptually equidistant not colorblind save uh uh luminance is not, uh, uh, monotonically increasing or decreasing.
+00:05:58,189 --> 00:06:01,079
+What's your main criticism about this chart?
 
 85
-00:09:56,150 --> 00:10:01,310
-Bup bup bup bup bup. Yeah, exactly. Anything else that you found?
+00:06:11,072 --> 00:06:14,552
+Yes, so we
 
 86
-00:10:06,190 --> 00:10:10,310
-All right. And let's take a look at what I have here. Where is my thing?
+00:06:15,052 --> 00:06:18,552
+cannot actually perform that task that it's made
 
 87
-00:10:11,030 --> 00:10:16,910
-Come here. So we've already talked about this.
+00:06:19,119 --> 00:06:22,550
+to help us with. And now comes the crucial question:
 
 88
-00:10:18,270 --> 00:10:22,390
-Um, so. Yes, actually, it's it's the other way around.
+00:06:23,779 --> 00:06:25,008
+how would you solve that issue?
 
 89
-00:10:22,750 --> 00:10:27,670
-So the more so the blue ones are the bad signal, the higher numbers are the good signal.
+00:06:29,352 --> 00:06:33,257
+Yeah, small multiples
 
 90
-00:10:28,150 --> 00:10:36,950
-If you want to find a case for this, for example, uh, sometimes you want to shield a building.
+00:06:33,353 --> 00:06:36,599
+possible, but then we lose our 3D frame of reference. I mean, that's,
 
 91
-00:10:38,070 --> 00:10:46,750
-Uh, yeah. Like with jammers or something like this so that there is no, uh, wireless, uh, traffic going in and out of the building.
+00:06:37,226 --> 00:06:39,890
+that's kind of nice about this visualization, right? I have my CAD model, this is
 
 92
-00:10:47,350 --> 00:10:55,310
-I have a very interesting link at the last slide if you want to read up on this in particular for when they elect the new popes,
+00:06:40,390 --> 00:06:44,563
+the way I'm, I I used to look as an architect
 
 93
-00:10:56,750 --> 00:11:02,710
-they build this Faraday cage and have all this shielding. It's really interesting the amount of effort they go through.
+00:06:45,063 --> 00:06:47,864
+or someone who's building these things or planning these things.
 
 94
-00:11:03,630 --> 00:11:11,350
-So so this is really from someone who who works in this area and he is building these, uh, fortified, I guess, buildings where.
+00:06:51,169 --> 00:06:54,647
+It's very— comes very natural, yeah, to look at this way.
 
 95
-00:11:11,790 --> 00:11:15,750
-Yeah. So that would be, I guess. But again, for our case, it doesn't really matter.
+00:06:55,294 --> 00:06:58,546
+So yes, I can of course put them side by side.
 
 96
-00:11:16,830 --> 00:11:22,510
-The chart heat map, 3D slice data. That's another issue here we're going to talk about in a moment.
+00:07:00,625 --> 00:07:03,464
+Not— is there a more elegant solution you could come up with?
 
 97
-00:11:22,910 --> 00:11:26,430
-Continuous signal strength uh, on each floor of the building.
+00:07:05,182 --> 00:07:07,003
+A little more minimally invasive?
 
 98
-00:11:27,070 --> 00:11:31,070
-And then we have uh the task and inverse lookup.
+00:07:11,489 --> 00:07:15,132
+Interaction would be another option. Yeah,
 
 99
-00:11:31,870 --> 00:11:37,230
-So of course expressiveness is the 3D visualization expressive.
+00:07:15,165 --> 00:07:16,800
+even less invasive.
 
 100
-00:11:37,950 --> 00:11:43,310
-In this case I argue it is warranted to use a 3D visualization because we have 3D data.
+00:07:28,998 --> 00:07:29,224
+Yeah, no.
 
 101
-00:11:43,670 --> 00:11:50,820
-And we showed the 3D data in its 3D frame of reference. So it makes a lot of sense to maintain that third dimension.
+00:07:46,576 --> 00:07:50,315
+So, the right answer to that question would be,
 
 102
-00:11:52,700 --> 00:11:56,260
-It's not expressive because of the color scale.
+00:07:50,765 --> 00:07:54,103
+we are only interested— and that now depends a little of— again,
 
 103
-00:11:56,780 --> 00:12:01,700
-And the fix would of course, be to use something like viridis instead.
+00:07:54,119 --> 00:07:56,944
+I'm not an expert, but I'm pretty sure that these are the dead zones and
 
 104
-00:12:04,260 --> 00:12:07,740
-That's for expressiveness, effectiveness. And that's the big issue.
+00:07:57,444 --> 00:07:59,383
+that this is where the Wi-Fi signal is strong.
 
 105
-00:12:08,740 --> 00:12:12,260
-In some sense, yes. So the inverse lookup task is well supported.
+00:08:01,034 --> 00:08:04,208
+It doesn't really matter for our case. Let's just assume it's the other way around
 
 106
-00:12:13,140 --> 00:12:17,500
-Yeah. Having floor labels would have been even better because it's very hard.
+00:08:04,961 --> 00:08:08,791
+for now, right? Which would mean that these would be
 
 107
-00:12:17,860 --> 00:12:21,020
-Otherwise you have to always count okay. Which flow is not the problematic one. Right.
+00:08:09,291 --> 00:08:13,279
+the crucial zones. Everything else down here is really not
 
 108
-00:12:21,300 --> 00:12:28,060
-So a little bit of labeling goes a long way. And yes, the occlusion is of course the the issue here.
+00:08:13,779 --> 00:08:17,559
+of big interest to us. So, we could also add an alpha value to
 
 109
-00:12:28,460 --> 00:12:33,980
-Yeah. The fix would be to to make the colors more translucent. And here is an example where they have done this.
+00:08:18,059 --> 00:08:21,341
+that and make this transparent because we don't care.
 
 110
-00:12:34,260 --> 00:12:43,260
-So this is a climate simulation uh where you see they have instead of um storeys in the building, they have different time steps.
+00:08:22,511 --> 00:08:26,406
+We don't care about the regions where the signal is already good.
 
 111
-00:12:43,700 --> 00:12:47,820
-And you see that there are regions in this simulation that are not interesting.
+00:08:26,502 --> 00:08:29,803
+We want to see only the regions coming up where
 
 112
-00:12:48,690 --> 00:12:56,210
-So they made them like this. Semi-transparent. And then there are these yellow regions that are the interesting ones.
+00:08:30,303 --> 00:08:33,377
+the signal is bad. And then we get a visualization. I'm going
 
 113
-00:12:56,450 --> 00:12:59,570
-And these are the ones that are are left opaque. Yeah.
+00:08:33,393 --> 00:08:36,998
+to show you an example of it later, not for this building but different
 
 114
-00:12:59,890 --> 00:13:01,330
-So come back here.
+00:08:37,498 --> 00:08:40,683
+one, where you can actually see through the layers and only
 
 115
-00:13:02,210 --> 00:13:11,290
-Uh, you can actually see through the blue water here and actually see the yellow, uh, on this slice, uh, below and even further down.
+00:08:40,715 --> 00:08:44,513
+the spots that where there are issues, they are then obfuscating the view
 
 116
-00:13:11,810 --> 00:13:16,210
-So you have this, uh, you relieve the occlusion to a certain degree.
+00:08:44,721 --> 00:08:48,134
+in the same way as we did in this stacked
 
 117
-00:13:16,890 --> 00:13:22,490
-Yeah. So that's, uh, the inspiration, let's say,
+00:08:48,634 --> 00:08:52,861
+view with the trajectories that I showed you, this 2.5D where we had the map
 
 118
-00:13:22,930 --> 00:13:31,010
-for for that idea of making those parts that are not really of interest transparent appropriateness, I argue it is appropriate.
+00:08:52,877 --> 00:08:56,773
+at the bottom and then we had the trajectories
 
 119
-00:13:32,050 --> 00:13:37,890
-Uh, as I already mentioned. Right. They have their CAD model and they just embed this data into it.
+00:08:56,805 --> 00:08:59,937
+that the car took every day. And then at some point,
 
 120
-00:13:38,970 --> 00:13:45,330
-One issue that you could have noted is and that could actually be an expressiveness issue,
+00:09:00,740 --> 00:09:04,160
+the person said, okay, I'm only interested in those spots of these trajectories
 
 121
-00:13:45,730 --> 00:13:53,120
-is that they have seemed to interpolate the wireless signal strength continuously, even though there are interior walls,
+00:09:04,273 --> 00:09:07,388
+where the car slowed down. So he removed,
 
 122
-00:13:53,520 --> 00:13:59,680
-so I would expect the wireless signal to be actually much more um, to,
+00:09:08,031 --> 00:09:11,178
+made everything transparent where the car was fast, and then we could
 
 123
-00:14:00,000 --> 00:14:11,000
-to to to drop off at these walls in a kind of a steep fashion so that there's not this, uh, smooth transition everywhere that you currently see here.
+00:09:11,194 --> 00:09:12,993
+see only the crucial parts,
 
 124
-00:14:11,280 --> 00:14:17,800
-Yeah. So that's at least one question I would have. Why why isn't that taken into account?
+00:09:13,411 --> 00:09:17,345
+the intersections and steep
 
 125
-00:14:18,800 --> 00:14:27,480
-And, uh, then I'm not sure why in the basement there is either no data at all or what's, what's going on in the basement.
+00:09:17,361 --> 00:09:21,360
+curves, etc., where the car had to slow down. And that's the
 
 126
-00:14:27,840 --> 00:14:32,520
-That would also be interesting. Yeah. Just because something is in the basement doesn't mean you don't have wireless reception there.
+00:09:21,860 --> 00:09:24,618
+right answer here as well. So that's,
 
 127
-00:14:32,720 --> 00:14:36,800
-So, uh, something is off here. Missing data or something like that.
+00:09:25,720 --> 00:09:29,752
+I agree, the most crucial aspect. What else could you find beside
 
 128
-00:14:37,200 --> 00:14:43,040
-Yeah. That also pops out quite nicely from the visualization image source.
+00:09:29,849 --> 00:09:33,275
+that? So that would
 
 129
-00:14:43,440 --> 00:14:49,630
-Here is this article that, uh, if you are interested in this, it's, even though the link is Italian, it's in English.
+00:09:33,307 --> 00:09:36,769
+get you passed in the exam, right? Now the question is getting it up to
 
 130
-00:14:50,270 --> 00:14:56,550
-Uh, so don't fret. Uh, and it's a really interesting I mean, the Italians know something about, you know, the, the Pope election and everything.
+00:09:37,269 --> 00:09:37,271
+a 12.
 
 131
-00:14:56,830 --> 00:15:00,350
-It's this really interesting. I found this, uh, quite. Yeah.
+00:09:42,189 --> 00:09:45,677
+Yeah, rainbow color scale,
 
 132
-00:15:00,790 --> 00:15:01,230
-Interesting. So.
+00:09:46,434 --> 00:09:50,432
+and you rattle down not perceptually equidistant, not colorblind safe,
 
 133
-00:15:01,430 --> 00:15:10,270
-And then the chart type and, uh, the source for that, uh, semi-transparent, uh, visualization from the climate simulation that I showed you.
+00:09:51,592 --> 00:09:55,437
+luminance is not, uh, uh, monotonous increasing
 
 134
-00:15:10,630 --> 00:15:13,390
-If you ever want to show this to someone and sell this to someone, say, okay,
+00:09:55,487 --> 00:09:59,181
+or decreasing. Exactly.
 
 135
-00:15:13,590 --> 00:15:17,110
-you know, yes, I know you want me to do a 3D visualization, but how about this?
+00:10:00,337 --> 00:10:01,656
+Anything else that you found?
 
 136
-00:15:17,590 --> 00:15:21,910
-Right. Uh, and then they can kind of see, uh, that this might also be a good option.
+00:10:06,410 --> 00:10:08,642
+All right, then let's take a look at what I have here.
 
 137
-00:15:22,790 --> 00:15:27,710
-All right. Questions? Yeah.
+00:10:09,824 --> 00:10:12,687
+Where is my thing? Come here.
 
 138
-00:15:38,950 --> 00:15:43,990
-That's 3D. Yeah, yeah, yeah. So I mean that again.
+00:10:15,001 --> 00:10:17,155
+So we've already talked about this.
 
 139
-00:15:44,310 --> 00:15:51,060
-Then we get into the realm that was already mentioned here. You might be able to click on, on a, uh, on a story,
+00:10:20,376 --> 00:10:24,306
+So yes, actually it's, it's the other way around. So the small So,
 
 140
-00:15:51,380 --> 00:15:56,700
-and then it kind of slides out to the side and you have a way to actually look at it at detail or something like this.
+00:10:24,581 --> 00:10:28,158
+the blue ones are the bad signal, the higher numbers are the good signal.
 
 141
-00:15:56,940 --> 00:16:01,700
-Right. So, um, we can then talk additional measures.
+00:10:28,239 --> 00:10:32,009
+If you want to find a case for this, for example,
 
 142
-00:16:02,500 --> 00:16:07,340
-Yeah. That also of course, depends on how many of these bad spots you have.
+00:10:33,722 --> 00:10:37,407
+sometimes you want to shield a building,
 
 143
-00:16:07,780 --> 00:16:14,340
-Right. Uh, so if it's only very small spots and they are very sparse, then it should probably work.
+00:10:38,830 --> 00:10:43,712
+yeah, like with jammers or something like this, so that there is no wireless
 
 144
-00:16:15,300 --> 00:16:20,140
-Also, it seems that the spots are relatively similar from one story to the next,
+00:10:45,119 --> 00:10:49,436
+traffic going in and out of the building. I have a very interesting
 
 145
-00:16:20,420 --> 00:16:25,980
-so they're always in the far corners, etc. so I think it could still work.
+00:10:49,889 --> 00:10:53,187
+link at the last slide if you want to read up on this, in particular
 
 146
-00:16:26,380 --> 00:16:31,780
-But yeah, and it's A3D model right. So you can easily zoom in, you can fly in uh etc..
+00:10:53,687 --> 00:10:57,423
+for when they elect the new popes. They build
 
 147
-00:16:32,300 --> 00:16:41,740
-So yeah. Good. Next one and that is educational investment map.
+00:10:57,455 --> 00:11:01,160
+this Faraday cage and have all this shielding. It's really interesting the
 
 148
-00:16:42,180 --> 00:16:49,290
-Let me make this a little larger. So what you see here is the different states in the US.
+00:11:01,321 --> 00:11:04,817
+amount of effort they go through. So, so this is really from
 
 149
-00:16:49,770 --> 00:16:55,090
-And we have talking about multivariate data. We have three attributes encoded.
+00:11:05,317 --> 00:11:09,934
+someone who, who works in this area, and he is building these fortified,
 
 150
-00:16:57,170 --> 00:17:00,450
-The more total investment into the education.
+00:11:10,270 --> 00:11:13,671
+I guess, buildings where— yeah, so that would be, I guess.
 
 151
-00:17:01,410 --> 00:17:08,890
-That's how large the polygon is, the higher the ratio of private investment over public investment.
+00:11:13,735 --> 00:11:17,584
+But again, for our case, it doesn't really matter. The chart,
 
 152
-00:17:10,450 --> 00:17:13,450
-That is the redder the portion the polygon is. Right.
+00:11:17,985 --> 00:11:21,754
+heatmap, 3D slice data— that's another issue here we're
 
 153
-00:17:14,050 --> 00:17:15,450
-So that makes a lot of sense.
+00:11:22,254 --> 00:11:25,734
+going to talk about in a moment. Continuous signal strength on each
 
 154
-00:17:15,770 --> 00:17:26,490
-You see here the on the East Coast you have the Ivy League colleges, right, which are uh, have a lot of private, uh, funding, uh, going into them.
+00:11:25,846 --> 00:11:30,022
+floor of the building. And then we have the
 
 155
-00:17:26,690 --> 00:17:33,770
-So you can kind of see these, these trends in here. And then they have the more average investment in each student.
+00:11:30,522 --> 00:11:33,267
+task, an inverse lookup. So of course,
 
 156
-00:17:34,570 --> 00:17:41,530
-The more sites the polygon has. And that's it.
+00:11:33,572 --> 00:11:37,218
+expressiveness— is the 3D visualization
 
 157
-00:17:41,850 --> 00:17:46,000
-So talking about glyphs and talking about multivariate. Yeah. This is, uh, quite apropos here.
+00:11:37,251 --> 00:11:40,881
+expressive? In this case, I argue it is warranted to use
 
 158
-00:17:46,920 --> 00:17:56,200
-Uh, so I give you four minutes, uh, to discuss this with your neighbor, and then we collect our thoughts, starting now.
+00:11:41,381 --> 00:11:45,202
+a 3D visualization because we have 3D data and we show the 3D data
 
 159
-00:17:57,200 --> 00:18:01,280
-Okay, then let's collect our ideas.
+00:11:45,702 --> 00:11:49,426
+in its 3D frame of reference. So it makes a lot of sense to
 
 160
-00:18:01,920 --> 00:18:06,680
-So I've already talked about the chart type. It's a map with embedded glyphs, etc., etc..
+00:11:49,442 --> 00:11:51,376
+maintain that 3rd dimension.
 
 161
-00:18:07,760 --> 00:18:13,400
-Uh, let's jump right into it. So what is the one thing that sinks the boat here?
+00:11:52,878 --> 00:11:56,187
+It's not expressive because of the color
 
 162
-00:18:19,240 --> 00:18:28,240
-What makes this chart? Garbage, for lack of a better word.
+00:11:56,687 --> 00:11:59,937
+scale, and the fix would of course be to use something
 
 163
-00:18:30,960 --> 00:18:39,000
-And again, there are multiple issues. The question is, which one do you think is the most problematic one?
+00:11:59,953 --> 00:12:01,728
+like Viridis instead.
 
 164
-00:18:41,000 --> 00:18:46,080
-Yeah. Yeah.
+00:12:04,550 --> 00:12:07,653
+That's for expressiveness. Effectiveness— and that's the big
 
 165
-00:18:53,960 --> 00:19:01,880
-That's I mean, you can still have also a discretized color scale to make, uh, the lookup or inverse lookup, uh, easier.
+00:12:07,782 --> 00:12:11,239
+issue— in some sense, yes. So the inverse
 
 166
-00:19:03,120 --> 00:19:08,960
-That's by itself not not a big issue.
+00:12:11,739 --> 00:12:15,565
+lookup task is well supported. Yeah, having floor labels would
 
 167
-00:19:09,280 --> 00:19:28,320
-At least I, I haven't even listed it. Yeah. Yeah.
+00:12:15,581 --> 00:12:18,839
+have been even better. Because it's very hard. Otherwise, you have to always
 
 168
-00:19:31,960 --> 00:19:36,280
-Okay. But that's that's still not nailing it.
+00:12:18,871 --> 00:12:21,612
+count, okay, which floor is now the problematic one, right? So,
 
 169
-00:19:40,600 --> 00:19:48,710
-Yes. Thank you very much. So First of all, the total investment is mapped onto the polygon radius.
+00:12:22,423 --> 00:12:25,690
+a little bit of labeling goes a long way. And yes,
 
 170
-00:19:49,950 --> 00:19:52,990
-Yeah. There's already two issues with that. Yeah.
+00:12:25,706 --> 00:12:28,829
+the occlusion is, of course, the issue here. Yeah,
 
 171
-00:19:53,270 --> 00:19:57,270
-The first one is total investment. Doesn't tell me anything. Yeah.
+00:12:28,846 --> 00:12:32,613
+the fix would be to make the colors more translucent. And here
 
 172
-00:19:57,710 --> 00:20:03,230
-If you recall the, uh, image the, the xkcd that I showed you, right, I could map,
+00:12:33,113 --> 00:12:37,797
+is an example where they have done this. So, this is a climate simulation where
 
 173
-00:20:03,990 --> 00:20:07,950
-uh, what was it, the subscribers to furry pornography or what had they there?
+00:12:37,926 --> 00:12:41,580
+you see they have, instead of stories in
 
 174
-00:20:08,110 --> 00:20:12,950
-Right. And it would give me the same sizes because it is just the more people I have,
+00:12:42,080 --> 00:12:45,620
+a building, they have different time steps. And you see that there are regions in
 
 175
-00:20:13,470 --> 00:20:18,910
-the more also the, I guess, proportion of, I don't know, dog owners or anything.
+00:12:45,669 --> 00:12:48,434
+this simulation that are not interesting,
 
 176
-00:20:19,790 --> 00:20:22,870
-Right. So that doesn't that doesn't help me with anything.
+00:12:48,803 --> 00:12:51,983
+so they made them like this semi-transparent.
 
 177
-00:20:23,630 --> 00:20:30,470
-Yeah. Uh, that's completely. And then the second one is you see here polygon radius.
+00:12:53,027 --> 00:12:56,512
+And then there are these yellow regions that are the interesting ones,
 
 178
-00:20:31,430 --> 00:20:35,230
-So they are mapping onto the radius and not onto the actual area.
+00:12:56,576 --> 00:12:59,932
+and these are the ones that are left opaque. Yeah,
 
 179
-00:20:36,350 --> 00:20:43,340
-And that yeah, we already discussed that briefly. Uh Incurs a problem because, uh, the.
+00:12:59,964 --> 00:13:03,481
+so come back here. You can actually
 
 180
-00:20:43,780 --> 00:20:47,740
-Yeah, the larger the radius, the area. Doesn't scale linearly with the radius.
+00:13:03,981 --> 00:13:07,255
+see through the blue water here and actually see the
 
 181
-00:20:48,540 --> 00:20:51,580
-Yeah. So the area will appear larger.
+00:13:07,755 --> 00:13:11,639
+yellow on the slice below and even further down.
 
 182
-00:20:52,740 --> 00:21:04,020
-Uh, so that's that's the big issue. And then you were on to something with these polygon sides, but still not entirely there.
+00:13:12,073 --> 00:13:15,854
+So you have this you relieve the occlusion to a
 
 183
-00:21:04,340 --> 00:21:09,380
-What is the issue with this, uh, polygon mapping here?
+00:13:16,354 --> 00:13:21,501
+certain degree. Yeah, so that's the
 
 184
-00:21:11,820 --> 00:21:16,180
-Yeah. Yes.
+00:13:22,001 --> 00:13:25,605
+inspiration, let's say, for, for that idea of making those parts
 
 185
-00:21:16,620 --> 00:21:19,660
-So, so the idea is they are not perceptually equidistant.
+00:13:25,720 --> 00:13:27,615
+that are not really of interest transparent.
 
 186
-00:21:21,380 --> 00:21:27,660
-A delta of one going from a triangle to a square is a huge difference.
+00:13:29,390 --> 00:13:32,896
+Appropriateness— I argue it is appropriate, as I already
 
 187
-00:21:28,140 --> 00:21:34,580
-I can clearly see the difference going from a polygon with 17 sides to a polygon with 18 sides.
+00:13:33,396 --> 00:13:37,258
+mentioned, right? They have their CAD model and they just embed this
 
 188
-00:21:34,900 --> 00:21:40,530
-It's barely indistinguishable from each other. So this scale is not perceptually equidistant.
+00:13:37,758 --> 00:13:41,824
+data into it. One issue that you could have noted
 
 189
-00:21:43,970 --> 00:21:49,170
-Yeah. What's the fix? And it's actually an easy fix in this case.
+00:13:42,595 --> 00:13:45,647
+is, and that could actually be an expressiveness issue,
 
 190
-00:21:50,330 --> 00:22:05,850
-Anyone? But since the mapping on size is bogus anyway.
+00:13:45,808 --> 00:13:50,064
+is that they have seemed to interpolate the wireless
 
 191
-00:22:07,530 --> 00:22:10,770
-Yeah, we don't need to show the total number of investment. Yeah.
+00:13:50,564 --> 00:13:54,016
+signal strength continuously even though there are interior walls. So I would
 
 192
-00:22:11,730 --> 00:22:22,610
-So we just remove that from the chart and take the average investment in each student and put that into the size, if that's what we wanted.
+00:13:54,516 --> 00:13:57,903
+expect the wireless signal to be actually much more,
 
 193
-00:22:23,250 --> 00:22:26,450
-Yeah. Then we have the average investment into students on size.
+00:13:58,818 --> 00:14:02,866
+um, to, to, to, to drop off at these walls
 
 194
-00:22:26,730 --> 00:22:31,050
-And then we have the color for the ratio of private versus public investment.
+00:14:03,091 --> 00:14:06,689
+in a kind of a steep fashion so that there's not this,
 
 195
-00:22:32,010 --> 00:22:37,370
-Good enough. Yeah. Because, uh, that other the total investment is just a distractor that doesn't tell us anything.
+00:14:06,850 --> 00:14:10,722
+uh, smooth transition everywhere that you currently
 
 196
-00:22:39,200 --> 00:22:45,120
-So let's see. I have that in a more, I guess, uh, coherent fashion in here.
+00:14:11,222 --> 00:14:13,506
+see here. Yeah, so that's at least one question I would have.
 
 197
-00:22:46,520 --> 00:22:51,440
-Uh, so chart type map with embedded glyphs, data task, we can argue.
+00:14:16,355 --> 00:14:18,137
+Why, why isn't that taken into account?
 
 198
-00:22:52,080 --> 00:22:57,840
-It could be an overview task. Yeah. We have used it as an overview task to say, okay, it kind of makes sense, right?
+00:14:19,434 --> 00:14:22,561
+And then I'm not sure why
 
 199
-00:22:58,120 --> 00:23:03,040
-We have the Ivy League colleges here, etc. could also be an inverse lookup task to say, okay,
+00:14:23,825 --> 00:14:27,113
+in the basement there is either no data at all or what's, what's going
 
 200
-00:23:03,440 --> 00:23:13,400
-can I find places where there is a, I don't know, a high overall investment into each student, etc. expressiveness.
+00:14:27,129 --> 00:14:30,401
+on in the basement. That would also be interesting. Yeah, just because something is in
 
 201
-00:23:14,360 --> 00:23:22,080
-This is where it starts to get iffy. Yes. So what they have done is they have put the quantitative data onto magnitude channels.
+00:14:30,901 --> 00:14:34,648
+the basement doesn't mean you don't have wireless reception there. So something is
 
 202
-00:23:23,560 --> 00:23:33,160
-So size is a magnitude channel. Um, the, uh, I guess, uh, darkness of the color here is a magnitude channel.
+00:14:34,761 --> 00:14:38,530
+off here, missing data or something like that. Yeah, that also pops
 
 203
-00:23:33,960 --> 00:23:43,550
-The number of polygon sides is in principle a magnitude channel, but well, here we have this issue.
+00:14:38,612 --> 00:14:40,403
+out quite nicely from the visualization.
 
 204
-00:23:44,310 --> 00:23:48,790
-I actually listed it. I'm not sure. Uh, I wasn't sure anymore.
+00:14:42,738 --> 00:14:46,226
+Image source, here is this article that if you are interested
 
 205
-00:23:49,190 --> 00:23:52,430
-I did so. Good catch there. Um.
+00:14:46,726 --> 00:14:49,859
+in this, it's even though the link is Italian, it's in English.
 
 206
-00:23:53,430 --> 00:23:59,550
-And here. Perceptual. Equidistant. Right. So if we take the difference between these two.
+00:14:50,566 --> 00:14:53,675
+So don't fret. And it's really interesting. I mean,
 
 207
-00:23:59,830 --> 00:24:06,150
-And these two are easy to spot. And then there is a trade off.
+00:14:53,691 --> 00:14:57,896
+the Italians know something about, you know, the Pope election and everything. It's really interesting.
 
 208
-00:24:06,390 --> 00:24:11,670
-Right. So what they have done here if you look closely is they have slightly pulled
+00:14:58,025 --> 00:15:01,394
+I found this quite interesting. So,
 
 209
-00:24:12,190 --> 00:24:17,430
-apart the states to get more space to actually embed the glyphs into them.
+00:15:01,525 --> 00:15:06,734
+and then the chart type and the source for that semi-transparent
 
 210
-00:24:18,230 --> 00:24:26,590
-Yeah. So this is somewhere in between a choropleth map, which would be kind of a the actual map without pulling it apart,
+00:15:07,543 --> 00:15:11,068
+visualization from the climate simulation that I showed you. If you
 
 211
-00:24:27,030 --> 00:24:33,550
-and a cartographer that slightly distorts the map in this case to have space to embed the glyphs.
+00:15:11,568 --> 00:15:13,591
+ever want to show this to someone and sell this to someone, say, okay,
 
 212
-00:24:34,390 --> 00:24:44,340
-So, so they have made this, uh, Trade off between, I guess, a less expressive map.
+00:15:13,655 --> 00:15:16,794
+you know, yes, I know you want me to do a 3D visualization, but how
 
 213
-00:24:46,220 --> 00:24:55,780
-The map. The underlying data context is not showing as truthfully as it could be shown, but that improves the effectiveness,
+00:15:16,826 --> 00:15:20,725
+about this? Right? And then they can kind of see that
 
 214
-00:24:56,780 --> 00:25:02,740
-the usefulness of the map, because now the glyphs can be read off better because they do no longer overlap.
+00:15:20,951 --> 00:15:24,483
+this might also be a good option. All right. Questions?
 
 215
-00:25:04,460 --> 00:25:08,020
-Yeah. So again, yeah, you cannot have it both ways.
+00:15:24,532 --> 00:15:24,696
+Yeah.
 
 216
-00:25:08,980 --> 00:25:17,700
-Do you want something that is useful or do you want something that is truthful. Effectiveness for an overview task.
+00:15:39,026 --> 00:15:41,653
+That's 3D. Yeah, yeah, yeah, yeah.
 
 217
-00:25:18,180 --> 00:25:28,780
-Yes. Yeah. So we see this uh, but uh, the sides of a polygon are not really pre attentive cuz it's really something where you have to count.
+00:15:42,374 --> 00:15:45,915
+So I mean, that again, then we get into the realm that
 
 218
-00:25:29,340 --> 00:25:40,540
-It's not something that jumps the eye. Yeah. Uh, and uh yes, that is of course the big issue here that we have the, um.
+00:15:46,415 --> 00:15:50,113
+was already mentioned here. You might be able to click on, on a, uh,
 
 219
-00:25:42,020 --> 00:25:45,180
-The size just reflects the population count, right?
+00:15:50,946 --> 00:15:53,526
+on a story and then it kind of slides out to the side and you
 
 220
-00:25:45,340 --> 00:25:53,780
-So you have, uh, uh, Texas, for example. Also the big if you look back at the where is the can I give me.
+00:15:54,026 --> 00:15:56,970
+have a way to actually look at it at detail or something like this,
 
 221
-00:25:54,940 --> 00:26:00,100
-Yeah. Here. California. Right. So so you have these states where there is a lot of people living and you see immediately.
+00:15:57,034 --> 00:16:01,301
+right? So we can then talk
 
 222
-00:26:00,500 --> 00:26:03,860
-Well, this is also where the big polygons are. Oh wonder I why.
+00:16:01,801 --> 00:16:05,841
+additional measures. Yeah, that also of course depends on how many
 
 223
-00:26:04,140 --> 00:26:08,260
-Oh this. So it doesn't really, uh,
+00:16:05,937 --> 00:16:09,772
+of these bad spots you have, right? So if it's only
 
 224
-00:26:09,380 --> 00:26:17,380
-help much then as we discussed remove the total investment altogether because
+00:16:09,804 --> 00:16:13,029
+very small spots and they are very sparse,
 
 225
-00:26:17,740 --> 00:26:20,940
-it's meaningless and then map the average investment on the size instead.
+00:16:13,398 --> 00:16:16,719
+then it should probably work. Also, it seemed that the spots
 
 226
-00:26:22,140 --> 00:26:27,980
-Yeah. Appropriateness. Um, I think it is the, the general chart type is appropriate.
+00:16:17,329 --> 00:16:21,051
+are relatively similar from one story to the next, so they're always
 
 227
-00:26:31,020 --> 00:26:39,490
-Without mapping this onto an actual map, it will be very hard to perceive these spatial distributions that we talked about, right.
+00:16:21,551 --> 00:16:25,084
+in the far corners, etc. So I think
 
 228
-00:26:40,010 --> 00:26:44,930
-East coast versus West Coast, etc.. So so these come out quite nicely.
+00:16:25,584 --> 00:16:28,944
+it could still work. But yeah, and it's a 3D model,
 
 229
-00:26:45,570 --> 00:26:48,930
-Yeah. So so there is nothing that to really say about this.
+00:16:28,960 --> 00:16:31,350
+right? So you can easily zoom in, you can fly in,
 
 230
-00:26:49,290 --> 00:26:52,970
-And I also don't really have I just have the source of the image in case you're interested.
+00:16:31,609 --> 00:16:34,127
+etc. So yeah, good.
 
 231
-00:26:54,090 --> 00:27:07,450
-Um, but uh, yeah, there's a question. Yes. They chose to do that, uh, and have a legend.
+00:16:35,500 --> 00:16:39,665
+Next one. And that is
 
 232
-00:27:08,170 --> 00:27:14,930
-I also instead, I mean, each state has in it a two letter abbreviation that I would have used that would not,
+00:16:40,410 --> 00:16:43,759
+Educational Investment Map. Let me make this a little larger.
 
 233
-00:27:15,650 --> 00:27:18,890
-you know, take up more space than the two numbers. Uh, yeah.
+00:16:46,246 --> 00:16:49,668
+So what you see here is the different states in the US.
 
 234
-00:27:19,330 --> 00:27:21,730
-So that's that's definitely something to improve here. Yeah.
+00:16:50,362 --> 00:16:54,529
+And we have talking about multivariate data. We have 3
 
 235
-00:27:22,050 --> 00:27:28,730
-I wouldn't say it's a, a huge blunder, but it's also not as as good as it could ideally be.
+00:16:54,545 --> 00:16:58,344
+attributes encoded. The more total
 
 236
-00:27:29,010 --> 00:27:33,490
-Yeah. So direct labeling is always better as having to look up numbers in some legend.
+00:16:58,844 --> 00:17:02,305
+investment into the education, that's how
 
 237
-00:27:34,170 --> 00:27:38,960
-Yeah. Two states are missing.
+00:17:02,467 --> 00:17:06,398
+large the polygon is. The higher the ratio
 
 238
-00:27:39,600 --> 00:27:42,800
-Uh, you mean Alaska and Hawaii? Uh, not necessarily.
+00:17:06,431 --> 00:17:09,731
+of private investment over public investment,
 
 239
-00:27:43,680 --> 00:27:51,120
-So I don't have the figure caption, but if it says continental US, uh, then that's usually what they mean.
+00:17:10,680 --> 00:17:13,847
+that is the redder the portion, the polygon is, right?
 
 240
-00:27:51,400 --> 00:27:57,000
-So that's, uh. Yeah. I don't have the background of this of this visualization.
+00:17:14,267 --> 00:17:17,516
+So that makes a lot of sense. You see here on
 
 241
-00:27:57,680 --> 00:28:02,000
-I think also it what they this paper was not so much about the data.
+00:17:17,564 --> 00:17:21,917
+the East Coast, you have the Ivy League colleges, right, which have
 
 242
-00:28:02,320 --> 00:28:09,000
-It was about introducing these kind of glyphs they thought is useful, which I, I don't think so.
+00:17:21,966 --> 00:17:26,163
+a lot of private funding going
 
 243
-00:28:10,560 --> 00:28:14,280
-Yeah. Good. All right then, thank you for today.
+00:17:26,195 --> 00:17:29,445
+into them. So you can kind of see these, these trends in here.
 
 244
-00:28:15,440 --> 00:28:20,720
-Uh, I'll be at the office later if you come by. If I'm not in the office, I have to go quickly down to it.
+00:17:30,140 --> 00:17:34,375
+And then they have the more average investment in each student,
 
 245
-00:28:21,000 --> 00:28:24,000
-Support. Uh, just wait in front of my door. I'll be back. Yeah.
+00:17:34,786 --> 00:17:37,136
+the more sides the polygon has.
 
 246
-00:28:24,480 --> 00:28:31,360
-And, uh, otherwise, we'll see each other on Wednesday. Remember around about 15 minutes later this Wednesday for the Ta session?
+00:17:40,432 --> 00:17:43,726
+And that's it. So talking about glyphs and talking about
 
 247
-00:28:31,960 --> 00:28:34,080
-Thank you very much. Have a nice day. Bye bye.
+00:17:44,226 --> 00:17:47,760
+multivariate, yeah, this is quite apropos here. So I give you
+
+248
+00:17:48,772 --> 00:17:51,771
+4 minutes to discuss this with your neighbor,
+
+249
+00:17:52,485 --> 00:17:56,283
+and then we collect our thoughts starting
+
+250
+00:17:56,316 --> 00:18:01,142
+now. Okay, then let's collect
+
+251
+00:18:01,642 --> 00:18:05,501
+our ideas. So I've already talked about the chart type. It's a map
+
+252
+00:18:06,001 --> 00:18:09,459
+with embedded glyphs, etc., etc. Let's jump right into it.
+
+253
+00:18:09,621 --> 00:18:13,095
+So what is the one thing that sinks
+
+254
+00:18:13,595 --> 00:18:13,645
+the boat here?
+
+255
+00:18:19,349 --> 00:18:20,742
+What makes this chart garbage,
+
+256
+00:18:27,353 --> 00:18:28,426
+for lack of a better word?
+
+257
+00:18:31,559 --> 00:18:35,262
+And again, there are multiple issues. The question is,
+
+258
+00:18:35,327 --> 00:18:39,133
+which one do you think is the most problematic
+
+259
+00:18:39,633 --> 00:18:41,255
+one? Yeah,
+
+260
+00:18:46,176 --> 00:18:46,402
+yeah,
+
+261
+00:18:54,624 --> 00:18:58,302
+that's— I mean, you can still have also a discretized color scale to
+
+262
+00:18:58,335 --> 00:19:02,449
+make the lookup or inverse lookup easier.
+
+263
+00:19:03,249 --> 00:19:07,883
+That's by itself not Not
+
+264
+00:19:08,383 --> 00:19:11,374
+a big issue, at least. I haven't even listed it. Yeah?
+
+265
+00:19:11,712 --> 00:19:11,969
+Yeah.
+
+266
+00:19:32,089 --> 00:19:36,296
+Okay, but that's, that's still not nailing
+
+267
+00:19:36,329 --> 00:19:36,394
+it.
+
+268
+00:19:40,669 --> 00:19:44,591
+Yes, thank you very much. So first of all, the total investment
+
+269
+00:19:46,713 --> 00:19:50,318
+is mapped onto the polygon radius. Yeah,
+
+270
+00:19:50,480 --> 00:19:53,898
+there's already 2 issues with that. Yeah, the first one
+
+271
+00:19:54,027 --> 00:19:56,187
+is total investment doesn't tell me anything.
+
+272
+00:19:57,350 --> 00:20:00,491
+Yeah, if you recall the image,
+
+273
+00:20:00,668 --> 00:20:04,660
+the XKCD that I showed you, right? I could map, what was
+
+274
+00:20:04,756 --> 00:20:08,075
+it, the subscribers to furry pornography or what had they there,
+
+275
+00:20:08,155 --> 00:20:11,907
+right? And it would give me the same sizes because it is just the
+
+276
+00:20:12,407 --> 00:20:15,514
+more people I have, the more also the,
+
+277
+00:20:15,739 --> 00:20:19,635
+I guess, proportion of, I don't know, dog owners or anything,
+
+278
+00:20:19,907 --> 00:20:23,322
+right? So that doesn't help me with anything.
+
+279
+00:20:23,755 --> 00:20:27,507
+Yeah, that's completely— and then the second one is,
+
+280
+00:20:27,924 --> 00:20:30,937
+you see here, polygon radius.
+
+281
+00:20:31,546 --> 00:20:35,167
+So they are mapping onto the radius and not onto the actual
+
+282
+00:20:35,295 --> 00:20:39,157
+area. And that, yeah, we already discussed
+
+283
+00:20:39,657 --> 00:20:43,099
+that briefly, uh, incurs a problem because, uh,
+
+284
+00:20:43,868 --> 00:20:47,634
+yeah, the larger the radius, the, the area doesn't scale linearly with
+
+285
+00:20:48,134 --> 00:20:52,025
+the radius. Yeah, so the area will appear larger.
+
+286
+00:20:53,483 --> 00:20:55,053
+So that's, that's the big issue.
+
+287
+00:20:57,442 --> 00:21:01,621
+And then you were on to something with these polygon sides,
+
+288
+00:21:01,896 --> 00:21:05,720
+but still not entirely there. What is the issue with this
+
+289
+00:21:06,670 --> 00:21:09,664
+polygon mapping here?
+
+290
+00:21:15,644 --> 00:21:19,655
+Yeah. Yes. So, so the idea is they are not perceptually
+
+291
+00:21:19,703 --> 00:21:24,244
+equidistant. A delta of 1 going from a triangle
+
+292
+00:21:25,390 --> 00:21:28,942
+to a square is a huge difference. I can clearly
+
+293
+00:21:29,442 --> 00:21:33,310
+see the difference. Going from a polygon with 17 sides
+
+294
+00:21:33,342 --> 00:21:36,804
+to a polygon with 18 sides is barely indistinguishable from each other.
+
+295
+00:21:37,871 --> 00:21:41,146
+So, this scale is not perceptually equidistant.
+
+296
+00:21:44,110 --> 00:21:46,382
+Yeah, what's the fix?
+
+297
+00:21:47,503 --> 00:21:51,200
+And it's actually an easy fix in this case. Anyone?
+
+298
+00:22:03,829 --> 00:22:06,228
+Well, since the mapping on size is bogus anyway,
+
+299
+00:22:07,650 --> 00:22:11,061
+yeah, we don't need to show the total number of investment. Yeah,
+
+300
+00:22:12,047 --> 00:22:16,116
+so we just remove that from the chart and
+
+301
+00:22:16,616 --> 00:22:20,411
+take the average investment in each student and put
+
+302
+00:22:20,911 --> 00:22:24,210
+that into the size if that's what we wanted. Yeah, then we have the
+
+303
+00:22:24,356 --> 00:22:28,534
+average investment into students on size, and then we have the color for
+
+304
+00:22:28,582 --> 00:22:31,497
+the ratio of private versus public investment.
+
+305
+00:22:32,144 --> 00:22:35,948
+Good enough. Yeah, because that other— the total investment is just
+
+306
+00:22:36,448 --> 00:22:37,777
+a distractor that doesn't tell us anything.
+
+307
+00:22:39,523 --> 00:22:42,814
+So let's see I have that in a more, I guess,
+
+308
+00:22:43,836 --> 00:22:47,740
+coherent fashion in here. So chart type,
+
+309
+00:22:47,967 --> 00:22:51,433
+map with embedded glyphs, data task. We can
+
+310
+00:22:51,611 --> 00:22:54,917
+argue it could be an overview task. Yeah, we have used
+
+311
+00:22:55,417 --> 00:22:58,153
+it as an overview task to say, okay, it kind of makes sense, right?
+
+312
+00:22:58,217 --> 00:23:01,744
+We have the Ivy League colleges here, etc. Could also be an
+
+313
+00:23:01,858 --> 00:23:05,908
+inverse lookup task to say, okay, can I find places where there is
+
+314
+00:23:06,022 --> 00:23:10,017
+a I don't know, a high overall investment
+
+315
+00:23:10,179 --> 00:23:12,047
+into each student, etc.
+
+316
+00:23:13,497 --> 00:23:15,883
+Expressiveness— this is where it starts to get iffy.
+
+317
+00:23:16,466 --> 00:23:19,952
+Yes, so what they have done is they have put
+
+318
+00:23:20,452 --> 00:23:22,579
+the quantitative data onto magnitude channels.
+
+319
+00:23:24,257 --> 00:23:25,920
+So size is a magnitude channel.
+
+320
+00:23:28,340 --> 00:23:32,062
+The, I guess, darkness of the color
+
+321
+00:23:32,078 --> 00:23:35,820
+here is a magnitude channel. The number of
+
+322
+00:23:35,852 --> 00:23:38,691
+polygon sides is in principle a magnitude channel.
+
+323
+00:23:40,749 --> 00:23:45,139
+But well, here we have this issue. I actually
+
+324
+00:23:45,639 --> 00:23:49,206
+listed it. I'm not sure, uh, I wasn't sure anymore
+
+325
+00:23:49,351 --> 00:23:51,140
+I did, so good catch there.
+
+326
+00:23:52,558 --> 00:23:56,136
+Um, and here, perceptual equidistance, right?
+
+327
+00:23:56,200 --> 00:23:59,506
+So if we take the difference between these
+
+328
+00:23:59,604 --> 00:24:03,081
+2 and these 2 Easy to spot.
+
+329
+00:24:04,841 --> 00:24:08,183
+And then there is a trade-off, right? So what they have
+
+330
+00:24:08,296 --> 00:24:12,163
+done here, if you look closely, is they have slightly pulled
+
+331
+00:24:12,663 --> 00:24:16,406
+apart the states to get more space to actually embed
+
+332
+00:24:16,582 --> 00:24:20,906
+the glyphs into them. Yeah, so this is somewhere in between
+
+333
+00:24:21,404 --> 00:24:25,359
+a choropleth map, which would be kind of the actual
+
+334
+00:24:25,859 --> 00:24:29,536
+map without pulling it apart, and a cartogram that slightly
+
+335
+00:24:29,568 --> 00:24:33,024
+distorts the map, in this case to have space
+
+336
+00:24:33,524 --> 00:24:38,287
+to embed the glyphs. Yeah, so, so they have made this trade-off
+
+337
+00:24:38,351 --> 00:24:42,753
+between, I guess, a less
+
+338
+00:24:43,301 --> 00:24:46,663
+expressive map. Yeah, the map,
+
+339
+00:24:46,760 --> 00:24:50,529
+the underlying data context, is not showing as truthfully
+
+340
+00:24:50,707 --> 00:24:54,285
+as it could be shown, but That
+
+341
+00:24:54,349 --> 00:24:57,886
+improves the effectiveness, the usefulness of the
+
+342
+00:24:58,386 --> 00:25:02,213
+map, because now the glyphs can be read off better because they do
+
+343
+00:25:02,229 --> 00:25:05,295
+no longer overlap. Yeah, so again,
+
+344
+00:25:06,527 --> 00:25:10,588
+yeah, you cannot have it both ways. Do you want something that is useful,
+
+345
+00:25:10,703 --> 00:25:12,094
+or do you want something that is truthful?
+
+346
+00:25:15,382 --> 00:25:18,498
+Effectiveness for an overview task, yes.
+
+347
+00:25:18,792 --> 00:25:20,717
+Yeah, so we see this.
+
+348
+00:25:22,228 --> 00:25:25,891
+But the sides of a polygon are
+
+349
+00:25:26,391 --> 00:25:29,845
+not really pre-attentive cues. It's really something where you have to count. It's not
+
+350
+00:25:30,345 --> 00:25:32,468
+something that jumps the eye. Yeah.
+
+351
+00:25:34,862 --> 00:25:38,518
+And yes, that is of course the big issue here that
+
+352
+00:25:39,003 --> 00:25:43,490
+we have. The size just
+
+353
+00:25:43,990 --> 00:25:47,862
+reflects the population count, right? So you have Texas,
+
+354
+00:25:47,974 --> 00:25:53,283
+for example, also the big— if you look back at the— where is the— can
+
+355
+00:25:53,783 --> 00:25:57,376
+I give me— yeah, here, California, right? So, so you
+
+356
+00:25:57,876 --> 00:26:00,526
+have these states where there's a lot of people living, and you see immediately,
+
+357
+00:26:00,558 --> 00:26:04,048
+well, this is also where the big polygons are. Oh, wonder why.
+
+358
+00:26:06,366 --> 00:26:10,032
+So, doesn't really help much.
+
+359
+00:26:12,700 --> 00:26:16,533
+Then, as we discussed, remove the total investment
+
+360
+00:26:16,939 --> 00:26:20,740
+altogether because it's meaningless, and then map the average investment on the
+
+361
+00:26:21,240 --> 00:26:23,847
+size instead. Yeah, appropriateness.
+
+362
+00:26:25,200 --> 00:26:28,565
+I think it is that the general chart type is appropriate.
+
+363
+00:26:31,222 --> 00:26:34,565
+Without mapping this onto an actual map,
+
+364
+00:26:35,017 --> 00:26:38,973
+it will be very hard to perceive these spatial distributions that we
+
+365
+00:26:39,473 --> 00:26:43,811
+talked about, right? East Coast versus West Coast, etc. So, so These
+
+366
+00:26:43,940 --> 00:26:47,958
+come out quite nicely. Yeah, so, so there's nothing to really
+
+367
+00:26:48,491 --> 00:26:52,025
+say about this. And I also don't really have— I just have the source
+
+368
+00:26:52,525 --> 00:26:55,973
+of the image in case you're interested. Um, but, uh, yeah,
+
+369
+00:26:56,294 --> 00:26:57,083
+there's a question. Yes.
+
+370
+00:27:01,731 --> 00:27:05,094
+Oh, they chose
+
+371
+00:27:05,127 --> 00:27:07,778
+to do that, uh, and have a legend.
+
+372
+00:27:08,748 --> 00:27:12,611
+I also instead— I mean, each state has a 2-letter abbreviation that
+
+373
+00:27:13,111 --> 00:27:17,012
+I would have used that would not, you know, take up more space
+
+374
+00:27:17,125 --> 00:27:21,087
+than the 2 numbers. Uh, yeah, so that's, that's definitely something to
+
+375
+00:27:21,587 --> 00:27:25,382
+improve here. Yeah, I wouldn't say it's a huge blunder,
+
+376
+00:27:25,607 --> 00:27:28,964
+but it's also not as, as good as it could ideally be.
+
+377
+00:27:29,045 --> 00:27:32,740
+Yeah, so direct labeling is always better than having to look up
+
+378
+00:27:32,756 --> 00:27:33,865
+numbers in some legend.
+
+379
+00:27:38,463 --> 00:27:42,194
+Yeah, 2 states are missing. Uh, you mean Alaska and Hawaii? Uh,
+
+380
+00:27:42,514 --> 00:27:46,187
+not necessarily. So I don't have the figure caption, but if it
+
+381
+00:27:46,687 --> 00:27:50,742
+says continental US, uh, then that's usually
+
+382
+00:27:50,774 --> 00:27:54,671
+what they mean. So that's, um, yeah, I don't
+
+383
+00:27:54,687 --> 00:27:58,552
+have the background of this, of this visualization. I think also
+
+384
+00:27:59,052 --> 00:28:03,026
+it— what they— this paper was not so much about the data, it was about
+
+385
+00:28:03,058 --> 00:28:06,891
+introducing these kind of glyphs they thought is useful.
+
+386
+00:28:07,532 --> 00:28:09,071
+Which I, I don't think so.
+
+387
+00:28:09,135 --> 00:28:11,989
+Yeah, good.
+
+388
+00:28:12,646 --> 00:28:16,188
+All right then, thank you for today. Uh, I'll be at
+
+389
+00:28:16,688 --> 00:28:19,443
+the office later if you come by. If I'm not in the office, I have
+
+390
+00:28:19,475 --> 00:28:22,665
+to go quickly down to IT support. Uh, just wait in
+
+391
+00:28:23,165 --> 00:28:26,656
+front of my door, I'll be back. Yeah, and otherwise we'll see each other
+
+392
+00:28:26,672 --> 00:28:30,231
+on Wednesday. Remember, round about 15 minutes later this
+
+393
+00:28:30,279 --> 00:28:33,420
+Wednesday for the TA session. Thank you very much, have a nice
 
