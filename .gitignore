@@ -7,3 +7,4 @@
 vids/.env
 vids/audio/
 __pycache__/
+docs/*.pdf
