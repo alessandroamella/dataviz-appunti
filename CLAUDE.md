@@ -9,7 +9,7 @@ This repo **is** the Obsidian vault (its `.obsidian/` config sits at the repo ro
 - `appunti/assets/` — **the single place for every image embedded in a note**. Flat, no subfolders. Naming is `lectureNN-pPPP.png` where `PPP` is the **page number in `docs/lectureNN.pdf`** (e.g. `lecture02-p046.png` = p. 46 of `docs/lecture02.pdf`), plus hand-named figures for crops/variants (`lecture02-gestalt-example-041.png` — descriptive slug + page number).
 - `docs/` — **the main source material**: the lecturer's slide decks, one per lecture, `lectureNN.pdf`. These are big (40–70 MB each, image-heavy slides).
 - `vids/` — the recordings and their transcripts, both named after the *session*, not the date:
-  - `vids/videos/` — the downloaded recordings, `lectureNN.mp4` / `tasessionNN.mp4`. A session split across several recordings gets a `_MM` suffix (`lecture03_01.mp4`, `lecture03_02.mp4`, `lecture03_03.mp4`) — so **one lecture can be several files**, check for all of them. These are huge (100 MB – 1.2 GB each) and tracked with git LFS.
+  - `vids/videos/` — the downloaded recordings, `lectureNN.mp4` / `tasessionNN.mp4`. A session split across several recordings gets a `_MM` suffix (`lecture03_01.mp4`, `lecture03_02.mp4`, `lecture03_03.mp4`) — so **one lecture can be several files**, check for all of them. These are huge (100 MB – 2.4 GB each) and gitignored.
   - `vids/subs/` — one `.srt` per recording, same basename (`lecture03_01.srt` ↔ `lecture03_01.mp4`). Plain text, not LFS.
 
   There are no dates and no `.json` sidecars in this layout: matching is by **session number**, and timestamp links point at the local file (see below).
@@ -18,7 +18,7 @@ This repo **is** the Obsidian vault (its `.obsidian/` config sits at the repo ro
 
 Notes live in `appunti/` and images in `appunti/assets/`, but images are embedded as **bare wikilinks** (`![[lecture02-p046.png]]`) — Obsidian resolves them by filename anywhere in the vault, so no path prefix is used. Keep it that way.
 
-Everything under `docs/`, `appunti/assets/` and `vids/videos/` is tracked with **git LFS** (see `.gitattributes`) — the decks, every embedded image and every recording. The `.srt` files in `vids/subs/` stay as normal text, so they diff and grep like anything else. Drop new PDFs/PNGs/MP4s in those folders and they go to LFS automatically; no extra step needed.
+Everything under `docs/` and `appunti/assets/` is tracked with **git LFS** (see `.gitattributes`), except new `docs/*.pdf`, which are gitignored. The recordings in `vids/videos/` are **gitignored** (too big for GitHub LFS) and exist only on disk: never delete them. The `.srt` files in `vids/subs/` stay as normal text, so they diff and grep like anything else. New images go to LFS automatically; no extra step needed.
 
 The user will keep dropping new PDFs into `docs/` and new recordings + transcripts into `vids/`, and ask for notes to be written or extended in `appunti/`.
 

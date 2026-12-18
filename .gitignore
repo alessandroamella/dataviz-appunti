@@ -3,6 +3,9 @@
 .obsidian/plugins/mcp-tools-istefox/embeddings/
 .DS_Store
 
+# recordings: too big for GitHub LFS, kept only on disk (re-download from Panopto)
+vids/videos/
+
 # get_subs.py: secrets and re-encoded audio
 vids/.env
 vids/audio/

@@ -36,14 +36,14 @@ Images are embedded as **bare wikilinks** — `![[lecture02-p046.png]]` — with
 
 ### Git LFS
 
-`docs/**`, `appunti/assets/**` and `vids/videos/**` are tracked with [Git LFS](https://git-lfs.com) (see `.gitattributes`). Install it before cloning:
+`docs/**` and `appunti/assets/**` are tracked with [Git LFS](https://git-lfs.com) (see `.gitattributes`). Install it before cloning:
 
 ```sh
 git lfs install
 git clone <repo-url>
 ```
 
-New PDFs, PNGs and MP4s dropped into those folders go to LFS automatically. The `.srt` files in `vids/subs/` are plain text and stay out of LFS.
+New files dropped into those folders go to LFS automatically, except `docs/*.pdf`, which is gitignored. The recordings in `vids/videos/` are gitignored too (too big for GitHub LFS): they live only on disk, re-download them from Panopto. The `.srt` files in `vids/subs/` are plain text and stay out of LFS.
 
 ## Course outline
 
