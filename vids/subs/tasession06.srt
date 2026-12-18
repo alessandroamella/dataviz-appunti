@@ -1,0 +1,4092 @@
+1
+00:00:00,070 --> 00:00:03,150
+All right, so finally,
+
+2
+00:00:04,580 --> 00:00:08,379
+thank you for your patience. Took a while to sort this out with
+
+3
+00:00:08,879 --> 00:00:11,910
+all the voting and everything that's going to happen later. So you recall,
+
+4
+00:00:12,620 --> 00:00:15,710
+Black Hat Visualization is our topic for today.
+
+5
+00:00:16,280 --> 00:00:19,790
+Before we dive into this, a quick public service announcement.
+
+6
+00:00:20,370 --> 00:00:24,580
+Up here you see 6 numbers. These are AUIDs.
+
+7
+00:00:25,820 --> 00:00:29,211
+If one of these AUID belongs to you, then you have
+
+8
+00:00:29,711 --> 00:00:30,520
+not signed up for the exam yet.
+
+9
+00:00:33,500 --> 00:00:36,940
+So please make sure to grab one of the 6 remaining
+
+10
+00:00:37,100 --> 00:00:40,951
+exam slots if one of these AUID belongs
+
+11
+00:00:40,990 --> 00:00:44,430
+to you. Next week I'm going to write out names,
+
+12
+00:00:45,090 --> 00:00:48,832
+huh, because I really need to relay that information to
+
+13
+00:00:49,332 --> 00:00:52,465
+the exam office. I don't want to shame anyone or whatnot, right?
+
+14
+00:00:52,965 --> 00:00:56,320
+Things get under the bus. That's just the way it is sometimes, right?
+
+15
+00:00:56,710 --> 00:01:00,572
+But I need to have this settled rather sooner than later so
+
+16
+00:01:01,072 --> 00:01:04,421
+that I can send that assignment of each student to the
+
+17
+00:01:04,460 --> 00:01:06,480
+co-sensors to the exam office.
+
+18
+00:01:07,280 --> 00:01:11,140
+Yeah, if you are curious who's your co-sensor, you can already find the
+
+19
+00:01:11,160 --> 00:01:14,623
+co-sensors on the Brightspace under the
+
+20
+00:01:15,123 --> 00:01:18,440
+exam information. Yeah, I've updated this, so the co-sensors are settled now.
+
+21
+00:01:19,680 --> 00:01:22,730
+Just so that you know, in case you care. Yeah?
+
+22
+00:01:23,940 --> 00:01:27,703
+Good. So that was the first part of this. And I
+
+23
+00:01:28,203 --> 00:01:31,677
+hope that also for the recording, right, so everyone watching this later,
+
+24
+00:01:32,177 --> 00:01:34,521
+here, these are the numbers. If you watch this later, you're not in the room
+
+25
+00:01:35,021 --> 00:01:38,970
+today, yeah, please do your thing. You have
+
+26
+00:01:39,470 --> 00:01:42,710
+also received an email from me today as an additional reminder.
+
+27
+00:01:43,470 --> 00:01:47,120
+All right. So, black hat visualization. You have
+
+28
+00:01:47,620 --> 00:01:51,120
+made some wonderful entries. I think we have round about 20,
+
+29
+00:01:51,620 --> 00:01:54,840
+25 entries for today's competition.
+
+30
+00:01:55,240 --> 00:01:58,520
+You recall, you saw already a picture of these guys.
+
+31
+00:01:59,150 --> 00:02:02,754
+We have the Oreo-filled one, we have
+
+32
+00:02:03,254 --> 00:02:06,570
+the Hul Toffee Nut, and we have the Nutty
+
+33
+00:02:06,590 --> 00:02:10,707
+Choco Wafer, right? And we are going through the categories
+
+34
+00:02:11,207 --> 00:02:14,575
+in the following order. We start with the
+
+35
+00:02:15,075 --> 00:02:18,070
+wrongest, start counting mistakes.
+
+36
+00:02:19,020 --> 00:02:23,435
+Once we have determined the winner there, then we go into
+
+37
+00:02:23,935 --> 00:02:27,300
+the, I think, the most unethical, and at the end,
+
+38
+00:02:27,800 --> 00:02:31,744
+for the laughs, we have the ugliest. And then for even more laughs,
+
+39
+00:02:32,244 --> 00:02:36,070
+I have brought the winners from the previous years so that you can have
+
+40
+00:02:36,940 --> 00:02:38,790
+a chance to see what they have submitted.
+
+41
+00:02:40,320 --> 00:02:42,890
+Good. So let's get started.
+
+42
+00:02:44,620 --> 00:02:48,010
+And this is the first
+
+43
+00:02:48,020 --> 00:02:51,190
+one, Group 3. Who's Group 3? Over there. All right.
+
+44
+00:02:51,860 --> 00:02:54,830
+So our job, except for the guys in Group 3,
+
+45
+00:02:55,330 --> 00:02:59,070
+is now to find out how many mistakes are
+
+46
+00:02:59,570 --> 00:03:00,670
+in this chart.
+
+47
+00:03:04,780 --> 00:03:07,500
+Let's do this here.
+
+48
+00:03:08,140 --> 00:03:09,560
+We have Group 3,
+
+49
+00:03:11,980 --> 00:03:15,710
+and the floor is open. Which mistakes can
+
+50
+00:03:16,210 --> 00:03:18,760
+you spot in this chart from Group 3?
+
+51
+00:03:21,150 --> 00:03:23,390
+Yes? They have reversed the y-axis.
+
+52
+00:03:24,520 --> 00:03:28,018
+They have reversed the y-axis, yes. So that's
+
+53
+00:03:28,518 --> 00:03:31,170
+a good one. What else can you see?
+
+54
+00:03:39,750 --> 00:03:43,730
+Yeah, I guess the area under the graph is also in the wrong order.
+
+55
+00:03:44,760 --> 00:03:48,520
+What do you mean by that? The area under the graph, the, the blue,
+
+56
+00:03:49,560 --> 00:03:50,890
+should be flipped as well.
+
+57
+00:03:57,210 --> 00:04:00,050
+So if it was from 0 to the line,
+
+58
+00:04:00,197 --> 00:04:03,551
+it should be from the top to the line. Yeah, but that's the reverse order
+
+59
+00:04:04,051 --> 00:04:07,820
+of the y-axis, right? Oh, you mean you want to color in
+
+60
+00:04:07,970 --> 00:04:11,332
+the top part? Yes. Yes. Okay. Yes. Okay,
+
+61
+00:04:11,832 --> 00:04:14,870
+I got you. Sorry, a little slow today. Yes.
+
+62
+00:04:16,860 --> 00:04:17,540
+What else?
+
+63
+00:04:33,240 --> 00:04:33,750
+Anything?
+
+64
+00:04:43,910 --> 00:04:45,590
+What about the cut y-axis?
+
+65
+00:04:47,250 --> 00:04:49,300
+Anyone having Second thoughts about that?
+
+66
+00:04:53,720 --> 00:04:56,873
+Is that a mistake or not, to have the y-axis capped in
+
+67
+00:04:57,373 --> 00:05:00,820
+this case? I don't think it's such an issue. Oh my God,
+
+68
+00:05:01,320 --> 00:05:05,010
+it's reversed. The y-axis is reversed. Yes, yeah, we already have that.
+
+69
+00:05:06,550 --> 00:05:09,710
+But it doesn't go from 0, so that's the
+
+70
+00:05:14,410 --> 00:05:18,840
+Because it's an area chart and not a line chart, so it actually wants
+
+71
+00:05:19,340 --> 00:05:22,850
+us to, you know, compare the height
+
+72
+00:05:23,350 --> 00:05:28,390
+of this. Yeah, like, is it— they
+
+73
+00:05:28,890 --> 00:05:32,584
+don't have— they have degrees centigrade there, right? Yeah, but that's— there's
+
+74
+00:05:32,610 --> 00:05:36,060
+nothing special about 0 centigrade. Think about it.
+
+75
+00:05:36,600 --> 00:05:46,460
+Okay, but absolute zero is not really concerned So,
+
+76
+00:05:46,670 --> 00:05:50,531
+but you have, of course, a good point there. I mean, the point
+
+77
+00:05:51,031 --> 00:05:54,575
+is arbitrary. So I guess in a physical
+
+78
+00:05:55,075 --> 00:05:58,321
+sense, saying it is twice as warm now than it was yesterday based
+
+79
+00:05:58,350 --> 00:06:00,460
+on a centigrade scale is, of course,
+
+80
+00:06:01,350 --> 00:06:05,470
+that doesn't make sense, right? But still, in a colloquial way,
+
+81
+00:06:05,970 --> 00:06:09,255
+right, I mean, that's how my mother would think about temperatures,
+
+82
+00:06:09,755 --> 00:06:13,940
+right? So half a point.
+
+83
+00:06:15,840 --> 00:06:16,410
+All right.
+
+84
+00:06:21,830 --> 00:06:25,511
+There is another— yeah, that's an issue, but the x-axis
+
+85
+00:06:26,011 --> 00:06:31,030
+is not— we don't know the specific number it's starting and ending because
+
+86
+00:06:31,054 --> 00:06:33,972
+it starts in 1850. Yeah,
+
+87
+00:06:34,472 --> 00:06:36,830
+that's, that's really just, yeah,
+
+88
+00:06:37,570 --> 00:06:40,799
+that's— I, I don't think— was that deliberate? I think that's
+
+89
+00:06:41,299 --> 00:06:43,430
+just what the charting software does, at least when I— yeah, yeah,
+
+90
+00:06:44,532 --> 00:06:48,071
+you can't really see the end here. Yeah, that's, what we
+
+91
+00:06:48,571 --> 00:06:52,510
+just discussed, that, that somehow these are missing, and, and that's a charting software
+
+92
+00:06:52,630 --> 00:06:54,950
+thing. That's not something that has been deliberately put in.
+
+93
+00:06:56,640 --> 00:07:01,860
+But what might be a deliberate issue here to,
+
+94
+00:07:04,740 --> 00:07:08,230
+distract from the fact that the
+
+95
+00:07:08,730 --> 00:07:10,980
+y-axis has been reserved— reversed?
+
+96
+00:07:12,850 --> 00:07:15,140
+Putting it on the right? No.
+
+97
+00:07:16,330 --> 00:07:19,500
+The color? No. The use of area in general? No.
+
+98
+00:07:20,890 --> 00:07:24,727
+Think back to, the chart. You've seen the canned version
+
+99
+00:07:25,227 --> 00:07:28,570
+of the chart critique for the Florida gandalf And there
+
+100
+00:07:29,070 --> 00:07:32,397
+was one improvement I made, or I talked about at the end
+
+101
+00:07:32,897 --> 00:07:36,620
+of that video, that would make it much clearer
+
+102
+00:07:36,690 --> 00:07:40,527
+that the y-axis is reversed than what they had done
+
+103
+00:07:45,340 --> 00:07:48,430
+Yes, exactly, the x-axis should then be moved
+
+104
+00:07:48,650 --> 00:07:52,250
+to the top so that it's clear that it's actually going in this
+
+105
+00:07:52,260 --> 00:07:55,732
+direction. Yeah, so I'm not sure whether
+
+106
+00:07:56,232 --> 00:07:59,343
+this was deliberate or not. It wasn't, but I'm still— it's, it's such
+
+107
+00:07:59,843 --> 00:08:01,900
+an important point that I'm willing to give you half a 1 for that,
+
+108
+00:08:02,490 --> 00:08:05,600
+because, that's really something that also you need to be able
+
+109
+00:08:06,100 --> 00:08:08,500
+to pick up on in, in the exam, for example. Yeah,
+
+110
+00:08:09,370 --> 00:08:13,180
+that, that here 2 things have been combined together:
+
+111
+00:08:13,430 --> 00:08:16,813
+the reversed axis plus then putting the x-axis on
+
+112
+00:08:17,313 --> 00:08:21,120
+the bottom to distract from the fact that it has been reversed. If the x-axis
+
+113
+00:08:21,620 --> 00:08:24,483
+had been at the top, it would be much clearer that it had been reversed,
+
+114
+00:08:24,530 --> 00:08:28,599
+and then it might actually even be considered a good choice
+
+115
+00:08:29,099 --> 00:08:32,830
+for the chart, as it was the case for this death toll in Iraq,
+
+116
+00:08:33,000 --> 00:08:35,890
+the other chart that I showed you in that video. Yeah?
+
+117
+00:08:37,200 --> 00:08:40,330
+So if you haven't seen that video yet, you definitely should, because you
+
+118
+00:08:40,830 --> 00:08:43,330
+are not up to speed on your lecture contents.
+
+119
+00:08:44,670 --> 00:08:47,990
+Good. Did we miss anything? So I'm counting 3 mistakes here.
+
+120
+00:08:48,340 --> 00:08:50,830
+No? Alrighty, good. Thank you very much.
+
+121
+00:08:54,770 --> 00:08:56,680
+Let's move on to group number 4.
+
+122
+00:08:58,630 --> 00:09:01,472
+Group number 4, where are you? Over there.
+
+123
+00:09:01,972 --> 00:09:05,390
+Alrighty. So everyone but
+
+124
+00:09:05,440 --> 00:09:08,970
+group number 4 can start looking at this chart
+
+125
+00:09:09,470 --> 00:09:11,850
+and tell me What's wrong with it?
+
+126
+00:09:12,860 --> 00:09:16,521
+Yes? It's not colorblind
+
+127
+00:09:21,180 --> 00:09:24,622
+But what would you mistake here? You would mistake this for a
+
+128
+00:09:25,122 --> 00:09:28,726
+year or this for temperature? Can't really happen, can it? I think it's
+
+129
+00:09:29,226 --> 00:09:29,510
+really an issue.
+
+130
+00:09:33,710 --> 00:09:37,550
+The scaling is off? Yes, and on the y-axis you mean?
+
+131
+00:09:38,090 --> 00:09:41,802
+Yeah, so something happened on the y-axis that is weird,
+
+132
+00:09:41,840 --> 00:09:44,580
+yeah, so scale. What else?
+
+133
+00:09:45,880 --> 00:09:47,720
+Misleading, this seems like it's about rainfall.
+
+134
+00:09:49,610 --> 00:09:53,460
+That's not a good representation of temperature at all.
+
+135
+00:09:54,420 --> 00:09:56,660
+All right, something about rain there.
+
+136
+00:09:57,570 --> 00:09:59,260
+Unclear which century,
+
+137
+00:10:02,200 --> 00:10:05,410
+10s, 19s, 20s. Yeah, could also be. I'm not sure how
+
+138
+00:10:05,420 --> 00:10:10,990
+far back did the data go until 1850.
+
+139
+00:10:13,220 --> 00:10:14,830
+Yeah, possibly,
+
+140
+00:10:16,860 --> 00:10:19,965
+possibly half a point, I guess. I mean, if I see this in
+
+141
+00:10:20,465 --> 00:10:24,310
+a newspaper, I would know these are the news about the 1800s, right? I mean,
+
+142
+00:10:24,810 --> 00:10:27,919
+if you are reading something, you would kind of know that this is what relates
+
+143
+00:10:27,990 --> 00:10:29,760
+to Current date.
+
+144
+00:10:32,910 --> 00:10:36,260
+Yeah, that's together with the rainfall, right? So what would you say?
+
+145
+00:10:37,580 --> 00:10:40,955
+There's no description of the y-axis, like what it is. We just have the
+
+146
+00:10:41,455 --> 00:10:44,820
+numbers. There is no unit. Yeah, absolutely.
+
+147
+00:10:46,380 --> 00:10:47,000
+What else?
+
+148
+00:10:53,450 --> 00:10:54,930
+It's reversed again. Yes.
+
+149
+00:10:55,970 --> 00:10:59,550
+Absolutely. So, yeah,
+
+150
+00:10:59,870 --> 00:11:03,946
+using the icons makes it look like it's colder than it actually
+
+151
+00:11:04,446 --> 00:11:08,450
+is. Because the icons— I
+
+152
+00:11:08,460 --> 00:11:12,030
+don't know, have you scaled the icons in any meaningful way?
+
+153
+00:11:12,530 --> 00:11:16,552
+I mean, I guess the rain clouds are getting larger. Is that a coincidence,
+
+154
+00:11:17,052 --> 00:11:20,050
+or is that just something that is there on purpose? Encode state.
+
+155
+00:11:22,100 --> 00:11:25,140
+You scaled it by the temperature. Yeah, yeah.
+
+156
+00:11:25,890 --> 00:11:28,310
+So that's of course— yeah,
+
+157
+00:11:28,930 --> 00:11:32,940
+so the higher the temperature, but that goes along with, I guess,
+
+158
+00:11:33,440 --> 00:11:35,670
+using the rain clouds at all to show temperature, right?
+
+159
+00:11:38,140 --> 00:11:38,360
+Yeah.
+
+160
+00:11:41,120 --> 00:11:42,140
+What else? Yeah.
+
+161
+00:11:46,580 --> 00:11:49,390
+It's one point per decade, right? Yeah, but if it's a line or if it's
+
+162
+00:11:49,530 --> 00:11:52,220
+an exact point on the coordinate system.
+
+163
+00:11:56,390 --> 00:12:00,260
+That's what you have when you put, I don't know,
+
+164
+00:12:00,640 --> 00:12:04,433
+little elephants there, you also don't know what's the exact point, right? Is that the—
+
+165
+00:12:04,933 --> 00:12:08,261
+if it's a point or if it's a bar. A bar? Oh,
+
+166
+00:12:08,761 --> 00:12:11,470
+because it starts from the— yeah, it's a bar chart because it's like where the
+
+167
+00:12:13,350 --> 00:12:14,230
+Okay,
+
+168
+00:12:20,900 --> 00:12:24,543
+okay, so but we definitely have this issue where we have
+
+169
+00:12:25,043 --> 00:12:28,560
+the scaling not just in height but also in width because these are
+
+170
+00:12:28,910 --> 00:12:32,080
+icons, right? So that's definitely an issue.
+
+171
+00:12:34,270 --> 00:12:37,760
+Yeah. But all of
+
+172
+00:12:37,840 --> 00:12:41,120
+the fonts are different, I think. Like, for all of these,
+
+173
+00:12:41,390 --> 00:12:44,641
+like, both of the axes and the title are all different fonts, I think.
+
+174
+00:12:45,480 --> 00:12:48,688
+So the title, yes. The axis, I'm not sure. Yeah,
+
+175
+00:12:49,188 --> 00:12:52,606
+I'm not sure either because it's definitely bolded at the x-axis
+
+176
+00:12:53,106 --> 00:12:56,890
+compared to the y-axis. Yeah, but it's also purpled, so what—
+
+177
+00:12:57,360 --> 00:13:01,160
+so it's— that would be an ugly thing, right? But anyway, the x-axis should
+
+178
+00:13:01,200 --> 00:13:05,569
+be on top of the week, whereas the y-axis Yeah,
+
+179
+00:13:06,069 --> 00:13:09,980
+yes, no, that's, that's, that should— yes, so that definitely goes together
+
+180
+00:13:10,480 --> 00:13:13,660
+with the— so that makes us 1, 2, 3, 4 here.
+
+181
+00:13:14,960 --> 00:13:15,100
+Yeah,
+
+182
+00:13:19,060 --> 00:13:23,381
+good. Group number 4, what did we miss, or did we catch
+
+183
+00:13:23,881 --> 00:13:24,779
+all your mistakes that you put in?
+
+184
+00:13:31,540 --> 00:13:33,950
+So not all of them were deliberate, you say?
+
+185
+00:13:35,660 --> 00:13:37,310
+Some were actual mistakes.
+
+186
+00:13:44,980 --> 00:13:47,764
+I don't know, what does the different shades of gray represent?
+
+187
+00:13:48,264 --> 00:13:51,950
+Anything? No. Good. So it's just random,
+
+188
+00:13:52,450 --> 00:13:56,033
+random data. Yeah. Good. The title being making like a
+
+189
+00:13:56,110 --> 00:13:59,500
+conclusion, isn't it something— a leading title? Yeah,
+
+190
+00:14:00,430 --> 00:14:04,205
+yeah, I mean, it's, it's,
+
+191
+00:14:04,210 --> 00:14:07,463
+it's unethical. Yeah, it's so, so that goes with the
+
+192
+00:14:07,963 --> 00:14:10,911
+ugly colors, they go in the ugly category. The, the misleading,
+
+193
+00:14:11,411 --> 00:14:14,774
+the, the, I guess, nudging title goes in the unethical. It's not
+
+194
+00:14:15,274 --> 00:14:17,480
+really a mistake, a chart mistake in that sense, right?
+
+195
+00:14:19,110 --> 00:14:22,970
+Where you say, okay, That can be. All right,
+
+196
+00:14:23,410 --> 00:14:26,940
+so 6. Thank you, group number 4.
+
+197
+00:14:30,370 --> 00:14:33,160
+And next one.
+
+198
+00:14:34,680 --> 00:14:38,520
+Yes, so that's group number 6. Who's group number 6?
+
+199
+00:14:39,690 --> 00:14:43,209
+Group number 6, anyone? Oh,
+
+200
+00:14:43,709 --> 00:14:47,570
+that's a shame. Ah, more chocolate for us, right?
+
+201
+00:14:48,100 --> 00:14:51,820
+Okay, let's appreciate this. Let's give group number 6 a
+
+202
+00:14:52,130 --> 00:14:55,800
+hand here. They certainly
+
+203
+00:14:55,840 --> 00:14:59,890
+put in the work, but then they didn't show up to collect their chocolate.
+
+204
+00:15:01,400 --> 00:15:04,706
+Group number 7. Group number
+
+205
+00:15:05,206 --> 00:15:09,391
+7. Where's group number 7? Alrighty. Group number
+
+206
+00:15:09,891 --> 00:15:10,100
+7.
+
+207
+00:15:13,660 --> 00:15:17,690
+So what can we find? Let's collect
+
+208
+00:15:18,060 --> 00:15:20,901
+stuff. What can't we find? Yeah,
+
+209
+00:15:21,401 --> 00:15:25,150
+that's the mistakes they haven't made. Let's count
+
+210
+00:15:25,650 --> 00:15:28,830
+those. Yeah. All right. What would you say? So the
+
+211
+00:15:29,260 --> 00:15:32,670
+temperature axis is reversed, but again, we have the x-axis on the bottom.
+
+212
+00:15:32,780 --> 00:15:37,276
+That's a big one. Yes. So reversed x-axis
+
+213
+00:15:37,776 --> 00:15:41,610
+at the bottom. What's with the y-axis?
+
+214
+00:15:41,840 --> 00:15:45,040
+You just go through the different aspects of the chart, right? And then,
+
+215
+00:15:46,070 --> 00:15:46,370
+yeah?
+
+216
+00:15:50,350 --> 00:15:53,709
+Yes, there is a perspective distortion, so there's a 3D
+
+217
+00:15:53,710 --> 00:15:55,600
+thing going on here, wonderful.
+
+218
+00:16:05,800 --> 00:16:09,460
+Yeah, is that like combining multiple graphs into
+
+219
+00:16:09,468 --> 00:16:11,810
+one? I have no idea,
+
+220
+00:16:13,200 --> 00:16:16,503
+right? So we
+
+221
+00:16:17,003 --> 00:16:20,343
+have a, we have a secondary axis without any meaning or label or
+
+222
+00:16:20,843 --> 00:16:22,220
+whatnot, so let's just give that a,
+
+223
+00:16:23,780 --> 00:16:26,090
+what do you mean by in, in terms of years?
+
+224
+00:16:26,640 --> 00:16:26,890
+Yeah.
+
+225
+00:16:31,410 --> 00:16:35,470
+But then when I look at the scale also on the x-axis,
+
+226
+00:16:35,501 --> 00:16:39,529
+it doesn't seem to be evenly scaled. Both axes aren't
+
+227
+00:16:40,029 --> 00:16:40,660
+evenly scaled, right?
+
+228
+00:16:43,370 --> 00:16:44,570
+It's wonderful.
+
+229
+00:16:51,450 --> 00:16:52,990
+What are you saying, A and yellow?
+
+230
+00:17:00,750 --> 00:17:04,104
+Yeah, no, neither. But it wasn't in
+
+231
+00:17:04,604 --> 00:17:06,470
+the data, right? That's just some random stuff they made up.
+
+232
+00:17:07,770 --> 00:17:11,029
+Unless, unless I'm, I'm not seeing it,
+
+233
+00:17:11,660 --> 00:17:13,790
+right? Yeah,
+
+234
+00:17:14,900 --> 00:17:18,490
+the colors for the temperatures are not like evenly scaled
+
+235
+00:17:18,600 --> 00:17:22,692
+as well. No, exactly. So, so, so we have different— we have crazy
+
+236
+00:17:23,192 --> 00:17:27,269
+bins here, crazy bin sizes, and And then of course we have this arbitrary
+
+237
+00:17:27,589 --> 00:17:30,539
+flip here from, I guess, warm colors into colder colors,
+
+238
+00:17:30,969 --> 00:17:34,649
+even though the temperatures actually go up in this
+
+239
+00:17:35,149 --> 00:17:38,799
+direction, right? So it— there is a lot going on. So there
+
+240
+00:17:39,299 --> 00:17:45,511
+are at least 2 mistakes for
+
+241
+00:17:46,011 --> 00:17:46,789
+the color scale down there.
+
+242
+00:17:50,059 --> 00:17:53,710
+What is there? The mean temperature is labeled with
+
+243
+00:17:54,230 --> 00:17:55,380
+like 15 decimals.
+
+244
+00:18:01,790 --> 00:18:03,780
+Oh, there, yes, yes,
+
+245
+00:18:05,910 --> 00:18:08,880
+yes, that's,
+
+246
+00:18:09,540 --> 00:18:12,800
+I don't know, is that a mistake? I mean, it's not pretty.
+
+247
+00:18:17,610 --> 00:18:21,140
+Half a point. All right, it's not really— I mean,
+
+248
+00:18:22,030 --> 00:18:25,312
+unless they fudge the numbers or anything so that they get 1,
+
+249
+00:18:25,320 --> 00:18:28,660
+2, 3, 4, 5, 6, 7, 8 or something as the decimals.
+
+250
+00:18:30,570 --> 00:18:33,380
+What would you say? The red line is the rolling average,
+
+251
+00:18:33,690 --> 00:18:37,430
+and it's— I think it's mapped on the right y-axis,
+
+252
+00:18:38,320 --> 00:18:42,390
+and then the bars is like the reverse But
+
+253
+00:18:42,820 --> 00:18:46,819
+on the left axis, but you cannot— there
+
+254
+00:18:46,900 --> 00:18:50,705
+should be like a— you should be able to see a connection
+
+255
+00:18:50,800 --> 00:18:54,730
+between the average and the individual year. But because
+
+256
+00:18:54,770 --> 00:18:58,520
+they're flipped and on the x-axis scaled
+
+257
+00:18:58,550 --> 00:19:02,240
+differently, you can't see any comparison
+
+258
+00:19:02,310 --> 00:19:05,990
+at all. I don't know. Yeah, so first of all, it's bars,
+
+259
+00:19:06,490 --> 00:19:10,258
+right? And we already talked about that temperatures aren't amounts
+
+260
+00:19:10,758 --> 00:19:14,500
+or quantities that stack up. So you should usually not show
+
+261
+00:19:14,990 --> 00:19:18,270
+temperatures as bars, right? Because if you have
+
+262
+00:19:18,310 --> 00:19:21,790
+10 centigrades and 20 centigrades together, they don't make 30 centigrades,
+
+263
+00:19:21,921 --> 00:19:25,000
+but they kind of average out, right? So that's,
+
+264
+00:19:25,420 --> 00:19:28,924
+that's the first representational issue. Then you have the, of course, the flipped
+
+265
+00:19:29,424 --> 00:19:32,440
+axis that makes the bars go from top to bottom,
+
+266
+00:19:32,880 --> 00:19:36,450
+and the other axis is not flipped with Yeah, and then you have the strange
+
+267
+00:19:36,680 --> 00:19:40,490
+trend line there at the end, the dashed line, which I don't know what that
+
+268
+00:19:40,600 --> 00:19:45,570
+does or why it only comes into view like mid-chart.
+
+269
+00:19:45,950 --> 00:19:49,130
+There's a secondary interval again. I don't know.
+
+270
+00:19:50,830 --> 00:19:55,810
+They've also labeled the red line, which I think is some kind of misguided
+
+271
+00:19:56,470 --> 00:19:59,129
+trend line, but they call it like central height junction.
+
+272
+00:20:03,940 --> 00:20:07,680
+Yeah, I don't know, it's not something. So we give another half
+
+273
+00:20:07,720 --> 00:20:11,432
+point for chart junk, and that leaves us then at
+
+274
+00:20:11,932 --> 00:20:15,310
+8. Do we see anyone see anything major?
+
+275
+00:20:17,050 --> 00:20:20,306
+Then let's ask the experts. So group number
+
+276
+00:20:20,806 --> 00:20:21,810
+4, what did we miss?
+
+277
+00:20:24,690 --> 00:20:28,380
+7, I'm sorry, yeah, group number 7. Sorry. Well, we added
+
+278
+00:20:28,450 --> 00:20:31,773
+this class label with the subway line and then
+
+279
+00:20:32,273 --> 00:20:35,420
+added some— Subway lines, that's supposed to be? Yeah, and then added some name stations.
+
+280
+00:20:42,930 --> 00:20:45,020
+Yeah, all right, yeah.
+
+281
+00:20:46,210 --> 00:20:49,828
+I did not really pick that up as a subway line, but— What
+
+282
+00:20:50,328 --> 00:20:52,940
+are the A intervals? Yeah? Yeah, we just added that.
+
+283
+00:20:53,670 --> 00:20:57,277
+Yeah, okay, well, that's not true. A large A because— so
+
+284
+00:20:57,777 --> 00:21:01,526
+we did a logarithmic scale, for the x-axis. That's why
+
+285
+00:21:02,026 --> 00:21:05,272
+1940 to 2013, it's log scaled.
+
+286
+00:21:05,772 --> 00:21:10,480
+Okay, yeah, yeah, yeah. And then we just added these shaded
+
+287
+00:21:10,840 --> 00:21:14,240
+A areas to make some false comparison between the 2
+
+288
+00:21:14,740 --> 00:21:17,760
+sides. Sounds good, sounds good.
+
+289
+00:21:18,010 --> 00:21:20,710
+I'm already at 9. For you.
+
+290
+00:21:22,380 --> 00:21:25,603
+So that's, that was 6, that was 3.
+
+291
+00:21:26,103 --> 00:21:29,430
+We are, next one is 12 then, right? Okay,
+
+292
+00:21:30,120 --> 00:21:33,910
+wonderful. Big hand for group number 7.
+
+293
+00:21:38,421 --> 00:21:41,720
+I have here group number 12. Who's group number 12? Over there.
+
+294
+00:21:43,070 --> 00:21:45,770
+Good. So what can we see for group number 12?
+
+295
+00:21:47,570 --> 00:21:50,997
+12. It doesn't look as if there were 12 mistakes in them,
+
+296
+00:21:51,497 --> 00:21:51,760
+but we'll see.
+
+297
+00:21:56,690 --> 00:21:58,040
+What's about the color scale?
+
+298
+00:22:02,090 --> 00:22:05,800
+Yeah, it's a magnitude. They use a magnitude channel for categorical data in the
+
+299
+00:22:05,860 --> 00:22:08,900
+color scale. Yes. Mm-hmm. What else?
+
+300
+00:22:12,560 --> 00:22:15,700
+No, for X, yeah, there are no tick marks on the X-axis.
+
+301
+00:22:17,420 --> 00:22:21,096
+The Y-axis starts at 5. Yeah, why isn't that
+
+302
+00:22:21,596 --> 00:22:24,440
+a problem? It can be misleading. No.
+
+303
+00:22:25,290 --> 00:22:28,808
+Temperature is not— As long as you don't make it an area
+
+304
+00:22:29,308 --> 00:22:32,318
+chart but a line chart, that's actually how it should be, right? So that's cutting
+
+305
+00:22:32,818 --> 00:22:34,200
+the axis is correct in this case.
+
+306
+00:22:36,570 --> 00:22:41,560
+Yeah? The x-axis is reversed, but the
+
+307
+00:22:42,060 --> 00:22:44,280
+label is— Yeah, we wouldn't know, right? Because,
+
+308
+00:22:44,950 --> 00:22:47,720
+yeah, from 18 to 50. Yeah. Yeah,
+
+309
+00:22:48,230 --> 00:22:51,400
+so you cannot see that. Yeah, yes, yeah.
+
+310
+00:22:51,990 --> 00:22:55,500
+So, but that's, that's a result of the other decision that they made of
+
+311
+00:22:56,000 --> 00:22:59,655
+having no tick marks, right? If they had tick marks that were individually
+
+312
+00:23:00,155 --> 00:23:02,920
+labeled, we would be able to actually see that the x-axis had been reversed.
+
+313
+00:23:03,210 --> 00:23:04,870
+Yeah, yeah,
+
+314
+00:23:09,340 --> 00:23:13,134
+yes. So, and that they don't have labels, we have already given a point for.
+
+315
+00:23:13,634 --> 00:23:16,600
+So this is kind of a follow-up mistake to just hide the other.
+
+316
+00:23:17,610 --> 00:23:19,030
+Yeah, yeah,
+
+317
+00:23:23,110 --> 00:23:26,175
+yes, we already have that. Yes, yes, yes, as a magnet, they used the magnitude
+
+318
+00:23:26,675 --> 00:23:29,318
+channel. Mm-hmm. Maybe no,
+
+319
+00:23:30,950 --> 00:23:34,560
+like no Celsius or Fahrenheit, no unit. No unit.
+
+320
+00:23:35,820 --> 00:23:39,350
+Yes, there is no unit there. Exactly.
+
+321
+00:23:39,615 --> 00:23:43,481
+I think this is not the data. That I don't know.
+
+322
+00:23:43,981 --> 00:23:49,048
+Is that the data? Yeah, I hope so. Otherwise you
+
+323
+00:23:49,548 --> 00:23:57,776
+disqualified yourself. Oh yeah, so What
+
+324
+00:23:58,276 --> 00:24:01,050
+did we miss? I think you've got about everything,
+
+325
+00:24:01,200 --> 00:24:04,999
+but you've got the x-axis wrong. So the reason you
+
+326
+00:24:05,499 --> 00:24:08,790
+don't have any checkmarks is because it's actually not ordered from 1850 to
+
+327
+00:24:09,081 --> 00:24:12,730
+2013. It's ordered by the year with the highest temperature.
+
+328
+00:24:14,000 --> 00:24:17,560
+I see, I see. So you have not just reversed it, but you
+
+329
+00:24:18,060 --> 00:24:20,580
+have actually made a sorting. So yes. Yes,
+
+330
+00:24:21,770 --> 00:24:24,989
+wonderful. Good, that's worth half
+
+331
+00:24:25,489 --> 00:24:29,260
+a point. Good, so that makes 3.5 for
+
+332
+00:24:29,760 --> 00:24:30,580
+you. Congratulations.
+
+333
+00:24:45,210 --> 00:24:48,819
+Not really. I mean, it's just rank
+
+334
+00:24:49,319 --> 00:24:52,782
+now, right? So you have the year with the highest temperature,
+
+335
+00:24:53,282 --> 00:24:56,190
+then the next is the next year with the next highest temperature, etc.,
+
+336
+00:24:56,210 --> 00:24:59,270
+right? So the x-axis is no longer the years,
+
+337
+00:24:59,740 --> 00:25:03,005
+but it's actually the rank. Yeah, so the
+
+338
+00:25:03,505 --> 00:25:03,830
+label is wrong.
+
+339
+00:25:06,980 --> 00:25:10,824
+Yeah, if you recall that chart that I showed you of Zipf's
+
+340
+00:25:11,324 --> 00:25:15,240
+Law in the last lecture where we ranked the words based
+
+341
+00:25:15,280 --> 00:25:18,869
+on the number of occurrences and their rank, of the first one
+
+342
+00:25:19,369 --> 00:25:23,011
+being the most frequent word, etc. That would be like a
+
+343
+00:25:23,511 --> 00:25:24,100
+similar chart like this.
+
+344
+00:25:27,090 --> 00:25:27,430
+Good?
+
+345
+00:25:30,110 --> 00:25:33,090
+This is— what is this here? Group 17.
+
+346
+00:25:34,650 --> 00:25:38,530
+So, another beauty. Who is Group 17?
+
+347
+00:25:40,440 --> 00:25:44,380
+Over there, all right, yes. I was wondering whether this is actually
+
+348
+00:25:44,420 --> 00:25:47,710
+for the ugliest or most prettiest,
+
+349
+00:25:48,950 --> 00:25:51,710
+but both, so we'll see.
+
+350
+00:25:53,290 --> 00:25:56,759
+Mistakes, what can
+
+351
+00:25:57,259 --> 00:26:00,510
+we see in here? Yeah? They have all different units, the temperature scales.
+
+352
+00:26:00,670 --> 00:26:03,280
+Yes, the temperature scales are all in different units.
+
+353
+00:26:03,780 --> 00:26:07,180
+Also different fonts. Different fonts, just for good measure.
+
+354
+00:26:07,640 --> 00:26:10,530
+It's not really a mistake, but it certainly makes it ugly.
+
+355
+00:26:18,900 --> 00:26:22,050
+Well, at least the— I mean, the units are different, right?
+
+356
+00:26:23,100 --> 00:26:27,877
+So, and actually they're not going down to absolute
+
+357
+00:26:28,377 --> 00:26:31,970
+zero, so that's not necessarily— I don't see the issue there.
+
+358
+00:26:35,630 --> 00:26:38,780
+Which chart are you looking at? Goes to absolute
+
+359
+00:26:39,050 --> 00:26:40,860
+zero. Goes to absolute zero?
+
+360
+00:26:45,410 --> 00:26:48,480
+Oh, the color scale goes to absolute zero. That's what you mean. I see.
+
+361
+00:26:54,940 --> 00:26:58,724
+Yeah, but then something is wrong here, right? I mean, we have some
+
+362
+00:26:59,224 --> 00:27:02,580
+really, really cold years than if this is 22 Kelvin.
+
+363
+00:27:05,440 --> 00:27:08,820
+Then something is up here. That can't be.
+
+364
+00:27:11,760 --> 00:27:15,287
+Yeah? It's definitely not colorblind safe.
+
+365
+00:27:15,787 --> 00:27:18,780
+So they use the rainbow color scale. It's not perceptually equidistant,
+
+366
+00:27:20,170 --> 00:27:24,357
+and it's not increasing luminance,
+
+367
+00:27:24,857 --> 00:27:28,110
+and this even you could say Luminance-wise, it's even a diverging color
+
+368
+00:27:28,610 --> 00:27:31,810
+scale, right? So if you turned that into grayscale, you would get
+
+369
+00:27:32,310 --> 00:27:35,350
+2 ends of gray for no good reason, right?
+
+370
+00:27:36,620 --> 00:27:40,030
+So that's almost worth another half point.
+
+371
+00:27:40,980 --> 00:27:44,790
+Some scales are more perceptually consistent than others.
+
+372
+00:27:44,970 --> 00:27:48,380
+Like the one from the lower right is more so than the one
+
+373
+00:27:48,492 --> 00:27:49,180
+from the top left.
+
+374
+00:27:53,100 --> 00:27:56,760
+But they are the same color scales, it's just that they have split—
+
+375
+00:27:57,260 --> 00:28:01,280
+the one has purple in there, I see. They have— yeah,
+
+376
+00:28:01,780 --> 00:28:04,961
+okay. And of course one has it flipped, right? So that you have the
+
+377
+00:28:05,461 --> 00:28:08,880
+red as the lowest temperatures and blue as the highest,
+
+378
+00:28:09,380 --> 00:28:13,030
+and all the others have it the other way around. So that's another really nice
+
+379
+00:28:13,250 --> 00:28:13,510
+touch.
+
+380
+00:28:17,740 --> 00:28:19,040
+Anything else we can see?
+
+381
+00:28:33,280 --> 00:28:36,090
+I don't see anything about the sky. What?
+
+382
+00:28:38,910 --> 00:28:40,970
+Oh, there. Okay, yeah.
+
+383
+00:28:41,920 --> 00:28:45,306
+I'm not sure, no idea. This, this, this was not in the data. I don't
+
+384
+00:28:45,806 --> 00:28:49,744
+know where that comes from. Look at the x-axis. Yeah, that's what
+
+385
+00:28:50,244 --> 00:28:53,926
+you were— but I'm sorry, I didn't want to. Yes, no,
+
+386
+00:28:54,426 --> 00:28:57,230
+the x-axis are completely out of chronological order.
+
+387
+00:28:57,710 --> 00:29:00,300
+Yeah, all right,
+
+388
+00:29:02,030 --> 00:29:02,670
+what did we miss?
+
+389
+00:29:06,260 --> 00:29:07,050
+Random.
+
+390
+00:29:17,870 --> 00:29:21,120
+So it's a, it's a, it's a bar chart. It's a bar chart and it's
+
+391
+00:29:21,230 --> 00:29:25,646
+like these oval shapes that go in width and height when
+
+392
+00:29:26,146 --> 00:29:29,720
+you scale them up, but you don't really see that. No, I don't see it.
+
+393
+00:29:29,950 --> 00:29:33,520
+Labeling on the y-axis is like not equally
+
+394
+00:29:33,950 --> 00:29:37,320
+distant, so sometimes there's big gaps, sometimes there's no big gaps.
+
+395
+00:29:37,520 --> 00:29:40,670
+Yeah, but it's also out of order, right? On the
+
+396
+00:29:42,440 --> 00:29:45,410
+x-axis it is, but on the y-axis it is a bit different. Ah yeah,
+
+397
+00:29:45,910 --> 00:29:49,027
+yeah, yeah, yeah, okay, y-axis is, yeah, see,
+
+398
+00:29:49,527 --> 00:29:52,854
+this is, all the different fonts make it really hard to spot these
+
+399
+00:29:53,354 --> 00:29:57,240
+little issues, yeah. You know, actually the color scale isn't labeled as temperature.
+
+400
+00:29:58,000 --> 00:30:00,850
+Yeah, the color scale doesn't say anything. Okay.
+
+401
+00:30:08,450 --> 00:30:10,980
+All right, so we totally fell for that. I don't know,
+
+402
+00:30:12,210 --> 00:30:15,828
+what can I say? Well done. Anything else that
+
+403
+00:30:16,328 --> 00:30:19,833
+I need? So I'm at 7 now. I don't know, like the
+
+404
+00:30:20,333 --> 00:30:23,020
+shapes that— I don't see any shapes. Where are shapes?
+
+405
+00:30:25,700 --> 00:30:29,437
+Oh, I see. So they're making them thicker as well
+
+406
+00:30:29,937 --> 00:30:34,370
+and thinner. Ah, okay, okay, yeah, that's with
+
+407
+00:30:34,870 --> 00:30:36,560
+the resolution. That's a good one, yeah.
+
+408
+00:30:40,470 --> 00:30:44,080
+Bars and cutoff axis, of course, yeah,
+
+409
+00:30:44,440 --> 00:30:48,530
+of course. And the background, is that just noise
+
+410
+00:30:48,710 --> 00:30:50,240
+or— That's just noise.
+
+411
+00:30:56,760 --> 00:30:59,948
+That's just thrown in. Good. So I'm now
+
+412
+00:31:00,448 --> 00:31:03,430
+at— we have another 9 here. Good.
+
+413
+00:31:04,550 --> 00:31:05,380
+Wonderful.
+
+414
+00:31:14,970 --> 00:31:15,900
+Group 18.
+
+415
+00:31:19,970 --> 00:31:23,230
+Who's Group 18? Where's Group 18?
+
+416
+00:31:25,950 --> 00:31:29,960
+Group 18 is not in the room. Well then,
+
+417
+00:31:30,390 --> 00:31:35,563
+let's appreciate theirs. Let's give Group 18 a hand and move
+
+418
+00:31:36,063 --> 00:31:39,880
+on to Group 25.
+
+419
+00:31:41,830 --> 00:31:45,441
+Yeah? You have something to say? Oh no, you are Group
+
+420
+00:31:45,941 --> 00:31:49,280
+25. Yeah, that's okay. Look at group 25.
+
+421
+00:31:51,590 --> 00:31:58,751
+So what
+
+422
+00:31:59,251 --> 00:31:59,440
+about that one?
+
+423
+00:32:06,390 --> 00:32:07,360
+Anyone? Yeah.
+
+424
+00:32:14,240 --> 00:32:16,010
+Yeah, yeah,
+
+425
+00:32:19,660 --> 00:32:22,655
+it's— yeah, okay, there could be a wedge kind of.
+
+426
+00:32:23,155 --> 00:32:26,410
+That's usually what you do to kind of have just a free— but sometimes for
+
+427
+00:32:26,910 --> 00:32:29,930
+the sake of the drawing space, right? Again, think of the Apple Watch, right,
+
+428
+00:32:30,430 --> 00:32:34,330
+where you just have— you cannot have like an aspect ratio
+
+429
+00:32:34,880 --> 00:32:38,330
+that kind of goes beyond
+
+430
+00:32:38,600 --> 00:32:41,880
+the screen real estate that you have, you just have to turn it around.
+
+431
+00:32:41,930 --> 00:32:45,580
+Yeah, so that there can be reasons to actually show it like
+
+432
+00:32:45,620 --> 00:32:49,580
+this. That's not
+
+433
+00:32:49,590 --> 00:32:53,530
+necessarily a big mistake, but of course if you do that,
+
+434
+00:32:54,030 --> 00:32:58,161
+it would be nice to have, this, like little wedge of
+
+435
+00:32:58,661 --> 00:33:01,710
+nothing in between to say, okay, it's clearly going from this to this direction.
+
+436
+00:33:02,550 --> 00:33:06,324
+So yeah. But there's
+
+437
+00:33:16,720 --> 00:33:17,500
+Why? How?
+
+438
+00:33:26,640 --> 00:33:30,196
+That's for the exam also. When you start your sentence with
+
+439
+00:33:30,696 --> 00:33:33,780
+I feel like, is usually not a strong argument you're delivering.
+
+440
+00:33:34,330 --> 00:33:38,016
+So try to say, according to the lecture,
+
+441
+00:33:38,516 --> 00:33:41,767
+we know that the background-foreground contrast should be at least—
+
+442
+00:33:42,267 --> 00:33:45,371
+what is it— 1:3.5,
+
+443
+00:33:45,871 --> 00:33:47,300
+or whatever was the number on that slide.
+
+444
+00:33:49,210 --> 00:33:52,581
+Then I'm willing to, since you
+
+445
+00:33:53,081 --> 00:33:56,369
+cited so nicely the slide, to give you a point for
+
+446
+00:33:56,869 --> 00:34:00,261
+that. But if you argue with your feelings, you're probably not going to get a
+
+447
+00:34:00,761 --> 00:34:04,580
+point for it. Yeah. If you just look at the title, why can you
+
+448
+00:34:04,704 --> 00:34:08,181
+not expect the radius to be radial? Yes. Maybe we
+
+449
+00:34:08,681 --> 00:34:12,346
+should answer that question first. I don't
+
+450
+00:34:12,846 --> 00:34:15,996
+know. Okay, I can rephrase.
+
+451
+00:34:16,520 --> 00:34:19,810
+The contrast is higher towards the inside
+
+452
+00:34:20,151 --> 00:34:25,220
+than it is towards the outside. And that
+
+453
+00:34:25,520 --> 00:34:28,980
+can make lines look like each other in color.
+
+454
+00:34:30,330 --> 00:34:32,470
+Like, obviously not friendly. Yeah,
+
+455
+00:34:33,020 --> 00:34:36,419
+possibly. So again, I, I don't think like it's a,
+
+456
+00:34:36,919 --> 00:34:39,950
+it's a very strong one, but, but, but it's certainly something that, you know,
+
+457
+00:34:40,060 --> 00:34:43,780
+I can see. I could follow you on this argument. Yeah, the x-scale
+
+458
+00:34:43,810 --> 00:34:45,130
+doesn't have a unit and is not equidistant.
+
+459
+00:34:46,130 --> 00:34:49,079
+X-scale, you mean the y,
+
+460
+00:34:49,579 --> 00:34:53,940
+the, the vertical scale? Yeah, yeah, yeah. So not equidistant,
+
+461
+00:34:53,950 --> 00:34:58,220
+not having a unit on it. Oh, this is a full— yeah?
+
+462
+00:35:00,060 --> 00:35:03,180
+Is it out of order, yeah? Oh yeah,
+
+463
+00:35:03,420 --> 00:35:06,110
+oh, it's wonderful and it's out of order.
+
+464
+00:35:07,350 --> 00:35:07,950
+What else?
+
+465
+00:35:19,360 --> 00:35:22,816
+Is it? No, I think they're pretty evenly spaced. It's just that
+
+466
+00:35:22,820 --> 00:35:26,257
+the— it's only— they have only every other name. This is a
+
+467
+00:35:26,757 --> 00:35:30,177
+glitch in the labeling here, but that actually
+
+468
+00:35:30,677 --> 00:35:33,080
+is not an issue.
+
+469
+00:35:35,830 --> 00:35:36,440
+What else?
+
+470
+00:35:46,920 --> 00:35:50,750
+Yes, exactly. Yeah, so you can see that for the red
+
+471
+00:35:51,250 --> 00:35:54,230
+lines, or basically actually most all of the lines, I guess,
+
+472
+00:35:55,320 --> 00:35:59,730
+except for the— what is that? You have Oklahoma,
+
+473
+00:36:00,330 --> 00:36:06,209
+you have the— yeah,
+
+474
+00:36:06,709 --> 00:36:10,271
+yeah, yeah. So, so, so, so the scaling of the moving average does not coincide
+
+475
+00:36:10,771 --> 00:36:14,514
+with the scaling of the average temperature. They are like, yeah, they don't overlap
+
+476
+00:36:14,520 --> 00:36:18,966
+each other even though they should. Yeah, the moving average should be just a smoothed-out
+
+477
+00:36:19,466 --> 00:36:20,810
+version of the,
+
+478
+00:36:23,000 --> 00:36:25,130
+of the average temperature per year,
+
+479
+00:36:26,960 --> 00:36:28,970
+and that's not what can be seen here.
+
+480
+00:36:52,810 --> 00:36:56,465
+So what about the colors? No one has talked
+
+481
+00:36:56,965 --> 00:37:01,327
+about the colors so far. Yeah, it surprised me a bit that Oklahoma
+
+482
+00:37:01,827 --> 00:37:06,170
+is there twice. And you
+
+483
+00:37:06,670 --> 00:37:09,467
+have, you have, you have the yearly average and you have the 10-year moving average,
+
+484
+00:37:13,170 --> 00:37:19,000
+Exactly. The colors do not match up between the— yeah.
+
+485
+00:37:20,640 --> 00:37:24,380
+And one more for the colors.
+
+486
+00:37:25,220 --> 00:37:28,041
+Yeah, not colorblind safe, of Of course not.
+
+487
+00:37:32,230 --> 00:37:36,440
+Good, what did we miss? That's actually 2 y-axes,
+
+488
+00:37:37,590 --> 00:37:41,138
+that's the point of the title, that in
+
+489
+00:37:41,638 --> 00:37:44,761
+Microsoft Excel you can add a secondary axis but you can't
+
+490
+00:37:44,910 --> 00:37:48,372
+see it, so that's also why there's 10 2 times
+
+491
+00:37:48,872 --> 00:37:52,310
+on the axis, they just overlaid and it looks like there are one,
+
+492
+00:37:52,810 --> 00:37:53,500
+but there's 2.
+
+493
+00:37:55,850 --> 00:37:59,334
+So they are not out of order, it's just 2 axes superimposed
+
+494
+00:37:59,834 --> 00:38:03,310
+on top of each other. And it looks like the averages from one
+
+495
+00:38:03,780 --> 00:38:06,280
+town correlate, so like, yeah,
+
+496
+00:38:08,300 --> 00:38:12,440
+intersects, like the thin
+
+497
+00:38:12,800 --> 00:38:16,201
+axis of another town. So these are
+
+498
+00:38:16,701 --> 00:38:20,230
+good to see. Yeah, good. Anything else? I don't—
+
+499
+00:38:20,630 --> 00:38:22,340
+that was the main hack. Yeah,
+
+500
+00:38:24,060 --> 00:38:27,510
+the main hack. So then I'm at 6,
+
+501
+00:38:28,010 --> 00:38:28,620
+7, 7.5.
+
+502
+00:38:32,560 --> 00:38:34,150
+All right, congratulations.
+
+503
+00:38:37,800 --> 00:38:40,040
+And we have one more before the break.
+
+504
+00:38:42,140 --> 00:38:42,870
+Group 31.
+
+505
+00:38:51,180 --> 00:38:53,890
+Group 31 over there. Perfect. Good.
+
+506
+00:38:55,430 --> 00:38:59,400
+So I— let's
+
+507
+00:38:59,900 --> 00:39:03,400
+just start somewhere. I don't know what this even is,
+
+508
+00:39:05,350 --> 00:39:09,120
+but yeah, what can we find?
+
+509
+00:39:17,820 --> 00:39:19,650
+Anyone? Yeah.
+
+510
+00:39:29,760 --> 00:39:33,530
+Well, they're using different scales for the different
+
+511
+00:39:34,240 --> 00:39:37,689
+measures, and you can see which scale they are using based on whether it
+
+512
+00:39:38,189 --> 00:39:41,920
+is a line that's being drawn through, or whether it's
+
+513
+00:39:41,930 --> 00:39:45,750
+like this, stippled line or this dashed line,
+
+514
+00:39:46,190 --> 00:39:49,720
+right? So I guess the stippled— so this down here is centigrades, this one
+
+515
+00:39:50,220 --> 00:39:53,900
+would be Fahrenheit, and over there it would be Kelvin. Yeah, so that's pretty
+
+516
+00:39:53,910 --> 00:39:56,950
+clear to me, right? But of course,
+
+517
+00:39:57,540 --> 00:40:01,110
+yeah, so it's not necessarily a matter of not understanding what's going on,
+
+518
+00:40:01,540 --> 00:40:05,005
+but of course there was this example in the, I think,
+
+519
+00:40:05,505 --> 00:40:08,876
+second TA session that I showed you where they put something like
+
+520
+00:40:09,080 --> 00:40:12,770
+rainfall and temperature on the same scale,
+
+521
+00:40:13,270 --> 00:40:16,610
+right? So basically having 2 different units shown on the same scale.
+
+522
+00:40:17,120 --> 00:40:20,923
+Here we have 3 different units on the same scale, inviting a
+
+523
+00:40:21,423 --> 00:40:24,976
+comparison that is of course completely— you're comparing apples with oranges. It doesn't
+
+524
+00:40:25,050 --> 00:40:28,729
+make sense at all. Yeah, so that's certainly something that should
+
+525
+00:40:29,229 --> 00:40:29,890
+not have been done. Yeah.
+
+526
+00:40:33,870 --> 00:40:37,329
+From the top, which one is Kelvin and which one is Celsius? You'd have
+
+527
+00:40:37,829 --> 00:40:41,060
+to use like your own knowledge about—
+
+528
+00:40:41,110 --> 00:40:44,460
+yeah, about this. Okay. Yes. Yes. How would you
+
+529
+00:40:44,540 --> 00:40:48,530
+tell? Yeah, yeah, yeah. I fully agree. I fully agree.
+
+530
+00:40:49,900 --> 00:40:50,150
+Yeah.
+
+531
+00:40:53,740 --> 00:40:56,420
+Say again. As a consequence of splitting off temperatures,
+
+532
+00:40:57,260 --> 00:41:01,018
+it depends on the difference of how it changes Exactly.
+
+533
+00:41:01,518 --> 00:41:04,794
+In particular, because it squishes the lines into, into straight lines,
+
+534
+00:41:04,860 --> 00:41:08,428
+basically, right? Because we have this huge value range
+
+535
+00:41:08,928 --> 00:41:12,040
+on the y-axis. Mm-hmm. What,
+
+536
+00:41:12,540 --> 00:41:16,520
+what else? Yeah, maybe the zero on the y-axis not being like at the actual
+
+537
+00:41:17,020 --> 00:41:20,233
+bottom, but lifted up a little bit. I don't know. No, no, I think
+
+538
+00:41:20,733 --> 00:41:24,107
+it's the actual bottom. Have you seen the data with the average
+
+539
+00:41:24,607 --> 00:41:27,950
+temperatures being the No, I just like, I would put the
+
+540
+00:41:28,010 --> 00:41:30,930
+zero like on the same level as the x-axis. Yeah,
+
+541
+00:41:32,360 --> 00:41:35,650
+potato, potato, sure, it's not really,
+
+542
+00:41:35,960 --> 00:41:37,690
+yeah, you can do that, yeah.
+
+543
+00:41:39,820 --> 00:41:42,790
+It's not colourblind safe, no, definitely not.
+
+544
+00:41:44,030 --> 00:41:47,160
+It's not colourblind safe, and what else is going on with the colours there?
+
+545
+00:41:48,310 --> 00:41:50,249
+Let's do the colours first before we move on.
+
+546
+00:41:55,260 --> 00:41:55,730
+Anyone?
+
+547
+00:41:59,650 --> 00:42:03,083
+So what about Dallas and Denver having the same
+
+548
+00:42:03,583 --> 00:42:07,150
+hue, but Oklahoma City and Seattle not?
+
+549
+00:42:07,410 --> 00:42:11,650
+So it kind of shows a grouping, right? So we have 2 red cities,
+
+550
+00:42:11,790 --> 00:42:15,174
+one a little lighter, one a little darker, and then we have 2 other cities,
+
+551
+00:42:15,674 --> 00:42:20,829
+a green and a yellow one. So that's certainly
+
+552
+00:42:21,329 --> 00:42:23,310
+not something that, you know,
+
+553
+00:42:24,610 --> 00:42:28,510
+is warranted. Yes? There's something
+
+554
+00:42:29,010 --> 00:42:32,672
+about the thickness of the lines. They are like jumping up
+
+555
+00:42:33,172 --> 00:42:36,990
+and down, but I can't determine what is wrong with
+
+556
+00:42:37,490 --> 00:42:41,553
+them, but it like conveys like
+
+557
+00:42:42,053 --> 00:42:45,699
+sometimes the temperature closer to each other, or is there
+
+558
+00:42:46,199 --> 00:42:49,787
+uncertainty or something? Yeah, I know. Did you map anything on the,
+
+559
+00:42:50,287 --> 00:42:51,070
+on the thickness of the lines?
+
+560
+00:42:54,080 --> 00:42:56,920
+You just made them thick, but it's the same thickness throughout, right?
+
+561
+00:42:57,440 --> 00:43:00,722
+Yeah, yeah, yeah, yeah, yeah,
+
+562
+00:43:00,840 --> 00:43:04,680
+yeah, yeah, yeah, it's because of the overplotting
+
+563
+00:43:05,180 --> 00:43:08,747
+that it looks like that. Yeah. Good. What did
+
+564
+00:43:09,247 --> 00:43:12,440
+we miss? Nothing. Good.
+
+565
+00:43:13,600 --> 00:43:16,770
+That's 5. All right.
+
+566
+00:43:17,780 --> 00:43:21,520
+So these were our entries for the wrongest.
+
+567
+00:43:22,330 --> 00:43:25,330
+And we have this year 2 winners, actually.
+
+568
+00:43:25,600 --> 00:43:28,703
+Groups 7 and 17, where are you? 7,
+
+569
+00:43:29,203 --> 00:43:33,331
+17? Yeah. Yes, exactly. So you have to first
+
+570
+00:43:33,831 --> 00:43:36,720
+of all agree on which chocolate to take. And then you have to share.
+
+571
+00:43:38,810 --> 00:43:41,790
+What can I say? There's only so many chocolates to go around.
+
+572
+00:43:43,000 --> 00:43:45,780
+But they are big enough to share. So which one should it be? Usually it's
+
+573
+00:43:46,280 --> 00:43:49,634
+the Oreo that goes first. How do you feel about that? You can
+
+574
+00:43:49,796 --> 00:43:52,670
+decide. Or are you a whole Toffee Nut person?
+
+575
+00:43:53,010 --> 00:43:56,770
+Or a Nutty Choco Wafer? Maybe the
+
+576
+00:43:56,964 --> 00:43:59,860
+Oreo. The Oreo. All right, so it's the Oreos.
+
+577
+00:44:05,070 --> 00:44:07,520
+So I hand it over here,
+
+578
+00:44:08,150 --> 00:44:10,650
+and you figure out how to divvy that up.
+
+579
+00:44:11,270 --> 00:44:15,114
+And we'll take 15 minutes of break until— what's
+
+580
+00:44:15,614 --> 00:44:19,068
+my time here— 1:25, and then we look at the most
+
+581
+00:44:19,568 --> 00:44:22,840
+unethical and the ugliest. 1:25, back here.
+
+582
+00:44:23,790 --> 00:44:27,368
+Welcome back. So we have our winners
+
+583
+00:44:27,410 --> 00:44:31,013
+for the wrongest. Now let's look at the
+
+584
+00:44:31,513 --> 00:44:34,846
+most unethical. We have quite a number of entries
+
+585
+00:44:34,920 --> 00:44:38,710
+for the most unethical. Where did my clicker go? Over there.
+
+586
+00:44:41,390 --> 00:44:45,070
+This is the category, as I mentioned, that if
+
+587
+00:44:45,570 --> 00:44:48,874
+my mom or your mom saw that in a newspaper, she would totally believe
+
+588
+00:44:49,374 --> 00:44:53,083
+it. We will have a vote at the end which ones you
+
+589
+00:44:53,170 --> 00:44:56,888
+think hits all the buttons to kind of
+
+590
+00:44:57,560 --> 00:45:02,182
+just convey the exact opposite of what's in the data as convincingly
+
+591
+00:45:02,682 --> 00:45:08,499
+as possible. So we start
+
+592
+00:45:08,999 --> 00:45:11,050
+with this one, group number 4,
+
+593
+00:45:12,820 --> 00:45:14,730
+Dallis, 25 Years of Cooling.
+
+594
+00:45:16,820 --> 00:45:20,210
+Just real quick, what has group number 4 done here?
+
+595
+00:45:23,350 --> 00:45:26,960
+Yeah, they reversed the
+
+596
+00:45:27,460 --> 00:45:32,089
+y-axis, and to
+
+597
+00:45:32,589 --> 00:45:36,220
+still make the, I guess, changes in temperature look smaller
+
+598
+00:45:36,720 --> 00:45:38,730
+towards the end than they are in the beginning.
+
+599
+00:45:41,040 --> 00:45:44,588
+Yeah, in the back, it's a 3D. We have
+
+600
+00:45:44,660 --> 00:45:48,170
+perspective distortion, right? So we are This one here is closer
+
+601
+00:45:48,670 --> 00:45:51,660
+to the viewer than this one here.
+
+602
+00:45:53,180 --> 00:45:56,812
+And then they have used all kinds of shenanigans here,
+
+603
+00:45:57,312 --> 00:46:01,030
+right? Like instead of using points, they have used these boxes.
+
+604
+00:46:01,710 --> 00:46:05,100
+Do the boxes encode anything, group 4? Yeah, it's like ice cubes.
+
+605
+00:46:06,260 --> 00:46:09,408
+Ice cubes, yeah, I mean, but the size, the volume of the boxes,
+
+606
+00:46:09,480 --> 00:46:13,370
+does that encode anything? Why are they larger sometimes
+
+607
+00:46:13,390 --> 00:46:17,010
+and smaller in others? The color, like the color is also
+
+608
+00:46:17,320 --> 00:46:21,104
+reversed. The coldest month is the red and the warmest
+
+609
+00:46:21,604 --> 00:46:24,630
+is blue. Yeah. Is the color mapped to the year,
+
+610
+00:46:25,080 --> 00:46:25,690
+not the temperature?
+
+611
+00:46:28,680 --> 00:46:31,210
+It looks like it, right? The color is mapped to the years.
+
+612
+00:46:33,250 --> 00:46:36,361
+Yeah. There is some scripting about color equals year. Yeah,
+
+613
+00:46:36,861 --> 00:46:40,150
+that's what it says. Cube size, average temperature. Okay, so it's the size.
+
+614
+00:46:41,160 --> 00:46:43,800
+And the pink dashes are the 10-year moving average.
+
+615
+00:46:45,960 --> 00:46:49,577
+But that's going the other way around, right? Yeah, so because otherwise
+
+616
+00:46:50,077 --> 00:46:53,316
+it would be awkward if the actual data goes down and the moving average goes
+
+617
+00:46:53,816 --> 00:46:55,380
+up at the same time, right? That doesn't make sense.
+
+618
+00:46:57,280 --> 00:47:01,010
+So, yeah, that's— did we miss anything?
+
+619
+00:47:07,700 --> 00:47:10,980
+Yeah, so you cherry-picked the data a little. Yeah,
+
+620
+00:47:12,180 --> 00:47:15,494
+of course, that's also something that you can of course do, right? I think
+
+621
+00:47:15,994 --> 00:47:19,540
+we will have some example later that only shows like the past 3
+
+622
+00:47:20,040 --> 00:47:23,340
+or 4 decades or something like that, right? So you can cherry-pick too.
+
+623
+00:47:24,830 --> 00:47:28,300
+Yeah, I've also had students, for each decade they
+
+624
+00:47:28,800 --> 00:47:32,270
+just picked the lowest values to just kind of Yeah,
+
+625
+00:47:34,320 --> 00:47:36,925
+why not? Yeah, they didn't make anything up.
+
+626
+00:47:38,770 --> 00:47:42,520
+Yeah, yeah, exactly. Instead of the average, they used the
+
+627
+00:47:43,020 --> 00:47:47,080
+min. Yeah, exactly. It's deterministic.
+
+628
+00:47:47,580 --> 00:47:50,321
+You can, you know, it always gives the same output. There's nothing random about it
+
+629
+00:47:50,821 --> 00:47:54,446
+or anything. Yeah, good. All right, so that's group number
+
+630
+00:47:54,946 --> 00:47:55,160
+4.
+
+631
+00:48:01,310 --> 00:48:04,850
+Group number 5. Where's group number 5?
+
+632
+00:48:05,050 --> 00:48:05,709
+Over there. All right.
+
+633
+00:48:10,480 --> 00:48:13,910
+So the main,
+
+634
+00:48:18,900 --> 00:48:22,070
+the main trick they used here, what would you say? Yeah.
+
+635
+00:48:24,600 --> 00:48:28,547
+There is no label on the y-axis. Why? What have they probably
+
+636
+00:48:29,047 --> 00:48:32,936
+done? Reversed it and
+
+637
+00:48:33,436 --> 00:48:37,027
+colored the other part of the chart. Is that
+
+638
+00:48:37,527 --> 00:48:39,840
+right? Yeah. Okay.
+
+639
+00:48:41,610 --> 00:48:45,658
+Yeah. So that's the main trick being
+
+640
+00:48:46,158 --> 00:48:49,819
+used here. All right. And then there are other things,
+
+641
+00:48:50,319 --> 00:48:54,540
+of course, that Yeah, they selected a very striking
+
+642
+00:48:55,020 --> 00:48:58,070
+x interval, like they started with 1980,
+
+643
+00:48:58,220 --> 00:49:02,201
+probably because they
+
+644
+00:49:02,230 --> 00:49:04,600
+had a lot more data on the x-axis. Yeah, yeah, we had.
+
+645
+00:49:05,950 --> 00:49:07,390
+That's their prerogative, right?
+
+646
+00:49:08,980 --> 00:49:12,190
+I mean, they only showed Denver, right? They don't show the other cities.
+
+647
+00:49:12,690 --> 00:49:16,238
+So you, you were allowed to, to take from that data what
+
+648
+00:49:16,738 --> 00:49:18,630
+you need to make your visualization.
+
+649
+00:49:20,760 --> 00:49:24,310
+Good. Anything else we missed? Anything major?
+
+650
+00:49:25,460 --> 00:49:29,190
+We had a very thick trend line. The trend line emphasized
+
+651
+00:49:31,140 --> 00:49:34,831
+that it's going down. It's actually an
+
+652
+00:49:35,030 --> 00:49:37,744
+area chart. And yeah, of course. Yeah.
+
+653
+00:49:38,244 --> 00:49:42,630
+Gradient. So it feels like red.
+
+654
+00:49:43,590 --> 00:49:47,514
+Looks like higher temperature and the blue is like a lower temperature.
+
+655
+00:49:48,014 --> 00:49:51,373
+It's actually reversed. Yeah, the gradient is a nice touch.
+
+656
+00:49:51,873 --> 00:49:55,490
+Yeah, we actually added the line that shows the historical
+
+657
+00:49:55,510 --> 00:49:59,442
+average and it's supposed to show that, okay, it's a
+
+658
+00:49:59,942 --> 00:50:02,710
+lot lower than historical average, though the y-axis is reversed.
+
+659
+00:50:05,070 --> 00:50:10,250
+And yeah, at the bottom we added a source to look more Credible.
+
+660
+00:50:10,750 --> 00:50:14,430
+Yeah. Yeah. So one thing, the historical average must
+
+661
+00:50:14,560 --> 00:50:18,300
+be across the entire dataset, right? And not
+
+662
+00:50:18,370 --> 00:50:22,027
+just the range that's shown. Yeah. Which is actually— Yes. Otherwise it would
+
+663
+00:50:22,527 --> 00:50:26,089
+make sense. Yeah. Well, it could. It depends on how
+
+664
+00:50:26,589 --> 00:50:30,160
+the y-axis is scaled. I don't know if they had cut it off, then it
+
+665
+00:50:30,180 --> 00:50:33,880
+could actually make sense even as it is now. I do feel like that adds
+
+666
+00:50:34,000 --> 00:50:37,910
+to the Yeah,
+
+667
+00:50:38,970 --> 00:50:39,670
+very well done.
+
+668
+00:50:48,820 --> 00:50:49,790
+Group number 7.
+
+669
+00:50:51,910 --> 00:50:53,870
+Where's group number 7? Over there. All right.
+
+670
+00:51:10,410 --> 00:51:14,080
+So what have they done? Similar trick
+
+671
+00:51:14,350 --> 00:51:15,410
+than we saw before.
+
+672
+00:51:21,230 --> 00:51:21,520
+Yeah,
+
+673
+00:51:25,960 --> 00:51:30,410
+yes, so they must have reversed the y-axis. It's true that the
+
+674
+00:51:30,590 --> 00:51:34,440
+temperature has drifted, but it's drifted not down, but actually
+
+675
+00:51:34,830 --> 00:51:38,400
+drifted up 1 degree and more than
+
+676
+00:51:38,700 --> 00:51:42,120
+a degree. Yeah, and the color coding is years
+
+677
+00:51:42,620 --> 00:51:45,886
+and not temperatures. Yeah, so that's also
+
+678
+00:51:46,386 --> 00:51:49,240
+a trick that we have seen before. They have nicely combined this here.
+
+679
+00:51:50,250 --> 00:51:54,313
+And what makes it, I guess, so deceiving
+
+680
+00:51:54,813 --> 00:51:58,418
+or looking so credible? What have they done? Which is actually quite
+
+681
+00:51:58,918 --> 00:52:02,200
+a clever trick. Yeah, it's delta encoded,
+
+682
+00:52:03,240 --> 00:52:06,510
+meaning the trend downward could actually be
+
+683
+00:52:08,470 --> 00:52:12,080
+like 2 degrees down. Even like, it's not because it's
+
+684
+00:52:12,580 --> 00:52:14,360
+not absolute. It's not absolute.
+
+685
+00:52:15,430 --> 00:52:19,080
+What else? Yeah. Highlighting the difference.
+
+686
+00:52:21,070 --> 00:52:24,370
+Yes. So they have all
+
+687
+00:52:24,870 --> 00:52:28,250
+kinds of neat annotations here that look like really
+
+688
+00:52:28,750 --> 00:52:32,707
+science-y, you know, as they have really scrutinized the data. They are not hiding
+
+689
+00:52:33,207 --> 00:52:36,930
+anything away, on the contrary, they're actually pointing out the interesting aspects
+
+690
+00:52:37,060 --> 00:52:41,850
+to the user so that you actually oversee or
+
+691
+00:52:42,350 --> 00:52:45,634
+don't see the aspects that you probably should see, but you are kind of,
+
+692
+00:52:45,670 --> 00:52:49,730
+yeah, your attention is grabbed immediately by these labels
+
+693
+00:52:50,230 --> 00:52:54,157
+and whatnot. Yeah, mm-hmm. They also made
+
+694
+00:52:54,657 --> 00:52:57,450
+it look like a news article, headline and source.
+
+695
+00:52:57,680 --> 00:53:01,003
+Yes, yes, absolutely. I mean,
+
+696
+00:53:01,503 --> 00:53:06,282
+nothing says more trustworthy than dellis_average_temperature.csv,
+
+697
+00:53:06,782 --> 00:53:09,746
+but yes,
+
+698
+00:53:10,246 --> 00:53:13,113
+exactly. Yeah, yeah, yeah, that's how you do it. Yeah, that's the trick that you
+
+699
+00:53:13,613 --> 00:53:16,749
+also used for Where was it? Yeah, for the source, right, that you put there
+
+700
+00:53:17,249 --> 00:53:21,180
+with the aggregated. The color is encoded
+
+701
+00:53:21,250 --> 00:53:25,340
+by the year. Yes, exactly. Yeah, we mentioned that before.
+
+702
+00:53:25,770 --> 00:53:29,442
+Also, they show the actual raw data underneath, right? So it gives it even more
+
+703
+00:53:29,942 --> 00:53:33,493
+credibility. They are not hiding anything away from you. They're not just showing
+
+704
+00:53:33,993 --> 00:53:37,128
+you the moving average. No, they show you the actual fluctuations of what's going on
+
+705
+00:53:37,628 --> 00:53:41,240
+there. That looks very credible.
+
+706
+00:53:44,080 --> 00:53:47,560
+And in a sense, you could say, what makes—
+
+707
+00:53:48,510 --> 00:53:51,540
+what are good guidelines for making,
+
+708
+00:53:52,270 --> 00:53:55,422
+I think, trustworthy visualizations,
+
+709
+00:53:55,922 --> 00:53:59,060
+guidelines you will find out there, they have also used only,
+
+710
+00:53:59,750 --> 00:54:03,154
+like, in reverse, they use it to highlight things that aren't
+
+711
+00:54:03,654 --> 00:54:07,250
+important. They use it, yeah, so, For example, one guideline that you will find
+
+712
+00:54:07,750 --> 00:54:12,930
+that came out of the COVID crisis, where charts
+
+713
+00:54:13,050 --> 00:54:16,570
+were taken out of context. So people
+
+714
+00:54:17,070 --> 00:54:20,552
+on Twitter or whatnot, they took an official chart and they
+
+715
+00:54:21,052 --> 00:54:24,610
+added their own labels to it that completely made you misread
+
+716
+00:54:24,810 --> 00:54:27,929
+the chart in a way that was contrary to what
+
+717
+00:54:28,429 --> 00:54:32,514
+actually happened. So one of the guidelines that after I guess people
+
+718
+00:54:33,014 --> 00:54:37,597
+have observed this behavior, is that if you want to imbue
+
+719
+00:54:38,097 --> 00:54:42,317
+your chart with some kind of resilience so that it's not being used
+
+720
+00:54:42,817 --> 00:54:46,360
+in that manner, is that you need to put your own labels
+
+721
+00:54:46,410 --> 00:54:50,908
+on your chart. So you will find a lot of scientific charts
+
+722
+00:54:50,970 --> 00:54:54,680
+these days having actually these kind of labels just
+
+723
+00:54:54,710 --> 00:54:58,242
+to make it harder for other people to
+
+724
+00:54:58,742 --> 00:55:01,381
+put their own labels on there because the labels are already there and it takes
+
+725
+00:55:01,881 --> 00:55:05,040
+a lot of Photoshopping hours to get these labels out again and
+
+726
+00:55:05,060 --> 00:55:09,143
+put your own in. And there are other charts that are much easier to manipulate,
+
+727
+00:55:09,643 --> 00:55:13,183
+so whoever is wanting to do these shenanigans with the charts
+
+728
+00:55:13,683 --> 00:55:17,050
+is more going towards those and yours are safe and not being used in that
+
+729
+00:55:17,440 --> 00:55:20,680
+manner as much. So that's one of the guidelines that
+
+730
+00:55:20,720 --> 00:55:24,783
+you have for putting out a visualization into the wild, in particular
+
+731
+00:55:25,283 --> 00:55:28,900
+on social medias. To put labels there
+
+732
+00:55:29,150 --> 00:55:32,590
+that highlight and explain and point out things.
+
+733
+00:55:32,720 --> 00:55:36,430
+Yeah, they do that here, only it's
+
+734
+00:55:36,930 --> 00:55:40,420
+not useful. Did we miss anything?
+
+735
+00:55:51,470 --> 00:55:55,440
+That the axis goes from about 16.5 to 20.7
+
+736
+00:55:55,829 --> 00:55:59,018
+in the points, such that— ah, okay. If you
+
+737
+00:55:59,518 --> 00:56:01,841
+actually really read close, you could figure out that it was flipped. Yeah.
+
+738
+00:56:04,270 --> 00:56:07,657
+Good. Well done. Very well done. My mother would totally believe that
+
+739
+00:56:08,157 --> 00:56:08,440
+one.
+
+740
+00:56:14,550 --> 00:56:18,599
+Next one, group number 9. Where's group
+
+741
+00:56:19,099 --> 00:56:22,906
+number 9? Over here. Okay. So we
+
+742
+00:56:23,406 --> 00:56:26,850
+see all the lines going more or less nicely down, which is wonderful.
+
+743
+00:56:27,880 --> 00:56:31,537
+We have some— not sure— some
+
+744
+00:56:32,037 --> 00:56:34,370
+degrees, whatever degrees these are,
+
+745
+00:56:35,620 --> 00:56:37,250
+Fahrenheit, Celsius,
+
+746
+00:56:41,320 --> 00:56:42,040
+degrees on a map.
+
+747
+00:56:45,570 --> 00:56:48,220
+Who knows? Yeah,
+
+748
+00:56:48,820 --> 00:56:51,020
+so what happened here?
+
+749
+00:56:56,030 --> 00:56:58,380
+A drop in temperature compared to the past.
+
+750
+00:57:01,170 --> 00:57:04,500
+So it's a relative— these are relative charts, not absolute charts.
+
+751
+00:57:11,090 --> 00:57:13,750
+What's unclear is how they got to the negative numbers.
+
+752
+00:57:17,140 --> 00:57:17,450
+Yeah,
+
+753
+00:57:23,660 --> 00:57:27,110
+I see. That could be, yeah, yeah,
+
+754
+00:57:27,610 --> 00:57:29,700
+that would be a clever way of doing it, yeah.
+
+755
+00:57:31,990 --> 00:57:35,290
+So, did we get that right? No,
+
+756
+00:57:35,920 --> 00:57:39,690
+no, we just like cherry-picked specific years,
+
+757
+00:57:39,840 --> 00:57:43,500
+like December. So it's not like actually continuous that
+
+758
+00:57:43,700 --> 00:57:48,301
+much. We just picked years that actually were like started more
+
+759
+00:57:48,801 --> 00:57:52,360
+hot and then, okay, colder. Then so it's there, you can see that it's
+
+760
+00:57:52,440 --> 00:57:56,628
+not very smooth, the curve, because there's only like— I see. Yeah, one data point.
+
+761
+00:57:57,128 --> 00:58:00,083
+Okay, yeah, that's a giveaway. Yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah. That's a
+
+762
+00:58:00,583 --> 00:58:02,580
+giveaway. You're right. Yeah.
+
+763
+00:58:04,420 --> 00:58:08,479
+Yeah. Like this wouldn't work with the 10-year moving
+
+764
+00:58:08,979 --> 00:58:12,040
+average. No. Yeah, yeah, yeah, yeah,
+
+765
+00:58:13,060 --> 00:58:15,750
+absolutely. But the idea with the drop is also good.
+
+766
+00:58:17,010 --> 00:58:18,310
+Yeah. Good.
+
+767
+00:58:24,880 --> 00:58:25,700
+Group number 10.
+
+768
+00:58:28,240 --> 00:58:31,974
+Delhi's temperature change per year, respective to
+
+769
+00:58:32,474 --> 00:58:33,380
+the 10-year moving average.
+
+770
+00:58:37,700 --> 00:58:41,327
+We see it's on average much colder than
+
+771
+00:58:41,827 --> 00:58:43,550
+the average than it is warmer.
+
+772
+00:58:47,330 --> 00:58:48,960
+What's the trick that they used here?
+
+773
+00:58:53,630 --> 00:58:57,149
+Exactly. So we have different scales in the positive
+
+774
+00:58:57,649 --> 00:59:00,960
+end as in the negative end. Yeah, so that's
+
+775
+00:59:01,460 --> 00:59:05,493
+why these, these cold years look much colder than they actually
+
+776
+00:59:05,993 --> 00:59:09,340
+were. Yeah, you would have gotten extra points if you
+
+777
+00:59:09,840 --> 00:59:12,490
+had made them look like icicles hanging off.
+
+778
+00:59:12,940 --> 00:59:16,840
+Yeah, good. Anything we missed there?
+
+779
+00:59:18,490 --> 00:59:22,496
+Where is group 10? Group 10
+
+780
+00:59:22,996 --> 00:59:25,520
+is out there. Yeah, and did we miss anything? No,
+
+781
+00:59:25,910 --> 00:59:27,760
+that's, that's the one. Yeah, good.
+
+782
+00:59:29,540 --> 00:59:32,160
+It's a good trick. I don't think I have seen that before.
+
+783
+00:59:34,510 --> 00:59:37,600
+It's even more convincing because it's like the numbers are so similar.
+
+784
+00:59:39,900 --> 00:59:43,933
+Yeah, yeah, it's subtle. No, no, absolutely. It looks
+
+785
+00:59:43,960 --> 00:59:50,090
+clear-cut. There is no chart junk, no nothing, right? It's just good.
+
+786
+00:59:50,360 --> 00:59:54,170
+Then we have Group 14. Oh, sorry. Yes, we were— sorry
+
+787
+00:59:54,670 --> 00:59:58,103
+about that. I was still thinking about
+
+788
+00:59:58,160 --> 01:00:01,661
+the 2 scales there. Yeah. So Group
+
+789
+01:00:02,161 --> 01:00:04,330
+14. Group 14 in the room? Yes.
+
+790
+01:00:05,530 --> 01:00:06,730
+So what we got here.
+
+791
+01:00:11,460 --> 01:00:15,088
+So you definitely, you disregarded almost a century
+
+792
+01:00:15,588 --> 01:00:16,160
+of data, that's good.
+
+793
+01:00:19,920 --> 01:00:23,780
+And then— there is no visualization
+
+794
+01:00:24,120 --> 01:00:28,152
+here. It's just cherry picking from
+
+795
+01:00:28,160 --> 01:00:30,430
+the city and the years.
+
+796
+01:00:31,850 --> 01:00:35,780
+The visualization is— Maybe
+
+797
+01:00:36,220 --> 01:00:40,590
+it's just stating something that's not even true by the chart.
+
+798
+01:00:40,700 --> 01:00:43,667
+It does look like inflation is increasing, which it is.
+
+799
+01:00:44,940 --> 01:00:48,190
+No, it's more like a random walk instead of a real trend,
+
+800
+01:00:48,470 --> 01:00:52,582
+like erasing it, underlining it. Yeah, but if
+
+801
+01:00:53,082 --> 01:00:55,470
+you mentally put a trend line, it does go up.
+
+802
+01:00:56,100 --> 01:00:58,910
+Yes, if you put a trend line through it, that's true.
+
+803
+01:00:59,350 --> 01:01:03,257
+Yeah, yeah, yeah. The idea is that if you
+
+804
+01:01:03,757 --> 01:01:09,525
+took all the data and it's the biggest
+
+805
+01:01:10,025 --> 01:01:13,680
+difference between the maximum from all the CD and
+
+806
+01:01:13,750 --> 01:01:18,131
+all the starting points, the starting points— I
+
+807
+01:01:18,631 --> 01:01:20,520
+know you would have already lost my mother.
+
+808
+01:01:23,230 --> 01:01:24,280
+What is a random walk?
+
+809
+01:01:27,690 --> 01:01:30,480
+It looks pretty though, but, but you are absolutely right.
+
+810
+01:01:30,570 --> 01:01:33,890
+If the trend— yeah, yeah, yeah, yeah,
+
+811
+01:01:33,910 --> 01:01:36,810
+yeah, yeah. Good.
+
+812
+01:01:37,720 --> 01:01:39,730
+All right. But thank you,
+
+813
+01:01:46,150 --> 01:01:49,520
+group. Where did I put it? 25. Where's group 25?
+
+814
+01:01:50,070 --> 01:01:54,536
+Yeah. Okay. Okay, so average
+
+815
+01:01:55,036 --> 01:01:58,833
+temperature in Seattle have stabilized
+
+816
+01:01:58,840 --> 01:02:01,560
+after years of climate change mitigation.
+
+817
+01:02:05,450 --> 01:02:07,270
+And it starts in 1980,
+
+818
+01:02:09,430 --> 01:02:13,117
+and it then has quite a lot of white space
+
+819
+01:02:13,180 --> 01:02:16,340
+that it uses to kind of prognosticate into the future.
+
+820
+01:02:17,560 --> 01:02:18,610
+With that trend line.
+
+821
+01:02:32,730 --> 01:02:36,310
+I think so as well. It's just a cleverly picked interval also for
+
+822
+01:02:36,810 --> 01:02:38,050
+which the trend was computed.
+
+823
+01:02:44,170 --> 01:02:47,620
+Are we missing anything? No, the main point is, yeah, the data is correct.
+
+824
+01:02:47,910 --> 01:02:51,050
+Yeah. And you can show the trend line. And if
+
+825
+01:02:51,160 --> 01:02:54,000
+you're like some parts of the Americas,
+
+826
+01:02:54,930 --> 01:02:58,080
+think that, climate warming is like a hoax or something, you say,
+
+827
+01:02:58,210 --> 01:03:01,727
+hey, the last few years— yeah,
+
+828
+01:03:02,227 --> 01:03:05,210
+we did enough. It's not a few years, it's like 20 years. Yeah.
+
+829
+01:03:05,710 --> 01:03:09,190
+Bye. We hit a plateau. Yeah. The point is the comparison
+
+830
+01:03:09,290 --> 01:03:12,730
+from the beginning where it's sharply increasing. The last few
+
+831
+01:03:13,230 --> 01:03:15,110
+years it's like— yeah,
+
+832
+01:03:17,050 --> 01:03:21,389
+I think this overextension of the trend line is really a nice trick to
+
+833
+01:03:21,889 --> 01:03:25,390
+deal with. Yeah. So this— I get the message like,
+
+834
+01:03:25,890 --> 01:03:29,110
+oh, we're doing enough. We're doing fine. We've won. Yeah.
+
+835
+01:03:29,260 --> 01:03:32,460
+Yeah. We did enough like 20 years ago. Yeah. Stop with
+
+836
+01:03:32,960 --> 01:03:36,420
+your— yeah. Yeah, yeah, I like what you did
+
+837
+01:03:36,920 --> 01:03:40,383
+there. So you did not really show like the opposite, you're just showing, you know,
+
+838
+01:03:40,883 --> 01:03:43,440
+it's flatlining. Yeah, it's not necessarily declining,
+
+839
+01:03:44,472 --> 01:03:48,360
+but so, so that's of course a much smoother message to
+
+840
+01:03:48,860 --> 01:03:52,648
+sell, than going completely against the common
+
+841
+01:03:53,148 --> 01:03:55,800
+narrative. Yeah, yes, yeah,
+
+842
+01:03:57,000 --> 01:04:00,371
+well done. Yeah. Yeah, yeah, yeah, yeah, well done, well done.
+
+843
+01:04:00,871 --> 01:04:04,170
+I also like how you aligned your chart so that the mark on the
+
+844
+01:04:04,400 --> 01:04:07,630
+projection— alright.
+
+845
+01:04:09,840 --> 01:04:11,390
+Yeah, yes, yes, yes.
+
+846
+01:04:13,710 --> 01:04:14,200
+Wonderful.
+
+847
+01:04:21,080 --> 01:04:24,880
+Group 26, where's Group 26? Over there?
+
+848
+01:04:29,790 --> 01:04:30,140
+Yeah,
+
+849
+01:04:33,410 --> 01:04:37,151
+so I think the message is clear.
+
+850
+01:04:37,651 --> 01:04:40,140
+We again have the sorting from the highest to the lowest,
+
+851
+01:04:41,170 --> 01:04:44,700
+and then the colors encode the year, just in case you
+
+852
+01:04:46,210 --> 01:04:50,116
+were wondering. Yes,
+
+853
+01:04:50,616 --> 01:04:54,700
+it shows the rank actually on there. So the x-axis is labeled incorrectly.
+
+854
+01:04:57,750 --> 01:05:04,060
+And then we have Fahrenheit, we have a strange scaling.
+
+855
+01:05:04,530 --> 01:05:07,900
+Is it log scaled? Or how did you scale the y-axis?
+
+856
+01:05:10,070 --> 01:05:13,684
+No, because at least this is 70.5
+
+857
+01:05:14,184 --> 01:05:17,830
+to 18, and then from 18 to 18.5 it's Not as
+
+858
+01:05:18,780 --> 01:05:21,991
+much as here. So there's some shenanigans going
+
+859
+01:05:22,491 --> 01:05:25,941
+on in the y-axis as well. So they're just sorted by
+
+860
+01:05:26,000 --> 01:05:30,310
+coldest decade and the trend line is
+
+861
+01:05:31,260 --> 01:05:35,270
+time rather than— The trend line is of course complete garbage,
+
+862
+01:05:36,360 --> 01:05:40,030
+right? I mean, unless— yeah,
+
+863
+01:05:40,410 --> 01:05:43,737
+I mean, you saw the trend line, I guess. Was there a trend line in
+
+864
+01:05:44,237 --> 01:05:47,920
+that plot on Monday of the Word
+
+865
+01:05:48,230 --> 01:05:51,650
+rank and frequency. I think there was
+
+866
+01:05:52,150 --> 01:05:54,800
+a rough line that just indicated this would be like the,
+
+867
+01:05:55,590 --> 01:05:58,880
+I guess, 45 diagonal, and then you could see how the points
+
+868
+01:05:59,240 --> 01:06:03,000
+were scattered around it in the Zipf law plot
+
+869
+01:06:03,030 --> 01:06:06,451
+that I showed you. But it's not really a trend line.
+
+870
+01:06:06,951 --> 01:06:10,160
+It's not generated from the data in that case. It's just— and here,
+
+871
+01:06:10,470 --> 01:06:13,180
+yeah. Yeah,
+
+872
+01:06:15,010 --> 01:06:18,620
+it's pretty. Yeah, so with all the colors.
+
+873
+01:06:22,190 --> 01:06:25,490
+Yes, good. Did we miss anything?
+
+874
+01:06:27,180 --> 01:06:30,650
+No. Good, then thank you.
+
+875
+01:06:35,940 --> 01:06:37,050
+Group 27.
+
+876
+01:06:40,640 --> 01:06:44,390
+Change in average temperature over time in Dallas. Group 27,
+
+877
+01:06:44,890 --> 01:06:45,840
+where's Group 27? There.
+
+878
+01:06:52,940 --> 01:06:56,950
+Yes, but there is no unit,
+
+879
+01:07:00,980 --> 01:07:04,980
+and they have, of course, flipped Flip
+
+880
+01:07:05,090 --> 01:07:06,020
+things around, right?
+
+881
+01:07:11,660 --> 01:07:13,830
+Okay, anything else?
+
+882
+01:07:15,200 --> 01:07:18,604
+Yeah, what would you say? The color is encoded by
+
+883
+01:07:19,104 --> 01:07:21,760
+the year, so it looks more fluid. Yes, exactly,
+
+884
+01:07:22,260 --> 01:07:25,780
+that's a very nice trick. Again, we have seen this a couple times today,
+
+885
+01:07:26,170 --> 01:07:29,940
+but that of course adds to the overall perception
+
+886
+01:07:30,440 --> 01:07:33,060
+of things going down. Yeah?
+
+887
+01:07:34,040 --> 01:07:36,820
+Did we oversee— overlook anything?
+
+888
+01:07:37,250 --> 01:07:38,580
+No? Good.
+
+889
+01:07:46,460 --> 01:07:50,449
+And I think that's the last one for
+
+890
+01:07:50,949 --> 01:07:54,740
+this category. Relative temperature changes per
+
+891
+01:07:55,240 --> 01:07:55,300
+state.
+
+892
+01:07:58,510 --> 01:07:59,080
+Relative.
+
+893
+01:08:01,590 --> 01:08:05,029
+It's relative changes. So it's
+
+894
+01:08:05,529 --> 01:08:08,614
+like a double relative, or how am I reading this? So it's not just the
+
+895
+01:08:09,114 --> 01:08:11,260
+temperature changes, but it's the relative temperature changes.
+
+896
+01:08:12,560 --> 01:08:14,540
+Relative to what? I have no idea.
+
+897
+01:08:17,540 --> 01:08:20,650
+And for some reason they stack up to 100%, right?
+
+898
+01:08:20,680 --> 01:08:23,739
+To 1. As good data should always do.
+
+899
+01:08:30,570 --> 01:08:32,699
+I don't know what to make of this, honestly.
+
+900
+01:08:35,249 --> 01:08:35,899
+I like it.
+
+901
+01:08:39,159 --> 01:08:39,499
+Yeah,
+
+902
+01:08:46,129 --> 01:08:49,334
+yeah, well, I have a hard time really understanding what's, what's actually
+
+903
+01:08:49,834 --> 01:08:54,461
+being plotted here. And why they are being added to one, or what's—
+
+904
+01:08:54,961 --> 01:08:58,450
+I mean, there's nothing to say that you, you know, you are— you were not
+
+905
+01:08:58,980 --> 01:09:02,650
+disallowed from adding up the temperatures. The question is just what this chart is going
+
+906
+01:09:02,670 --> 01:09:06,418
+to tell me then. What's— I don't
+
+907
+01:09:10,020 --> 01:09:13,290
+Sorry? Yeah,
+
+908
+01:09:14,090 --> 01:09:17,565
+yeah. It's like, oh, temperature used to be
+
+909
+01:09:17,740 --> 01:09:20,888
+a lot more unstable before, but now it's a lot
+
+910
+01:09:21,388 --> 01:09:25,340
+more predictable. It's the same kind of like don't worry message where before
+
+911
+01:09:25,490 --> 01:09:28,540
+the change in one state and change in another were all over the place.
+
+912
+01:09:29,040 --> 01:09:32,388
+Now we're like, oh, now it's like stabilizing. So it's
+
+913
+01:09:32,888 --> 01:09:35,980
+showing how much each state changes
+
+914
+01:09:36,480 --> 01:09:39,754
+based on each starting temperature, and the relative part is
+
+915
+01:09:40,254 --> 01:09:43,689
+each— it compares these changed among all 4 states. So like you
+
+916
+01:09:44,189 --> 01:09:46,789
+could see in the bar, that Seattle had a higher delta.
+
+917
+01:09:48,379 --> 01:09:51,749
+Seattle temperature changed more at the start compared to other cities.
+
+918
+01:09:52,259 --> 01:09:55,728
+Okay, so you're comparing the cities against each other here? Yeah, the change
+
+919
+01:09:56,228 --> 01:10:00,018
+in cities. So it's delta to the start temperature, so then
+
+920
+01:10:00,518 --> 01:10:04,389
+normalized, which means that— and then you just
+
+921
+01:10:04,859 --> 01:10:06,059
+compare each other.
+
+922
+01:10:14,390 --> 01:10:15,200
+Okay.
+
+923
+01:10:18,350 --> 01:10:22,186
+All right. The core message is like, things are stabilizing. Look how unpredictable
+
+924
+01:10:22,686 --> 01:10:23,920
+they were before. Now things are stable.
+
+925
+01:10:26,310 --> 01:10:28,480
+Yeah. All right.
+
+926
+01:10:33,630 --> 01:10:37,330
+If you're looking carefully enough, this actually shows that the water is switching from local
+
+927
+01:10:37,830 --> 01:10:43,280
+water to global water.
+
+928
+01:10:47,520 --> 01:10:49,090
+Okay, yeah, yeah,
+
+929
+01:10:50,910 --> 01:10:53,050
+yeah, it's just, I think, one step too many,
+
+930
+01:10:54,080 --> 01:10:57,850
+definitely for my mom, like one corner
+
+931
+01:10:58,130 --> 01:10:59,600
+around which to think, right?
+
+932
+01:11:01,480 --> 01:11:05,053
+But I see where you're coming from. So thank you very
+
+933
+01:11:05,553 --> 01:11:05,820
+much.
+
+934
+01:11:09,950 --> 01:11:13,460
+So these were the entries for the most unethical.
+
+935
+01:11:14,110 --> 01:11:17,820
+Let's go through them. You note down which
+
+936
+01:11:18,320 --> 01:11:22,220
+group is your personal winner, and then we do the voting.
+
+937
+01:11:22,940 --> 01:11:26,270
+There is, yeah, Yeah, I'll start the Menti in just a sec.
+
+938
+01:11:26,303 --> 01:11:30,527
+There's also a link on the Brightspace. So we
+
+939
+01:11:31,027 --> 01:11:32,330
+have here group number 4,
+
+940
+01:11:36,530 --> 01:11:37,630
+group number 5,
+
+941
+01:11:43,940 --> 01:11:45,090
+group number 7.
+
+942
+01:11:50,560 --> 01:11:51,830
+Group number 9.
+
+943
+01:11:56,760 --> 01:11:57,990
+Group number 10.
+
+944
+01:12:03,000 --> 01:12:04,300
+Group number 14.
+
+945
+01:12:10,080 --> 01:12:11,500
+Group number 25.
+
+946
+01:12:16,490 --> 01:12:17,840
+Group number 26,
+
+947
+01:12:22,200 --> 01:12:23,600
+group number 27,
+
+948
+01:12:28,150 --> 01:12:29,560
+and group number 32.
+
+949
+01:12:31,620 --> 01:12:35,200
+So you should all have written down a number now. Now you
+
+950
+01:12:35,700 --> 01:12:38,588
+can log in with as many devices as you want to cast as many votes
+
+951
+01:12:39,088 --> 01:12:43,220
+as you like. Let me just move that
+
+952
+01:12:48,060 --> 01:12:59,700
+upwards here, and yeah,
+
+953
+01:12:59,920 --> 01:13:01,770
+no, do it.
+
+954
+01:13:03,320 --> 01:13:07,169
+So you can
+
+955
+01:13:07,669 --> 01:13:11,470
+join here, I hope it works. Yeah, and then you can
+
+956
+01:13:11,970 --> 01:13:12,630
+cast your vote.
+
+957
+01:13:38,240 --> 01:13:38,840
+All right.
+
+958
+01:13:43,980 --> 01:13:47,515
+Okay, I guess no matter how many more votes we get, it's going
+
+959
+01:13:48,015 --> 01:13:51,999
+to be group number 7, even though group number 25 is still logging in with
+
+960
+01:13:52,499 --> 01:13:56,550
+more and more devices. I see that number has increased
+
+961
+01:13:56,600 --> 01:14:01,180
+by 10 while we are doing the The
+
+962
+01:14:01,680 --> 01:14:05,460
+voting here. Yeah, come on, group 25. We just wait a little longer.
+
+963
+01:14:05,610 --> 01:14:08,100
+No, group number 7 it is. Congratulations.
+
+964
+01:14:11,290 --> 01:14:13,670
+Let's take a look again at group number 7.
+
+965
+01:14:14,370 --> 01:14:18,530
+Where is— let's get
+
+966
+01:14:18,640 --> 01:14:21,860
+this out of the way and
+
+967
+01:14:23,360 --> 01:14:25,770
+let's just go back.
+
+968
+01:14:26,910 --> 01:14:29,610
+Where is— was that group number 7? Yes,
+
+969
+01:14:29,710 --> 01:14:32,720
+group number 7. Who was group number 7? Over there.
+
+970
+01:14:34,570 --> 01:14:37,320
+Nutty Choco Wafer or the Whole Toffee Nut?
+
+971
+01:14:40,110 --> 01:14:43,270
+Well, of course. Good,
+
+972
+01:14:43,480 --> 01:14:45,300
+congratulations to you. Enjoy.
+
+973
+01:14:46,430 --> 01:14:50,160
+So, and now we have a few entries for the ugliest.
+
+974
+01:14:54,730 --> 01:14:58,363
+And here we go. That's the first
+
+975
+01:14:58,863 --> 01:15:03,239
+one, group 3, a 3D pie chart with,
+
+976
+01:15:03,739 --> 01:15:07,216
+I guess, the percentage of how much of the overall temperature,
+
+977
+01:15:07,716 --> 01:15:12,034
+if you added them all up, a particular century kind
+
+978
+01:15:12,534 --> 01:15:15,970
+of accounts for. And you see, you know, it's pretty stable, it's at 6%,
+
+979
+01:15:16,510 --> 01:15:20,650
+so nothing really to see here. Yeah? So group
+
+980
+01:15:21,150 --> 01:15:23,610
+3, where are you? Over there. Congratulations.
+
+981
+01:15:27,290 --> 01:15:28,730
+That's ugly.
+
+982
+01:15:30,220 --> 01:15:33,850
+Then we have group number 20.
+
+983
+01:15:34,440 --> 01:15:37,770
+Where's group number 20? Over there? Okay.
+
+984
+01:15:38,490 --> 01:15:42,250
+So yes, 3D, also 3D bar
+
+985
+01:15:42,750 --> 01:15:44,650
+graph with a 3D pie chart on the side.
+
+986
+01:15:47,610 --> 01:15:50,570
+What can I say? It's ugly,
+
+987
+01:15:51,250 --> 01:15:53,950
+yeah? So, well done.
+
+988
+01:15:56,820 --> 01:16:00,490
+And then we have group number 30.
+
+989
+01:16:01,750 --> 01:16:05,092
+We have something of a climate stripe,
+
+990
+01:16:05,592 --> 01:16:09,471
+warming stripe clone, but with an
+
+991
+01:16:09,971 --> 01:16:11,550
+interesting colour scale here.
+
+992
+01:16:12,870 --> 01:16:16,430
+Yeah, group number 30, where are you? Not here.
+
+993
+01:16:16,524 --> 01:16:18,940
+All right, good.
+
+994
+01:16:20,050 --> 01:16:23,340
+And then we have this one we already know. Group 31
+
+995
+01:16:24,210 --> 01:16:27,994
+insisted that they are also ugly and wanted to compete in
+
+996
+01:16:28,494 --> 01:16:31,810
+this category as well, which is just fine. So we already have seen this one.
+
+997
+01:16:34,090 --> 01:16:36,850
+Good. Pick your winner, group 31.
+
+998
+01:16:37,750 --> 01:16:42,201
+Group 20 or
+
+999
+01:16:42,701 --> 01:16:43,830
+Group 3?
+
+1000
+01:16:48,620 --> 01:16:52,601
+And can I still remove Group— what
+
+1001
+01:16:53,101 --> 01:16:57,011
+was that here? Group 30, right? Which one? This one?
+
+1002
+01:16:57,511 --> 01:17:01,715
+Yeah, Group 30 it was. Can I still remove that mid-presentation?
+
+1003
+01:17:02,215 --> 01:17:06,470
+I'm not sure. You can just— good.
+
+1004
+01:17:06,950 --> 01:17:07,660
+Next one.
+
+1005
+01:17:10,250 --> 01:17:13,834
+So nothing is happening here. So don't vote for Group 30,
+
+1006
+01:17:14,334 --> 01:17:17,260
+right? Group 30 is not here. They can't eat their chocolate.
+
+1007
+01:17:25,130 --> 01:17:28,714
+So we have the 3D pie chart versus the 3D bar chart with an
+
+1008
+01:17:29,214 --> 01:17:37,080
+accompanying pie chart Good.
+
+1009
+01:17:38,850 --> 01:17:43,112
+So it looks
+
+1010
+01:17:43,612 --> 01:17:46,540
+like Group 20 is the winner of the ugliest. Congratulations.
+
+1011
+01:17:51,890 --> 01:17:54,940
+And that's the naughty chalk wave.
+
+1012
+01:17:56,050 --> 01:18:00,550
+All right, time is unfortunately over.
+
+1013
+01:18:00,940 --> 01:18:03,886
+I won't have time to show you the results,
+
+1014
+01:18:04,386 --> 01:18:08,183
+but I will put them in the slides so you can, when you download
+
+1015
+01:18:08,683 --> 01:18:11,590
+the slides, you can take a look at the winners from the previous year.
+
+1016
+01:18:12,320 --> 01:18:15,843
+Yeah, so thank you for playing along. It was fun, as it is every
+
+1017
+01:18:16,343 --> 01:18:19,930
+year, and we'll see each other back at INANO next
+
+1018
+01:18:19,950 --> 01:18:23,954
+week for our recap lecture. Remember, it's going to be a blackboard
+
+1019
+01:18:24,454 --> 01:18:27,090
+lecture. There are, I think I have 3 slides or something like this.
+
+1020
+01:18:27,450 --> 01:18:31,068
+We're not going to really use them. So yeah, it's a
+
+1021
+01:18:31,568 --> 01:18:34,930
+good lecture to actually be present physically because
+
+1022
+01:18:35,060 --> 01:18:38,280
+I'm not sure how well the recording works with, you know, me running back and
+
+1023
+01:18:38,350 --> 01:18:42,290
+forth in front of the blackboard. Yeah, so see you then. Thank you.
+

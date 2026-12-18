@@ -1,0 +1,3696 @@
+1
+00:00:00,060 --> 00:00:02,110
+Welcome to today's session.
+
+2
+00:00:03,780 --> 00:00:06,780
+So, as promised on Monday,
+
+3
+00:00:07,230 --> 00:00:10,957
+the idea for today is to hone our visualization
+
+4
+00:00:11,457 --> 00:00:15,852
+critiquing skills, because that's the one thing that if you start practicing
+
+5
+00:00:16,352 --> 00:00:19,620
+a week before the exam, you will not get in anymore. You need
+
+6
+00:00:20,120 --> 00:00:24,510
+just to do it every week in the 3rd hour, looking at visualization critiquing,
+
+7
+00:00:25,010 --> 00:00:28,360
+critiquing your own visualizations that you have in your,
+
+8
+00:00:29,150 --> 00:00:32,580
+in your course projects that you see in the newspapers,
+
+9
+00:00:33,080 --> 00:00:36,415
+online, whatever, and, in the
+
+10
+00:00:36,915 --> 00:00:40,870
+TA sessions. And today is one of these TA sessions where we will discuss
+
+11
+00:00:41,340 --> 00:00:44,693
+visualization critiquing and do a lot of practicing so that you get
+
+12
+00:00:45,193 --> 00:00:48,840
+this into your blood, that when you get that example
+
+13
+00:00:48,940 --> 00:00:52,224
+in the exam, you're not like, I don't know what
+
+14
+00:00:52,724 --> 00:00:55,740
+to do with it, but you know exactly what to check for— axis, colors,
+
+15
+00:00:55,800 --> 00:00:59,191
+bam, bam, bam, bam, bam, right? And then Maybe there's a little
+
+16
+00:00:59,691 --> 00:01:03,426
+cherry on top that brings you up to the 12th. Yeah. So the
+
+17
+00:01:03,520 --> 00:01:07,360
+idea is we are going through 3 quick examples up
+
+18
+00:01:07,420 --> 00:01:10,644
+front. For these examples, I ask you
+
+19
+00:01:11,144 --> 00:01:14,808
+to please join the Menti that I have put up here already.
+
+20
+00:01:15,308 --> 00:01:18,611
+There's also a link on the Brightspace
+
+21
+00:01:19,111 --> 00:01:22,398
+as usual. This is a little different.
+
+22
+00:01:22,898 --> 00:01:26,148
+So I'm going to show you 3 examples, and for each example, you just take
+
+23
+00:01:26,648 --> 00:01:29,230
+a quick look. There's no time component or anything.
+
+24
+00:01:30,180 --> 00:01:35,627
+And then when you think you have found the one issue that
+
+25
+00:01:36,127 --> 00:01:39,936
+sinks the boat, that makes the visualization utterly unacceptable,
+
+26
+00:01:40,436 --> 00:01:44,330
+how would you in one word or one issue, like one little phrase,
+
+27
+00:01:46,030 --> 00:01:49,628
+summarize what's wrong with this visualization?
+
+28
+00:01:50,128 --> 00:01:53,547
+Then you put that in. It could be that Menti offers
+
+29
+00:01:54,047 --> 00:01:57,093
+you to— you can actually enter 3 words or whatever. Just enter one, it's good
+
+30
+00:01:57,593 --> 00:02:00,541
+enough. Yeah, and then we'll see what everyone found, and we'll then look at the
+
+31
+00:02:01,041 --> 00:02:04,810
+issues just to kind of set this whole experience up here for today.
+
+32
+00:02:05,310 --> 00:02:08,650
+And so everyone knows what they're supposed to do?
+
+33
+00:02:09,920 --> 00:02:13,609
+Easy enough, right? Everyone on the Mantis already, or someone needs more time
+
+34
+00:02:14,109 --> 00:02:16,740
+to enter? Okay, a few people need more time.
+
+35
+00:02:18,250 --> 00:02:21,570
+That's fine. So while you enter,
+
+36
+00:02:22,370 --> 00:02:25,686
+and I think— do I need to Sure,
+
+37
+00:02:26,186 --> 00:02:30,070
+I might need to advance the, the Menti
+
+38
+00:02:30,570 --> 00:02:32,670
+there. Let me just show you the first example.
+
+39
+00:02:35,010 --> 00:02:38,070
+This is an individual exercise. Please do not chat
+
+40
+00:02:38,570 --> 00:02:42,490
+with your neighbors. This is just about you
+
+41
+00:02:42,820 --> 00:02:46,670
+sitting in the exam, being given this visualization,
+
+42
+00:02:47,530 --> 00:02:51,121
+and now what is the first thing you saw? Oh my God,
+
+43
+00:02:51,621 --> 00:02:54,630
+look at the And then this the you put in the menu.
+
+44
+00:02:54,850 --> 00:02:57,100
+Yeah, so have a look at this visualization.
+
+45
+00:02:58,820 --> 00:03:00,450
+Visualization number 1.
+
+46
+00:03:07,450 --> 00:03:11,180
+So you found the one thing that sinks
+
+47
+00:03:11,680 --> 00:03:15,371
+the boat. I'm going to— while you're already looking
+
+48
+00:03:15,871 --> 00:03:19,673
+or still looking, I'm going to, I think, open up the— I think I still
+
+49
+00:03:20,173 --> 00:03:23,600
+need to Let's see, where is the magic thingy?
+
+50
+00:03:24,750 --> 00:03:27,110
+Thingy, where are you? Yeah.
+
+51
+00:03:29,230 --> 00:03:30,900
+Let's just advance this.
+
+52
+00:03:33,220 --> 00:03:36,840
+Here. Good. And let's move
+
+53
+00:03:37,340 --> 00:03:41,000
+back to our example. So you should now already be
+
+54
+00:03:41,500 --> 00:03:45,200
+able to enter whatever issue you have with this visualization.
+
+55
+00:03:58,280 --> 00:04:01,050
+I hope I haven't shown this to you before, right? No.
+
+56
+00:04:02,560 --> 00:04:06,010
+Sometimes I have so many examples of bad visualizations.
+
+57
+00:04:12,810 --> 00:04:16,246
+You can also find this example on the Brightspace, by the way, if you want
+
+58
+00:04:16,746 --> 00:04:19,140
+to look closely or zoom in on anything or whatever.
+
+59
+00:04:21,370 --> 00:04:21,950
+Good.
+
+60
+00:04:27,580 --> 00:04:31,550
+Did everyone enter? Who wants to enter?
+
+61
+00:04:32,520 --> 00:04:35,180
+Yeah, you're still typing. That's great.
+
+62
+00:04:52,020 --> 00:04:55,723
+I think you can still add things. So here is what
+
+63
+00:04:56,223 --> 00:04:56,860
+we have so far.
+
+64
+00:05:18,370 --> 00:05:22,360
+Good. All right.
+
+65
+00:05:34,690 --> 00:05:38,560
+Yeah, so there are a couple of you who found the one
+
+66
+00:05:39,060 --> 00:05:42,510
+issue that, that this chart has,
+
+67
+00:05:43,840 --> 00:05:46,666
+and that is, yes,
+
+68
+00:05:47,166 --> 00:05:50,422
+whoever put ranking numbers are not
+
+69
+00:05:50,922 --> 00:05:54,130
+quantities, probably whoever put
+
+70
+00:05:54,630 --> 00:05:57,830
+world ranking doesn't fit. Same issue, I guess.
+
+71
+00:05:59,630 --> 00:06:03,040
+Numbers don't match size. That's because they don't show numbers, but they
+
+72
+00:06:03,540 --> 00:06:07,160
+show the ranking. There was
+
+73
+00:06:07,660 --> 00:06:10,409
+one more about the rank. So anyone passed for ranking here,
+
+74
+00:06:10,909 --> 00:06:15,160
+right? So those of you who correctly identified
+
+75
+00:06:16,110 --> 00:06:21,240
+that— let me switch back again— that
+
+76
+00:06:21,740 --> 00:06:24,820
+this top bar doesn't make sense anymore. At all,
+
+77
+00:06:25,320 --> 00:06:29,000
+right? So if you are number 12
+
+78
+00:06:29,610 --> 00:06:33,290
+in the world rankings versus number 4 in the
+
+79
+00:06:33,790 --> 00:06:37,555
+world rankings, even if— I
+
+80
+00:06:37,560 --> 00:06:41,484
+mean, these are not quantities, right? And it doesn't mean that 12 is
+
+81
+00:06:41,984 --> 00:06:44,760
+so much better than 4. It's actually the other way around.
+
+82
+00:06:44,763 --> 00:06:48,540
+But even that is not true because rank number 1
+
+83
+00:06:49,040 --> 00:06:52,840
+and rank number 2 doesn't mean that rank number 2 is twice as bad or
+
+84
+00:06:53,340 --> 00:06:56,210
+as good or whatever as rank number 1. It is just a ranking. It has
+
+85
+00:06:56,240 --> 00:07:00,127
+nothing to do with the actual underlying points or whatever
+
+86
+00:07:00,627 --> 00:07:04,134
+that these players have accrued. And that would,
+
+87
+00:07:04,634 --> 00:07:07,873
+of course, if you want a quantitative comparison between them, that's what you
+
+88
+00:07:08,373 --> 00:07:11,940
+would want to compare. Yeah, so this top
+
+89
+00:07:12,440 --> 00:07:16,527
+bar here completely disqualifies the graphs. That's what I would expect
+
+90
+00:07:16,650 --> 00:07:20,403
+you to find first, to say, okay, this is utter
+
+91
+00:07:20,903 --> 00:07:24,440
+garbage. Yeah, that's— this doesn't work. Ranks aren't quantities.
+
+92
+00:07:24,710 --> 00:07:28,010
+They cannot be shown as bars. And yes, there may be other issues,
+
+93
+00:07:28,190 --> 00:07:31,060
+but that is the one that disqualifies the chart.
+
+94
+00:07:33,210 --> 00:07:37,567
+Next one. Let me first—
+
+95
+00:07:38,067 --> 00:07:40,300
+questions about this, by the way? Yes.
+
+96
+00:07:49,460 --> 00:07:50,580
+Is that a problem?
+
+97
+00:07:53,940 --> 00:07:57,144
+I don't see that as a problem necessarily.
+
+98
+00:07:57,644 --> 00:08:01,083
+The only issue that I see is that these don't add up to a meaningful
+
+99
+00:08:01,583 --> 00:08:05,814
+whole. Yeah, so, so showing them as stacking
+
+100
+00:08:06,314 --> 00:08:09,972
+up, all the way to the same length doesn't really make
+
+101
+00:08:10,472 --> 00:08:13,670
+sense, right? If they had used, group bar
+
+102
+00:08:14,170 --> 00:08:17,914
+charts instead, they would make much more sense, but not for the first 1.
+
+103
+00:08:18,414 --> 00:08:21,550
+Yeah, that is still bullcrap. And the second one, grandstand title,
+
+104
+00:08:21,570 --> 00:08:24,770
+is just something that didn't happen.
+
+105
+00:08:26,420 --> 00:08:29,890
+Yeah, that's how a stacked bar
+
+106
+00:08:30,390 --> 00:08:34,240
+chart looks like if one of the bars in the stack is zero.
+
+107
+00:08:35,940 --> 00:08:38,905
+Yeah, no, no,
+
+108
+00:08:39,405 --> 00:08:42,637
+it's again, it would be better if we had grouped bar charts,
+
+109
+00:08:43,137 --> 00:08:46,390
+then you would have at least a dedicated empty spot there where
+
+110
+00:08:46,890 --> 00:08:51,816
+there is the zero. But it's
+
+111
+00:08:52,316 --> 00:08:55,563
+not optimal, and I would probably not do it this way. But if the BBC
+
+112
+00:08:56,063 --> 00:08:58,970
+thinks they should do it this way, then yeah.
+
+113
+00:09:01,260 --> 00:09:03,130
+All right, more questions about this?
+
+114
+00:09:05,120 --> 00:09:08,934
+Good. Then let's go on
+
+115
+00:09:09,434 --> 00:09:13,018
+and move this to visualization number 2 and
+
+116
+00:09:13,518 --> 00:09:15,350
+then move to visualization number 2.
+
+117
+00:09:16,500 --> 00:09:18,480
+Which is this one here.
+
+118
+00:09:21,260 --> 00:09:21,870
+Same,
+
+119
+00:09:23,843 --> 00:09:28,190
+same task as before. Put into the Menti
+
+120
+00:09:28,660 --> 00:09:32,790
+what you think is the chart crime that they committed.
+
+121
+00:09:43,350 --> 00:09:46,480
+To prosecute this chart, what would you charge it for?
+
+122
+00:09:48,470 --> 00:09:51,920
+What's its main offense?
+
+123
+00:10:19,680 --> 00:10:22,749
+And I can tell you that all of those of you who are trying to
+
+124
+00:10:23,249 --> 00:10:25,920
+understand this chart, you're already on the wrong track.
+
+125
+00:11:06,290 --> 00:11:10,666
+So if you got this chart in the exam, your first reaction would immediately
+
+126
+00:11:11,166 --> 00:11:14,485
+be, oh my God, this is a— and then you put
+
+127
+00:11:14,985 --> 00:11:15,540
+whatever this is.
+
+128
+00:11:18,670 --> 00:11:23,302
+Yes, it is a pile of garbage, but that's not the the
+
+129
+00:11:23,802 --> 00:11:24,870
+correct term, right?
+
+130
+00:11:37,500 --> 00:11:41,310
+All right, and let's see what you've put so far.
+
+131
+00:11:42,400 --> 00:11:46,070
+Where are we here? Here we are. This is
+
+132
+00:11:46,570 --> 00:11:49,821
+3D, unreadable, not readable. It's all correct, but that's not,
+
+133
+00:11:51,440 --> 00:11:55,030
+3D bad, 3D not drawn well,
+
+134
+00:11:57,580 --> 00:12:00,613
+3D badly made. Why is it 3D?
+
+135
+00:12:01,113 --> 00:12:06,099
+Usage of 3D. I don't
+
+136
+00:12:06,599 --> 00:12:07,910
+see the correct answer yet.
+
+137
+00:12:12,620 --> 00:12:15,949
+One of them could be understood, but that's not the term.
+
+138
+00:12:16,449 --> 00:12:19,120
+We had a term for this. Think about terms.
+
+139
+00:12:30,780 --> 00:12:31,910
+No one?
+
+140
+00:12:35,190 --> 00:12:39,270
+That's a first. Yeah, in the back. I, I don't know where.
+
+141
+00:12:40,140 --> 00:12:43,281
+No, I was thinking that it's not probably
+
+142
+00:12:43,781 --> 00:12:46,990
+just You are,
+
+143
+00:12:47,490 --> 00:12:48,770
+you are overthinking it already.
+
+144
+00:12:51,340 --> 00:12:55,923
+There's one of you who is on the right track who wrote pyramid
+
+145
+00:12:56,423 --> 00:12:58,680
+is a crime. What was, what's the term for that,
+
+146
+00:13:00,790 --> 00:13:02,100
+for these kind of crimes?
+
+147
+00:13:07,420 --> 00:13:10,420
+No, no, it's not short junk.
+
+148
+00:13:13,980 --> 00:13:17,956
+It's art. It's not art. No, this is definitely not
+
+149
+00:13:18,456 --> 00:13:22,030
+art, or some Dadaistic kind of art
+
+150
+00:13:22,080 --> 00:13:24,450
+that is meant to not be understandable.
+
+151
+00:13:25,180 --> 00:13:27,650
+No, this is a glass slipper.
+
+152
+00:13:29,590 --> 00:13:33,022
+So they have shoehorned data into a
+
+153
+00:13:33,522 --> 00:13:37,510
+beautiful structure, a pyramid, that is no match
+
+154
+00:13:37,720 --> 00:13:41,430
+for the data whatsoever. It's just because they definitely want to have
+
+155
+00:13:41,930 --> 00:13:45,510
+this whatever was called pyramid of— yeah, that's why
+
+156
+00:13:46,010 --> 00:13:49,893
+I put the, the label on the
+
+157
+00:13:50,393 --> 00:13:53,577
+side: pyramid of segment-oriented hierarchical production
+
+158
+00:13:54,077 --> 00:13:57,326
+planning, whatever that means. They really want that pyramid. You can exchange
+
+159
+00:13:57,826 --> 00:14:01,110
+pyramid for periodic table of or,
+
+160
+00:14:01,607 --> 00:14:05,240
+metro map of or Venn diagram of,
+
+161
+00:14:05,480 --> 00:14:09,531
+right? It is just a structure that they really,
+
+162
+00:14:10,031 --> 00:14:13,969
+really, really desperately wanted to have, and then they have done whatever
+
+163
+00:14:14,469 --> 00:14:18,614
+was in their power to somehow make this data, whatever that data was or
+
+164
+00:14:18,720 --> 00:14:22,073
+wasn't, fit this particular structure. So the
+
+165
+00:14:22,573 --> 00:14:25,600
+moment you see something like this, alarm bells should
+
+166
+00:14:25,650 --> 00:14:28,460
+go off. Yeah, this is a glass slipper.
+
+167
+00:14:32,140 --> 00:14:33,560
+Questions about this?
+
+168
+00:14:36,430 --> 00:14:36,780
+Yeah.
+
+169
+00:14:45,420 --> 00:14:48,710
+Yeah, but then, of course, I mean, that's not the case here.
+
+170
+00:14:48,940 --> 00:14:52,430
+But of course, then you could pile on top of that. There may, of course,
+
+171
+00:14:52,930 --> 00:14:56,353
+and that's usually the case for the examples in the exam. There is more than
+
+172
+00:14:56,853 --> 00:15:00,090
+one big thing to find. Yes. Oh my gosh, the data isn't normalized.
+
+173
+00:15:00,590 --> 00:15:04,238
+That kind of, you know, we can throw the chart away at that point
+
+174
+00:15:04,738 --> 00:15:08,530
+already. But let's take a closer look. It's also not colorblind safe.
+
+175
+00:15:09,030 --> 00:15:13,930
+They have also not mapped onto— and
+
+176
+00:15:14,430 --> 00:15:17,256
+the other thing. Yeah. So there will usually be a bunch of things that they
+
+177
+00:15:17,756 --> 00:15:21,136
+have done wrong, which makes sense because otherwise, if there was
+
+178
+00:15:21,636 --> 00:15:24,860
+a binary answer to that question, If you got that answer right, you get a
+
+179
+00:15:25,360 --> 00:15:27,751
+12. If you get that answer wrong, you get a 0. That can't be it,
+
+180
+00:15:28,251 --> 00:15:31,772
+right? So for an exam, I need a way to actually grade you. So I
+
+181
+00:15:32,272 --> 00:15:35,820
+need a graded way to approach that. So there must be multiple
+
+182
+00:15:36,320 --> 00:15:39,864
+things to say about the chart so that I can somehow measure,
+
+183
+00:15:40,364 --> 00:15:43,530
+okay, 4 out of the 5 things were found or whatnot,
+
+184
+00:15:43,670 --> 00:15:46,420
+right? Sorry,
+
+185
+00:15:47,210 --> 00:15:50,660
+that I would strongly suggest, yeah, that you get that out of the way first.
+
+186
+00:15:50,920 --> 00:15:54,830
+Yeah, and most of them have a killer argument.
+
+187
+00:15:55,260 --> 00:15:59,143
+Yeah, I, I'd say more questions about
+
+188
+00:16:03,380 --> 00:16:06,770
+Good. Last example.
+
+189
+00:16:06,930 --> 00:16:10,651
+Let me forward the, Menti thingy
+
+190
+00:16:11,151 --> 00:16:11,320
+again.
+
+191
+00:16:16,240 --> 00:16:19,890
+Visualization 3. Here we
+
+192
+00:16:20,390 --> 00:16:20,430
+go.
+
+193
+00:16:26,720 --> 00:16:29,820
+I could tell you what this is about, but that doesn't matter.
+
+194
+00:17:51,250 --> 00:17:51,970
+Right,
+
+195
+00:17:59,990 --> 00:18:02,900
+good. Let's move over to what you have typed so far.
+
+196
+00:18:05,630 --> 00:18:08,430
+To see if there is anything.
+
+197
+00:18:09,380 --> 00:18:13,309
+Yeah, that's true, it's not colorblind
+
+198
+00:18:13,809 --> 00:18:16,853
+safe, but that's not disqualifying
+
+199
+00:18:17,353 --> 00:18:21,128
+the chart as a whole, right? That can easily be fixed by just choosing different
+
+200
+00:18:21,628 --> 00:18:25,200
+colors. But you are absolutely right for those who put this
+
+201
+00:18:26,300 --> 00:18:28,620
+overplotted, overcrowded. Okay, give you that.
+
+202
+00:18:28,790 --> 00:18:32,570
+Cringe. Certainly pretty. Someone see cringe?
+
+203
+00:18:33,070 --> 00:18:36,370
+Pretty. That— I, I love that, right? So that's, that's the subjective, right?
+
+204
+00:18:36,790 --> 00:18:40,387
+I feel this chart is, right? That's why never argue
+
+205
+00:18:40,887 --> 00:18:44,360
+like this. It's kind of glass— it's not a glass slipper.
+
+206
+00:18:45,107 --> 00:18:48,000
+I mean, don't put glass slipper everywhere now, right? Exactly.
+
+207
+00:18:50,660 --> 00:18:52,970
+So now let's see if, where is the right answer.
+
+208
+00:18:53,520 --> 00:18:57,628
+Yes. One has a time is weird, 6 to 22,
+
+209
+00:18:58,128 --> 00:19:00,000
+not sure if that is the right one.
+
+210
+00:19:00,890 --> 00:19:04,000
+Time on the y-axis, that in itself
+
+211
+00:19:04,500 --> 00:19:06,710
+is not like cut off.
+
+212
+00:19:10,090 --> 00:19:14,035
+Value time on 2 axes, that's not
+
+213
+00:19:14,535 --> 00:19:16,020
+colorblind. Double encoding,
+
+214
+00:19:19,050 --> 00:19:21,590
+6 and 0 hours on one axis.
+
+215
+00:19:22,770 --> 00:19:25,180
+Christmas ornament. Yeah,
+
+216
+00:19:26,690 --> 00:19:36,811
+I'm trying to find the— if
+
+217
+00:19:37,311 --> 00:19:39,570
+someone actually got it like spot on.
+
+218
+00:19:40,930 --> 00:19:44,660
+Cut-off time.
+
+219
+00:19:48,960 --> 00:19:52,521
+No, I don't see unless— yes,
+
+220
+00:19:53,021 --> 00:19:56,670
+here. Who of you put this? Y jumps 1 to
+
+221
+00:19:57,170 --> 00:20:00,790
+2. Yes, very well spotted.
+
+222
+00:20:02,570 --> 00:20:03,750
+So let's,
+
+223
+00:20:05,420 --> 00:20:08,950
+let's move back to that. Oh, what do you see?
+
+224
+00:20:09,420 --> 00:20:13,221
+These tick marks, 6 to 8, 2 hours,
+
+225
+00:20:13,721 --> 00:20:17,727
+then 1 hour, Then 2 hours again, 1 hour, 2 hours, 2 hours,
+
+226
+00:20:18,227 --> 00:20:20,500
+1 hour, 2 hours, 2 hours, 1 hour.
+
+227
+00:20:24,350 --> 00:20:28,220
+Completely. I mean, yeah, and they still have straight lines for
+
+228
+00:20:28,720 --> 00:20:32,106
+the time, which can't be. If sometimes it's 2 hours, there should be a different
+
+229
+00:20:32,606 --> 00:20:35,570
+angle. It doesn't make sense at all what they have put here.
+
+230
+00:20:36,520 --> 00:20:37,010
+Yeah.
+
+231
+00:20:40,010 --> 00:20:43,757
+So if any of you who put time on the y-axis
+
+232
+00:20:44,257 --> 00:20:48,215
+is weird meant that, then you were also on the right track. Yeah, but just
+
+233
+00:20:48,715 --> 00:20:54,619
+putting time on the y-axis by itself is not
+
+234
+00:20:55,119 --> 00:20:58,598
+necessarily a wrong choice. Yeah, it may
+
+235
+00:20:59,098 --> 00:21:02,897
+be an awkward choice, but not a wrong choice. But look
+
+236
+00:21:03,397 --> 00:21:06,648
+at this axis and you see immediately that Something
+
+237
+00:21:07,148 --> 00:21:10,400
+is not with this chart. Yes,
+
+238
+00:21:14,320 --> 00:21:17,969
+exactly, it's not equidistant. Or I mean,
+
+239
+00:21:18,469 --> 00:21:21,980
+if they choose to do this, they should at least then space them out twice
+
+240
+00:21:22,480 --> 00:21:25,712
+as— I mean, you don't necessarily have to have equidistant tick marks,
+
+241
+00:21:26,212 --> 00:21:30,300
+even though that's what we are kind of used to. But no, it's not,
+
+242
+00:21:30,720 --> 00:21:32,040
+it's all over the place. Yeah.
+
+243
+00:21:33,510 --> 00:21:34,190
+Yes,
+
+244
+00:21:43,100 --> 00:21:46,340
+the visualization by itself, whether is it bad or not,
+
+245
+00:21:46,780 --> 00:21:49,976
+it's a choice they made, and I can see where they are coming from,
+
+246
+00:21:50,476 --> 00:21:54,190
+right? So you have time as a continuous axis here
+
+247
+00:21:54,270 --> 00:21:58,200
+as X, with the days being marked
+
+248
+00:21:58,260 --> 00:22:01,670
+as through the tick marks here, but you can
+
+249
+00:22:02,170 --> 00:22:05,648
+see that the time is continuous because they are not just placing
+
+250
+00:22:06,148 --> 00:22:09,590
+points here and then at the next tick mark, but also over time as the
+
+251
+00:22:10,090 --> 00:22:13,422
+day progresses, the line moves slowly
+
+252
+00:22:13,922 --> 00:22:17,176
+over it. Then where the day ends, then the next day starts here at
+
+253
+00:22:17,676 --> 00:22:21,670
+6, right? So this is data from a call center.
+
+254
+00:22:22,860 --> 00:22:27,123
+So each bubble here represents one call. The larger
+
+255
+00:22:27,623 --> 00:22:30,870
+the bubble, the longer the call. The smaller the bubble, the shorter the call.
+
+256
+00:22:31,320 --> 00:22:34,713
+And then you can see whether the customers were
+
+257
+00:22:35,213 --> 00:22:38,890
+happy with their experience with the call
+
+258
+00:22:39,390 --> 00:22:42,579
+center person, not happy, neutral, or whether they didn't
+
+259
+00:22:43,079 --> 00:22:46,634
+give an answer afterwards to the survey. So you can see over the course of
+
+260
+00:22:47,134 --> 00:22:50,721
+the day the calls coming in to the whatever support hotline
+
+261
+00:22:51,221 --> 00:22:55,197
+or whatever that is, and they are mapping this out like this. I'm not saying
+
+262
+00:22:55,697 --> 00:22:58,750
+that this is way to do it, but it's
+
+263
+00:22:59,250 --> 00:23:02,934
+not inherently wrong to do it like this. Yeah, I would probably have
+
+264
+00:23:03,434 --> 00:23:07,647
+chosen a different, maybe actually a cyclic time arrangement
+
+265
+00:23:07,690 --> 00:23:11,222
+for that, but okay, so be it. That's what they chose to do.
+
+266
+00:23:11,722 --> 00:23:15,286
+But what is without any argument wrong is
+
+267
+00:23:15,380 --> 00:23:17,710
+the stepping of this axis. Yeah,
+
+268
+00:23:18,910 --> 00:23:22,740
+so you have to distinguish between legitimate
+
+269
+00:23:23,240 --> 00:23:25,450
+design choices, even if the design may be bad,
+
+270
+00:23:26,860 --> 00:23:30,210
+And actual mistakes, factual errors in the chart.
+
+271
+00:23:30,410 --> 00:23:33,671
+Yeah, that actually sinks the boat. Everything else comes
+
+272
+00:23:34,171 --> 00:23:36,290
+on top of it. More questions?
+
+273
+00:23:43,050 --> 00:23:46,243
+Yes, exactly. It at least truthfully represents the
+
+274
+00:23:46,743 --> 00:23:49,820
+data. Yeah, it's expressive. It may not be effective.
+
+275
+00:23:50,350 --> 00:23:53,820
+Yeah, for colorblind reasons and whatnot, but It does not,
+
+276
+00:23:54,300 --> 00:23:57,702
+you know, try to mislead us in any way or does anything wrong in the
+
+277
+00:23:58,202 --> 00:24:01,940
+mapping. More questions?
+
+278
+00:24:04,270 --> 00:24:07,801
+So what we've done now is something that I want
+
+279
+00:24:08,301 --> 00:24:10,450
+you to do in the future with any chart that you see.
+
+280
+00:24:11,400 --> 00:24:14,944
+Yeah, so I already mentioned it on Monday. In the same way,
+
+281
+00:24:15,444 --> 00:24:18,640
+when you are reading a text, you are at least in your head, right?
+
+282
+00:24:18,670 --> 00:24:21,986
+Oh, there's a typo. Oh, there's another— oh, they should have put
+
+283
+00:24:22,486 --> 00:24:25,580
+a comma there, right? Oh, that's actually misspelled here, right? Oh yeah.
+
+284
+00:24:25,700 --> 00:24:29,174
+So you have like a built-in spell checker the moment you read
+
+285
+00:24:29,674 --> 00:24:33,170
+a text. I want you to develop a skill that
+
+286
+00:24:33,180 --> 00:24:36,510
+does the same for you when you look at the chart. You look at a
+
+287
+00:24:37,010 --> 00:24:40,698
+chart and you go immediately, what's going on with that axis? Oh man,
+
+288
+00:24:41,198 --> 00:24:44,460
+look at how they map to— oh, these colors, they are completely utterly garbage,
+
+289
+00:24:44,490 --> 00:24:46,910
+right? And this is a glass slipper.
+
+290
+00:24:47,500 --> 00:24:51,190
+So in order for you to develop this skill, we are doing 2 things
+
+291
+00:24:51,690 --> 00:24:55,010
+today. We will first, on the whiteboard
+
+292
+00:24:55,350 --> 00:24:59,459
+develop a kind of a checklist or a lexicon,
+
+293
+00:24:59,959 --> 00:25:03,300
+if you want, of the different things that can go wrong that you should check
+
+294
+00:25:03,460 --> 00:25:06,810
+for. I'm not saying it's exhaustive, but it's a long list,
+
+295
+00:25:07,410 --> 00:25:09,500
+probably longer than you will need it for the exam.
+
+296
+00:25:10,660 --> 00:25:13,900
+And then we are going to test this on
+
+297
+00:25:13,930 --> 00:25:17,867
+3 real-world use cases. So I have downloaded
+
+298
+00:25:18,367 --> 00:25:22,112
+crap from the internet, so little pamphlets that
+
+299
+00:25:22,612 --> 00:25:26,337
+companies have put out or universities or whatnot, and I want
+
+300
+00:25:26,837 --> 00:25:29,930
+you to just practice this and go through them and say, okay, oh, holy moly,
+
+301
+00:25:30,430 --> 00:25:35,639
+yeah, next page, right? Just to kind of see to
+
+302
+00:25:36,139 --> 00:25:40,360
+death and thinking about it long and hard, just to get the easy mistakes
+
+303
+00:25:40,410 --> 00:25:43,913
+out of the way within the first minute so that then at the exam
+
+304
+00:25:44,413 --> 00:25:48,396
+you have the remaining 6 minutes of the time to think about what
+
+305
+00:25:48,896 --> 00:25:52,323
+you might have missed, or discuss also what we will do in the exam.
+
+306
+00:25:52,823 --> 00:25:56,302
+Of course, how to improve the visualization. What other charts should they have chosen?
+
+307
+00:25:56,802 --> 00:26:00,178
+What other color scale should they have chosen? What other kind of mapping
+
+308
+00:26:00,678 --> 00:26:02,650
+should they have chosen, etc.? Yeah.
+
+309
+00:26:04,830 --> 00:26:08,422
+Let's get going. So let me stop the screen share that the
+
+310
+00:26:08,922 --> 00:26:12,777
+folks on the Zooms can also see the whiteboard in whatever resolution
+
+311
+00:26:13,277 --> 00:26:13,680
+comes through here.
+
+312
+00:26:16,490 --> 00:26:20,537
+Stop. All right, and let's
+
+313
+00:26:21,037 --> 00:26:24,668
+just keep this wonderful picture on and, then we'll get
+
+314
+00:26:25,168 --> 00:26:28,870
+started. So I have my little cheat sheet here.
+
+315
+00:26:31,060 --> 00:26:39,250
+The idea is— let me get rid of this stuff.
+
+316
+00:26:42,310 --> 00:26:42,770
+Good.
+
+317
+00:26:45,220 --> 00:26:47,980
+So I give you an easy one.
+
+318
+00:26:49,860 --> 00:26:53,090
+If you see a bar chart,
+
+319
+00:26:55,540 --> 00:26:58,810
+if you see an area chart,
+
+320
+00:27:03,960 --> 00:27:07,630
+you check plotcard axis.
+
+321
+00:27:14,870 --> 00:27:17,790
+All right, what else?
+
+322
+00:27:23,090 --> 00:27:26,400
+What other guidelines did we talk about,
+
+323
+00:27:27,150 --> 00:27:29,100
+or anti-patterns if you want,
+
+324
+00:27:30,380 --> 00:27:33,897
+in the TA session, in the lecture so far? There's a rule
+
+325
+00:27:34,397 --> 00:27:36,890
+of this, this principle here. So,
+
+326
+00:27:38,510 --> 00:27:39,523
+yes, if they,
+
+327
+00:27:43,440 --> 00:27:46,850
+yes. So if, if there are numbers,
+
+328
+00:27:51,010 --> 00:27:54,120
+are they quantities? Yeah, like in the
+
+329
+00:27:54,620 --> 00:27:58,490
+first example I showed you today.
+
+330
+00:27:58,750 --> 00:28:00,490
+Where they weren't, they were ranked.
+
+331
+00:28:07,440 --> 00:28:13,070
+Very good. Yes, so stacking,
+
+332
+00:28:14,880 --> 00:28:18,740
+right? So this could be bar charts, this could also be stacked area charts.
+
+333
+00:28:20,960 --> 00:28:24,740
+Are these actual parts of a
+
+334
+00:28:25,240 --> 00:28:26,220
+whole.
+
+335
+00:28:31,270 --> 00:28:34,782
+Yeah, we're not stacking apples with oranges, so 2 different temperatures.
+
+336
+00:28:35,282 --> 00:28:39,961
+That's the other one, parts of a whole. And are they extensive
+
+337
+00:28:40,461 --> 00:28:45,900
+quantities, right? Extensive quantities,
+
+338
+00:28:45,930 --> 00:28:49,660
+right? So rainfall
+
+339
+00:28:50,480 --> 00:28:53,940
+I can stack. This is how many milliliters came
+
+340
+00:28:54,440 --> 00:28:57,639
+down last night. This is how many milliliters came down the night before,
+
+341
+00:28:58,139 --> 00:29:01,703
+etc. So I can stack them all together to see how many millimeters
+
+342
+00:29:02,203 --> 00:29:06,104
+of rain came down for the whole week. That's not how the average
+
+343
+00:29:06,160 --> 00:29:09,447
+temperature from yesterday, the average temperature from the day before,
+
+344
+00:29:09,947 --> 00:29:13,283
+the average temperature, etc. I cannot stack these up to form a meaningful
+
+345
+00:29:13,783 --> 00:29:14,400
+word over there.
+
+346
+00:29:17,540 --> 00:29:21,156
+So that's the difference between extensive and intensive quantities
+
+347
+00:29:21,656 --> 00:29:25,020
+we have discussed, I believe in the first TA session.
+
+348
+00:29:25,610 --> 00:29:27,940
+No, in the second. The first one was Jimmy, of course.
+
+349
+00:29:28,530 --> 00:29:31,360
+The second TA session. Good.
+
+350
+00:29:32,390 --> 00:29:35,761
+Yes. For the area charts, you should be able
+
+351
+00:29:36,261 --> 00:29:38,350
+to interpolate between 2 points.
+
+352
+00:29:40,300 --> 00:29:43,616
+What do you mean by that? So if you have a line at the top
+
+353
+00:29:44,116 --> 00:29:47,670
+of the area, it implies interpolation between 2 points.
+
+354
+00:29:48,140 --> 00:29:51,368
+Okay, so that's, that's not just for area charts.
+
+355
+00:29:51,868 --> 00:29:55,603
+That's also, I guess, for line charts,
+
+356
+00:29:56,103 --> 00:29:59,645
+you could say. Yeah. And this is more
+
+357
+00:30:00,145 --> 00:30:02,870
+a matter of how the data,
+
+358
+00:30:03,510 --> 00:30:07,237
+what kind of data we have. Yeah. Is it continuous? We only have the
+
+359
+00:30:07,737 --> 00:30:11,060
+straight points at which we measure. Yeah, so if there is
+
+360
+00:30:11,560 --> 00:30:15,670
+a line chart, line chart slash
+
+361
+00:30:16,240 --> 00:30:20,258
+area chart, but in particular for area charts,
+
+362
+00:30:20,758 --> 00:30:20,960
+I agree,
+
+363
+00:30:23,360 --> 00:30:26,460
+can we interpolate?
+
+364
+00:30:31,180 --> 00:30:35,078
+Yeah, but we have also seen this already
+
+365
+00:30:35,578 --> 00:30:39,557
+in other charts. Remember the 3D heat map of
+
+366
+00:30:40,057 --> 00:30:43,010
+this high-rise that I showed you in the visualization critiques?
+
+367
+00:30:46,460 --> 00:30:50,410
+They are continuously interpolated even though there are internal structures,
+
+368
+00:30:50,910 --> 00:30:53,983
+there are walls obstructing the signal, etc., right,
+
+369
+00:30:54,483 --> 00:30:57,716
+that are not shown there. So, there may also be kind of,
+
+370
+00:30:58,216 --> 00:31:01,738
+I guess, other charts to which this applies,
+
+371
+00:31:02,238 --> 00:31:04,770
+not just The line charts. Yeah,
+
+372
+00:31:08,600 --> 00:31:10,110
+that's a good one. More.
+
+373
+00:31:12,210 --> 00:31:15,567
+And just think about the examples
+
+374
+00:31:16,067 --> 00:31:19,476
+I showed you today. We had a couple of issues that we also put
+
+375
+00:31:19,976 --> 00:31:23,180
+in the big list. Yeah,
+
+376
+00:31:27,270 --> 00:31:28,940
+what with the aspect ratio?
+
+377
+00:31:32,190 --> 00:31:35,375
+That's not optimal, but that's not necessarily
+
+378
+00:31:35,875 --> 00:31:39,700
+wrong. But it can lead to some perceptual misleading.
+
+379
+00:31:42,010 --> 00:31:48,864
+Not really, no. If you have the— if
+
+380
+00:31:49,364 --> 00:31:53,067
+you do not cut off the y-axis, if that's referred— if you are referring to
+
+381
+00:31:53,567 --> 00:31:56,943
+a bar chart, then there is no misrepresentation.
+
+382
+00:31:57,443 --> 00:32:01,200
+You make it harder maybe to read it off. But otherwise,
+
+383
+00:32:01,670 --> 00:32:05,347
+yeah, and it looks ugly, but it's not really wrong in that
+
+384
+00:32:05,847 --> 00:32:07,050
+sense. It's not a wrong mapping.
+
+385
+00:32:12,700 --> 00:32:14,400
+More issues we have covered. Yeah.
+
+386
+00:32:31,070 --> 00:32:33,140
+It can vary assumptions about the model.
+
+387
+00:32:34,160 --> 00:32:38,006
+It's not inherently wrong. It might actually be right in some cases
+
+388
+00:32:38,506 --> 00:32:40,980
+and others not. Yeah.
+
+389
+00:32:45,040 --> 00:32:46,700
+Yes, yes,
+
+390
+00:32:48,350 --> 00:32:51,630
+exactly. So that was— do I have that on here?
+
+391
+00:32:55,080 --> 00:32:58,010
+I don't actually have that on here, but that's exactly,
+
+392
+00:32:58,420 --> 00:33:01,090
+that's, yeah, let's say icons.
+
+393
+00:33:02,770 --> 00:33:06,750
+Icons instead of
+
+394
+00:33:07,370 --> 00:33:10,630
+bars. Yeah, in a bar chart.
+
+395
+00:33:11,560 --> 00:33:20,100
+So maybe to make this consistent with the rest of the So
+
+396
+00:33:20,600 --> 00:33:22,620
+this would apply to bar charts,
+
+397
+00:33:24,720 --> 00:33:28,780
+bar charts, possibly also to bubble
+
+398
+00:33:29,280 --> 00:33:29,390
+charts.
+
+399
+00:33:32,910 --> 00:33:36,717
+Yeah, where you put little icons instead of bubbles in a scatterplot
+
+400
+00:33:36,750 --> 00:33:39,700
+and put something on the size of those,
+
+401
+00:33:40,200 --> 00:33:44,076
+right? Use of
+
+402
+00:33:44,140 --> 00:33:45,270
+items.
+
+403
+00:33:53,180 --> 00:33:56,473
+Classic. Yeah, axis labels should
+
+404
+00:33:56,510 --> 00:33:59,328
+be up to this point. Yeah, in general,
+
+405
+00:33:59,828 --> 00:34:00,220
+scales,
+
+406
+00:34:03,160 --> 00:34:06,690
+scales should
+
+407
+00:34:07,190 --> 00:34:10,240
+be perceptually different.
+
+408
+00:34:10,440 --> 00:34:10,750
+Yeah,
+
+409
+00:34:18,780 --> 00:34:22,591
+this is it. So that refers to color scales, that refers
+
+410
+00:34:23,091 --> 00:34:26,626
+to axis scales, that also refers to scales
+
+411
+00:34:27,126 --> 00:34:30,810
+like we've seen in the educational investment map
+
+412
+00:34:31,310 --> 00:34:35,420
+where they mapped this onto the number of sides of the polygon,
+
+413
+00:34:35,690 --> 00:34:39,820
+which was not perceptually equidistant, right? So it basically refers
+
+414
+00:34:40,320 --> 00:34:43,950
+to any kind of scale. That being said,
+
+415
+00:34:44,730 --> 00:34:49,460
+there are good reasons why you may not want perceptual equidistance.
+
+416
+00:34:50,670 --> 00:34:54,580
+Have I shown you this example in the— for the
+
+417
+00:34:55,690 --> 00:34:58,340
+automobile for the mind visualization?
+
+418
+00:35:02,730 --> 00:35:06,780
+Just revisit that real quick. That was in the first lecture.
+
+419
+00:35:07,920 --> 00:35:11,713
+Come on, where's my— let's see if I can bring
+
+420
+00:35:12,213 --> 00:35:15,240
+that up here real quick. Lecture 3,
+
+421
+00:35:15,740 --> 00:35:17,840
+Lecture 1, it's good enough.
+
+422
+00:35:22,010 --> 00:35:25,134
+And where's the— where
+
+423
+00:35:25,634 --> 00:35:27,590
+is our automobile for the mind? Come on.
+
+424
+00:35:36,720 --> 00:35:37,470
+Yeah,
+
+425
+00:35:50,660 --> 00:35:53,600
+so this color scale,
+
+426
+00:35:56,870 --> 00:36:00,459
+you can see clearly. Yeah, a delta
+
+427
+00:36:00,959 --> 00:36:05,083
+of 100 goes from red to red. A delta of,
+
+428
+00:36:05,583 --> 00:36:09,538
+I don't know, 5 goes from blue
+
+429
+00:36:10,038 --> 00:36:13,206
+to green. There's a good
+
+430
+00:36:13,706 --> 00:36:16,840
+reason why they made it that way,
+
+431
+00:36:17,980 --> 00:36:22,019
+because the problem is that we have very few
+
+432
+00:36:22,519 --> 00:36:25,813
+outliers here. That if we would
+
+433
+00:36:26,313 --> 00:36:30,350
+equidistantly scale this color scale, would completely
+
+434
+00:36:30,850 --> 00:36:34,827
+squish all the interesting parts into the same color
+
+435
+00:36:35,327 --> 00:36:39,286
+down here. We would not even be able to see whether this threshold
+
+436
+00:36:39,786 --> 00:36:43,744
+under which, I guess, polio is considered to be eradicated or
+
+437
+00:36:44,244 --> 00:36:47,726
+not is undercut or not. So that's why
+
+438
+00:36:48,226 --> 00:36:51,900
+they have chosen here to not use equidistant—
+
+439
+00:36:52,040 --> 00:36:55,480
+an equidistant scale, but actually scale it so that
+
+440
+00:36:55,770 --> 00:36:59,485
+this part down here has a much higher
+
+441
+00:36:59,520 --> 00:37:03,443
+color resolution than this part up here. And that's
+
+442
+00:37:03,943 --> 00:37:07,422
+very much the same, I guess, than what we talked about in
+
+443
+00:37:07,922 --> 00:37:11,558
+the histogram equalized color scale, where we had the same issue that we have a
+
+444
+00:37:11,600 --> 00:37:15,213
+few high values, outlier values,
+
+445
+00:37:15,713 --> 00:37:19,294
+squishing all the rest of our observations into a very small region of
+
+446
+00:37:19,794 --> 00:37:23,090
+the color scale so that they are barely discernible anymore each other.
+
+447
+00:37:23,189 --> 00:37:27,103
+So instead of mapping them linearly onto this
+
+448
+00:37:27,603 --> 00:37:31,950
+color scale, we use this division into quintiles or percentiles
+
+449
+00:37:33,000 --> 00:37:36,762
+to have the top 10% mapped onto the top
+
+450
+00:37:37,262 --> 00:37:40,729
+10% of the color scale and so forth, so that this squishing
+
+451
+00:37:41,229 --> 00:37:45,940
+does not happen. Yeah, so you may violate
+
+452
+00:37:47,140 --> 00:37:50,604
+this principle sometimes. Yeah, but it needs to
+
+453
+00:37:51,104 --> 00:37:54,390
+be argued forward. Yeah, why did you do this? And why is this
+
+454
+00:37:54,890 --> 00:37:59,401
+in this case actually the better choice than using equidistant and
+
+455
+00:37:59,901 --> 00:38:02,950
+equidistant colors? And yes, that brings us also back
+
+456
+00:38:03,450 --> 00:38:07,260
+to this discussion about effectiveness versus expressiveness.
+
+457
+00:38:08,130 --> 00:38:11,990
+This is clearly not expressive. This is a misrepresentation of the data, but it
+
+458
+00:38:12,490 --> 00:38:16,193
+is effective. It allows us to read off smaller
+
+459
+00:38:16,693 --> 00:38:20,553
+nuances between data in these lower regions that
+
+460
+00:38:21,053 --> 00:38:24,936
+otherwise would be indiscernible. So they made a trade-off there to,
+
+461
+00:38:25,436 --> 00:38:29,299
+I guess, trade in a little bit of truthfulness to get out more
+
+462
+00:38:29,799 --> 00:38:30,150
+usefulness.
+
+463
+00:38:32,530 --> 00:38:32,930
+Yeah.
+
+464
+00:38:40,770 --> 00:38:41,180
+Good.
+
+465
+00:38:44,830 --> 00:38:48,742
+Coming back to what Allison said before, there was something about
+
+466
+00:38:49,242 --> 00:38:53,920
+intervals. I just want to share with you a picture
+
+467
+00:38:56,050 --> 00:38:58,030
+that I gave at a talk.
+
+468
+00:38:59,670 --> 00:39:01,500
+Show it at the top. Let's see,
+
+469
+00:39:04,500 --> 00:39:05,600
+where are we?
+
+470
+00:39:09,800 --> 00:39:12,020
+Yeah, and the picture,
+
+471
+00:39:12,710 --> 00:39:14,670
+you've seen most of those.
+
+472
+00:39:18,060 --> 00:39:21,280
+This, you know that. That's a new one. You've seen
+
+473
+00:39:21,780 --> 00:39:24,880
+this. You've seen this. Pop, pop, pop, pop,
+
+474
+00:39:25,380 --> 00:39:28,730
+pop. You've seen this. This one here, I like.
+
+475
+00:39:31,200 --> 00:39:35,239
+Yeah. So that's probably
+
+476
+00:39:35,739 --> 00:39:39,254
+mainly an issue with the underlying statistics, not so much with the visualization,
+
+477
+00:39:39,754 --> 00:39:43,410
+which just reflects the statistical issue. The thing is, what we have here
+
+478
+00:39:43,910 --> 00:39:46,570
+is we have data given on a 7-point Likert scale.
+
+479
+00:39:50,000 --> 00:39:53,410
+So the allowed
+
+480
+00:39:53,910 --> 00:39:56,640
+value range is from 1 to 7.
+
+481
+00:39:58,330 --> 00:40:01,473
+It's not possible to have any values higher than 7.
+
+482
+00:40:01,973 --> 00:40:06,155
+That's the extreme in that Likert scale. So these bars
+
+483
+00:40:06,655 --> 00:40:10,113
+showing standard deviation, or, yeah,
+
+484
+00:40:10,613 --> 00:40:14,353
+whatever that is, an error bar going up all the way to
+
+485
+00:40:14,853 --> 00:40:18,410
+8, don't make any— don't make any sense,
+
+486
+00:40:18,650 --> 00:40:22,940
+right? They should be cut off at 7 because simply that can't— it cannot
+
+487
+00:40:23,440 --> 00:40:26,240
+go beyond that. Yeah. So here,
+
+488
+00:40:28,340 --> 00:40:32,250
+a very common mistake that you sometimes see with bounded value ranges,
+
+489
+00:40:32,650 --> 00:40:37,030
+where you see the visualization extending beyond the
+
+490
+00:40:37,530 --> 00:40:38,660
+value bounds that are possible.
+
+491
+00:40:44,430 --> 00:40:47,578
+So, just for the sake of completeness, let's put
+
+492
+00:40:48,078 --> 00:40:50,200
+that on here as well. Bounded value ranges.
+
+493
+00:41:02,710 --> 00:41:06,720
+Visualization and
+
+494
+00:41:08,570 --> 00:41:10,640
+beyond bounds.
+
+495
+00:41:19,130 --> 00:41:22,950
+Good. There's more. Come on. What else would you
+
+496
+00:41:23,450 --> 00:41:27,344
+check for? We are barely scratching the surface
+
+497
+00:41:27,844 --> 00:41:30,540
+here. Yeah.
+
+498
+00:41:44,770 --> 00:41:48,217
+Different in which way? Like, are they claiming that in that interval,
+
+499
+00:41:48,717 --> 00:41:52,097
+let's say, are there any values or are
+
+500
+00:41:52,597 --> 00:41:56,309
+they just over? Not in this
+
+501
+00:41:56,809 --> 00:42:01,140
+case, everyone is going to vote. It's not really what I— Yeah,
+
+502
+00:42:01,500 --> 00:42:05,895
+but that's, I guess, up to the figure caption, etc. There is no visualization
+
+503
+00:42:06,395 --> 00:42:09,410
+technique that you can mandate, say, this is a mistake or this is wrong.
+
+504
+00:42:09,810 --> 00:42:13,027
+You never know, are these error bars? Is this standard deviation?
+
+505
+00:42:13,527 --> 00:42:17,580
+What's going on? You need an explanation after that. Yeah. What about
+
+506
+00:42:17,720 --> 00:42:21,910
+ordinal or ordered data should be ordered?
+
+507
+00:42:22,830 --> 00:42:26,130
+Ordered data should be ordered. Yes. So we are
+
+508
+00:42:26,630 --> 00:42:29,863
+now hitting on the, I guess, fundamentals of expressiveness,
+
+509
+00:42:30,363 --> 00:42:33,520
+right? So if we have ordinal data,
+
+510
+00:42:37,130 --> 00:42:43,020
+they should be mapped onto a magnitude
+
+511
+00:42:45,810 --> 00:42:50,073
+channel. You will see violations
+
+512
+00:42:50,573 --> 00:42:54,514
+of this often because, I mean, maybe all the magnitude
+
+513
+00:42:55,014 --> 00:42:58,380
+channels are already taken up with something else and they just
+
+514
+00:42:58,880 --> 00:43:02,889
+don't have, anymore available.
+
+515
+00:43:03,389 --> 00:43:07,002
+Or if they want to map onto
+
+516
+00:43:07,502 --> 00:43:11,060
+color, they might have too many ordinal categories
+
+517
+00:43:11,080 --> 00:43:14,520
+to tell them apart meaningfully. So, they actually have
+
+518
+00:43:14,580 --> 00:43:18,261
+a multihue color scale so
+
+519
+00:43:18,761 --> 00:43:22,280
+that you have some of them actually being green and others red and others yellow,
+
+520
+00:43:22,370 --> 00:43:26,003
+and they have this smooth interpolation between them so that you can still put them
+
+521
+00:43:26,503 --> 00:43:29,730
+on, but the luminance should ideally take care of it. Yeah,
+
+522
+00:43:30,290 --> 00:43:33,730
+or you have a double encoding, which could also help.
+
+523
+00:43:35,930 --> 00:43:38,810
+What else? So, Tanya, we should get going here.
+
+524
+00:43:39,310 --> 00:43:41,470
+So let's see, what do I have here?
+
+525
+00:43:43,360 --> 00:43:45,090
+What can you tell me about histograms?
+
+526
+00:43:48,080 --> 00:43:52,750
+Yeah, so histograms should be grouped in equal bins.
+
+527
+00:43:53,510 --> 00:43:56,745
+Histograms, equal bin sizes.
+
+528
+00:43:57,245 --> 00:43:59,440
+Yeah, the, the bar should touch,
+
+529
+00:44:02,170 --> 00:44:06,180
+ideally. Exactly, no space
+
+530
+00:44:08,840 --> 00:44:12,463
+between bars, but that's not necessarily— that's
+
+531
+00:44:12,963 --> 00:44:17,035
+just a, you know, something you can easily fix that does not necessarily
+
+532
+00:44:17,535 --> 00:44:21,460
+invalidate the chart itself. It's just, you know, like having
+
+533
+00:44:21,670 --> 00:44:25,484
+a color scale that is not optimal. Yeah, but having unequal
+
+534
+00:44:25,984 --> 00:44:29,559
+bin sizes, that's of course a cardinal
+
+535
+00:44:30,059 --> 00:44:32,430
+mistake. Yeah, that invalidates the entire chart.
+
+536
+00:44:33,560 --> 00:44:38,100
+Yeah, unequal bin sizes. Pie charts.
+
+537
+00:44:40,250 --> 00:44:43,379
+Yeah. If, if in
+
+538
+00:44:43,879 --> 00:45:01,813
+some parts of the histogram, I would like to I
+
+539
+00:45:02,313 --> 00:45:06,240
+think you're talking about a lie factor chart, where you actually have percentiles.
+
+540
+00:45:07,670 --> 00:45:11,240
+So you can have— sometimes you have unequal bin sizes.
+
+541
+00:45:11,550 --> 00:45:15,199
+For example, when the histogram is over age, if you
+
+542
+00:45:15,699 --> 00:45:19,450
+have age brackets, and then at some point that comes like 80 and
+
+543
+00:45:19,490 --> 00:45:22,370
+beyond, right? And everyone is blocked together into this.
+
+544
+00:45:22,810 --> 00:45:26,050
+And this is what you often see with clinical data, mainly because,
+
+545
+00:45:26,600 --> 00:45:30,410
+I mean, yeah, it becomes fewer and fewer people. If you use
+
+546
+00:45:30,480 --> 00:45:33,930
+the same bin size all the way up to 100, and there is
+
+547
+00:45:34,430 --> 00:45:37,970
+only 1 patient left in this, you can actually de-anonymize the dataset
+
+548
+00:45:38,200 --> 00:45:41,761
+and get you know, private health-related information
+
+549
+00:45:41,800 --> 00:45:45,470
+from. So in order not to do that, what they often do is they glob
+
+550
+00:45:45,850 --> 00:45:49,360
+the older age brackets together into like
+
+551
+00:45:49,400 --> 00:45:52,992
+80 and above, even though it makes, of course, the comparison a
+
+552
+00:45:53,492 --> 00:45:56,497
+little iffy. But that's just the way it needs to be. Yeah,
+
+553
+00:45:56,510 --> 00:45:59,870
+so there may be other constraints that need to be factored into
+
+554
+00:45:59,910 --> 00:46:03,622
+this. Yeah, but still it would be good to point that out.
+
+555
+00:46:04,122 --> 00:46:07,190
+If you see something like this at the exam, you say, you know, ideally the
+
+556
+00:46:07,690 --> 00:46:12,110
+histogram should have equal bin sizes, but here they made a different choice
+
+557
+00:46:12,420 --> 00:46:13,930
+for this bin size.
+
+558
+00:46:19,410 --> 00:46:22,534
+Pie charts, we've seen this. Yeah,
+
+559
+00:46:23,034 --> 00:46:27,234
+should add up to 100%. They should ideally add up to
+
+560
+00:46:27,734 --> 00:46:30,020
+100% or whatever. Yes.
+
+561
+00:46:33,440 --> 00:46:36,819
+If you see a map, the first thing
+
+562
+00:46:37,319 --> 00:46:41,240
+you do is you look normalized
+
+563
+00:46:41,270 --> 00:46:44,760
+by whether the data is normalized,
+
+564
+00:46:48,400 --> 00:46:51,450
+usually by population count.
+
+565
+00:46:57,470 --> 00:47:00,950
+A bit on the ordinal data, if you have a
+
+566
+00:47:01,670 --> 00:47:03,590
+Time-oriented visualization.
+
+567
+00:47:05,670 --> 00:47:09,898
+You check. Think about the women's
+
+568
+00:47:10,398 --> 00:47:14,387
+rights example I had in the mock
+
+569
+00:47:14,887 --> 00:47:17,870
+exam with Arvind before the break.
+
+570
+00:47:18,700 --> 00:47:20,300
+What was the issue there?
+
+571
+00:47:24,430 --> 00:47:26,200
+Yeah, they had one. They hadn't yelled.
+
+572
+00:47:30,720 --> 00:47:34,610
+Yes, that's what ChartJam does for you. That's its only purpose.
+
+573
+00:47:40,040 --> 00:47:44,240
+Yes, exactly. So, if you have a time visualization,
+
+574
+00:47:44,720 --> 00:47:47,520
+look for chronological,
+
+575
+00:47:49,670 --> 00:47:53,740
+log, chronologic, or Right,
+
+576
+00:47:54,240 --> 00:47:57,209
+the same issue we had with this COVID graph. I think I only gave you
+
+577
+00:47:57,709 --> 00:48:00,946
+a canned version of that because there were some
+
+578
+00:48:01,446 --> 00:48:04,930
+issues with that Monday. But yeah, there was also a COVID graph
+
+579
+00:48:05,430 --> 00:48:08,870
+where it was out of order. What else do we have here?
+
+580
+00:48:12,130 --> 00:48:15,530
+3D. What's the issue of
+
+581
+00:48:16,030 --> 00:48:18,330
+3D when you see a 3D visualization?
+
+582
+00:48:20,090 --> 00:48:23,579
+Data application. Yeah, in which way? So make it,
+
+583
+00:48:24,079 --> 00:48:27,670
+make it concrete. What are the issues? The main issues
+
+584
+00:48:28,170 --> 00:48:31,520
+you have seen in, in bad examples I've shown
+
+585
+00:48:32,020 --> 00:48:42,980
+you was— why?
+
+586
+00:48:43,690 --> 00:48:46,670
+Yes, perspective distortion. Yeah,
+
+587
+00:48:47,140 --> 00:48:52,670
+that's the main issue perspective distortion,
+
+588
+00:48:55,380 --> 00:48:59,470
+right? And that's used— you've seen this in the example I showed you with the—
+
+589
+00:49:00,820 --> 00:49:04,390
+what was that there? Steve Jobs. But it's also—
+
+590
+00:49:04,660 --> 00:49:08,561
+you've seen this example here. No, that's— where
+
+591
+00:49:09,061 --> 00:49:11,990
+am I? Here,
+
+592
+00:49:12,750 --> 00:49:16,360
+right? So to make certain parts of the
+
+593
+00:49:16,860 --> 00:49:20,249
+chart appear smaller than they are because they are put further
+
+594
+00:49:20,749 --> 00:49:24,340
+in the back and thus appear smaller. Yeah, perspective distortion.
+
+595
+00:49:25,070 --> 00:49:28,530
+For the scatter plots, you have the truncation where
+
+596
+00:49:29,030 --> 00:49:32,620
+you cannot see the— scatter plots, you have the— what was that called?
+
+597
+00:49:34,430 --> 00:49:37,690
+Non-anchored points. That's the big
+
+598
+00:49:38,190 --> 00:49:42,260
+issue. Non-anchored points.
+
+599
+00:49:43,090 --> 00:49:46,900
+Yeah, and yes, there is of course,
+
+600
+00:49:47,115 --> 00:49:52,327
+occlusion that
+
+601
+00:49:52,827 --> 00:49:54,740
+needs to be remedied somehow. Yeah,
+
+602
+00:49:56,020 --> 00:49:59,402
+non-anchored points were the example with the 3D scatter plot
+
+603
+00:49:59,902 --> 00:50:03,060
+where you could not tell whether the point is actually close to you
+
+604
+00:50:03,560 --> 00:50:06,270
+and the point cloud is a small one that's close to or it's a big
+
+605
+00:50:06,770 --> 00:50:09,550
+one that's further in the back, because you don't have any depth cues.
+
+606
+00:50:09,580 --> 00:50:13,788
+You just have these points floating in some 2D projection
+
+607
+00:50:14,288 --> 00:50:15,960
+of the 3D space. Yeah,
+
+608
+00:50:22,940 --> 00:50:26,178
+I wouldn't— I— it actually can only be remedied
+
+609
+00:50:26,678 --> 00:50:29,580
+by, through either an autostereoscopic display,
+
+610
+00:50:29,820 --> 00:50:33,020
+as the doctors are using them for surgery, story planning,
+
+611
+00:50:33,390 --> 00:50:36,647
+right, where you have a monitor that actually allows
+
+612
+00:50:37,147 --> 00:50:40,440
+you to see 3D and you can kind of go back and forth and
+
+613
+00:50:40,740 --> 00:50:44,000
+kind of look at it from— or you can interact with it with the mouse
+
+614
+00:50:44,010 --> 00:50:46,770
+and turn and twist so that you can kind of see, ah, this is how
+
+615
+00:50:47,290 --> 00:50:50,750
+these points actually lie in the 3D space.
+
+616
+00:50:54,090 --> 00:50:57,637
+What else do we have? Line chart. Yes,
+
+617
+00:50:58,137 --> 00:51:01,510
+line chart. When we have line chart, Another one for line chart is, of course,
+
+618
+00:51:03,440 --> 00:51:05,030
+are the axes cut?
+
+619
+00:51:07,340 --> 00:51:10,654
+You remember here the fallacy was not to
+
+620
+00:51:11,154 --> 00:51:14,510
+cut the axis, right? So to show in a line chart all the way to
+
+621
+00:51:15,010 --> 00:51:18,356
+0 on the y-axis, squishing the line into something
+
+622
+00:51:18,856 --> 00:51:22,424
+that looks almost horizontal, even though it isn't if you would actually use the
+
+623
+00:51:22,924 --> 00:51:25,400
+resolution from that value range instead.
+
+624
+00:51:29,310 --> 00:51:32,750
+Colors. What about colors?
+
+625
+00:51:35,950 --> 00:51:39,557
+Be equidistant. They exactly like any scale, they should
+
+626
+00:51:40,057 --> 00:51:44,440
+be equidistant, right? So, we can perceptual
+
+627
+00:51:46,270 --> 00:51:49,340
+equidistant, equidistance.
+
+628
+00:51:49,870 --> 00:51:52,280
+What else should we check for?
+
+629
+00:51:53,160 --> 00:51:56,340
+Yeah, are they colorblind safe?
+
+630
+00:51:59,300 --> 00:52:03,132
+Colorblind safe, right? I mentioned
+
+631
+00:52:03,632 --> 00:52:07,587
+that before. I think when you are in the exam and you are
+
+632
+00:52:08,087 --> 00:52:11,927
+colorblind, please let me know. I'm not allowed to ask because it's personal health-related
+
+633
+00:52:12,427 --> 00:52:15,910
+information, but it of course has an effect.
+
+634
+00:52:16,210 --> 00:52:20,118
+Yeah, I can then choose a example
+
+635
+00:52:20,618 --> 00:52:24,330
+for your visualization critique that is not affected by colorblind
+
+636
+00:52:24,410 --> 00:52:27,963
+issues so that you can still do the exam in the way everyone
+
+637
+00:52:28,463 --> 00:52:32,180
+else does. But you need to let me know, otherwise I'm in the dark.
+
+638
+00:52:32,330 --> 00:52:35,260
+Yeah, colorblind safety.
+
+639
+00:52:35,910 --> 00:52:38,520
+What else? Print safe.
+
+640
+00:52:39,970 --> 00:52:43,593
+Print safe, what does that mean? Like the luminance?
+
+641
+00:52:44,093 --> 00:52:48,090
+Yes, we want increasing monotonously increasing or decreasing,
+
+642
+00:52:49,210 --> 00:52:52,180
+increasing luminance.
+
+643
+00:52:52,810 --> 00:52:53,950
+What is luminance?
+
+644
+00:52:56,400 --> 00:52:59,214
+Yeah, the perceived brightness of a color.
+
+645
+00:52:59,714 --> 00:53:03,612
+Wonderful. Yeah, then you
+
+646
+00:53:04,112 --> 00:53:07,840
+of course look for chart junk.
+
+647
+00:53:11,070 --> 00:53:14,160
+Chart junk. Yeah.
+
+648
+00:53:17,240 --> 00:53:20,437
+So again, there may be good reasons to put short junk in if you want
+
+649
+00:53:20,937 --> 00:53:24,543
+to make the visualization memorable. Otherwise, not so much.
+
+650
+00:53:25,043 --> 00:53:28,840
+So it's not necessarily always bad, but it usually is.
+
+651
+00:53:29,800 --> 00:53:32,440
+You want to check glass slipper?
+
+652
+00:53:35,050 --> 00:53:36,740
+Glass slipper? Yes, no?
+
+653
+00:53:40,230 --> 00:53:44,510
+And one that you will see a lot in the handouts
+
+654
+00:53:45,070 --> 00:53:46,960
+is consistency.
+
+655
+00:53:48,880 --> 00:53:52,283
+Consistency. So are colors used in a
+
+656
+00:53:52,783 --> 00:53:55,950
+consistent manner? The color that is used to mean one
+
+657
+00:53:56,450 --> 00:53:59,871
+thing in one chart, is it still used to mean the same thing
+
+658
+00:54:00,371 --> 00:54:03,657
+in the next chart, or are they kind of a Yeah,
+
+659
+00:54:04,157 --> 00:54:06,190
+randomly reassigning colors.
+
+660
+00:54:08,060 --> 00:54:11,730
+Anything I've missed? These were the ones
+
+661
+00:54:14,300 --> 00:54:17,110
+I have here. What's for histograms?
+
+662
+00:54:21,270 --> 00:54:24,510
+Unequal bin sizes. It's also something to
+
+663
+00:54:25,010 --> 00:54:29,890
+pay attention to if you're talking discretized
+
+664
+00:54:30,390 --> 00:54:30,820
+color scales,
+
+665
+00:54:38,170 --> 00:54:41,250
+right? So, a histogram is basically a discretized
+
+666
+00:54:41,470 --> 00:54:44,928
+axis scale, but you can also discretize
+
+667
+00:54:45,428 --> 00:54:49,318
+a color scale, right? So, you take the rainbow color scale and you have
+
+668
+00:54:49,818 --> 00:54:52,983
+little intervals, and each interval becomes, I don't know, the median color or something
+
+669
+00:54:53,483 --> 00:54:57,157
+like this. And if you discretize a
+
+670
+00:54:57,657 --> 00:55:01,633
+color scale, these intervals should also ideally be of the
+
+671
+00:55:02,133 --> 00:55:03,340
+same extent.
+
+672
+00:55:05,640 --> 00:55:09,020
+So this is a good starting point to work with,
+
+673
+00:55:09,360 --> 00:55:13,330
+yeah, to internalize. And we are now taking our
+
+674
+00:55:13,830 --> 00:55:16,420
+break somewhat belatedly. What's the time?
+
+675
+00:55:17,480 --> 00:55:20,700
+Actually quite belatedly. Let's take a
+
+676
+00:55:21,200 --> 00:55:23,590
+somewhat longer break until half past 1.
+
+677
+00:55:24,470 --> 00:55:28,252
+Then we have 10 minutes per example that we go through
+
+678
+00:55:28,752 --> 00:55:32,333
+afterwards. That gives us 18 minutes for the break. If you have questions about
+
+679
+00:55:32,833 --> 00:55:36,100
+your project, use the break instead of coming to me after
+
+680
+00:55:36,130 --> 00:55:39,150
+the TA session. We have enough time now. Yeah, good.
+
+681
+00:55:39,580 --> 00:55:41,680
+Back here half past 1.
+
+682
+00:55:44,390 --> 00:55:48,040
+All right, good. So a bit ineffective of
+
+683
+00:55:48,540 --> 00:55:52,783
+me, but we could course already have done this during the break, but you
+
+684
+00:55:53,283 --> 00:55:55,639
+need to form groups of— I don't know how many we are, probably not more
+
+685
+00:55:56,139 --> 00:56:00,920
+than 60 or 70 today. So I have 30 copies
+
+686
+00:56:00,960 --> 00:56:04,413
+of each. So you need to pair
+
+687
+00:56:04,913 --> 00:56:08,952
+up, or maybe have 3 of you, and grab one
+
+688
+00:56:09,452 --> 00:56:13,000
+of each of these printouts I have here. You can also
+
+689
+00:56:13,500 --> 00:56:16,760
+work digitally. You find the PDFs on Brightspace if you rather want to
+
+690
+00:56:16,840 --> 00:56:20,023
+kind of circle things on your tab or
+
+691
+00:56:20,523 --> 00:56:24,490
+whatnot. So go ahead, you already picked one, that's great. So just
+
+692
+00:56:24,990 --> 00:56:28,790
+come up and take one of each for your little group in which you're sitting,
+
+693
+00:56:29,940 --> 00:56:31,160
+and then we get started.
+
+694
+00:56:43,180 --> 00:56:45,591
+Det kan godt være nok, hvis du gerne vil have det, det øh sådan er
+
+695
+00:56:46,091 --> 00:56:49,775
+det, men jeg kan godt se det klart foretrækker jeg.
+
+696
+00:56:50,275 --> 00:56:53,881
+Det sagde jeg helt klart, så jeg vil faktisk gerne se det, hvad det kommer
+
+697
+00:56:54,381 --> 00:56:57,770
+til at se ud som. Men det er for eksempel University of Saskatchewan.
+
+698
+00:57:00,000 --> 00:57:03,198
+Jeg ved ikke, om man kan få det på en CD. Nej, det kan
+
+699
+00:57:03,698 --> 00:58:09,260
+man ikke. Ja, jeg har jeg har også øh Okay,
+
+700
+00:58:09,650 --> 00:58:13,435
+så farverne er ens. Det kan vi ikke skifte
+
+701
+00:58:13,935 --> 00:58:14,460
+farverne.
+
+702
+00:58:17,010 --> 00:58:18,780
+Men numrene stiger ikke.
+
+703
+00:58:22,530 --> 00:58:26,580
+Det er svært at sige om det. Okay, så vi starter med her.
+
+704
+00:58:27,650 --> 00:58:31,940
+University of Saskatchewan Academic
+
+705
+00:58:32,440 --> 00:58:36,351
+Year Enrollment Report. The task is pretty
+
+706
+00:58:36,851 --> 00:58:40,974
+clear. You go through this pamphlet page by page
+
+707
+00:58:41,474 --> 00:58:45,180
+and you try to find as many mistakes as possible, right? So you are
+
+708
+00:58:45,680 --> 00:58:49,280
+the spell checker for visualizations, trying to catch as
+
+709
+00:58:49,300 --> 00:58:53,100
+many as you can. And I give you
+
+710
+00:58:53,180 --> 00:58:56,513
+5 minutes at most. Let's start with 4 and see if you need another
+
+711
+00:58:57,013 --> 00:59:00,420
+one. So it's really quick, quick, quick, quick, quick, next page, quick,
+
+712
+00:59:00,500 --> 00:59:04,001
+quick, next page, right? The checklist is in front of you.
+
+713
+00:59:04,501 --> 00:59:08,110
+Time starts now, and then we collect what you found.
+
+714
+00:59:08,700 --> 00:59:12,132
+Some of you are already done, others of you are already leafing through the last
+
+715
+00:59:12,200 --> 00:59:16,110
+pages. If you're still stuck on page 5, you're definitely
+
+716
+00:59:16,610 --> 00:59:20,417
+discussing too much instead of just circling the obvious
+
+717
+00:59:20,917 --> 00:59:24,930
+mistakes that you find. Let's collect. Where shall we start?
+
+718
+00:59:26,700 --> 00:59:30,510
+Page 5. I think is the juiciest.
+
+719
+00:59:33,660 --> 00:59:38,483
+So maybe we just start
+
+720
+00:59:38,983 --> 00:59:41,450
+with this one. So what did you find here?
+
+721
+00:59:43,280 --> 00:59:46,350
+Yeah, the icons are cut. Again,
+
+722
+00:59:46,850 --> 00:59:48,950
+the icons are cut like half.
+
+723
+00:59:51,040 --> 00:59:54,564
+Yes. Well, that happens if you use this kind
+
+724
+00:59:55,064 --> 00:59:59,467
+of isotype visualization. Where you use these icons instead
+
+725
+00:59:59,967 --> 01:00:03,560
+of bars and you stack them up in, in that particular way.
+
+726
+01:00:04,060 --> 01:00:07,480
+That's, I guess, a way this visualization works.
+
+727
+01:00:07,600 --> 01:00:10,570
+It doesn't look nice, but that's just the way it is.
+
+728
+01:00:10,690 --> 01:00:10,990
+Yeah.
+
+729
+01:00:21,230 --> 01:00:24,726
+Where? Oh, down here. Yeah. Okay. Yeah, that's a But
+
+730
+01:00:25,226 --> 01:00:28,310
+I'm talking about like actual mistakes here first.
+
+731
+01:00:28,410 --> 01:00:31,360
+Yeah, yes,
+
+732
+01:00:33,780 --> 01:00:38,076
+exactly. So that's a racetrack
+
+733
+01:00:38,576 --> 01:00:42,790
+plot, and here it indicates
+
+734
+01:00:43,290 --> 01:00:47,070
+the length of the different study programs, and you see that the master's course
+
+735
+01:00:47,570 --> 01:00:51,440
+is 3 years, the PhD is 6 years. This is not half
+
+736
+01:00:51,940 --> 01:00:54,760
+of what this is, and then you have this one should be 2 years,
+
+737
+01:00:55,260 --> 01:00:58,627
+which should be like 2/3 of this one, and this
+
+738
+01:00:59,127 --> 01:01:02,280
+is 4 years, so this should be twice as long as this one.
+
+739
+01:01:03,027 --> 01:01:05,240
+That doesn't make sense at all, right?
+
+740
+01:01:07,200 --> 01:01:10,720
+Yeah, yeah, there's a small
+
+741
+01:01:11,220 --> 01:01:14,648
+consistency problem. They use the same color in the female,
+
+742
+01:01:15,148 --> 01:01:18,600
+male as in the PhD and master's Yeah,
+
+743
+01:01:18,880 --> 01:01:23,378
+so this is an issue that you will sometimes see when there is a corporate
+
+744
+01:01:23,878 --> 01:01:27,130
+design and you only have so many colors that you can
+
+745
+01:01:27,630 --> 01:01:29,940
+use because that's mandated by the corporate design.
+
+746
+01:01:30,560 --> 01:01:34,558
+Should you ever get into actually
+
+747
+01:01:35,058 --> 01:01:38,770
+designing visualizations for a real company,
+
+748
+01:01:39,210 --> 01:01:43,650
+that's exactly the issue you will run into. There is— you can sometimes
+
+749
+01:01:44,430 --> 01:01:48,064
+trick them a little bit, but, but that's— you will get into
+
+750
+01:01:48,564 --> 01:01:52,190
+this overloaded mess. But there
+
+751
+01:01:52,690 --> 01:01:54,050
+are other issues with the colors here.
+
+752
+01:02:00,250 --> 01:02:04,640
+Yes, so there is something about this gray and green which is extremely strange,
+
+753
+01:02:05,140 --> 01:02:08,541
+right? So gray, at least to me, is always something that
+
+754
+01:02:09,041 --> 01:02:12,426
+is de-accentuated, is not as important as
+
+755
+01:02:12,926 --> 01:02:16,865
+the colorful parts of the visualization. And it's
+
+756
+01:02:17,365 --> 01:02:21,230
+completely unclear why, for example, the master's course is gray
+
+757
+01:02:21,880 --> 01:02:25,233
+and the other master's things are green. I mean, if there was
+
+758
+01:02:25,733 --> 01:02:29,028
+some semantic, I guess, meaning behind this, I would at least expect
+
+759
+01:02:29,528 --> 01:02:33,183
+these to have different shades of green or something like this to indicate,
+
+760
+01:02:33,683 --> 01:02:37,234
+okay, these are the master's programs. And if I want to see the sum
+
+761
+01:02:37,734 --> 01:02:41,810
+of all the master's programs, I just need to concentrate on all the greens here.
+
+762
+01:02:42,310 --> 01:02:45,540
+Yeah, what else? What, what, what, factor would
+
+763
+01:02:46,040 --> 01:02:49,670
+you say that drives this? Is that just not— again, which year? The fact that
+
+764
+01:02:49,810 --> 01:02:53,643
+some of the grids are not green, is it like not expecting
+
+765
+01:02:54,143 --> 01:02:57,641
+it, or is it different? I would say it's not expressive because
+
+766
+01:02:58,141 --> 01:03:02,050
+it hints at you have data on 2 levels. Some data
+
+767
+01:03:02,550 --> 01:03:06,620
+is more important than others, which it clearly isn't.
+
+768
+01:03:06,950 --> 01:03:11,353
+Yeah, otherwise they would have, for example, in the order of
+
+769
+01:03:11,853 --> 01:03:15,690
+that bar chart with the little heads there, they would have moved all the grays
+
+770
+01:03:15,950 --> 01:03:20,027
+towards the, towards the right, right? Okay, these are just for context.
+
+771
+01:03:20,527 --> 01:03:23,080
+Yeah, the green ones are the important ones, but that's not happening.
+
+772
+01:03:24,490 --> 01:03:27,593
+Yeah, anything else you found
+
+773
+01:03:28,093 --> 01:03:28,500
+here? Yeah.
+
+774
+01:03:55,250 --> 01:03:57,420
+Yeah, of the international students.
+
+775
+01:04:01,790 --> 01:04:04,683
+16% of the international students are from China,
+
+776
+01:04:05,183 --> 01:04:09,003
+15% from Iran, and 10% of the international students are from India. But there are
+
+777
+01:04:09,503 --> 01:04:12,970
+only 37% of international students overall in the student body.
+
+778
+01:04:14,650 --> 01:04:17,330
+It's confusing. It is confusing. Yeah,
+
+779
+01:04:18,050 --> 01:04:20,220
+but not necessarily a sharp crime.
+
+780
+01:04:21,290 --> 01:04:25,190
+Anything else? Yeah. I don't know if this is— well,
+
+781
+01:04:25,780 --> 01:04:29,647
+when they say increased by some percentage, I would expect it to be compared to
+
+782
+01:04:30,147 --> 01:04:35,319
+last year, but they have a little star that says it's actually compared to 2016/17
+
+783
+01:04:35,819 --> 01:04:39,039
+instead. Yeah, I would say it's
+
+784
+01:04:39,539 --> 01:04:41,660
+a bit of a misrepresentation of the data.
+
+785
+01:04:42,740 --> 01:04:46,233
+Yeah, I don't know what's up
+
+786
+01:04:46,733 --> 01:04:51,069
+with that. One issue could be that they do not want to compare
+
+787
+01:04:51,569 --> 01:04:54,907
+to COVID years. Because they are not a good benchmark to compare
+
+788
+01:04:55,407 --> 01:04:58,701
+to because they were kind of outliers anyway. So they have gone
+
+789
+01:04:59,201 --> 01:05:02,820
+a little further back to make a fair comparison. That could be a
+
+790
+01:05:03,320 --> 01:05:06,170
+possibility here. I don't know exactly what's going on.
+
+791
+01:05:06,890 --> 01:05:11,000
+Yeah, but this is the COVID year. All right,
+
+792
+01:05:12,830 --> 01:05:16,150
+then I don't know what's going on. Yeah, but there
+
+793
+01:05:16,650 --> 01:05:18,410
+may be a reason behind this that we do not know.
+
+794
+01:05:20,050 --> 01:05:23,290
+Yeah, on the other pages
+
+795
+01:05:23,790 --> 01:05:26,190
+following, did anyone find anything noteworthy? Yes,
+
+796
+01:05:32,330 --> 01:05:35,581
+yes, it's not only, for the gender that they
+
+797
+01:05:36,081 --> 01:05:39,662
+are changing these, but also for the, programs,
+
+798
+01:05:40,162 --> 01:05:43,639
+right? So I found at least 2 different, or 2 other, if you
+
+799
+01:05:44,139 --> 01:05:47,550
+look at page 7 and page 18, they use
+
+800
+01:05:48,050 --> 01:05:52,080
+yet again different colors for these different program types here.
+
+801
+01:05:52,240 --> 01:05:56,020
+Yeah. So again,
+
+802
+01:05:56,520 --> 01:05:58,760
+consistency is an issue here.
+
+803
+01:05:59,970 --> 01:06:03,750
+All right. Let's move on to the next one
+
+804
+01:06:03,900 --> 01:06:07,356
+in the sake of time. And I think
+
+805
+01:06:07,856 --> 01:06:11,904
+my suggestion would be to jump over the IT crunch and go directly to
+
+806
+01:06:12,404 --> 01:06:15,440
+the gem of today's, TA session, which is,
+
+807
+01:06:15,658 --> 01:06:19,720
+Deloitte's, analysis of Gen Z and the millennials.
+
+808
+01:06:20,637 --> 01:06:24,348
+I give you another 5 minutes to go over that, and then
+
+809
+01:06:24,848 --> 01:06:28,320
+we compare. There is much more in here, than in the first
+
+810
+01:06:28,350 --> 01:06:33,193
+one. So where
+
+811
+01:06:33,693 --> 01:06:37,480
+should we start? I'm just going through it and you just tell me stop
+
+812
+01:06:37,980 --> 01:06:41,720
+when you have anything that you want to discuss. So let's,
+
+813
+01:06:43,640 --> 01:06:47,347
+scroll here. Anything?
+
+814
+01:06:47,847 --> 01:06:50,870
+Yeah, here in the front. Yeah, in the front. Yeah, you too.
+
+815
+01:06:51,336 --> 01:06:54,629
+The gender bar doesn't add up to 100. The gender bar
+
+816
+01:06:55,129 --> 01:06:58,760
+doesn't add up to 100. Yes, well, that sometimes happens with genders if they
+
+817
+01:06:59,260 --> 01:07:02,800
+don't put the other in. It can't be a rounding error,
+
+818
+01:07:03,300 --> 01:07:06,689
+right? I mean, you cannot round down from that doesn't
+
+819
+01:07:07,189 --> 01:07:10,100
+really work. So, so there must be something hidden in there, or people have not—
+
+820
+01:07:10,219 --> 01:07:13,750
+have chosen not to answer that question.
+
+821
+01:07:13,910 --> 01:07:17,090
+Yeah, definitely. So that,
+
+822
+01:07:17,490 --> 01:07:20,670
+that can happen, let's put it like that.
+
+823
+01:07:21,190 --> 01:07:24,080
+But yes, that's, that's a valid observation. Yeah.
+
+824
+01:07:25,500 --> 01:07:29,400
+Anything else? Yeah, they have
+
+825
+01:07:29,550 --> 01:07:33,218
+put 2 categories in the same in the education,
+
+826
+01:07:33,718 --> 01:07:37,851
+even though they split them up for University and high school, they put pursuing
+
+827
+01:07:38,351 --> 01:07:41,418
+and gained for trade qualification in the same group.
+
+828
+01:07:41,918 --> 01:07:45,580
+Yeah, even though they didn't do for the other 2. Yes, yes.
+
+829
+01:07:47,350 --> 01:07:50,240
+So that's awkward why they did that.
+
+830
+01:07:50,700 --> 01:07:54,150
+Also, it would have allowed them to do a little bit of,
+
+831
+01:07:54,667 --> 01:07:58,160
+I guess, different color coding, right? So they could actually have given
+
+832
+01:07:58,660 --> 01:08:02,190
+the trade qualifications one color, the high school degree another color,
+
+833
+01:08:02,690 --> 01:08:06,433
+and the university degree yet another color. You And then they had like a lighter
+
+834
+01:08:06,933 --> 01:08:10,143
+color for those who are still pursuing those and the darker color for those who
+
+835
+01:08:10,643 --> 01:08:13,970
+have already obtained it or something like that, right? So that you have kind of
+
+836
+01:08:14,070 --> 01:08:18,080
+a semantic way of parsing these nested
+
+837
+01:08:18,470 --> 01:08:20,610
+categories that we have here. Yeah.
+
+838
+01:08:21,870 --> 01:08:26,200
+In the same vein, the gained university degree in the
+
+839
+01:08:26,310 --> 01:08:29,828
+Gen Z is very light color and in the millennial
+
+840
+01:08:29,830 --> 01:08:33,930
+profile, It is the darkest color, gained university degree.
+
+841
+01:08:34,200 --> 01:08:36,210
+So comparing it, if you have,
+
+842
+01:08:38,940 --> 01:08:43,568
+which one do you mean? So in comparing Gen Z to Millennials,
+
+843
+01:08:43,570 --> 01:08:47,210
+yeah, if you look at the darkest color in the education,
+
+844
+01:08:47,710 --> 01:08:50,650
+you have gained university degree in Millennials,
+
+845
+01:08:51,220 --> 01:08:55,011
+but you have— ah, okay, I see. So here it's gained high school degree,
+
+846
+01:08:55,511 --> 01:08:58,812
+here it's gained university degree. Yes, yes. Yeah, at least it
+
+847
+01:08:59,312 --> 01:09:02,760
+should be like in the same. Yes, agreed.
+
+848
+01:09:06,780 --> 01:09:07,130
+Yeah,
+
+849
+01:09:11,590 --> 01:09:14,572
+good. That's— so it's,
+
+850
+01:09:14,798 --> 01:09:16,860
+consistency issues here.
+
+851
+01:09:18,890 --> 01:09:20,370
+You tell me when to stop.
+
+852
+01:09:22,290 --> 01:09:25,190
+They very largely don't add up to 100.
+
+853
+01:09:25,340 --> 01:09:32,090
+Percentages,
+
+854
+01:09:32,590 --> 01:09:36,061
+right? So you have a
+
+855
+01:09:36,561 --> 01:09:40,048
+certain number of people who answered the question, and they
+
+856
+01:09:40,548 --> 01:09:43,590
+scale that number of people all the way up to the maximum height of the
+
+857
+01:09:44,090 --> 01:09:47,750
+bar, and then they just subdivide them proportionally and
+
+858
+01:09:48,250 --> 01:09:51,624
+write in the percentages who, I guess
+
+859
+01:09:52,124 --> 01:09:55,420
+answered in one way or another. But there is still the
+
+860
+01:09:55,920 --> 01:09:59,258
+number of people who did not answer this, and they normalized them away,
+
+861
+01:09:59,758 --> 01:10:02,635
+so to speak, right? They would come on top of that. So it is a
+
+862
+01:10:03,135 --> 01:10:06,849
+particular choice of doing it. One can debate it. I wouldn't say
+
+863
+01:10:07,349 --> 01:10:09,620
+it's not necessarily absolutely wrong to do it.
+
+864
+01:10:13,010 --> 01:10:16,269
+I think if one of the studies is generational
+
+865
+01:10:16,769 --> 01:10:19,430
+differences, if you have different ones, people don't want to answer it.
+
+866
+01:10:32,940 --> 01:10:35,210
+Possibly. I don't know.
+
+867
+01:10:37,320 --> 01:10:37,850
+Could be.
+
+868
+01:10:47,650 --> 01:10:49,090
+Jan, you tell me when to stop.
+
+869
+01:10:51,990 --> 01:10:55,310
+We're missing a y-axis, so we can't tell if they've cut it.
+
+870
+01:10:56,020 --> 01:10:59,099
+It's not actually— they haven't actually done it.
+
+871
+01:10:59,599 --> 01:11:02,280
+It doesn't look like it. Oh, they haven't done it, but we, we can't tell
+
+872
+01:11:02,780 --> 01:11:06,220
+that just from looking at it. Well, it looks, it looks
+
+873
+01:11:06,720 --> 01:11:09,890
+okay-ish. I don't think they, they did anything wrong here. We'll get to the cut
+
+874
+01:11:10,390 --> 01:11:11,210
+y-axis in a moment.
+
+875
+01:11:20,520 --> 01:11:21,370
+Sorry,
+
+876
+01:11:23,520 --> 01:11:27,722
+this one. Yeah, this one is basically the one when you have to find pairs
+
+877
+01:11:28,222 --> 01:11:31,360
+like in the data exercise. Sorry again,
+
+878
+01:11:31,860 --> 01:11:33,930
+you have to tell me again. I didn't understand that.
+
+879
+01:11:45,080 --> 01:11:48,284
+How is that? How's— I, I don't— you have to explain to me.
+
+880
+01:11:48,784 --> 01:11:52,190
+Yeah, again, categories are not aligned. So for example, on the left side you have
+
+881
+01:11:52,280 --> 01:11:55,820
+cost of living being number 4, right? Yeah. On the right side
+
+882
+01:11:55,860 --> 01:11:59,030
+you have it being number 1. So I think he says that it would be
+
+883
+01:11:59,040 --> 01:12:02,330
+better if both of them were done. Ah, okay, okay.
+
+884
+01:12:02,940 --> 01:12:06,210
+Yeah, so that's— they just have the top 5 colored in,
+
+885
+01:12:06,260 --> 01:12:08,100
+like, yeah.
+
+886
+01:12:15,270 --> 01:12:16,520
+So what we get,
+
+887
+01:12:19,970 --> 01:12:21,350
+it's still okay.
+
+888
+01:12:30,630 --> 01:12:33,120
+So here we get to the cut y-axis, right?
+
+889
+01:12:34,150 --> 01:12:38,000
+So that's pretty obvious that if this is 25%,
+
+890
+01:12:38,810 --> 01:12:42,319
+then twice as high is 29%. That doesn't
+
+891
+01:12:42,819 --> 01:12:44,800
+really work. Yeah.
+
+892
+01:12:55,680 --> 01:12:59,383
+Same here. Cut— here is cut x-axis if you want,
+
+893
+01:12:59,883 --> 01:13:03,130
+right? So you have 70% is this and 73%
+
+894
+01:13:03,600 --> 01:13:05,810
+is almost twice as high, right?
+
+895
+01:13:06,640 --> 01:13:08,700
+Again, that doesn't work.
+
+896
+01:13:10,170 --> 01:13:10,990
+Some cut here though.
+
+897
+01:13:13,760 --> 01:13:17,130
+Also the top scale is cut. This is my favorite here.
+
+898
+01:13:18,500 --> 01:13:20,410
+Anyone have any comments on this?
+
+899
+01:13:24,420 --> 01:13:26,180
+So look at these brackets here, right?
+
+900
+01:13:29,820 --> 01:13:32,966
+So if that's 90%, then how can that be 88%?
+
+901
+01:13:33,466 --> 01:13:37,110
+And what's the meaning of this, this bracket? And why did they
+
+902
+01:13:37,610 --> 01:13:41,170
+just copy this down, the same numbers?
+
+903
+01:13:43,780 --> 01:13:47,290
+And the reason for that, you can find In the
+
+904
+01:13:47,360 --> 01:13:50,784
+title of the PDF. So if you look over there at
+
+905
+01:13:51,284 --> 01:13:54,790
+the top in the tab, it says PowerPoint presentation.
+
+906
+01:13:55,390 --> 01:13:57,750
+So that's what they use to make these charts.
+
+907
+01:13:58,910 --> 01:14:01,879
+Yeah, so this is not generated in,
+
+908
+01:14:02,107 --> 01:14:05,610
+with the charting library or even Excel or something like this,
+
+909
+01:14:05,670 --> 01:14:08,848
+but this is just hand-drawn by some intern and
+
+910
+01:14:09,348 --> 01:14:11,700
+he messed up, or she, whoever messed up.
+
+911
+01:14:12,700 --> 01:14:15,200
+Yeah, copy and paste it down.
+
+912
+01:14:16,350 --> 01:14:19,850
+So just to give you a bit of indication, right? This is what's out
+
+913
+01:14:20,350 --> 01:14:23,516
+there on the web. This is what I expect you to find when
+
+914
+01:14:24,016 --> 01:14:28,230
+you go through these PDFs, when you go through these reports, when you see
+
+915
+01:14:28,730 --> 01:14:32,163
+a visualization like this in the exam, and you need to practice
+
+916
+01:14:32,663 --> 01:14:35,950
+this again. It needs to become a skill that,
+
+917
+01:14:36,450 --> 01:14:39,532
+that you hone. Because it's not something that,
+
+918
+01:14:40,013 --> 01:14:43,390
+a week before the exam you can somehow acquire.
+
+919
+01:14:43,540 --> 01:14:47,246
+It's something you need to do over and over again throughout
+
+920
+01:14:47,746 --> 01:14:51,600
+the semester. So thanks for playing along today. I hope that was helpful.
+
+921
+01:14:52,100 --> 01:14:55,110
+I will put photos of the whiteboard on Brightspace,
+
+922
+01:14:55,350 --> 01:14:59,000
+and we'll see each other back at INANO next Monday,
+
+923
+01:14:59,720 --> 01:15:03,600
+to discuss, geovisualization. Have a nice week.
+
+924
+01:15:03,720 --> 01:15:04,090
+Bye-bye.
+

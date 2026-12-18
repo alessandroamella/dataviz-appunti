@@ -1,0 +1,4568 @@
+1
+00:00:00,160 --> 00:00:03,080
+All right. Hello. Okay.
+
+2
+00:00:03,390 --> 00:00:05,890
+Yeah, there we are. Welcome.
+
+3
+00:00:06,730 --> 00:00:10,270
+Welcome to our last lecture. We made it almost.
+
+4
+00:00:11,620 --> 00:00:15,928
+So the plan for today is as follows.
+
+5
+00:00:16,428 --> 00:00:20,310
+We will be recapping mostly
+
+6
+00:00:20,810 --> 00:00:24,030
+the second half of the semester here on the blackboard.
+
+7
+00:00:25,800 --> 00:00:28,460
+I will say a few more words about this once we get started.
+
+8
+00:00:29,290 --> 00:00:33,210
+On Wednesday in the TA session, we will—
+
+9
+00:00:33,710 --> 00:00:37,378
+oh, and then in the 3rd hour today, I will talk briefly about project
+
+10
+00:00:37,878 --> 00:00:41,920
+possibilities. So for some of you, it might,
+
+11
+00:00:42,120 --> 00:00:46,850
+I guess, the option might be in the room of doing
+
+12
+00:00:47,350 --> 00:00:50,810
+a 10 ECTS semester-long project in
+
+13
+00:00:51,310 --> 00:00:55,080
+data visualization or doing their master thesis in data
+
+14
+00:00:55,111 --> 00:00:58,540
+visualization. Data visualization. So I will briefly explain a little bit
+
+15
+00:00:59,040 --> 00:01:02,810
+about what that entails and show you a couple of,
+
+16
+00:01:03,160 --> 00:01:06,330
+I guess, topics that are currently out there to be worked
+
+17
+00:01:06,830 --> 00:01:11,035
+on. On Wednesday, the TA session, we will be talking
+
+18
+00:01:11,535 --> 00:01:15,440
+about the exam again in some more detail than before. We will also do
+
+19
+00:01:15,800 --> 00:01:19,210
+our big quiz over the entire
+
+20
+00:01:19,760 --> 00:01:23,220
+semester. Contents. There will be a prize as always.
+
+21
+00:01:24,170 --> 00:01:27,560
+And just so that you know, and let also your
+
+22
+00:01:27,580 --> 00:01:31,046
+teammates know, the TA session on Wednesday will
+
+23
+00:01:31,546 --> 00:01:35,210
+be an alcoholic one. So I will be drinking and you are very much invited
+
+24
+00:01:35,240 --> 00:01:38,960
+to do the same. It's completely up
+
+25
+00:01:38,970 --> 00:01:42,524
+to you, yeah, but I will be having my glögg as every year in
+
+26
+00:01:43,024 --> 00:01:45,620
+the last session, just, you know, to celebrate.
+
+27
+00:01:48,170 --> 00:01:53,020
+That's, that's the plan. 2 more service announcements.
+
+28
+00:01:53,568 --> 00:01:57,280
+The course evaluation, if you haven't filled it out, please do
+
+29
+00:01:57,780 --> 00:02:01,160
+so. Please also remind your teammates to do so.
+
+30
+00:02:01,968 --> 00:02:05,782
+The participation numbers this year are really low. I think
+
+31
+00:02:06,282 --> 00:02:08,040
+we are currently at around 30%.
+
+32
+00:02:08,491 --> 00:02:11,568
+Usually we get up to 70% in this
+
+33
+00:02:11,610 --> 00:02:15,487
+course. So it would be really great to, to lift that number
+
+34
+00:02:15,987 --> 00:02:18,290
+a little higher and activate some of your peers.
+
+35
+00:02:18,930 --> 00:02:22,180
+To fill out that course evaluation. It may
+
+36
+00:02:22,680 --> 00:02:25,740
+not seem important to you, but it is extremely important to me. Yeah,
+
+37
+00:02:26,210 --> 00:02:29,865
+so please do so, even if
+
+38
+00:02:29,890 --> 00:02:32,820
+it's just as a, I guess, a nice gesture towards me then.
+
+39
+00:02:33,890 --> 00:02:37,420
+And hackathon sign-up, same here.
+
+40
+00:02:37,920 --> 00:02:41,220
+Here we are currently around 50%, so 50 people have signed up.
+
+41
+00:02:42,210 --> 00:02:45,976
+That's still 20 people below the usual numbers.
+
+42
+00:02:46,476 --> 00:02:50,320
+So unless there will be 20 people who then won't have pizza, which would
+
+43
+00:02:50,470 --> 00:02:53,880
+be a shame. Yeah, so either we just
+
+44
+00:02:54,380 --> 00:02:58,537
+have only 50 people attending this year, which is also fine, but if you
+
+45
+00:02:58,550 --> 00:03:02,650
+plan to attend, if you know someone who plans to attend, they must
+
+46
+00:03:02,670 --> 00:03:06,560
+sign up at the latest by Wednesday so that
+
+47
+00:03:07,060 --> 00:03:10,280
+we can finalize that pizza order, right? It's a big order, so we
+
+48
+00:03:10,290 --> 00:03:13,024
+cannot at the last minute call the guys and say, oh, by the way,
+
+49
+00:03:13,524 --> 00:03:17,180
+we need 70 pizzas or something. They don't look kindly on So
+
+50
+00:03:17,680 --> 00:03:19,640
+we need a bit, a few days head start on that.
+
+51
+00:03:20,980 --> 00:03:24,530
+Good. So that's it from my side.
+
+52
+00:03:25,030 --> 00:03:28,140
+Then let's go into our quiz for today.
+
+53
+00:03:28,900 --> 00:03:34,838
+And this is about visual analytics. The Menti
+
+54
+00:03:34,840 --> 00:03:38,520
+code is on the Blackboard, and you also have,
+
+55
+00:03:39,020 --> 00:03:42,150
+as always, the link in the Brightspace.
+
+56
+00:03:42,630 --> 00:03:45,976
+I give you a few moments to
+
+57
+00:03:46,476 --> 00:03:46,800
+join.
+
+58
+00:04:14,940 --> 00:04:18,548
+23 looks about right. Anyone who wants to join
+
+59
+00:04:19,048 --> 00:04:19,770
+still hasn't?
+
+60
+00:04:23,400 --> 00:04:25,270
+I see a few people are still typing.
+
+61
+00:04:43,410 --> 00:04:46,500
+All right, good.
+
+62
+00:04:47,210 --> 00:04:48,890
+Then let's get started.
+
+63
+00:04:55,290 --> 00:04:56,500
+First question.
+
+64
+00:05:00,980 --> 00:05:04,990
+Visual analytics is the combination of data retrieval
+
+65
+00:05:05,490 --> 00:05:09,131
+and pattern mining, explorative and confirmative analysis, computational and
+
+66
+00:05:09,631 --> 00:05:12,890
+interactive analysis, or incremental and iterative analysis.
+
+67
+00:05:25,970 --> 00:05:28,940
+All right, so visual analytics again.
+
+68
+00:05:29,040 --> 00:05:32,710
+If you recall this ability matrix that I showed you,
+
+69
+00:05:33,210 --> 00:05:36,760
+right, there are things that the computer is good at— computation,
+
+70
+00:05:37,180 --> 00:05:41,010
+data retrieval, etc.— and there are things that the human is good at—
+
+71
+00:05:41,930 --> 00:05:45,587
+having a hunch, knowing about the background
+
+72
+00:05:46,087 --> 00:05:48,560
+of the data, of the context that it measures, etc.
+
+73
+00:05:49,240 --> 00:05:52,856
+So In visual analytics, we combine the best of
+
+74
+00:05:53,356 --> 00:05:56,986
+these 2 worlds by combining the computational analysis, what the computer
+
+75
+00:05:57,486 --> 00:06:01,204
+is good at, the number crunching, with the interactive analysis, the human
+
+76
+00:06:01,704 --> 00:06:03,570
+analysis performed by the user.
+
+77
+00:06:05,720 --> 00:06:10,060
+Iterative and incremental, that was about progressive
+
+78
+00:06:10,350 --> 00:06:13,814
+visual analytics specifically, right? And we usually
+
+79
+00:06:14,314 --> 00:06:18,350
+don't combine the 2, as I mentioned, because that really irritates
+
+80
+00:06:18,850 --> 00:06:22,610
+the user if we do, because there is just too many,
+
+81
+00:06:23,430 --> 00:06:26,624
+I guess, loose variables then to
+
+82
+00:06:27,124 --> 00:06:31,233
+look at. They don't know whether the image is still complete in terms of whether
+
+83
+00:06:31,733 --> 00:06:35,305
+they can trust it as in terms of
+
+84
+00:06:35,805 --> 00:06:39,570
+how, I guess, how well polished it already is, nor do they
+
+85
+00:06:40,070 --> 00:06:43,180
+know whether there is already enough data to make a decision based on this.
+
+86
+00:06:43,290 --> 00:06:46,600
+So, it is usually not a good idea to mix incremental and
+
+87
+00:06:46,630 --> 00:06:50,835
+iterative analysis. Explorative and confirmative analysis,
+
+88
+00:06:51,335 --> 00:06:54,980
+that's what we usually do, right? This is nothing special for visual analytics.
+
+89
+00:06:55,690 --> 00:06:59,746
+We first explore in an undirected search to
+
+90
+00:07:00,246 --> 00:07:04,037
+form a hypothesis to find out, you know, is there something that is
+
+91
+00:07:04,537 --> 00:07:08,000
+worthwhile actually exploring? Is there something to notice
+
+92
+00:07:08,500 --> 00:07:11,766
+in the data? Is there a needle in the haystack that
+
+93
+00:07:11,820 --> 00:07:14,993
+sticks out? And if we find it, then we run
+
+94
+00:07:15,493 --> 00:07:18,931
+the confirmative analysis and say, okay, is that really
+
+95
+00:07:19,431 --> 00:07:23,243
+something? Are we onto something what we found here? Or is
+
+96
+00:07:23,743 --> 00:07:27,476
+that just an artifact or a fluke of that particular dataset, but not really
+
+97
+00:07:27,976 --> 00:07:30,490
+a pattern that is worth exploring further?
+
+98
+00:07:31,700 --> 00:07:35,320
+And data retrieval and pattern mining, this is all on the computer side. So this
+
+99
+00:07:35,350 --> 00:07:39,039
+has nothing to do With visual analytics
+
+100
+00:07:39,539 --> 00:07:42,986
+being the combination of what the human is good at and what the computer
+
+101
+00:07:43,486 --> 00:07:47,490
+is good at. Questions about this? That's the fundamental
+
+102
+00:07:50,300 --> 00:07:52,370
+idea behind visual analytics.
+
+103
+00:07:58,800 --> 00:08:00,900
+Good. Next question.
+
+104
+00:08:09,560 --> 00:08:13,307
+Which is not a user role in progressive visual analytics? The searcher,
+
+105
+00:08:13,807 --> 00:08:15,970
+the navigator, the explorer, or the observer?
+
+106
+00:08:33,290 --> 00:08:36,830
+Yes. So the searcher was
+
+107
+00:08:37,330 --> 00:08:40,512
+the one who— no, the observer was the,
+
+108
+00:08:41,012 --> 00:08:44,830
+I guess, simplest role. That's the person who
+
+109
+00:08:45,330 --> 00:08:48,855
+sees progressive visual analytics as kind of a fancy
+
+110
+00:08:49,355 --> 00:08:53,062
+progress bar. Yeah, so instead of just looking at a progress bar and
+
+111
+00:08:53,562 --> 00:08:57,098
+waiting for completion, they can actually look at the intermediate results and how
+
+112
+00:08:57,598 --> 00:08:59,220
+they become better and better and better over time.
+
+113
+00:09:00,600 --> 00:09:04,863
+Then comes the searcher. The searcher I likened to someone
+
+114
+00:09:05,363 --> 00:09:09,077
+on the web searching for a product. You type
+
+115
+00:09:09,090 --> 00:09:12,837
+in a query and then you go through just so
+
+116
+00:09:13,337 --> 00:09:17,832
+many results. You don't go through all the 1,000 whatever pages
+
+117
+00:09:18,332 --> 00:09:22,050
+that Google spits out or products that Amazon spits out, but you go to the—
+
+118
+00:09:22,280 --> 00:09:25,901
+I guess through the top, I don't know, 20, 30, and either
+
+119
+00:09:26,401 --> 00:09:30,323
+there is something among those that you wanted, or you go back to
+
+120
+00:09:30,823 --> 00:09:34,380
+your query and refine that query so that it
+
+121
+00:09:34,410 --> 00:09:37,900
+hopefully brings up those items that you are looking
+
+122
+00:09:38,020 --> 00:09:39,670
+for further up top.
+
+123
+00:09:41,780 --> 00:09:45,200
+And then we have the explorer, and the explorer is the one who is interested
+
+124
+00:09:45,220 --> 00:09:49,970
+in the progression as kind of a malleable process
+
+125
+00:09:50,470 --> 00:09:54,210
+where they are trying to find out, like, how stable
+
+126
+00:09:54,710 --> 00:09:58,594
+is the analysis. Yeah, they do something like a perturbation analysis
+
+127
+00:09:59,094 --> 00:10:02,278
+or what-if analysis to kind of see, okay, you know, if I made
+
+128
+00:10:02,778 --> 00:10:06,880
+a different analysis decision here, do I get completely
+
+129
+00:10:06,930 --> 00:10:11,117
+different results? If I parameterize the process
+
+130
+00:10:11,617 --> 00:10:15,277
+differently, will it still arrive at the same end
+
+131
+00:10:15,777 --> 00:10:19,714
+result or not? And you do all of this while the process is running.
+
+132
+00:10:20,214 --> 00:10:22,890
+You are not waiting until it completes and then you make changes and then you
+
+133
+00:10:23,390 --> 00:10:26,442
+run it again. No, you do all of this while the process is running.
+
+134
+00:10:26,942 --> 00:10:30,730
+The example you've seen was the one with the sandbags and the flooding there.
+
+135
+00:10:30,745 --> 00:10:33,856
+Yeah, and Navigator is not one
+
+136
+00:10:34,356 --> 00:10:37,400
+of these roles. That is just one that I made up.
+
+137
+00:10:38,160 --> 00:10:39,000
+Questions?
+
+138
+00:10:42,160 --> 00:10:43,050
+All right.
+
+139
+00:10:51,840 --> 00:10:56,993
+Good. Then next
+
+140
+00:10:57,493 --> 00:10:57,810
+one.
+
+141
+00:11:02,120 --> 00:11:05,890
+The 2 types of progressive visual analytics are observational
+
+142
+00:11:06,390 --> 00:11:10,530
+and procedural, concurrent and sequential, partial and final, or iterative
+
+143
+00:11:11,030 --> 00:11:11,370
+and incremental.
+
+144
+00:11:26,070 --> 00:11:29,798
+Yes, so we just had that like 2 questions back,
+
+145
+00:11:29,920 --> 00:11:33,266
+right? These are the 2 ways in
+
+146
+00:11:33,766 --> 00:11:37,155
+which we can do progressive visual analytics. We can either
+
+147
+00:11:37,655 --> 00:11:41,082
+chunk up the data and process increasingly more and more and
+
+148
+00:11:41,582 --> 00:11:45,790
+more data, Or we can chunk up the process. Remember force-directed
+
+149
+00:11:45,820 --> 00:11:49,980
+layout for graphs where we just start with a random
+
+150
+00:11:51,260 --> 00:11:55,973
+initial configuration and then we improve that configuration iteration
+
+151
+00:11:56,473 --> 00:11:59,600
+by iteration by iteration by iteration until it stabilizes.
+
+152
+00:12:00,570 --> 00:12:03,645
+So these are the 2 ways.
+
+153
+00:12:04,145 --> 00:12:07,210
+Partial and final relates more to the results we can have.
+
+154
+00:12:07,850 --> 00:12:11,100
+While the progressive visual analytics is still running, we have
+
+155
+00:12:11,170 --> 00:12:14,648
+these partial results that are not yet complete. And once it is
+
+156
+00:12:15,148 --> 00:12:16,280
+complete, we have the final result.
+
+157
+00:12:18,110 --> 00:12:22,060
+Observational and procedural I made up, and concurrent and sequential
+
+158
+00:12:22,710 --> 00:12:26,460
+is not really— I mean, usually the progressive visual analytics we
+
+159
+00:12:26,480 --> 00:12:30,062
+think of as a concurrent process. Yeah, so it is one
+
+160
+00:12:30,562 --> 00:12:33,760
+that is going on while the user is doing
+
+161
+00:12:34,590 --> 00:12:38,280
+their thing. Yeah, so it is not something,
+
+162
+00:12:38,560 --> 00:12:42,526
+as I said, where you run an analysis, then you look
+
+163
+00:12:43,026 --> 00:12:46,623
+at the results, then you run another analysis, look at its result. That would be
+
+164
+00:12:47,123 --> 00:12:50,363
+sequential. That would be kind of the standard data analysis that you
+
+165
+00:12:50,863 --> 00:12:54,100
+have, where the analysis stalls the user. You have to
+
+166
+00:12:54,600 --> 00:12:58,542
+wait for the result to come up. That's not what progressive
+
+167
+00:12:58,610 --> 00:13:01,690
+visual analytics is. Here we work in a concurrent way,
+
+168
+00:13:02,600 --> 00:13:06,403
+always. Questions? Most of you
+
+169
+00:13:06,903 --> 00:13:09,070
+knew that. All right,
+
+170
+00:13:17,260 --> 00:13:20,500
+good. Question number 4,
+
+171
+00:13:24,410 --> 00:13:28,040
+what is the human time constraint for indirect interaction?
+
+172
+00:13:28,540 --> 00:13:31,760
+1 second, 100 milliseconds, 10 seconds, or 10 milliseconds?
+
+173
+00:13:50,770 --> 00:13:55,120
+Yes, so basic HCI knowledge. We had,
+
+174
+00:13:56,000 --> 00:13:59,576
+10 seconds was the human time constraint for
+
+175
+00:14:00,076 --> 00:14:04,029
+command line interaction. Yeah, where we type out a command and then await
+
+176
+00:14:04,529 --> 00:14:07,815
+an answer. One second was for indirect interaction
+
+177
+00:14:08,315 --> 00:14:12,686
+where we have our visualization sitting here and then on the side of the visualization
+
+178
+00:14:13,186 --> 00:14:16,370
+we have an interaction panel with tons of sliders and boxes
+
+179
+00:14:16,870 --> 00:14:20,394
+you can click on and whatnot. And this would
+
+180
+00:14:20,400 --> 00:14:24,040
+be indirect because we're interacting with this panel instead of interacting directly
+
+181
+00:14:24,250 --> 00:14:29,026
+with the visualization. So here 1-second
+
+182
+00:14:29,526 --> 00:14:32,850
+response time is usually what the user expects.
+
+183
+00:14:33,280 --> 00:14:36,650
+And then for direct interaction, we have 100 milliseconds.
+
+184
+00:14:37,240 --> 00:14:40,930
+And 10 milliseconds would be great, but that's like,
+
+185
+00:14:41,430 --> 00:14:44,724
+I don't know, science fiction, right? With the computations going
+
+186
+00:14:45,224 --> 00:14:49,060
+on in the backend, we rarely get to response times that
+
+187
+00:14:49,411 --> 00:14:50,410
+low.
+
+188
+00:14:56,490 --> 00:15:01,100
+Possibly. I don't know. I mean, if you look at the frame
+
+189
+00:15:01,600 --> 00:15:05,426
+rates on modern computer
+
+190
+00:15:05,926 --> 00:15:13,340
+games, and yeah, then yeah,
+
+191
+00:15:13,840 --> 00:15:17,134
+exactly. But it's just to make things look fluid, right? It's not
+
+192
+00:15:17,634 --> 00:15:20,802
+necessarily about the response. It's just about to make the response look
+
+193
+00:15:21,302 --> 00:15:23,500
+fluid. So yeah,
+
+194
+00:15:24,740 --> 00:15:27,820
+so 10 milliseconds is, I mean, that would be cool,
+
+195
+00:15:28,500 --> 00:15:32,100
+but it's not something. Yeah, so I don't
+
+196
+00:15:32,600 --> 00:15:36,270
+know if you are into systems programming and would like to
+
+197
+00:15:36,280 --> 00:15:39,420
+take a, I guess, standard visual analytics
+
+198
+00:15:39,920 --> 00:15:42,614
+example and try to tweak the hell out of it to get it into 10
+
+199
+00:15:43,114 --> 00:15:47,340
+milliseconds. That would also be an interesting master thesis exercise.
+
+200
+00:15:48,670 --> 00:15:51,864
+Yeah, to optimize in the same way as— I'm
+
+201
+00:15:52,364 --> 00:15:55,920
+not sure if you have looked at this Linux
+
+202
+00:15:56,340 --> 00:15:59,280
+distribution, Omarchi, but Omarchi,
+
+203
+00:16:00,710 --> 00:16:04,669
+I guess, prides itself that it installs in under
+
+204
+00:16:04,720 --> 00:16:08,284
+60 seconds. And that's for a, I think,
+
+205
+00:16:08,784 --> 00:16:12,472
+6GB system image. So they shaved
+
+206
+00:16:12,972 --> 00:16:17,337
+off every little thing they could, and that would be kind of the same That
+
+207
+00:16:17,837 --> 00:16:20,650
+would be kind of the same exercise here, only for visual analytics.
+
+208
+00:16:21,100 --> 00:16:22,360
+Good. Questions?
+
+209
+00:16:25,160 --> 00:16:33,097
+No. Then look
+
+210
+00:16:33,597 --> 00:16:37,333
+at that. All right. Now the
+
+211
+00:16:37,833 --> 00:16:41,390
+next one is a text-heavy one. So get your reading
+
+212
+00:16:41,890 --> 00:16:42,150
+glasses out.
+
+213
+00:16:47,130 --> 00:16:48,390
+Last question.
+
+214
+00:16:50,700 --> 00:16:53,881
+The multithreading architecture for visualization software
+
+215
+00:16:54,381 --> 00:16:58,166
+reruns the whole visualization upon interruption, separates event handling from
+
+216
+00:16:58,666 --> 00:17:02,870
+visualization, generates the visualization in layers, or keeps visualizations transient
+
+217
+00:17:03,370 --> 00:17:04,220
+and never completes.
+
+218
+00:17:14,610 --> 00:17:17,600
+Okay, well done, very well done. Yes,
+
+219
+00:17:18,780 --> 00:17:21,935
+so multithreading
+
+220
+00:17:22,435 --> 00:17:25,280
+architecture, that was its main characteristics,
+
+221
+00:17:25,750 --> 00:17:28,893
+that it has this event handling thread and then
+
+222
+00:17:29,393 --> 00:17:32,952
+it has these other threads that actually generate the visualization and do
+
+223
+00:17:33,452 --> 00:17:36,720
+whatever they need to do. And in order to generate the visualization,
+
+224
+00:17:37,080 --> 00:17:41,470
+They do so in layers. However we define these layers,
+
+225
+00:17:42,190 --> 00:17:46,200
+there are different options that we discussed in the lecture.
+
+226
+00:17:46,970 --> 00:17:50,680
+And this is so that the
+
+227
+00:17:51,180 --> 00:17:54,343
+event handler, when they have to stop because the
+
+228
+00:17:54,843 --> 00:17:57,960
+user interacts with something, they don't have to invalidate
+
+229
+00:17:58,030 --> 00:18:02,400
+the entire visualization, but they can actually reuse some layers
+
+230
+00:18:02,900 --> 00:18:06,459
+of the visualization. That are still valid also after the
+
+231
+00:18:06,959 --> 00:18:10,790
+interaction for the new view and only invalidate those that need to be redrawn.
+
+232
+00:18:11,280 --> 00:18:14,350
+Yeah. So, and the others,
+
+233
+00:18:14,910 --> 00:18:17,677
+the last one that 3 of you chose,
+
+234
+00:18:18,177 --> 00:18:21,940
+keeping visualization transient and never completing, that was the
+
+235
+00:18:22,310 --> 00:18:26,582
+transient visual analytics. Yeah, that was not this
+
+236
+00:18:27,082 --> 00:18:29,920
+flavor of progressive visual analytics that I briefly mentioned at the end.
+
+237
+00:18:31,760 --> 00:18:34,690
+Good. Any questions?
+
+238
+00:18:35,800 --> 00:18:39,322
+It seems that this was well known to
+
+239
+00:18:39,822 --> 00:18:44,730
+you. And it looks like cake
+
+240
+00:18:45,230 --> 00:18:47,090
+is the winner. Who's cake? Congratulations.
+
+241
+00:18:50,040 --> 00:18:53,434
+All right, so that was our quiz for today,
+
+242
+00:18:53,934 --> 00:18:57,500
+the last quiz. And now
+
+243
+00:18:57,540 --> 00:19:01,670
+it's on to the blackboard.
+
+244
+00:19:02,530 --> 00:19:04,440
+What we are going to do is the following.
+
+245
+00:19:05,970 --> 00:19:09,675
+We are going through what some of you already
+
+246
+00:19:10,175 --> 00:19:16,433
+during the mid-course evaluation said. We don't have actionable
+
+247
+00:19:16,933 --> 00:19:21,070
+knowledge about if I have this data, I should use that visualization.
+
+248
+00:19:21,380 --> 00:19:24,850
+And that is really what I wanted from this lecture. So if you have not
+
+249
+00:19:24,890 --> 00:19:28,150
+gotten this so far, now we're going to do this explicitly.
+
+250
+00:19:28,240 --> 00:19:31,823
+So we are going to look at different ways data
+
+251
+00:19:31,870 --> 00:19:35,221
+can be structured, revisiting the
+
+252
+00:19:35,270 --> 00:19:39,250
+different data types, and we look at what
+
+253
+00:19:39,300 --> 00:19:42,769
+are suitable visualizations for them. And in the process
+
+254
+00:19:43,269 --> 00:19:46,850
+of this, you will create something like a visualization lexicon,
+
+255
+00:19:46,940 --> 00:19:50,740
+like a lookup table that whenever you have a
+
+256
+00:19:51,070 --> 00:19:54,383
+visualization problem you run into, you can go to
+
+257
+00:19:54,883 --> 00:19:59,056
+that lookup table and say, okay, I have 2 quantitative,
+
+258
+00:19:59,556 --> 00:20:02,990
+1 qualitative, and 1 temporal dimension. What would be a good way
+
+259
+00:20:03,490 --> 00:20:07,573
+to visualize that? And then you can look that up if we get to all
+
+260
+00:20:08,073 --> 00:20:12,120
+these combinations. Yeah. And to build this
+
+261
+00:20:12,310 --> 00:20:15,541
+lookup table, I have created a shared
+
+262
+00:20:15,600 --> 00:20:18,800
+document that you can find linked on the Brightspace.
+
+263
+00:20:19,220 --> 00:20:23,080
+Then we can all edit together. In the past,
+
+264
+00:20:23,430 --> 00:20:26,889
+so I have, it's not the first time I run this lecture,
+
+265
+00:20:27,389 --> 00:20:31,760
+so I have run this 7 times before. And you
+
+266
+00:20:32,260 --> 00:20:35,200
+see here some years they were really nice.
+
+267
+00:20:35,700 --> 00:20:39,088
+They actually put them from Google Image Search or also from the slides.
+
+268
+00:20:39,090 --> 00:20:43,240
+They put up here some screenshots and copied
+
+269
+00:20:43,370 --> 00:20:46,572
+the chart type in. So that one does not only have the name of
+
+270
+00:20:47,072 --> 00:20:50,900
+the chart type, but maybe also a little figure
+
+271
+00:20:51,050 --> 00:20:54,674
+that illustrates it, possibly also a
+
+272
+00:20:55,174 --> 00:20:59,060
+link to a DataVis project or some other website
+
+273
+00:20:59,560 --> 00:21:03,014
+where— or Wikipedia— where there is more information about that chart,
+
+274
+00:21:03,514 --> 00:21:06,972
+whatever it is, right? So this is completely for you
+
+275
+00:21:07,000 --> 00:21:10,929
+to create. I will do my thing here at the blackboard, and you can
+
+276
+00:21:11,429 --> 00:21:15,210
+then put in jointly there what you think.
+
+277
+00:21:15,710 --> 00:21:18,578
+And then in the evening, I will just take this document and turn it into
+
+278
+00:21:19,078 --> 00:21:22,710
+a PDF and link it in the Brightspace so that it's there
+
+279
+00:21:23,210 --> 00:21:27,592
+for all posterity. Yeah. As a byproduct
+
+280
+00:21:28,092 --> 00:21:31,430
+of this, you will also, after doing this for a couple
+
+281
+00:21:31,930 --> 00:21:34,873
+of combinations, you will kind of get the hang of it and you will see,
+
+282
+00:21:35,373 --> 00:21:38,962
+okay, yes, even though we will not have time to go through all possible
+
+283
+00:21:39,462 --> 00:21:43,618
+combinations that are out there, you will kind of understand
+
+284
+00:21:44,118 --> 00:21:47,910
+how we make these decisions and what the rationale is
+
+285
+00:21:48,029 --> 00:21:51,205
+so that you, even for a combination that we
+
+286
+00:21:51,705 --> 00:21:55,371
+will not explicitly discuss here today, you will still
+
+287
+00:21:55,871 --> 00:21:59,570
+be able to answer that rather quickly. What would be the right way
+
+288
+00:21:59,700 --> 00:22:02,960
+of doing this, of doing the visualization for that?
+
+289
+00:22:03,740 --> 00:22:08,255
+So, have I explained the thing good
+
+290
+00:22:08,755 --> 00:22:11,979
+enough? All right, then let's get started. And I've already taken the
+
+291
+00:22:12,479 --> 00:22:16,273
+liberty of filling in the first entry there for you, just so that you
+
+292
+00:22:16,773 --> 00:22:20,466
+know what's expected. And let's see, where should
+
+293
+00:22:20,966 --> 00:22:24,683
+I start so that the folks on Zoom can also have,
+
+294
+00:22:25,183 --> 00:22:29,730
+I guess, a somewhat decent picture. Maybe we start over there at the end with
+
+295
+00:22:30,360 --> 00:22:31,140
+1D,
+
+296
+00:22:33,880 --> 00:22:36,940
+1D, and we start with
+
+297
+00:22:36,960 --> 00:22:38,120
+a quant.
+
+298
+00:22:40,820 --> 00:22:44,153
+So I have only one set of
+
+299
+00:22:44,653 --> 00:22:47,740
+numbers, nothing else.
+
+300
+00:22:48,810 --> 00:22:52,118
+How do I visualize that set of numbers? And yes, I know I've given you
+
+301
+00:22:52,140 --> 00:22:56,090
+the— this particular answer already, but let's
+
+302
+00:22:56,110 --> 00:22:59,780
+just collect a few options. So whether
+
+303
+00:22:59,800 --> 00:23:03,800
+you look at it or not, what— how would you visualize one
+
+304
+00:23:04,300 --> 00:23:06,090
+set of numbers that is given, nothing else?
+
+305
+00:23:08,750 --> 00:23:12,450
+Yeah. The bar chart,
+
+306
+00:23:12,950 --> 00:23:13,650
+how so?
+
+307
+00:23:21,120 --> 00:23:24,930
+I— but a bar chart has categorical
+
+308
+00:23:26,310 --> 00:23:29,914
+values at the— no,
+
+309
+00:23:30,414 --> 00:23:33,882
+you have given, I don't know, all the ages of the folks here in
+
+310
+00:23:34,382 --> 00:23:38,160
+the room. Yeah, so we have a data set that is one-dimensional
+
+311
+00:23:38,430 --> 00:23:40,720
+with a bunch of numbers in that data set.
+
+312
+00:23:43,220 --> 00:23:49,080
+A histogram. Yes, that would be a good option to
+
+313
+00:23:49,580 --> 00:23:53,571
+show the distribution of this one data
+
+314
+00:23:54,071 --> 00:23:56,880
+set. What else could we do? If we can do histograms, there is a whole
+
+315
+00:23:57,380 --> 00:23:59,340
+bunch of related techniques that we can use.
+
+316
+00:24:10,110 --> 00:24:11,070
+Ideas?
+
+317
+00:24:21,480 --> 00:24:24,962
+Yeah, you could use a pie chart if
+
+318
+00:24:25,462 --> 00:24:27,710
+you Desperately want to do that.
+
+319
+00:24:30,780 --> 00:24:32,750
+Wouldn't be my first choice, but yeah.
+
+320
+00:24:38,810 --> 00:24:39,760
+What else?
+
+321
+00:24:43,560 --> 00:24:44,720
+First lecture.
+
+322
+00:24:49,090 --> 00:24:52,721
+Then we've gone through a couple of examples, I believe. So there
+
+323
+00:24:53,221 --> 00:24:56,607
+is the— of course, if you can show it in a histogram, you can
+
+324
+00:24:57,107 --> 00:24:59,970
+also show it in a bee swarm plot.
+
+325
+00:25:06,630 --> 00:25:10,737
+You can also show it in
+
+326
+00:25:11,237 --> 00:25:11,840
+a violin plot.
+
+327
+00:25:27,180 --> 00:25:27,580
+Yeah.
+
+328
+00:25:31,000 --> 00:25:34,520
+No. Bee swarm plot shows
+
+329
+00:25:35,020 --> 00:25:36,560
+the individual data items.
+
+330
+00:25:38,560 --> 00:25:42,740
+And the violin plot only shows you this smooth curve.
+
+331
+00:25:47,090 --> 00:25:50,490
+Good. So that's for quantitative.
+
+332
+00:25:51,330 --> 00:25:55,730
+Then we have 1D qualitative.
+
+333
+00:25:56,690 --> 00:26:00,580
+Yeah. So I take all
+
+334
+00:26:01,080 --> 00:26:04,700
+the whatever eye colors of us here in the room and count
+
+335
+00:26:05,200 --> 00:26:09,059
+how many we have. So what can I use
+
+336
+00:26:09,070 --> 00:26:13,074
+now? And now you can come with your That's the
+
+337
+00:26:13,574 --> 00:26:14,510
+bar chart exactly.
+
+338
+00:26:20,170 --> 00:26:24,210
+And whenever we use the bar chart, we could also use the pie chart again.
+
+339
+00:26:35,700 --> 00:26:36,750
+What else?
+
+340
+00:26:50,950 --> 00:26:54,800
+No, the bee swarm requires a quantitative axis along
+
+341
+00:26:55,300 --> 00:26:58,244
+which you place these dots. I mean, there's a little bit of, I guess,
+
+342
+00:26:58,744 --> 00:27:04,500
+a random offset there, but overall, now that, that can't There
+
+343
+00:27:05,000 --> 00:27:05,960
+are other chart types.
+
+344
+00:27:14,800 --> 00:27:19,452
+Anything from
+
+345
+00:27:19,952 --> 00:27:23,664
+the charts that you've heard about in
+
+346
+00:27:24,164 --> 00:27:24,900
+the lecture? Yeah.
+
+347
+00:27:29,760 --> 00:27:33,637
+I don't think that will work for qualitative
+
+348
+00:27:34,137 --> 00:27:35,470
+data, for categorical data.
+
+349
+00:27:48,060 --> 00:27:52,388
+So I have here on my list a waffle
+
+350
+00:27:52,888 --> 00:27:56,530
+chart. Yeah.
+
+351
+00:28:01,410 --> 00:28:03,780
+So for everyone here in the room,
+
+352
+00:28:05,090 --> 00:28:08,680
+we had 23 participants before. So let's assume
+
+353
+00:28:09,180 --> 00:28:12,820
+we are 25 people. So I would then make
+
+354
+00:28:13,320 --> 00:28:17,660
+this waffle chart here a 5 by 5 chart,
+
+355
+00:28:18,160 --> 00:28:20,850
+and then I would color them in according to the eye colors.
+
+356
+00:28:21,230 --> 00:28:24,600
+Yeah, so I would maybe color in these in blue
+
+357
+00:28:26,770 --> 00:28:32,048
+and then these in brown so
+
+358
+00:28:32,548 --> 00:28:36,372
+that I can see how this cohort of people
+
+359
+00:28:36,872 --> 00:28:39,300
+here in the room is kind of composed.
+
+360
+00:28:41,020 --> 00:28:42,910
+Could also use a radar chart.
+
+361
+00:28:47,650 --> 00:28:51,030
+Yeah, so we could have one
+
+362
+00:28:51,530 --> 00:28:53,990
+spoke, one axis for blue-eyed,
+
+363
+00:28:54,480 --> 00:28:57,910
+one for brown, one for
+
+364
+00:28:58,410 --> 00:29:01,180
+green, one for gray,
+
+365
+00:29:02,300 --> 00:29:05,905
+and one for whatever. And then we could
+
+366
+00:29:06,050 --> 00:29:10,390
+just take the numbers
+
+367
+00:29:13,260 --> 00:29:14,400
+And plot them like this.
+
+368
+00:29:18,870 --> 00:29:20,010
+What is with the connections?
+
+369
+00:29:22,710 --> 00:29:26,255
+They are meaningless, but they would help you if you were to compare. Let's say
+
+370
+00:29:26,755 --> 00:29:29,455
+we did this at the same time in all the lecture halls here at the
+
+371
+00:29:29,955 --> 00:29:34,315
+university, and we wanted to see, are the compositions similar
+
+372
+00:29:34,815 --> 00:29:37,948
+or different, or where are all the blue-eyed people
+
+373
+00:29:38,448 --> 00:29:41,960
+sitting, or whatever, right? That would be very hard doing this with the waffle chart.
+
+374
+00:29:42,460 --> 00:29:44,850
+You will be very hard pressed to compare them against each other. But here you
+
+375
+00:29:44,890 --> 00:29:48,296
+can just, because you have this shape emerging, and you can just
+
+376
+00:29:48,796 --> 00:29:51,874
+compare these shapes and see whether the shapes are similar or not to kind of
+
+377
+00:29:52,374 --> 00:29:56,210
+see whether the composition is similar or not. Yeah. So, and also
+
+378
+00:29:56,710 --> 00:30:00,156
+it works well because we can't have negative numbers. Yeah, there can't be
+
+379
+00:30:00,656 --> 00:30:04,090
+a -2 people who have brown eyes. And since
+
+380
+00:30:04,590 --> 00:30:07,000
+radar charts require positive numbers, it's actually a good fit.
+
+381
+00:30:07,680 --> 00:30:09,620
+For these kind of counts here.
+
+382
+00:30:12,440 --> 00:30:16,002
+And of course, also for this particular dataset, because there aren't too
+
+383
+00:30:16,502 --> 00:30:19,787
+many eye colors, I guess, unless you start also taking into account
+
+384
+00:30:20,287 --> 00:30:23,920
+combinations like the gray-green or whatever it is.
+
+385
+00:30:24,430 --> 00:30:28,410
+But otherwise, because you know that it doesn't scale well to too many categories,
+
+386
+00:30:28,910 --> 00:30:33,040
+right? But if we only have 4 or 5, that's perfect. So radar
+
+387
+00:30:33,540 --> 00:30:36,110
+chart. Would also be an option here.
+
+388
+00:30:42,380 --> 00:30:46,762
+Oh yeah, and then I have a
+
+389
+00:30:46,830 --> 00:30:51,074
+treemap. Now remember,
+
+390
+00:30:51,574 --> 00:30:55,250
+a treemap is not necessarily always— I mean, I have introduced it for
+
+391
+00:30:55,700 --> 00:30:56,790
+hierarchical data,
+
+392
+00:30:58,260 --> 00:31:02,060
+but You can also use it in a kind
+
+393
+00:31:02,560 --> 00:31:09,350
+of a pie chart-y kind of sense where you only have basically one flat subdivision.
+
+394
+00:31:09,880 --> 00:31:13,591
+Yeah, so we would then have— this
+
+395
+00:31:14,091 --> 00:31:17,680
+would be our drawing area, and we would, I don't know, maybe the brown-eyed
+
+396
+00:31:17,720 --> 00:31:20,780
+people are the most, so we would have then a lot of brown-eyed people here,
+
+397
+00:31:20,996 --> 00:31:24,150
+and then we would have the blue-eyed people there,
+
+398
+00:31:24,650 --> 00:31:28,349
+and then we would have, and so forth. So So we could kind of show
+
+399
+00:31:28,849 --> 00:31:32,610
+the subdivision where these areas
+
+400
+00:31:33,110 --> 00:31:36,664
+are then scaled proportionally to the number of people
+
+401
+00:31:37,164 --> 00:31:41,030
+with the different eye colors. So this is also very common to
+
+402
+00:31:41,070 --> 00:31:44,510
+do something like this. And I've seen this in some of your projects
+
+403
+00:31:44,610 --> 00:31:47,160
+as well. So people doing this.
+
+404
+00:31:48,910 --> 00:31:52,289
+So, and then of course, for a hierarchical dataset, you would
+
+405
+00:31:52,789 --> 00:31:56,337
+then further subdivide, right? So among all the blue-eyed people, I don't
+
+406
+00:31:56,837 --> 00:32:00,250
+know how many have blue-green eyes and how many have— yeah,
+
+407
+00:32:00,750 --> 00:32:04,171
+so you could then kind of fill in the subdivisions underneath if you
+
+408
+00:32:04,671 --> 00:32:07,957
+wanted that. But it's not necessary. You can also have this just
+
+409
+00:32:08,457 --> 00:32:11,700
+as a kind of a flat decomposition. Yeah.
+
+410
+00:32:12,980 --> 00:32:15,770
+So that would also work.
+
+411
+00:32:18,020 --> 00:32:19,090
+That's qualitative.
+
+412
+00:32:21,910 --> 00:32:24,700
+Then temporal.
+
+413
+00:32:27,920 --> 00:32:32,540
+1D temporal. I have just a bunch of timestamps.
+
+414
+00:32:33,960 --> 00:32:35,570
+How do I make sense of those?
+
+415
+00:32:47,700 --> 00:32:50,647
+Yeah, the histogram, bee swarm,
+
+416
+00:32:51,147 --> 00:32:53,350
+violin, they all apply if,
+
+417
+00:32:55,580 --> 00:33:04,201
+if no,
+
+418
+00:33:04,701 --> 00:33:08,533
+which precondition or which condition does it need? So I just put
+
+419
+00:33:09,033 --> 00:33:09,670
+here histogram.
+
+420
+00:33:13,830 --> 00:33:17,800
+Plus variance and
+
+421
+00:33:17,890 --> 00:33:21,864
+make a little asterisk here that you can describe
+
+422
+00:33:22,364 --> 00:33:25,200
+in the lexicon. What would that asterisk have to be?
+
+423
+00:33:26,070 --> 00:33:29,360
+When would that work? When would that be a good visualization?
+
+424
+00:33:35,750 --> 00:33:43,404
+Even and not
+
+425
+00:33:43,904 --> 00:33:46,050
+necessarily missing, but even and not too sparse.
+
+426
+00:33:46,910 --> 00:33:50,181
+Yeah. So if I have an
+
+427
+00:33:50,681 --> 00:33:54,079
+event here and then it takes half a year until the
+
+428
+00:33:54,579 --> 00:33:58,444
+next event happens, and then the next event comes 3 months later, that would
+
+429
+00:33:58,944 --> 00:34:02,310
+be a very sparse histogram of something like this. And of course you
+
+430
+00:34:02,810 --> 00:34:06,040
+could say, well, then I just aggregate this into, I don't know,
+
+431
+00:34:06,430 --> 00:34:10,390
+3-month intervals. That would work unless they are
+
+432
+00:34:10,890 --> 00:34:13,830
+not even, right? If you have bursts of a lot of events, boom, boom,
+
+433
+00:34:14,330 --> 00:34:17,188
+boom, coming in minute, minute, minute, minute, minute, minute, minute, minute, and then for 3
+
+434
+00:34:17,688 --> 00:34:21,750
+months nothing, and then another one, boom, boom. This is extremely hard to visualize
+
+435
+00:34:22,780 --> 00:34:25,824
+using one of these techniques because you get these
+
+436
+00:34:26,324 --> 00:34:30,241
+stretches of nothing in between, and that will squish all the
+
+437
+00:34:30,741 --> 00:34:34,663
+interesting parts into very small drawing
+
+438
+00:34:35,163 --> 00:34:36,050
+areas. Yeah.
+
+439
+00:34:39,180 --> 00:34:41,910
+What other options do we have?
+
+440
+00:34:50,170 --> 00:34:54,070
+There was one specific technique that I showed you for this
+
+441
+00:34:54,570 --> 00:34:55,350
+kind of data.
+
+442
+00:35:09,979 --> 00:35:14,409
+What technique was that from the time
+
+443
+00:35:15,039 --> 00:35:16,839
+viz lecture?
+
+444
+00:35:35,180 --> 00:35:36,730
+And what's the time map?
+
+445
+00:35:41,230 --> 00:35:45,050
+With the time map, we visualized each event
+
+446
+00:35:45,360 --> 00:35:49,297
+in a scatterplot by measuring the duration that has
+
+447
+00:35:49,797 --> 00:35:53,533
+elapsed since the last event occurring and the duration until the
+
+448
+00:35:54,033 --> 00:35:57,230
+next event occurs. And we use these 2 durations
+
+449
+00:35:57,770 --> 00:36:01,217
+to then plot this particular event in
+
+450
+00:36:01,717 --> 00:36:05,100
+a scatterplot. I showed you 2 examples, one with Barack
+
+451
+00:36:05,600 --> 00:36:09,390
+Obama's Twitter account and one with
+
+452
+00:36:09,480 --> 00:36:12,841
+the Twitter bots, where we were able to actually
+
+453
+00:36:13,341 --> 00:36:17,014
+see just from the patterns emerging that they are not human patterns.
+
+454
+00:36:17,514 --> 00:36:20,500
+No human would tweet in this kind of particular pattern.
+
+455
+00:36:20,627 --> 00:36:21,150
+Yeah.
+
+456
+00:36:25,460 --> 00:36:26,350
+Spatial.
+
+457
+00:36:33,140 --> 00:36:36,902
+And when I say 1D spatial, I do not mean, you know, I mean,
+
+458
+00:36:37,402 --> 00:36:41,158
+I mean, it's a tuple, right? It's latitude, longitude together
+
+459
+00:36:41,658 --> 00:36:44,280
+is like one spatial attribute.
+
+460
+00:36:44,590 --> 00:36:48,520
+So we have one spatial coordinate and we have a bunch of them.
+
+461
+00:36:48,750 --> 00:36:51,440
+Yeah, but it's not just— it's a tuple,
+
+462
+00:36:51,940 --> 00:36:55,800
+right? So what if we have a bunch
+
+463
+00:36:56,300 --> 00:36:58,830
+of positions in geospace?
+
+464
+00:36:59,550 --> 00:37:01,610
+Nothing else. What could we do with that?
+
+465
+00:37:10,200 --> 00:37:13,060
+How could we visualize those? Yeah,
+
+466
+00:37:17,000 --> 00:37:20,230
+scatterplot. And scatterplot,
+
+467
+00:37:20,320 --> 00:37:24,100
+like in geospace, would be a dot map.
+
+468
+00:37:26,330 --> 00:37:30,310
+I've showed you dot maps, for example, of the crimes
+
+469
+00:37:30,810 --> 00:37:34,710
+in Philadelphia, where you had this map of Philadelphia and
+
+470
+00:37:35,210 --> 00:37:38,670
+there were just dots plotted onto the map of Philadelphia wherever these
+
+471
+00:37:38,680 --> 00:37:42,467
+crimes occurred, regardless of what kind of crimes they were and
+
+472
+00:37:42,967 --> 00:37:46,290
+when they occurred, right? It was just a matter of seeing the different
+
+473
+00:37:46,790 --> 00:37:50,070
+densities of crimes across Philadelphia.
+
+474
+00:37:50,570 --> 00:37:53,983
+So that would be the dot map. And of course, if the dot map is
+
+475
+00:37:54,483 --> 00:37:58,900
+then overplotted, you could also then take
+
+476
+00:37:58,960 --> 00:38:02,547
+that into a heatmap in the same way as you could also do this
+
+477
+00:38:02,600 --> 00:38:06,020
+for the time map, by the way. Yeah, so you could also make a heatmap
+
+478
+00:38:06,520 --> 00:38:09,500
+version of the time map if you have too many points there.
+
+479
+00:38:13,980 --> 00:38:17,350
+Yeah, that's 1D.
+
+480
+00:38:17,610 --> 00:38:19,460
+Let's move on to 2D.
+
+481
+00:38:23,570 --> 00:38:24,290
+What do you say?
+
+482
+00:38:29,940 --> 00:38:33,563
+I mean one geo— one position in geospace, and it just so
+
+483
+00:38:34,063 --> 00:38:37,290
+happens that I cannot define a position in geospace with just one number. I need
+
+484
+00:38:37,790 --> 00:38:41,057
+2 numbers to do that, right? So, but it's still in
+
+485
+00:38:41,557 --> 00:38:45,630
+a sense kind of 1D because there is no— I cannot just specify latitude
+
+486
+00:38:45,750 --> 00:38:48,710
+or longitude by itself. It wouldn't make much sense to do so,
+
+487
+00:38:48,990 --> 00:38:52,650
+right? To have a position, you need 2 coordinates basically.
+
+488
+00:38:52,900 --> 00:38:56,380
+Yeah, so it's one position. And then in 2D,
+
+489
+00:38:56,486 --> 00:38:59,720
+it's about 2 positions. What can I do with those?
+
+490
+00:39:00,270 --> 00:39:03,240
+And of course, you could say, well, but that's 4D. Kind of,
+
+491
+00:39:03,478 --> 00:39:06,060
+you get the idea behind it.
+
+492
+00:39:07,880 --> 00:39:10,280
+So, 2D,
+
+493
+00:39:11,920 --> 00:39:12,820
+quant-quant.
+
+494
+00:39:15,700 --> 00:39:19,240
+What if I have 2 quantitative attributes? How can I visualize those?
+
+495
+00:39:27,160 --> 00:39:30,519
+Scatterplot, of course. Position, position. It doesn't get
+
+496
+00:39:31,019 --> 00:39:31,970
+any better than that.
+
+497
+00:39:35,060 --> 00:39:36,210
+Other options?
+
+498
+00:39:58,370 --> 00:40:01,780
+What? No,
+
+499
+00:40:02,280 --> 00:40:04,940
+that is just a bar graph variant.
+
+500
+00:40:11,550 --> 00:40:16,390
+What if I wanted to show the distributions
+
+501
+00:40:17,760 --> 00:40:21,270
+of each of these 2 attributes individually
+
+502
+00:40:22,940 --> 00:40:25,630
+and how they cross-correlate?
+
+503
+00:40:34,170 --> 00:40:37,710
+Just trying to expand your creativity here a little.
+
+504
+00:40:44,240 --> 00:40:46,670
+Yeah, you could do that. Yeah.
+
+505
+00:40:47,170 --> 00:40:48,630
+But yeah,
+
+506
+00:40:51,910 --> 00:40:56,278
+you could do parallel coordinates, but that still does not give me exactly the distribution,
+
+507
+00:40:56,778 --> 00:41:00,150
+but you're onto something. So what I was after is to actually do something like
+
+508
+00:41:00,650 --> 00:41:04,272
+parallel sets. So you would have one axis of
+
+509
+00:41:04,772 --> 00:41:07,840
+the parallel sets here and you have another axis of parallel sets here. And now
+
+510
+00:41:08,340 --> 00:41:11,771
+recall, of course, parallel sets was actually for qualitative, but we could
+
+511
+00:41:12,271 --> 00:41:15,240
+of course use this to bin, yeah, to say, okay,
+
+512
+00:41:16,110 --> 00:41:19,750
+the first quantity is maybe the ages of everyone here in the room.
+
+513
+00:41:20,110 --> 00:41:23,320
+So let's just say from, I don't know,
+
+514
+00:41:23,950 --> 00:41:27,400
+20 to 25, we have a lot of people here.
+
+515
+00:41:28,150 --> 00:41:31,808
+And then we have from 25 to 30 is another lot
+
+516
+00:41:32,308 --> 00:41:35,820
+of people here. And then there is me, yeah,
+
+517
+00:41:36,000 --> 00:41:40,024
+down here somewhere. So, and then that would
+
+518
+00:41:40,524 --> 00:41:43,911
+be the ages. And then what else could we measure? Our heights, right? So we
+
+519
+00:41:44,411 --> 00:41:48,423
+have here from, let's say, 160 to 170.
+
+520
+00:41:48,923 --> 00:41:52,499
+It's not so many people here who are that tiny. And then
+
+521
+00:41:52,999 --> 00:41:56,310
+we have a little few more people who are between 170 and
+
+522
+00:41:56,810 --> 00:42:00,800
+180. And we have a A lot more people between 180 and 190,
+
+523
+00:42:01,300 --> 00:42:05,334
+and then only a very few 192. And then we could kind
+
+524
+00:42:05,834 --> 00:42:09,240
+of show with ribbons, right, how many of this age
+
+525
+00:42:09,290 --> 00:42:14,032
+group are within
+
+526
+00:42:14,532 --> 00:42:18,080
+that bracket of body height,
+
+527
+00:42:18,180 --> 00:42:21,820
+right? And we could do the same here to kind of
+
+528
+00:42:24,670 --> 00:42:28,250
+link this up. Yeah, something like this.
+
+529
+00:42:28,750 --> 00:42:32,270
+So you get the idea. So we would have the distribution here of the one
+
+530
+00:42:32,300 --> 00:42:35,360
+attribute. We would have here the distribution of the other attribute,
+
+531
+00:42:35,850 --> 00:42:39,919
+kind of as a stacked, relative stacked bar graph,
+
+532
+00:42:40,419 --> 00:42:44,230
+if you want, being the axis. And then we show with ribbons the cross-correlation
+
+533
+00:42:44,240 --> 00:42:47,777
+between them. Yeah, just to give you more
+
+534
+00:42:48,277 --> 00:42:50,900
+options, right? Yes, I love scatter plots,
+
+535
+00:42:51,400 --> 00:42:54,020
+right? But that doesn't mean that every chart has to be a scatter plot like
+
+536
+00:42:54,520 --> 00:42:58,788
+some of my colleagues were suggesting there. Yeah, so be
+
+537
+00:42:59,288 --> 00:43:01,250
+creative about these.
+
+538
+00:43:12,320 --> 00:43:16,460
+So there would be my
+
+539
+00:43:18,410 --> 00:43:22,095
+parallel sets variant.
+
+540
+00:43:22,120 --> 00:43:29,020
+Then we have quantitative-qualitative.
+
+541
+00:43:35,660 --> 00:43:39,350
+So that would be age and, I don't know, eye color, for example.
+
+542
+00:43:39,900 --> 00:43:43,137
+Yeah. So we could, of course, do the same thing again,
+
+543
+00:43:43,637 --> 00:43:47,599
+only that then one axis in the parallel sets would be categorical
+
+544
+00:43:48,099 --> 00:43:51,910
+instead of being this binned numerical axis.
+
+545
+00:43:52,410 --> 00:43:54,160
+Yeah, so that would definitely work again.
+
+546
+00:43:59,700 --> 00:44:00,830
+Other options?
+
+547
+00:44:05,540 --> 00:44:05,940
+Yeah.
+
+548
+00:44:13,110 --> 00:44:14,880
+How would that bar chart work?
+
+549
+00:44:17,670 --> 00:44:21,183
+So you have— so you would have for— for— you
+
+550
+00:44:21,683 --> 00:44:24,848
+would have each bar would be one eye color, and then what would you put
+
+551
+00:44:25,348 --> 00:44:28,848
+as the height of the bar? How do you get the, what did
+
+552
+00:44:29,348 --> 00:44:33,030
+we say, the ages, the different Yeah.
+
+553
+00:44:34,380 --> 00:44:38,120
+So trellis is more like it, right? That we actually subdivide
+
+554
+00:44:38,500 --> 00:44:42,070
+the data into the subsets of the different
+
+555
+00:44:42,570 --> 00:44:46,230
+eye colors. And then for each subset we do— so then
+
+556
+00:44:46,730 --> 00:44:49,910
+we kind of relate it back to the 1D case.
+
+557
+00:44:50,410 --> 00:44:54,190
+Yeah, because we got rid of one dimension that will be then our trellis subdivision.
+
+558
+00:44:54,580 --> 00:44:58,550
+And then we could use a histogram, for example, for the individual
+
+559
+00:44:59,470 --> 00:45:02,070
+subsets of data that we created. Yeah,
+
+560
+00:45:02,470 --> 00:45:08,050
+so that could work. Trellis with
+
+561
+00:45:10,220 --> 00:45:13,000
+embedded histograms or something like that.
+
+562
+00:45:20,960 --> 00:45:25,570
+Then we have Quantitative
+
+563
+00:45:26,790 --> 00:45:27,650
+temporal.
+
+564
+00:45:33,270 --> 00:45:36,863
+So we have timestamps, and with each timestamp there is
+
+565
+00:45:37,363 --> 00:45:40,897
+a number attached, a temperature reading or something
+
+566
+00:45:41,397 --> 00:45:41,890
+like that.
+
+567
+00:45:45,090 --> 00:45:46,640
+How do we visualize that?
+
+568
+00:45:49,600 --> 00:45:51,490
+That's the time viz lecture again.
+
+569
+00:45:55,260 --> 00:45:59,000
+Different time steps, and with each time step comes a value.
+
+570
+00:46:06,070 --> 00:46:10,240
+Yes, absolutely, that is the poster child for
+
+571
+00:46:10,740 --> 00:46:11,410
+a line chart.
+
+572
+00:46:15,910 --> 00:46:19,837
+Given Given that we
+
+573
+00:46:20,337 --> 00:46:23,730
+don't have in that collection. So that needs to be because I did
+
+574
+00:46:24,230 --> 00:46:27,820
+not specify any constraints to the data, right? So a little asterisk
+
+575
+00:46:27,910 --> 00:46:31,296
+here again, given that there is not 2
+
+576
+00:46:31,796 --> 00:46:35,238
+values given for the same timestamp, right? But that each timestamp
+
+577
+00:46:35,738 --> 00:46:39,450
+only appears once in the dataset. Otherwise, we have an issue.
+
+578
+00:46:45,890 --> 00:46:47,540
+So line chart.
+
+579
+00:46:50,810 --> 00:46:54,280
+And when we say line chart, we can again
+
+580
+00:46:54,580 --> 00:46:57,955
+also say, what was the
+
+581
+00:46:58,455 --> 00:46:59,450
+alternative to line chart?
+
+582
+00:47:01,450 --> 00:47:04,490
+No, an area chart.
+
+583
+00:47:09,230 --> 00:47:13,301
+So we can also possibly fill out the area underneath
+
+584
+00:47:13,390 --> 00:47:15,710
+the line to create an area chart.
+
+585
+00:47:17,840 --> 00:47:21,335
+So, and then just to squeeze this in here as
+
+586
+00:47:21,835 --> 00:47:24,980
+the last one, quantitative spatial.
+
+587
+00:47:30,990 --> 00:47:35,329
+So I have Locations
+
+588
+00:47:35,360 --> 00:47:38,720
+given, yeah, latitude, longitude,
+
+589
+00:47:39,220 --> 00:47:42,690
+and with each location comes also a quantitative value.
+
+590
+00:47:45,610 --> 00:47:47,460
+How do I visualize that?
+
+591
+00:47:49,810 --> 00:47:52,540
+What do you say? A heatmap?
+
+592
+00:47:53,290 --> 00:47:57,270
+Then you would color code the
+
+593
+00:47:57,770 --> 00:48:01,414
+value. How would that be a heatmap? Then you need to interpolate
+
+594
+00:48:01,914 --> 00:48:01,950
+as well.
+
+595
+00:48:18,730 --> 00:48:22,472
+Now think about what I mentioned in the lecture. You have a bunch
+
+596
+00:48:22,972 --> 00:48:26,214
+of weather stations scattered across the
+
+597
+00:48:26,714 --> 00:48:30,253
+country. And each weather station has a
+
+598
+00:48:30,753 --> 00:48:31,520
+temperature reading.
+
+599
+00:48:34,790 --> 00:48:38,024
+Somehow is— how do we interpolate to— as
+
+600
+00:48:38,040 --> 00:48:38,880
+the first step?
+
+601
+00:48:42,460 --> 00:48:45,907
+Inverse distance weighting. Yeah, so we use inverse
+
+602
+00:48:46,407 --> 00:48:49,800
+distance weighting to interpolate. And once we have that interpolation, what do we do with
+
+603
+00:48:50,300 --> 00:48:53,760
+that? What kind of map
+
+604
+00:48:54,260 --> 00:48:54,980
+are we creating from that?
+
+605
+00:48:58,840 --> 00:49:01,080
+No, not a choropleth map.
+
+606
+00:49:12,860 --> 00:49:16,892
+You can leave it as that, but, but that will make the read-off
+
+607
+00:49:17,392 --> 00:49:20,491
+really hard because it is just a continuous field
+
+608
+00:49:20,991 --> 00:49:23,970
+of So, what do we do instead?
+
+609
+00:49:28,080 --> 00:49:31,689
+What do you say? Yes, an isopleth map, of course.
+
+610
+00:49:32,189 --> 00:49:36,050
+So, from that continuous heatmap, we extract
+
+611
+00:49:36,100 --> 00:49:39,600
+regions of similar values
+
+612
+00:49:40,680 --> 00:49:44,001
+and have isolines separate these regions from each
+
+613
+00:49:44,501 --> 00:49:47,818
+other. Yeah, so that would be the poster child for
+
+614
+00:49:48,318 --> 00:49:48,980
+an isopleth map.
+
+615
+00:49:53,580 --> 00:49:57,480
+If the spatial attribute is a coordinate,
+
+616
+00:50:01,460 --> 00:50:05,177
+if the spatial attribute is the
+
+617
+00:50:05,677 --> 00:50:09,139
+name of a commune,
+
+618
+00:50:09,190 --> 00:50:11,080
+of a state, of a country,
+
+619
+00:50:12,270 --> 00:50:14,950
+then what kind of map would we have?
+
+620
+00:50:17,360 --> 00:50:20,680
+Then it would be a choropleth map. Exactly. So it depends a little bit of
+
+621
+00:50:20,838 --> 00:50:23,760
+how this spatial variable is given,
+
+622
+00:50:23,790 --> 00:50:27,520
+right? Is it a coordinate? Then we do
+
+623
+00:50:28,020 --> 00:50:31,630
+this interpolation and extract the isolines to create
+
+624
+00:50:32,130 --> 00:50:35,860
+an isopleth map. If it is given as already,
+
+625
+00:50:35,890 --> 00:50:40,090
+I guess, a name or an identifier of a particular
+
+626
+00:50:40,510 --> 00:50:44,150
+region usually a political region
+
+627
+00:50:44,230 --> 00:50:48,270
+in the map, then we have a
+
+628
+00:50:49,900 --> 00:50:51,220
+choropleth map.
+
+629
+00:51:01,100 --> 00:51:04,707
+Yeah, and if the data is really sparse, you could also
+
+630
+00:51:05,207 --> 00:51:08,460
+do something like a bubble map, right? So instead of putting points
+
+631
+00:51:08,960 --> 00:51:12,320
+as in a dot map on the map, You could, of course, also put
+
+632
+00:51:12,340 --> 00:51:16,579
+circles whose area are proportionally
+
+633
+00:51:17,079 --> 00:51:19,360
+scaled to the values that you are going to show.
+
+634
+00:51:20,740 --> 00:51:24,792
+Yeah, you've seen this, for example, even though in a botched way,
+
+635
+00:51:25,292 --> 00:51:28,489
+in this Wisconsin map that I showed you in one of the
+
+636
+00:51:28,989 --> 00:51:32,280
+visualization critiques, right, where they were showing, I think, the income
+
+637
+00:51:32,780 --> 00:51:35,329
+levels or some other number of high school degrees. I think it was they were
+
+638
+00:51:35,829 --> 00:51:39,302
+showing as these bubbles. Yeah. So even though they botched it because
+
+639
+00:51:39,350 --> 00:51:42,933
+they did not normalize it properly, that was kind of the idea
+
+640
+00:51:43,433 --> 00:51:47,090
+as well. Yeah. So you could also do that and use something like a
+
+641
+00:51:47,590 --> 00:51:48,360
+bubble map.
+
+642
+00:51:51,720 --> 00:51:52,520
+Good.
+
+643
+00:51:55,280 --> 00:51:59,013
+Time to take a break. We take a break until 20 past
+
+644
+00:51:59,513 --> 00:52:03,330
+10, and then we'll continue with our lexicon here. And the next one
+
+645
+00:52:03,830 --> 00:52:06,770
+you can already think about is then qualitative,
+
+646
+00:52:07,270 --> 00:52:12,330
+qualitative. So we have qual,
+
+647
+00:52:13,480 --> 00:52:17,090
+qual. 20 past 10, back here.
+
+648
+00:52:20,610 --> 00:52:21,920
+All right, good.
+
+649
+00:52:23,860 --> 00:52:25,820
+So the good discussions during the break,
+
+650
+00:52:27,240 --> 00:52:30,060
+and one good suggestion here as well.
+
+651
+00:52:30,890 --> 00:52:34,331
+That I overlooked. Of course, whenever you
+
+652
+00:52:34,831 --> 00:52:38,250
+use a choropleth map, you can also use an area cartogram.
+
+653
+00:52:39,060 --> 00:52:42,580
+Yeah, just 2 different ways of mapping something onto an area.
+
+654
+00:52:42,810 --> 00:52:46,386
+You can map it onto color, then it's a choropleth
+
+655
+00:52:46,886 --> 00:52:50,500
+map, or you can map it onto the area of that region,
+
+656
+00:52:50,620 --> 00:52:54,280
+distorting the map accordingly.
+
+657
+00:52:54,700 --> 00:52:58,328
+Yeah, so Anything here would be a regular area
+
+658
+00:52:58,828 --> 00:53:02,510
+cartogram, could also be like a Dorling or Demers cartogram,
+
+659
+00:53:02,550 --> 00:53:05,660
+etc., where you just have then, I guess,
+
+660
+00:53:06,340 --> 00:53:11,590
+marks of proportional size for each region
+
+661
+00:53:12,090 --> 00:53:15,990
+in the map encoding that one quantity that
+
+662
+00:53:16,010 --> 00:53:18,110
+is given for that region. Yeah.
+
+663
+00:53:20,660 --> 00:53:23,966
+Also, Renate said that there is a In the document,
+
+664
+00:53:24,466 --> 00:53:28,320
+there were these 2 headings, one for, I guess, area and one for point.
+
+665
+00:53:28,970 --> 00:53:31,600
+What I meant by that is point is usually this.
+
+666
+00:53:31,850 --> 00:53:35,348
+Yeah. So, and the bubble map as well, where we
+
+667
+00:53:35,848 --> 00:53:39,096
+have given concrete coordinates, some points on
+
+668
+00:53:39,596 --> 00:53:43,009
+the map, and we have associated with these points a particular
+
+669
+00:53:43,509 --> 00:53:48,140
+reading, a particular measurement, a quantitative one. Then we can create
+
+670
+00:53:48,640 --> 00:53:51,400
+an isopleth map from that if we have enough of them. Otherwise, if they are
+
+671
+00:53:51,470 --> 00:53:55,182
+too sparse, we can have a bubble map where wherever that point
+
+672
+00:53:55,682 --> 00:53:58,861
+is, we put a little bubble that is the size. And then
+
+673
+00:53:59,361 --> 00:54:02,970
+for area, that of course relates to choropleth map cartograms,
+
+674
+00:54:03,190 --> 00:54:06,110
+but could also be bubble maps as the Wisconsin map has shown.
+
+675
+00:54:06,360 --> 00:54:08,970
+Yeah, good.
+
+676
+00:54:10,750 --> 00:54:15,650
+Qualitative, qualitative ideas.
+
+677
+00:54:20,860 --> 00:54:24,096
+Yeah, so that would be, I don't know, eye color and hair color or something
+
+678
+00:54:24,596 --> 00:54:28,100
+like that. What could we do with that?
+
+679
+00:54:35,650 --> 00:54:40,340
+You've learned at least 2 visualization techniques
+
+680
+00:54:42,090 --> 00:54:45,440
+for multiple categorical Attributes.
+
+681
+00:54:56,050 --> 00:54:56,360
+Yeah.
+
+682
+00:55:00,320 --> 00:55:02,880
+Parallel sets was one of them. Exactly.
+
+683
+00:55:05,190 --> 00:55:09,280
+Parallel sets. Yeah. Remember the Titanic dataset?
+
+684
+00:55:09,600 --> 00:55:13,610
+You had, what was that, sex. You had the
+
+685
+00:55:14,890 --> 00:55:18,581
+class that they were booked into, whether they survived
+
+686
+00:55:18,600 --> 00:55:22,520
+and perished, right? So these were all qualitative attributes
+
+687
+00:55:22,960 --> 00:55:26,430
+and we showed their interrelation using parallel sets.
+
+688
+00:55:26,657 --> 00:55:30,230
+And there was another one. If you can use parallel sets, you can also use
+
+689
+00:55:30,730 --> 00:55:31,080
+which other one?
+
+690
+00:55:37,430 --> 00:55:40,757
+In the same way as whenever you can use choropleth maps, you can also use
+
+691
+00:55:41,257 --> 00:55:45,169
+area cartograms and vice versa. Whenever you can use parallel sets,
+
+692
+00:55:45,669 --> 00:55:49,090
+you can also use mosaic plots or vice versa.
+
+693
+00:55:59,380 --> 00:56:05,560
+Then we have qualitative
+
+694
+00:56:07,070 --> 00:56:07,960
+temporal.
+
+695
+00:56:11,070 --> 00:56:15,000
+So we have different time points, and with each time point there is
+
+696
+00:56:17,230 --> 00:56:20,900
+a categorical reading associated with it.
+
+697
+00:56:37,160 --> 00:56:43,750
+Of which you say— how
+
+698
+00:56:44,250 --> 00:56:45,050
+would you visualize that?
+
+699
+00:57:00,830 --> 00:57:04,133
+So let's say for each year, for all the
+
+700
+00:57:04,633 --> 00:57:07,580
+years I have taught this lecture,
+
+701
+00:57:08,370 --> 00:57:11,820
+I have, for each student
+
+702
+00:57:12,320 --> 00:57:16,060
+I taught, I have a pair, year they took the lecture
+
+703
+00:57:16,210 --> 00:57:18,254
+and whether they passed or failed in the end.
+
+704
+00:57:22,600 --> 00:57:24,460
+And I have a bunch of these tuples.
+
+705
+00:57:28,650 --> 00:57:30,250
+How could I visualize those?
+
+706
+00:57:59,150 --> 00:58:01,770
+Or for each timestamp in a network,
+
+707
+00:58:02,980 --> 00:58:07,220
+I have the— for each packet,
+
+708
+00:58:09,180 --> 00:58:12,390
+I have the timestamp and I have whether it
+
+709
+00:58:12,620 --> 00:58:17,210
+was delivered successfully. Or whether
+
+710
+00:58:17,680 --> 00:58:21,650
+delivery failed across
+
+711
+00:58:22,150 --> 00:58:25,630
+the computer network. So I have a bunch of these tuples.
+
+712
+00:58:29,840 --> 00:58:31,700
+Any ideas? Yeah.
+
+713
+00:58:39,280 --> 00:58:42,903
+Okay, that would be more— yeah, that— but that would be something like,
+
+714
+00:58:43,610 --> 00:58:47,100
+trellis plot again, where we would subdivide
+
+715
+00:58:47,520 --> 00:58:51,760
+into the individual qualitative
+
+716
+00:58:52,000 --> 00:58:55,800
+values we have. So delivered
+
+717
+00:58:56,010 --> 00:59:01,792
+or not delivered. And then for each, we would have something
+
+718
+00:59:02,292 --> 00:59:07,830
+like this. Could be an instance chart, could be some
+
+719
+00:59:08,340 --> 00:59:12,700
+histogram variant to show us for each of these different conditions,
+
+720
+00:59:13,040 --> 00:59:16,410
+how they evolved over time. Yeah, so that would
+
+721
+00:59:16,704 --> 00:59:19,783
+of course work. So what did I
+
+722
+00:59:20,283 --> 00:59:25,770
+write for trellis last time? Trellis with
+
+723
+00:59:25,830 --> 00:59:32,760
+embedded 1D
+
+724
+00:59:34,850 --> 00:59:38,530
+time viz. Yeah,
+
+725
+00:59:41,770 --> 00:59:46,136
+but we can also do it in one chart without
+
+726
+00:59:46,636 --> 00:59:47,380
+subdividing.
+
+727
+00:59:49,930 --> 00:59:50,980
+Any ideas?
+
+728
+00:59:57,260 --> 01:00:00,872
+So, if the time points are discrete, as I mentioned
+
+729
+01:00:01,372 --> 01:00:04,578
+before, the different years I have taught the course, then we can of
+
+730
+01:00:05,078 --> 01:00:07,980
+course use something like a stacked bar chart.
+
+731
+01:00:08,990 --> 01:00:12,507
+So I have one bar for each year, and that bar then
+
+732
+01:00:13,007 --> 01:00:16,380
+shows me how many students have passed that year and how many students have failed.
+
+733
+01:00:18,430 --> 01:00:21,990
+If it's continuous, like in the case with the computer network,
+
+734
+01:00:22,670 --> 01:00:25,829
+then we could use a stacked area chart. So for
+
+735
+01:00:26,329 --> 01:00:30,040
+each point in time, I get kind of a reading of how many packets
+
+736
+01:00:30,090 --> 01:00:33,765
+could be delivered and how many failed, and I can stack these up The
+
+737
+01:00:34,265 --> 01:00:37,630
+silhouette of that area chart will give me the overall number of packets.
+
+738
+01:00:37,892 --> 01:00:41,990
+And I then have these 2 ribbons
+
+739
+01:00:42,620 --> 01:00:46,680
+stacked on top of each other showing this to me. So that
+
+740
+01:00:46,891 --> 01:00:49,570
+would be, let's say, stacked bar chart,
+
+741
+01:00:51,260 --> 01:00:54,600
+stacked bar chart,
+
+742
+01:00:56,230 --> 01:00:59,300
+or stacked area chart.
+
+743
+01:01:01,530 --> 01:01:04,560
+Stacked area chart.
+
+744
+01:01:07,420 --> 01:01:08,980
+Yeah, does that make sense?
+
+745
+01:01:14,280 --> 01:01:17,300
+So that would be for qualitative temporal.
+
+746
+01:01:18,810 --> 01:01:21,380
+Then we have, of course, qualitative spatial.
+
+747
+01:01:39,900 --> 01:01:42,110
+What do you mean by another example?
+
+748
+01:01:45,280 --> 01:01:48,855
+So I gave you, I gave you 2 examples,
+
+749
+01:01:49,355 --> 01:01:53,225
+one discrete one where I had the time as years.
+
+750
+01:01:53,725 --> 01:01:57,530
+Yeah. So 2020 and
+
+751
+01:01:57,810 --> 01:01:59,750
+whatever that student was, he failed.
+
+752
+01:02:00,670 --> 01:02:04,030
+And another 2020, another student who failed.
+
+753
+01:02:05,480 --> 01:02:09,072
+2020, oh, here's a student who passed. So I
+
+754
+01:02:09,090 --> 01:02:13,390
+can then aggregate these to
+
+755
+01:02:13,400 --> 01:02:16,890
+create the stacked bar chart so that I have here one
+
+756
+01:02:17,390 --> 01:02:19,920
+bar for 2020.
+
+757
+01:02:20,900 --> 01:02:24,103
+Of those who failed and those who passed. And then I have the same for
+
+758
+01:02:24,603 --> 01:02:25,560
+2021.
+
+759
+01:02:39,030 --> 01:02:42,594
+Well, if you, you could also, I mean, I, it would
+
+760
+01:02:43,094 --> 01:02:46,406
+be very unusual to do it, but you could also of course do something
+
+761
+01:02:46,906 --> 01:02:51,193
+like a parallel sets kind of visualization where you have the years
+
+762
+01:02:51,693 --> 01:02:54,766
+in one axis and you have the qualitative
+
+763
+01:02:55,266 --> 01:02:57,879
+attribute in the other axis. And then you show in the same way as I
+
+764
+01:02:58,379 --> 01:03:02,290
+had explained it here for quantitative,
+
+765
+01:03:02,320 --> 01:03:05,854
+quantitative, right, where you can then see the cross-correlations between
+
+766
+01:03:06,354 --> 01:03:10,410
+them. That could also be an option. But otherwise,
+
+767
+01:03:11,030 --> 01:03:14,343
+I wouldn't know how to— I also don't see the value of
+
+768
+01:03:14,400 --> 01:03:18,410
+keeping them as atomic data points because they are pretty boring
+
+769
+01:03:18,450 --> 01:03:22,234
+at that level. But that may just— I don't know what's
+
+770
+01:03:22,734 --> 01:03:26,880
+to be gained, let's say, yeah, from that.
+
+771
+01:03:34,140 --> 01:03:36,680
+More questions about this? Yeah, in the back.
+
+772
+01:03:43,110 --> 01:03:46,825
+Gantt charts. No, for a Gantt chart you need a start point and
+
+773
+01:03:47,325 --> 01:03:50,661
+an end point. Right, so here we
+
+774
+01:03:51,161 --> 01:03:54,330
+only have one temporal. We have only one time point.
+
+775
+01:03:55,120 --> 01:03:58,740
+But Gantt charts are about time intervals. So that would
+
+776
+01:03:58,780 --> 01:04:02,114
+then be something where I think I have Gantt charts in
+
+777
+01:04:02,614 --> 01:04:06,018
+for temporal temporal once we get there in a moment. Yeah, because then we have
+
+778
+01:04:06,518 --> 01:04:09,930
+a start point and an end point. And then we can, of course,
+
+779
+01:04:09,950 --> 01:04:12,580
+plot that into a Gantt chart. Yeah.
+
+780
+01:04:14,410 --> 01:04:15,320
+More questions?
+
+781
+01:04:19,640 --> 01:04:21,340
+Good. Qualitative spatial.
+
+782
+01:04:23,370 --> 01:04:26,856
+There was a chart type you learned for showing
+
+783
+01:04:27,356 --> 01:04:30,660
+categorical data on maps. What was that?
+
+784
+01:04:34,320 --> 01:04:38,910
+Glyphs were more introduced for multivariate
+
+785
+01:04:39,410 --> 01:04:43,060
+data on maps. Yeah, so when you had actually multiple
+
+786
+01:04:43,560 --> 01:04:46,770
+attributes that you wanted to show that all related to the same region.
+
+787
+01:04:47,620 --> 01:04:51,120
+Yeah, so we would use glyphs, I guess, at the moment we get
+
+788
+01:04:51,620 --> 01:04:55,590
+into quantitative,
+
+789
+01:04:55,610 --> 01:04:59,388
+quantitative spatial. Yeah, or have even
+
+790
+01:04:59,888 --> 01:05:03,162
+more quantitative, quantitative, quantitative, quantitative spatial or something like this. Right?
+
+791
+01:05:03,662 --> 01:05:07,017
+So, we have multiple attributes that all pertain to the same area in
+
+792
+01:05:07,517 --> 01:05:10,670
+a map, then we will need glyphs. It would be a bit of an overkill
+
+793
+01:05:11,170 --> 01:05:13,990
+here to use glyphs for just a single attribute.
+
+794
+01:05:18,440 --> 01:05:21,470
+Yeah, what was that? That's why I'm asking.
+
+795
+01:05:26,310 --> 01:05:30,050
+What? Bar charts? Radars? No, what? You— we only have one,
+
+796
+01:05:32,420 --> 01:05:36,550
+one quality. Okay, you mean— okay,
+
+797
+01:05:37,050 --> 01:05:40,445
+yeah, that depends. I see what you're— I see what you're saying now. I see
+
+798
+01:05:40,945 --> 01:05:44,250
+what you're saying. Yes, then glyphs are absolutely right. Okay, now I got you.
+
+799
+01:05:44,750 --> 01:05:48,433
+I got you finally. Yes. So yes, I was thinking— so what I was
+
+800
+01:05:48,460 --> 01:05:52,310
+thinking of, but you are absolutely right, would be where we
+
+801
+01:05:52,810 --> 01:05:56,110
+have one category associated with
+
+802
+01:05:56,140 --> 01:05:59,790
+each point in the map. And that gave you the
+
+803
+01:05:59,800 --> 01:06:00,950
+chorochromatic map.
+
+804
+01:06:02,750 --> 01:06:05,940
+Chorochromatic map.
+
+805
+01:06:07,560 --> 01:06:11,690
+I showed you an example of the prevalent soil types
+
+806
+01:06:11,760 --> 01:06:15,523
+in Australia, where it looked like an isopleth
+
+807
+01:06:16,023 --> 01:06:19,672
+map, only that the regions that were extracted were
+
+808
+01:06:19,690 --> 01:06:23,675
+based on that qualitative variable
+
+809
+01:06:23,710 --> 01:06:27,420
+there, in this case the soil type. But of course, if you have
+
+810
+01:06:27,450 --> 01:06:31,060
+multiple observations with
+
+811
+01:06:31,210 --> 01:06:36,620
+different categories associated
+
+812
+01:06:38,210 --> 01:06:41,952
+with the same area or the same point, then Allison
+
+813
+01:06:42,452 --> 01:06:45,990
+is of course right. Then we need to show the distribution of these different
+
+814
+01:06:46,860 --> 01:06:50,570
+qualities that have been observed at that particular point.
+
+815
+01:06:50,590 --> 01:06:54,359
+And then we would of course embed some form of
+
+816
+01:06:54,859 --> 01:06:59,032
+a glyph. Yeah. So whether it's that, for example, this star
+
+817
+01:06:59,532 --> 01:07:03,500
+glyph, which was this stylized radar chart
+
+818
+01:07:04,360 --> 01:07:08,290
+that we could use there. Absolutely. Yeah.
+
+819
+01:07:10,540 --> 01:07:14,220
+Absolutely correct. Yeah. Questions about
+
+820
+01:07:14,720 --> 01:07:18,532
+this? Next one
+
+821
+01:07:19,032 --> 01:07:21,650
+is, no, temporal, temporal.
+
+822
+01:07:24,620 --> 01:07:28,538
+And I already gave that away. So that's of
+
+823
+01:07:29,038 --> 01:07:31,090
+course the Gantt chart.
+
+824
+01:07:38,560 --> 01:07:42,397
+And what other techniques did I show you that
+
+825
+01:07:42,897 --> 01:07:44,900
+was equivalent to Gantt charts, actually even better?
+
+826
+01:07:52,370 --> 01:07:55,616
+Why would it be a flow Sankey? So if I have 2 time points given,
+
+827
+01:07:56,116 --> 01:07:59,750
+so each data entry has one timestamp
+
+828
+01:08:00,250 --> 01:08:03,524
+and another timestamp, we can interpret these as the start and end point
+
+829
+01:08:04,024 --> 01:08:07,521
+of an interval. And if we have a bunch of intervals, we can show them
+
+830
+01:08:08,021 --> 01:08:15,025
+as a Gantt chart. And we can also show them as The
+
+831
+01:08:15,525 --> 01:08:16,760
+triangular model, exactly.
+
+832
+01:08:26,000 --> 01:08:29,871
+And then we have temporal
+
+833
+01:08:30,371 --> 01:08:30,850
+spatial.
+
+834
+01:08:37,869 --> 01:08:41,489
+That's a bit context dependent. So I showed you one.
+
+835
+01:08:43,649 --> 01:08:47,019
+The space-time cube is the generic one.
+
+836
+01:08:47,519 --> 01:08:47,959
+Exactly.
+
+837
+01:08:52,729 --> 01:08:54,379
+And there was another one.
+
+838
+01:08:58,890 --> 01:09:05,127
+I showed you that combined Time
+
+839
+01:09:05,627 --> 01:09:06,070
+and space.
+
+840
+01:09:15,340 --> 01:09:18,680
+No, there was the isochrone map.
+
+841
+01:09:20,670 --> 01:09:23,939
+Isochrone map, also known
+
+842
+01:09:24,439 --> 01:09:25,530
+as travel time map.
+
+843
+01:09:30,230 --> 01:09:34,210
+Right, so if this temporal attribute here
+
+844
+01:09:36,550 --> 01:09:41,230
+actually measures how long it takes me to travel to this position
+
+845
+01:09:41,430 --> 01:09:43,910
+from a given start point,
+
+846
+01:09:44,390 --> 01:09:47,604
+then we can put this into an
+
+847
+01:09:48,104 --> 01:09:50,210
+isochrone map. Then that's exactly what we get here.
+
+848
+01:09:50,390 --> 01:09:54,030
+Yeah, I showed you this example of London.
+
+849
+01:09:54,580 --> 01:09:58,518
+For example, yeah, where there was a London city
+
+850
+01:09:59,018 --> 01:10:02,177
+center and then it was kind of color-coded how long
+
+851
+01:10:02,677 --> 01:10:05,620
+it takes me to get to some of the outskirts there.
+
+852
+01:10:10,310 --> 01:10:13,494
+And then we have the last remaining in 2D is
+
+853
+01:10:13,994 --> 01:10:14,940
+spatial spatial.
+
+854
+01:10:24,460 --> 01:10:26,000
+How can we visualize that?
+
+855
+01:10:33,830 --> 01:10:35,900
+Yeah, how do we, how do we call that?
+
+856
+01:10:42,790 --> 01:10:44,210
+That was a flow map.
+
+857
+01:10:47,840 --> 01:10:50,840
+Or an origin-destination map.
+
+858
+01:10:54,620 --> 01:10:59,152
+Yeah, say you have a dataset with all the flights over
+
+859
+01:10:59,652 --> 01:11:03,273
+the course of a month in the continental US. Yeah,
+
+860
+01:11:03,773 --> 01:11:07,860
+so you have a starting airport and a landing
+
+861
+01:11:08,360 --> 01:11:12,290
+airport for— so each data entry is one
+
+862
+01:11:12,470 --> 01:11:16,992
+It's 2 positions, right? Then you can aggregate
+
+863
+01:11:17,492 --> 01:11:20,923
+that data into a flow map or an origin-destination map
+
+864
+01:11:21,423 --> 01:11:25,260
+that shows me the major, I guess, flows across
+
+865
+01:11:25,440 --> 01:11:28,612
+the continental US based on these flights that I
+
+866
+01:11:29,112 --> 01:11:32,393
+have there. Questions about
+
+867
+01:11:32,893 --> 01:11:33,060
+this?
+
+868
+01:11:54,730 --> 01:11:58,270
+Yeah, that was the matrix specialization you're referring to?
+
+869
+01:11:58,770 --> 01:11:59,590
+Yeah.
+
+870
+01:12:02,180 --> 01:12:05,332
+Yeah, that of course also works. That of course also
+
+871
+01:12:05,832 --> 01:12:09,570
+works if you only have a I guess, limited set
+
+872
+01:12:13,070 --> 01:12:17,065
+of places that this
+
+873
+01:12:17,110 --> 01:12:20,184
+spatial attribute can take on.
+
+874
+01:12:20,684 --> 01:12:24,320
+It's not just any geoposition worldwide, but it is a limited
+
+875
+01:12:24,820 --> 01:12:28,032
+set of those. Then you can also use a matrix
+
+876
+01:12:28,090 --> 01:12:29,900
+visualization for this. Absolutely.
+
+877
+01:12:38,070 --> 01:12:40,070
+Yes, good point.
+
+878
+01:12:43,510 --> 01:12:47,300
+Yeah, so I showed you this one in the network visualization lecture.
+
+879
+01:12:52,260 --> 01:12:55,650
+Good. That's the 2D
+
+880
+01:12:56,150 --> 01:12:59,383
+ones. We have 20 minutes left to do some
+
+881
+01:12:59,883 --> 01:13:00,060
+3D.
+
+882
+01:13:03,860 --> 01:13:06,981
+But hopefully the idea behind how you
+
+883
+01:13:07,020 --> 01:13:10,447
+construct these is clear because everything now is
+
+884
+01:13:10,947 --> 01:13:14,190
+kind of constructed from combinations of the 2D ones and the
+
+885
+01:13:15,170 --> 01:13:19,077
+1D ones. And you have already seen some of this underlying
+
+886
+01:13:19,577 --> 01:13:22,793
+principle that if you have 2D data and one of
+
+887
+01:13:23,293 --> 01:13:27,082
+them is qualitative, we can already do a trellis plot and
+
+888
+01:13:27,582 --> 01:13:31,741
+then embed a 1D visualization into these subdivision.
+
+889
+01:13:32,241 --> 01:13:35,800
+And of course, that also works in 3D, right? So if you have something like
+
+890
+01:13:36,650 --> 01:13:40,193
+qualitative, qualitative, quantitative, you can just do
+
+891
+01:13:40,693 --> 01:13:44,306
+a trellis plot that subdivides along its rows in
+
+892
+01:13:44,806 --> 01:13:49,130
+one— along one qualitative attribute, along its columns
+
+893
+01:13:50,480 --> 01:13:53,770
+using the other qualitative attribute, and then embeds
+
+894
+01:13:54,400 --> 01:13:58,570
+something into the quantitative into
+
+895
+01:13:58,900 --> 01:14:02,610
+these panels that appear. So these underlying
+
+896
+01:14:03,110 --> 01:14:06,570
+organizational principles and how to break down a complex dataset
+
+897
+01:14:06,640 --> 01:14:10,292
+into simpler combinations is
+
+898
+01:14:10,792 --> 01:14:17,010
+always the same. So if we have now quant,
+
+899
+01:14:18,610 --> 01:14:20,920
+quant, quant,
+
+900
+01:14:23,060 --> 01:14:24,800
+How do we go about that?
+
+901
+01:14:33,770 --> 01:14:35,440
+3 quantitative attributes.
+
+902
+01:14:44,830 --> 01:14:48,100
+Yeah, onto what, what do we usually use?
+
+903
+01:14:49,850 --> 01:14:52,200
+No, that comes later.
+
+904
+01:14:54,290 --> 01:14:57,614
+No. Size,
+
+905
+01:14:58,114 --> 01:15:02,891
+yes. So that's the standard bubble chart that
+
+906
+01:15:03,391 --> 01:15:07,460
+I also showed you when motivating the multidimensional
+
+907
+01:15:07,930 --> 01:15:13,035
+visualization lecture, yeah, where I added another
+
+908
+01:15:13,535 --> 01:15:16,945
+attribute and another attribute and yet another attribute on top of that. So the bubble
+
+909
+01:15:17,445 --> 01:15:21,610
+chart is one option. The other option,
+
+910
+01:15:21,980 --> 01:15:25,370
+yeah? Yes, parallel coordinates,
+
+911
+01:15:25,870 --> 01:15:26,400
+parkour,
+
+912
+01:15:29,990 --> 01:15:31,360
+is another option.
+
+913
+01:15:36,560 --> 01:15:39,666
+Yeah, I think this would be— let
+
+914
+01:15:40,166 --> 01:15:43,548
+me just check here if I— Bubble chart. Oh yeah,
+
+915
+01:15:44,048 --> 01:15:45,260
+I have more here. Oh, interesting.
+
+916
+01:15:54,190 --> 01:15:56,500
+Yeah, if you have a lot of them, but if it's sparse,
+
+917
+01:15:57,290 --> 01:16:00,347
+yeah, then the bubble chart is better. Then you also have
+
+918
+01:16:00,847 --> 01:16:05,220
+the space to actually plot the bubble. Yeah. So if you think about the
+
+919
+01:16:06,010 --> 01:16:09,256
+movie revenue chart that we had in the visualization
+
+920
+01:16:09,756 --> 01:16:13,178
+critique, right, where there were the top 10 most grossing movies or
+
+921
+01:16:13,678 --> 01:16:17,153
+whatever they were called, right? You wouldn't get
+
+922
+01:16:17,653 --> 01:16:21,308
+very far with brightness there. But there was one more chart
+
+923
+01:16:21,808 --> 01:16:25,090
+type that we learned about for 3 quantitative attributes.
+
+924
+01:16:25,570 --> 01:16:28,370
+Yeah, the ternary plot. Exactly,
+
+925
+01:16:29,240 --> 01:16:31,550
+the ternary plot, ternary plot.
+
+926
+01:16:33,380 --> 01:16:37,350
+And there, of course, with a little asterisk because we cannot
+
+927
+01:16:37,390 --> 01:16:40,770
+plot any data in ternary plots, but they have
+
+928
+01:16:40,780 --> 01:16:43,030
+to add up to 1 or 200%,
+
+929
+01:16:43,530 --> 01:16:46,700
+these 3 attributes, so that it makes sense.
+
+930
+01:16:48,670 --> 01:16:52,457
+Mm-hmm. Yes, there was a triangle,
+
+931
+01:16:52,490 --> 01:16:55,030
+this triangle version of a scatterplot.
+
+932
+01:16:57,020 --> 01:16:58,110
+Quantitative,
+
+933
+01:16:59,980 --> 01:17:00,870
+quantitative,
+
+934
+01:17:02,940 --> 01:17:03,830
+qualitative.
+
+935
+01:17:13,810 --> 01:17:17,387
+Yes, yeah, so I see you're
+
+936
+01:17:17,887 --> 01:17:21,600
+getting the scatter plot
+
+937
+01:17:22,530 --> 01:17:23,000
+with,
+
+938
+01:17:26,390 --> 01:17:30,030
+symbols, or here you will also sometimes see color hue.
+
+939
+01:17:32,830 --> 01:17:35,870
+Yeah, remember the hue on form hierarchy.
+
+940
+01:17:36,370 --> 01:17:39,300
+Color hue is the stronger channel over symbols, right?
+
+941
+01:17:39,500 --> 01:17:43,320
+Often you also use both, in particular to accommodate
+
+942
+01:17:43,440 --> 01:17:47,572
+the colorblind people. Yeah, so that you actually have
+
+943
+01:17:48,072 --> 01:17:51,438
+different colors and you can choose these colors freely because
+
+944
+01:17:51,938 --> 01:17:56,180
+you at the same time also encode it into the shape. So anyone who's colorblind
+
+945
+01:17:56,490 --> 01:17:59,300
+Even though they may not be able to discern all the colors, they can still
+
+946
+01:17:59,800 --> 01:18:01,490
+discern the shapes from each other. Yeah,
+
+947
+01:18:04,710 --> 01:18:08,040
+good quantitative, quantitative, temporal.
+
+948
+01:18:35,240 --> 01:18:37,790
+So you've seen an example in the lecture.
+
+949
+01:18:42,210 --> 01:18:45,860
+There was this Gapminder visualization that I showed you.
+
+950
+01:18:53,220 --> 01:18:56,940
+A connected scatterplot. Yes, that would work if the
+
+951
+01:18:57,410 --> 01:19:01,125
+time, the timestamp only appears
+
+952
+01:19:01,625 --> 01:19:05,340
+once. Yeah, so that you can actually connect
+
+953
+01:19:05,570 --> 01:19:08,794
+the 2 quantities, the point that you
+
+954
+01:19:09,294 --> 01:19:11,689
+put in the scatterplot to the next one, so you can put them in an
+
+955
+01:19:12,189 --> 01:19:15,712
+order. And of course, therefore, an order needs to be defined and If you have
+
+956
+01:19:16,212 --> 01:19:19,825
+2 points appearing at the same time, then you don't have an
+
+957
+01:19:20,325 --> 01:19:23,720
+absolute order anymore. Yes, very good. So connected scatterplot.
+
+958
+01:19:32,540 --> 01:19:36,400
+Yeah, but you could, depending on how that
+
+959
+01:19:36,900 --> 01:19:40,710
+time is structured, you could also again
+
+960
+01:19:40,860 --> 01:19:44,610
+disassemble the dataset, right? So if the time points are years,
+
+961
+01:19:45,430 --> 01:19:48,989
+you can have a little scatterplot per year and show
+
+962
+01:19:49,489 --> 01:19:52,900
+them either as small multiples, mapping time to space,
+
+963
+01:19:53,129 --> 01:19:56,360
+or you can show them as an animation mapping
+
+964
+01:19:56,860 --> 01:20:00,860
+time onto display time. That was the Gapminder thing that I showed you where China
+
+965
+01:20:01,230 --> 01:20:04,750
+and the US, and you saw the birth rate and the income and whatnot and
+
+966
+01:20:05,250 --> 01:20:08,180
+how it kind of— or life expectancy, I believe it was, right?
+
+967
+01:20:08,990 --> 01:20:13,056
+So, you could easily do that to
+
+968
+01:20:13,556 --> 01:20:20,520
+use small multiples of
+
+969
+01:20:20,990 --> 01:20:25,273
+scatter plots, maybe scatter
+
+970
+01:20:25,773 --> 01:20:29,810
+plots or animation.
+
+971
+01:20:36,020 --> 01:20:36,440
+Yeah,
+
+972
+01:20:38,520 --> 01:20:41,330
+quantitative, quantitative,
+
+973
+01:20:44,520 --> 01:20:46,290
+quantitative spatial.
+
+974
+01:21:07,680 --> 01:21:11,100
+Yes, yes, that was, that was a sucky one,
+
+975
+01:21:11,600 --> 01:21:14,852
+but that's good, good recall. Yes. So if you recall,
+
+976
+01:21:15,352 --> 01:21:18,468
+I showed you where they were actually putting the US states as little shapes into
+
+977
+01:21:18,968 --> 01:21:22,540
+a scatterplot. It worked in that case,
+
+978
+01:21:23,040 --> 01:21:26,220
+kind of, if you know your US geography.
+
+979
+01:21:26,610 --> 01:21:30,638
+And if they are spread apart well enough so that they don't
+
+980
+01:21:31,138 --> 01:21:34,722
+overlap too much, right? But we had still problems with attribution,
+
+981
+01:21:35,222 --> 01:21:38,676
+for example, because we didn't really know what exact point they were
+
+982
+01:21:38,700 --> 01:21:42,230
+placed on. Is it like the center point of that shape or what was that,
+
+983
+01:21:42,520 --> 01:21:46,011
+right? So, but that, yes, that was an
+
+984
+01:21:46,511 --> 01:21:49,820
+example from the, like a bit more of a crazy example from the lecture.
+
+985
+01:21:49,990 --> 01:21:50,220
+Yeah.
+
+986
+01:21:52,820 --> 01:21:53,640
+Good.
+
+987
+01:22:01,190 --> 01:22:03,680
+It's memorable. That's true. Yeah,
+
+988
+01:22:04,180 --> 01:22:07,260
+because it's very— it's a bit awkward. Yeah.
+
+989
+01:22:11,740 --> 01:22:15,710
+You've also seen that again, coming back to the Wisconsin map,
+
+990
+01:22:17,300 --> 01:22:21,180
+right? So we had in the
+
+991
+01:22:21,330 --> 01:22:24,100
+visualization critiquing examples from the 3rd hour there,
+
+992
+01:22:25,090 --> 01:22:28,680
+where we had the different counties in Wisconsin,
+
+993
+01:22:29,180 --> 01:22:32,780
+and for each county we had the average income level color-coded
+
+994
+01:22:32,930 --> 01:22:36,250
+in a choropleth way. And then we had it overlaid with
+
+995
+01:22:36,290 --> 01:22:41,264
+this bubble that showed us the number of high school graduates
+
+996
+01:22:41,764 --> 01:22:45,660
+in that. Yeah, so also 2 quantitative attributes,
+
+997
+01:22:45,950 --> 01:22:49,910
+and they used basically a glyph Like this bubble
+
+998
+01:22:50,410 --> 01:22:53,990
+on top of the choropleth map. Yeah,
+
+999
+01:22:54,490 --> 01:22:55,480
+so that's also an option.
+
+1000
+01:22:59,800 --> 01:23:23,740
+Yeah, so Yes,
+
+1001
+01:23:24,990 --> 01:23:28,040
+it could also be a very simple glyph that you use.
+
+1002
+01:23:31,170 --> 01:23:34,880
+Yeah, we have also used in some of our research,
+
+1003
+01:23:35,380 --> 01:23:38,869
+we have used just 2 semicircles. So we have one here and you
+
+1004
+01:23:39,369 --> 01:23:42,840
+have another one here. Yeah, and depending— and this one shows
+
+1005
+01:23:43,340 --> 01:23:47,490
+you one attribute, this one shows you the other attribute. So if they are both
+
+1006
+01:23:48,450 --> 01:23:51,490
+large, you get this, and if they are both small, you get
+
+1007
+01:23:51,560 --> 01:23:55,920
+this, and otherwise. But there is one that we are still missing here
+
+1008
+01:24:00,130 --> 01:24:03,280
+that would actually be the shoo-in for this particular category.
+
+1009
+01:24:09,820 --> 01:24:12,494
+Second week, third hour. Yes,
+
+1010
+01:24:12,994 --> 01:24:15,130
+exactly, bivariate color scale.
+
+1011
+01:24:16,290 --> 01:24:20,310
+Bivariate color
+
+1012
+01:24:20,810 --> 01:24:24,556
+scale plus choropleth
+
+1013
+01:24:24,570 --> 01:24:29,438
+then. Yeah, so it's a choropleth map with
+
+1014
+01:24:29,938 --> 01:24:33,960
+a bivariate color scale. That's exactly what the bivariate color
+
+1015
+01:24:34,460 --> 01:24:37,777
+scale was made for, right? That we have 2 variables that we want to show
+
+1016
+01:24:38,277 --> 01:24:39,440
+for a particular region.
+
+1017
+01:24:44,020 --> 01:24:47,272
+Good. We won't have time to go through all possible
+
+1018
+01:24:47,772 --> 01:24:52,947
+combinations here. Maybe there are some just
+
+1019
+01:24:53,447 --> 01:24:56,570
+to kind of, I don't know,
+
+1020
+01:24:58,150 --> 01:25:00,230
+see how to generalize from this.
+
+1021
+01:25:01,350 --> 01:25:04,620
+So I just put dot dot dot here.
+
+1022
+01:25:07,350 --> 01:25:10,550
+And now let's see if we can kind of
+
+1023
+01:25:10,950 --> 01:25:14,320
+lift the principles behind what we have seen here
+
+1024
+01:25:14,820 --> 01:25:18,370
+also to any kind of dataset that we have. So let's
+
+1025
+01:25:18,430 --> 01:25:21,903
+take a 5D dataset and
+
+1026
+01:25:22,403 --> 01:25:25,913
+that 5D dataset is, and I'm
+
+1027
+01:25:26,413 --> 01:25:28,860
+just making something up here, quantitative,
+
+1028
+01:25:30,530 --> 01:25:31,420
+quantitative,
+
+1029
+01:25:34,130 --> 01:25:37,820
+qualitative, qualitative,
+
+1030
+01:25:39,010 --> 01:25:39,540
+temporal.
+
+1031
+01:25:43,630 --> 01:25:47,008
+Yeah. So this is no longer a clear-cut example that
+
+1032
+01:25:47,508 --> 01:25:50,847
+we had before where you could find us in, I guess, any kind
+
+1033
+01:25:51,347 --> 01:25:54,669
+of chart lookup But this is kind of a realistic example,
+
+1034
+01:25:55,169 --> 01:25:58,606
+like these kind of
+
+1035
+01:25:59,106 --> 01:26:02,320
+combinations that you don't really find
+
+1036
+01:26:02,820 --> 01:26:06,058
+a ready-made chart for. So how could we go about this? What would be a
+
+1037
+01:26:06,558 --> 01:26:07,250
+good solution for this?
+
+1038
+01:26:53,260 --> 01:26:56,724
+Yeah, so let's say for all the students I've ever had
+
+1039
+01:26:57,224 --> 01:27:01,076
+in my courses, yeah, I've got for each student
+
+1040
+01:27:01,576 --> 01:27:04,756
+one row in my data record
+
+1041
+01:27:05,256 --> 01:27:08,518
+that would state, I don't know, something crazy
+
+1042
+01:27:09,018 --> 01:27:11,190
+like, body height,
+
+1043
+01:27:14,380 --> 01:27:18,260
+grade they achieved in the exam,
+
+1044
+01:27:18,830 --> 01:27:19,770
+eye color,
+
+1045
+01:27:22,380 --> 01:27:24,390
+and hair color,
+
+1046
+01:27:27,680 --> 01:27:30,600
+and which cohort they were in, so the year.
+
+1047
+01:27:31,430 --> 01:27:37,170
+Yeah, so that could be like a Real
+
+1048
+01:27:37,220 --> 01:27:41,470
+close to real example of
+
+1049
+01:27:41,970 --> 01:27:45,910
+data that would then in a data abstraction
+
+1050
+01:27:46,170 --> 01:27:50,865
+look like this. So how could we go about visualizing
+
+1051
+01:27:51,365 --> 01:27:54,670
+these? And I agree that time
+
+1052
+01:27:55,170 --> 01:27:58,624
+is probably the most important factor here. So I would probably trellis
+
+1053
+01:27:58,660 --> 01:28:03,422
+across time and make one little plot per year that I can then compare
+
+1054
+01:28:03,922 --> 01:28:07,963
+how these complex distributions across these
+
+1055
+01:28:08,463 --> 01:28:11,282
+4 attributes developed over the different cohorts.
+
+1056
+01:28:11,782 --> 01:28:12,310
+Yeah.
+
+1057
+01:28:16,020 --> 01:28:16,780
+Yeah.
+
+1058
+01:28:26,110 --> 01:28:27,590
+Yeah, that would work.
+
+1059
+01:28:53,020 --> 01:28:57,313
+Parallel sets would work. I think, because it would also allow us— because
+
+1060
+01:28:57,813 --> 01:29:01,448
+they have these axes that are actually stacked bar charts. So we
+
+1061
+01:29:01,948 --> 01:29:05,948
+see the distribution of each individual attribute
+
+1062
+01:29:06,448 --> 01:29:10,456
+that we have here. So we kind of have embedded 1D visualizations
+
+1063
+01:29:10,956 --> 01:29:14,876
+if you want. And we can then— we do not only see how they cross-correlate
+
+1064
+01:29:15,376 --> 01:29:18,467
+with each other, but we could also then compare these stacked bar
+
+1065
+01:29:18,967 --> 01:29:22,149
+charts across years and say, okay, How did just eye color
+
+1066
+01:29:22,649 --> 01:29:26,882
+by itself change over the years, or how did the grade
+
+1067
+01:29:27,382 --> 01:29:29,590
+distribution change over the years, etc.?
+
+1068
+01:29:59,580 --> 01:30:02,823
+I think that's the better option as opposed to saying,
+
+1069
+01:30:03,323 --> 01:30:07,200
+okay, we do a scatter plot that plots
+
+1070
+01:30:09,590 --> 01:30:13,210
+height against grade. And then
+
+1071
+01:30:14,480 --> 01:30:18,140
+uses color for eye color
+
+1072
+01:30:18,330 --> 01:30:22,330
+and shape for hair color or something like this.
+
+1073
+01:30:22,560 --> 01:30:25,800
+I think this would be extremely hard to parse and to
+
+1074
+01:30:25,830 --> 01:30:29,232
+compare, whereas using parallel sets
+
+1075
+01:30:29,732 --> 01:30:32,150
+would probably work quite okay-ish.
+
+1076
+01:30:32,690 --> 01:30:33,050
+Yeah.
+
+1077
+01:30:36,900 --> 01:30:40,540
+And of course, I'm saying this without having even spoken about the task.
+
+1078
+01:30:40,960 --> 01:30:44,317
+So, you have to be aware that we are only looking at one side
+
+1079
+01:30:44,817 --> 01:30:48,620
+of the coin in all of this. We are only looking at the data angle
+
+1080
+01:30:49,120 --> 01:30:52,659
+and how to make an expressive visualization of that. We have not talked
+
+1081
+01:30:53,159 --> 01:30:55,200
+about effectiveness yet. So, of course,
+
+1082
+01:30:55,840 --> 01:30:59,070
+these decisions are also governed by the
+
+1083
+01:30:59,100 --> 01:31:02,370
+task that we want to perform. If we want to compare,
+
+1084
+01:31:02,680 --> 01:31:05,955
+we need probably a different encoding than if
+
+1085
+01:31:05,970 --> 01:31:08,870
+we want to find outliers or something like that. Yeah,
+
+1086
+01:31:09,210 --> 01:31:12,520
+if I wanted to find combinations that are
+
+1087
+01:31:13,020 --> 01:31:16,640
+extremely rare, then I would use a different visualization
+
+1088
+01:31:17,010 --> 01:31:20,220
+than the parallel sets, for example.
+
+1089
+01:31:20,386 --> 01:31:23,830
+Yeah, so it depends a lot on the task that
+
+1090
+01:31:23,840 --> 01:31:28,064
+you want to perform on top of that. Yeah, so that's
+
+1091
+01:31:28,564 --> 01:31:29,580
+an important consideration.
+
+1092
+01:31:32,290 --> 01:31:32,560
+Good.
+
+1093
+01:31:43,410 --> 01:31:45,370
+Yes, yes.
+
+1094
+01:31:48,110 --> 01:31:51,312
+Yeah, can I predict from eye color and hair
+
+1095
+01:31:51,812 --> 01:31:53,990
+color whether you're going to fail or not?
+
+1096
+01:31:54,560 --> 01:31:58,810
+Yeah, which is of course bullshit, but it
+
+1097
+01:31:59,600 --> 01:32:02,870
+Yeah, if that was kind of the task,
+
+1098
+01:32:03,330 --> 01:32:06,633
+then I would use a different— yeah, then I
+
+1099
+01:32:07,133 --> 01:32:10,100
+would— the pass/fail thing would be my top,
+
+1100
+01:32:11,240 --> 01:32:15,080
+my most important. I wouldn't care about the years and how they changed,
+
+1101
+01:32:15,580 --> 01:32:18,609
+right? They were not as important anymore, but I would then really look at the
+
+1102
+01:32:19,109 --> 01:32:23,009
+subdivision between these 2 subsets of students, the ones who passed and the
+
+1103
+01:32:23,509 --> 01:32:24,360
+ones who failed. Yeah.
+
+1104
+01:32:28,260 --> 01:32:31,750
+Yeah, the mosaic
+
+1105
+01:32:40,580 --> 01:32:44,150
+Yeah, I'm not sure because the thing is that with the mosaic plot you have
+
+1106
+01:32:44,650 --> 01:32:48,257
+this proportional scaling and there are usually not that many students who fail.
+
+1107
+01:32:48,757 --> 01:32:51,898
+So even though I'd be interested in seeing, okay, what's going
+
+1108
+01:32:52,398 --> 01:32:57,110
+on there, they will be squished into a very small small part
+
+1109
+01:32:57,340 --> 01:33:00,770
+of the visualization, and I don't think that's useful
+
+1110
+01:33:00,790 --> 01:33:04,260
+for the kind of analysis I want to carry out. Yeah.
+
+1111
+01:33:08,880 --> 01:33:11,930
+Okay. So,
+
+1112
+01:33:12,060 --> 01:33:16,495
+no, it's the exception, not the rule. And that mainly
+
+1113
+01:33:16,995 --> 01:33:20,222
+comes because of the course project. So, if you have done
+
+1114
+01:33:20,722 --> 01:33:23,494
+the course project, you already come to the exam with some points in your pocket,
+
+1115
+01:33:23,994 --> 01:33:28,084
+so to speak. Right? So if you have done a decent course project,
+
+1116
+01:33:28,584 --> 01:33:32,460
+it's very hard to fail. Yeah, I'm not saying it's easy
+
+1117
+01:33:32,960 --> 01:33:42,913
+to excel though, but at least failing is— sure,
+
+1118
+01:33:43,413 --> 01:33:46,170
+or with no course project at all. Yeah, which is also possible.
+
+1119
+01:33:47,520 --> 01:33:50,740
+Good, then That I
+
+1120
+01:33:51,240 --> 01:33:54,653
+hope makes clear how to do
+
+1121
+01:33:55,153 --> 01:33:58,426
+this. As I already mentioned to one of
+
+1122
+01:33:58,926 --> 01:34:02,796
+you in the break, do not exclude
+
+1123
+01:34:03,296 --> 01:34:05,680
+this lecture when you prepare for the exam.
+
+1124
+01:34:07,030 --> 01:34:10,623
+Yeah, it is actually a very nice topic to get at the
+
+1125
+01:34:11,123 --> 01:34:14,590
+exam because once you have understood the basic principles
+
+1126
+01:34:14,600 --> 01:34:18,220
+and the handful of building blocks that you have,
+
+1127
+01:34:18,710 --> 01:34:22,257
+you can basically reason about any kind of combination.
+
+1128
+01:34:22,757 --> 01:34:26,387
+You don't need to learn them out by heart. Yeah, it's just a
+
+1129
+01:34:26,887 --> 01:34:30,611
+bunch of base visualizations that we recombine through animation,
+
+1130
+01:34:31,111 --> 01:34:34,662
+small multiples, trellises, etc., in different
+
+1131
+01:34:34,670 --> 01:34:38,013
+ways again and again. Yeah, and what works for scatter plots
+
+1132
+01:34:38,513 --> 01:34:42,607
+usually also works for dot maps. So there's a lot of transferable ideas
+
+1133
+01:34:43,107 --> 01:34:46,713
+here. Good. We'll take our break until 20
+
+1134
+01:34:47,213 --> 01:34:50,420
+past 11, and then I'm going to show you
+
+1135
+01:34:50,490 --> 01:34:53,780
+a little bit about the project possibilities in DataVis.
+
+1136
+01:34:54,610 --> 01:34:57,940
+Again, if you have not
+
+1137
+01:34:58,440 --> 01:35:02,260
+yet filled out the course evaluation or you know someone who hasn't
+
+1138
+01:35:02,340 --> 01:35:06,280
+filled it out yet, please do so. This is important.
+
+1139
+01:35:07,110 --> 01:35:10,483
+And Yes, for those of you who
+
+1140
+01:35:10,983 --> 01:35:15,010
+weren't here in the beginning, make sure to bring some beverage on Wednesday
+
+1141
+01:35:15,040 --> 01:35:16,930
+to celebrate the end of the semester.
+
+1142
+01:35:18,120 --> 01:35:21,620
+And yes, so back here, 20 past 11.
+

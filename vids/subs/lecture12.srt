@@ -1,0 +1,5088 @@
+1
+00:00:00,240 --> 00:00:02,970
+Good morning. Good morning, everybody.
+
+2
+00:00:03,510 --> 00:00:06,980
+So welcome to another week of data visualization.
+
+3
+00:00:08,010 --> 00:00:11,714
+The plan for this week is as follows.
+
+4
+00:00:12,214 --> 00:00:16,190
+We will hear today about 3D visualization.
+
+5
+00:00:17,300 --> 00:00:21,478
+Stefanie, my colleague, has come here to set the record straight and tell
+
+6
+00:00:21,978 --> 00:00:24,748
+you what I don't want to say, don't like to say,
+
+7
+00:00:25,248 --> 00:00:29,281
+whatever. That yes, there are cases where 3D is actually
+
+8
+00:00:29,781 --> 00:00:32,524
+not a bad option, and she will tell you all about it and also how
+
+9
+00:00:32,530 --> 00:00:37,710
+to actually do 3D visualisation. And so
+
+10
+00:00:38,210 --> 00:00:41,300
+we're going to have our quiz, then we have Stefanie's lecture,
+
+11
+00:00:41,780 --> 00:00:46,041
+and then there will be our last 2 installments
+
+12
+00:00:46,541 --> 00:00:49,980
+of the visualisation critiquing practice that we do in the
+
+13
+00:00:50,060 --> 00:00:53,110
+3rd hour. And on Wednesday,
+
+14
+00:00:53,320 --> 00:00:57,179
+there is again, we have actually all
+
+15
+00:00:57,679 --> 00:01:01,533
+8 slots of the presentations filled. So there
+
+16
+00:01:02,033 --> 00:01:05,628
+will be 8 groups, project groups showing off their work,
+
+17
+00:01:06,128 --> 00:01:09,600
+and we're going to discuss that. On,
+
+18
+00:01:10,070 --> 00:01:13,769
+I guess, organisational note, you may also have seen that on
+
+19
+00:01:14,269 --> 00:01:17,920
+Brightspace, you can now sign up for the hackathon.
+
+20
+00:01:18,600 --> 00:01:22,020
+If you intend to join the hackathon,
+
+21
+00:01:22,030 --> 00:01:25,439
+please do so, so that we know how many pizzas to
+
+22
+00:01:25,939 --> 00:01:28,830
+order and which kind of pizzas, right? I mean, if we buy all the meat
+
+23
+00:01:28,850 --> 00:01:32,130
+lovers and then it turns out half of the class is vegetarian,
+
+24
+00:01:32,540 --> 00:01:36,241
+we are in problems, right? So that's why I need you to sign up there.
+
+25
+00:01:36,741 --> 00:01:40,627
+Also, if you don't, if you can't come, just join
+
+26
+00:01:41,127 --> 00:01:45,190
+the group, no, I won't come. That also helps for the
+
+27
+00:01:45,270 --> 00:01:49,000
+planning. Yeah, so that would be nice.
+
+28
+00:01:49,930 --> 00:01:53,265
+Good. Then without further ado,
+
+29
+00:01:53,765 --> 00:01:56,690
+let's move into our Menti quiz.
+
+30
+00:01:57,780 --> 00:02:01,190
+And I'm going to move that up
+
+31
+00:02:01,230 --> 00:02:04,840
+here. You see the code as always.
+
+32
+00:02:06,060 --> 00:02:07,520
+Yes, please.
+
+33
+00:02:10,630 --> 00:02:15,117
+You see the code as always on the Blackboard
+
+34
+00:02:15,617 --> 00:02:19,640
+as well as on the— you have the link on Brightspace
+
+35
+00:02:19,850 --> 00:02:20,450
+to join.
+
+36
+00:02:22,880 --> 00:02:26,350
+I give you a few moments to do so. All right,
+
+37
+00:02:26,850 --> 00:02:30,590
+then let's get started. So 5 questions about
+
+38
+00:02:30,600 --> 00:02:36,490
+graph and network visualization and
+
+39
+00:02:37,250 --> 00:02:40,250
+15 players. That's not a lot. Let's see,
+
+40
+00:02:40,740 --> 00:02:44,490
+start. So good chances to win the pot
+
+41
+00:02:44,990 --> 00:02:48,210
+today. Which one is not a criterion for a good node-link layout?
+
+42
+00:02:48,710 --> 00:02:51,253
+Minimising edge crossings, minimising aspect ratio,
+
+43
+00:02:51,260 --> 00:02:54,830
+minimising crossing angles, or uniform edge length?
+
+44
+00:03:03,820 --> 00:03:06,315
+All right. 3 of you knew that.
+
+45
+00:03:06,920 --> 00:03:10,000
+So of course we want to minimize edge crossings,
+
+46
+00:03:10,500 --> 00:03:14,191
+right? Edge crossings is where 2 edges cross each other, and that is
+
+47
+00:03:14,691 --> 00:03:17,280
+usually confusing to read off.
+
+48
+00:03:19,180 --> 00:03:23,010
+It creates visual clutter. It makes it
+
+49
+00:03:23,060 --> 00:03:26,526
+more problematic to actually trace edges. So that's
+
+50
+00:03:27,026 --> 00:03:30,653
+something we try to avoid. So if we have a planar graph, a graph
+
+51
+00:03:30,710 --> 00:03:34,850
+that can be drawn without edge crossings, we tend to also
+
+52
+00:03:35,100 --> 00:03:37,310
+want to draw it that way.
+
+53
+00:03:39,590 --> 00:03:43,237
+Minimising aspect ratio, that was also one thing. So basically
+
+54
+00:03:43,737 --> 00:03:47,280
+we want aspect ratio to be close to 1 so that the
+
+55
+00:03:47,450 --> 00:03:50,718
+layout does not stretch too much into either
+
+56
+00:03:51,218 --> 00:03:55,350
+direction for the reason that if it
+
+57
+00:03:55,360 --> 00:03:58,741
+stretches into either direction, it will automatically
+
+58
+00:03:59,241 --> 00:04:02,650
+also make the edges longer. And longer edges lead
+
+59
+00:04:02,670 --> 00:04:06,490
+to more edge crossings. So, an aspect ratio of
+
+60
+00:04:06,990 --> 00:04:10,850
+1, of roundabout a square drawing space, is the
+
+61
+00:04:10,900 --> 00:04:14,560
+best, I guess, we can do in terms of aspect ratio
+
+62
+00:04:17,640 --> 00:04:21,292
+for actually putting our drawing into
+
+63
+00:04:21,792 --> 00:04:25,922
+a drawing area that by its nature already reduces
+
+64
+00:04:26,422 --> 00:04:27,970
+the chance of edge crossings.
+
+65
+00:04:29,830 --> 00:04:33,220
+Uniform edge length. That's something
+
+66
+00:04:33,380 --> 00:04:37,153
+that we also like to have so that edges— we
+
+67
+00:04:37,653 --> 00:04:41,009
+don't have like one very long edge or multiple very long edges and
+
+68
+00:04:41,509 --> 00:04:45,480
+then very short edges, but that edges are roundabout similar in length.
+
+69
+00:04:45,980 --> 00:04:50,630
+If you recall again from the GeoVis lecture about
+
+70
+00:04:50,810 --> 00:04:55,549
+metromaps, we had the very same criteria
+
+71
+00:04:56,049 --> 00:04:59,116
+on there where we wanted in between stations on the metro map, we wanted them
+
+72
+00:04:59,616 --> 00:05:04,010
+to be rather, I guess, uniformly distanced
+
+73
+00:05:04,050 --> 00:05:08,088
+from each other. Yeah, so that's something
+
+74
+00:05:08,588 --> 00:05:12,344
+that we have here as well. And yes, we do not want
+
+75
+00:05:12,844 --> 00:05:16,123
+to minimise crossing angles. We want to maximise crossing angles.
+
+76
+00:05:16,623 --> 00:05:19,370
+The crossing angle. So if there is a crossing, if we cannot help it,
+
+77
+00:05:19,452 --> 00:05:22,790
+but there is an edge crossing, then that edge crossing should
+
+78
+00:05:23,290 --> 00:05:26,226
+be so that the crossing angle is as large as possible,
+
+79
+00:05:26,726 --> 00:05:31,370
+meaning that the 2 edges, if possible, stand perpendicular
+
+80
+00:05:32,140 --> 00:05:35,392
+on each other or orthogonal to each other. The more acute
+
+81
+00:05:35,892 --> 00:05:39,357
+the angle becomes, if we minimise the crossing angle, it will
+
+82
+00:05:39,857 --> 00:05:43,417
+be very hard to actually trace the individual edges and to follow them
+
+83
+00:05:43,530 --> 00:05:47,250
+through. So for crossing angles, we actually
+
+84
+00:05:47,750 --> 00:05:49,630
+want to maximise them. We don't want to minimise them.
+
+85
+00:05:51,290 --> 00:05:52,420
+Questions about this?
+
+86
+00:05:55,450 --> 00:05:56,020
+Okay,
+
+87
+00:06:02,240 --> 00:06:05,363
+then next
+
+88
+00:06:05,863 --> 00:06:05,910
+one.
+
+89
+00:06:11,210 --> 00:06:14,505
+How do we call the artificial reduction in velocity in the
+
+90
+00:06:15,005 --> 00:06:18,665
+force-directed layout? Barnes-Hut optimisation, simulated annealing,
+
+91
+00:06:19,165 --> 00:06:21,960
+barycentre algorithm, or Coulomb's law?
+
+92
+00:06:29,850 --> 00:06:32,928
+Okay, that was easier. That is, of course,
+
+93
+00:06:33,428 --> 00:06:37,796
+simulated annealing. You recall annealing is this process of metal cooling
+
+94
+00:06:38,296 --> 00:06:42,320
+down, and simulated annealing is then just, I guess,
+
+95
+00:06:42,680 --> 00:06:46,050
+a simulated version of that. That's exactly what we did,
+
+96
+00:06:46,060 --> 00:06:49,170
+where we had this velocity and we had this cooling rate
+
+97
+00:06:49,440 --> 00:06:53,650
+with which we multiplied the velocity at each iteration so that it
+
+98
+00:06:53,800 --> 00:06:57,370
+became smaller and smaller, so that in the beginning the
+
+99
+00:06:57,870 --> 00:07:01,823
+layout was still kind of looking for global changes. It kind
+
+100
+00:07:02,323 --> 00:07:05,030
+of threw nodes around left and right and moved them all over the place.
+
+101
+00:07:05,330 --> 00:07:08,610
+But over time, these movements were more restricted
+
+102
+00:07:09,200 --> 00:07:12,880
+until in the end the movement of a node could only be in its
+
+103
+00:07:13,030 --> 00:07:16,584
+local neighborhood. So it kind of found its place in between
+
+104
+00:07:17,084 --> 00:07:20,000
+its neighbors without jumping to the other end of the screen anymore.
+
+105
+00:07:21,170 --> 00:07:25,360
+So that gave very good visual results, this simulated annealing.
+
+106
+00:07:25,590 --> 00:07:29,752
+And it also led to our layout stabilizing
+
+107
+00:07:30,252 --> 00:07:34,542
+much quicker. Barnes-Hut optimization, that was something
+
+108
+00:07:35,042 --> 00:07:38,620
+we did in response to the quadratic runtime of the force-directed layout
+
+109
+00:07:38,830 --> 00:07:42,339
+because in order for the repulsive— to compute
+
+110
+00:07:42,390 --> 00:07:45,755
+the repulsive force between all pairs of nodes, we have to, well,
+
+111
+00:07:45,870 --> 00:07:50,320
+compute them between all pairs of nodes and that is quadratic.
+
+112
+00:07:50,890 --> 00:07:54,560
+And that if you have a lot of nodes is problematic. So in order to
+
+113
+00:07:55,060 --> 00:07:58,320
+get that down, we use this quadtree spatial index
+
+114
+00:07:58,570 --> 00:08:02,450
+so that when we were instead of computing the individual,
+
+115
+00:08:03,160 --> 00:08:06,684
+I guess, forces to very far nodes because
+
+116
+00:08:07,184 --> 00:08:10,600
+very far nodes only have a tiny influence on the nodes that we are
+
+117
+00:08:10,620 --> 00:08:14,041
+currently looking at. So we were kind of globbing all the
+
+118
+00:08:14,541 --> 00:08:18,362
+nodes that are very far in one direction together into one big meta node
+
+119
+00:08:18,862 --> 00:08:22,230
+and only computed the force once and
+
+120
+00:08:22,660 --> 00:08:26,710
+applied that in one go instead of doing it for each individually.
+
+121
+00:08:27,650 --> 00:08:31,850
+So that is the Barnes-Hopps optimisation. The barycentre algorithm
+
+122
+00:08:32,200 --> 00:08:37,030
+was something that I showed you for the Sugiyama layout
+
+123
+00:08:37,440 --> 00:08:40,580
+when we were trying to find the node ordering on the level.
+
+124
+00:08:41,160 --> 00:08:44,692
+We were computing the averages of a neighbouring level and were
+
+125
+00:08:45,192 --> 00:08:48,870
+then sorting based on these averages. And Coulomb's law
+
+126
+00:08:49,210 --> 00:08:53,810
+is just the physical law that we use for
+
+127
+00:08:54,310 --> 00:08:58,770
+the repulsion. So this is this electrostatic repulsion has—
+
+128
+00:08:59,700 --> 00:09:03,569
+it's just something that we stole from physics. To do this
+
+129
+00:09:04,069 --> 00:09:07,750
+for us. So simulated and healing, the right answer here.
+
+130
+00:09:08,540 --> 00:09:09,460
+Questions about it?
+
+131
+00:09:25,960 --> 00:09:27,870
+Next one, question number 3.
+
+132
+00:09:31,900 --> 00:09:35,870
+Matrix displays are a good choice for sparse graphs,
+
+133
+00:09:36,010 --> 00:09:39,370
+for trees, for showing edge attributes, or for dense graphs.
+
+134
+00:09:50,440 --> 00:09:54,007
+Very good. All right, you're all right. Yeah,
+
+135
+00:09:54,507 --> 00:09:57,608
+so there are basically 2 good reasons for choosing a matrix display. One of them
+
+136
+00:09:58,108 --> 00:10:01,868
+is you want to show edge attributes. Because unlike in
+
+137
+00:10:02,368 --> 00:10:05,470
+node-link diagrams where the edge is just a line which limits you on what you
+
+138
+00:10:05,970 --> 00:10:08,310
+can map onto it. I mean, the line, you can make it a little wider.
+
+139
+00:10:08,810 --> 00:10:12,363
+You might be able to kind of stipple it or whatnot. You can maybe add
+
+140
+00:10:12,863 --> 00:10:16,090
+a color or something, but it's very limited of what you can actually add.
+
+141
+00:10:16,870 --> 00:10:20,748
+In a matrix display, each edge becomes like a little matrix
+
+142
+00:10:21,248 --> 00:10:24,270
+cell. And in that matrix cell, you are free to embed whatever you like.
+
+143
+00:10:25,080 --> 00:10:28,380
+Can be just a color, can be a little glyph that you put inside there.
+
+144
+00:10:28,510 --> 00:10:32,340
+Yeah, could be a sparkline, like a little line chart that shows how
+
+145
+00:10:32,660 --> 00:10:36,050
+the connection strength of that edge developed over time or whatnot.
+
+146
+00:10:36,570 --> 00:10:40,945
+Yeah, so you have a little more freedom
+
+147
+00:10:41,445 --> 00:10:45,630
+here to show edge attributes. So that's one reason to use a matrix display.
+
+148
+00:10:45,670 --> 00:10:49,136
+The other reason is dense graphs. Yeah,
+
+149
+00:10:49,636 --> 00:10:53,443
+I mentioned the example. If you have Like almost
+
+150
+00:10:53,450 --> 00:10:56,288
+a clique. So you have a bunch of nodes and each node is connected to
+
+151
+00:10:56,788 --> 00:10:59,550
+every other node. Tons and tons of edges.
+
+152
+00:11:00,880 --> 00:11:04,550
+Actually, 2 edges are missing. You would not be able
+
+153
+00:11:04,560 --> 00:11:07,772
+to find these 2 missing edges in a node-link diagram because
+
+154
+00:11:08,272 --> 00:11:12,300
+it's completely overdrawn. You have this hairball. In a matrix
+
+155
+00:11:12,310 --> 00:11:16,340
+display, you immediately see, oh, this cell and this cell, they are blank.
+
+156
+00:11:18,990 --> 00:11:22,580
+So, for dense graphs, it makes a lot of sense to use a matrix display
+
+157
+00:11:23,470 --> 00:11:26,730
+up to the point where people were kind of intermixing them. I showed
+
+158
+00:11:27,230 --> 00:11:30,630
+you this example of NodeTricks where for the sparse parts of the graphs, they would
+
+159
+00:11:30,730 --> 00:11:33,812
+use the node-link diagram. And whenever there was a cluster or
+
+160
+00:11:34,312 --> 00:11:38,113
+quasi-cluster that was very dense, they embedded a
+
+161
+00:11:38,613 --> 00:11:41,270
+little matrix into this display.
+
+162
+00:11:43,760 --> 00:11:46,368
+I guess you don't have questions about this because you all got that right.
+
+163
+00:11:46,390 --> 00:11:50,640
+That's wonderful. But if there are, you know,
+
+164
+00:11:50,960 --> 00:11:51,760
+good,
+
+165
+00:11:59,880 --> 00:12:03,206
+right? Question number
+
+166
+00:12:03,706 --> 00:12:08,053
+4: A
+
+167
+00:12:08,553 --> 00:12:12,144
+squareified treemap layout is a slice-and-dice algorithm,
+
+168
+00:12:12,644 --> 00:12:15,700
+a randomized algorithm, a greedy algorithm, or an optimization algorithm?
+
+169
+00:12:27,850 --> 00:12:31,487
+Yeah, that was a tough question. We did not spend too
+
+170
+00:12:31,987 --> 00:12:35,180
+much time on the squareified treemap layout. Slice and dice
+
+171
+00:12:35,680 --> 00:12:40,020
+is not squareified. The squareified treemap was the answer
+
+172
+00:12:40,520 --> 00:12:44,033
+to the slice and dice layout algorithm. If you recall, if we are slicing and
+
+173
+00:12:44,533 --> 00:12:47,810
+dicing, in the same way as we also do for mosaic plots, right?
+
+174
+00:12:47,840 --> 00:12:51,574
+So we have our drawing area and then we have— so this
+
+175
+00:12:52,074 --> 00:12:55,350
+is our root node. That root node has 3 children. So we might
+
+176
+00:12:55,440 --> 00:12:59,400
+be subdividing it like this. And then
+
+177
+00:12:59,660 --> 00:13:03,080
+this first child of the root node has 4 more children,
+
+178
+00:13:03,630 --> 00:13:07,337
+1, 2, 3,
+
+179
+00:13:07,837 --> 00:13:11,080
+and 4. This one may have 5, 1, 2, 3,
+
+180
+00:13:11,260 --> 00:13:14,900
+4, 5. And then this one may only have
+
+181
+00:13:14,948 --> 00:13:18,910
+3 children. And then we switch the orientation again and
+
+182
+00:13:19,410 --> 00:13:22,490
+say, okay, maybe this one here has 10 children. So 1, 2, 3, 4,
+
+183
+00:13:22,570 --> 00:13:26,310
+5, 6, 7, 8, 9. And so what this layout
+
+184
+00:13:26,330 --> 00:13:30,630
+does is that it can create like
+
+185
+00:13:31,280 --> 00:13:34,557
+areas for the children that have a
+
+186
+00:13:35,057 --> 00:13:38,500
+very extreme aspect ratio.
+
+187
+00:13:39,050 --> 00:13:43,010
+So they can become very thin and long. And that
+
+188
+00:13:43,600 --> 00:13:47,340
+is not only very hard then to embed anything into it, but it also is
+
+189
+00:13:47,840 --> 00:13:51,686
+very hard to compare them to each other. So what we ideally want
+
+190
+00:13:52,186 --> 00:13:56,680
+is we want our drawing areas that are created to be roughly
+
+191
+00:13:57,490 --> 00:14:01,444
+aspect ratio 1. And that's what the squarified
+
+192
+00:14:01,944 --> 00:14:05,324
+treemap algorithm does. That's in the name, squarify.
+
+193
+00:14:05,824 --> 00:14:09,488
+It tries to It is a heuristic to get these nodes as close as
+
+194
+00:14:09,560 --> 00:14:13,469
+possible to a square aspect ratio of 1 so that
+
+195
+00:14:13,969 --> 00:14:17,291
+it eases our comparison between them
+
+196
+00:14:17,791 --> 00:14:21,371
+and also helps with embedding information into them. And in order
+
+197
+00:14:21,871 --> 00:14:25,780
+to do that, and I mentioned that along the way, this is a greedy algorithm.
+
+198
+00:14:25,820 --> 00:14:29,560
+So it starts with the biggest nodes first and then goes
+
+199
+00:14:29,870 --> 00:14:33,518
+towards the smaller nodes and tries to kind of puzzle them
+
+200
+00:14:34,018 --> 00:14:38,900
+in there. Yeah. So, and that greedy nature
+
+201
+00:14:39,400 --> 00:14:42,960
+of that algorithm also leads to its runtime, which is n
+
+202
+00:14:43,460 --> 00:14:46,270
+log n because, so for the computer scientists here,
+
+203
+00:14:46,840 --> 00:14:50,270
+because of course, in order to do this in a greedy manner,
+
+204
+00:14:50,770 --> 00:14:55,273
+we first have to sort the nodes in descending
+
+205
+00:14:55,773 --> 00:14:58,960
+order so that we can start with the largest first and have the smallest last.
+
+206
+00:14:59,330 --> 00:15:02,670
+And that sorting step takes n log n and that's that
+
+207
+00:15:02,680 --> 00:15:06,101
+bounds the whole algorithm. Otherwise, the layout itself is
+
+208
+00:15:06,601 --> 00:15:10,021
+much quicker than that. But since we have to sort up front, that gives us
+
+209
+00:15:10,521 --> 00:15:12,980
+this overall runtime complexity of n log n.
+
+210
+00:15:15,090 --> 00:15:18,780
+It is not an optimization algorithm in the classic sense.
+
+211
+00:15:19,280 --> 00:15:22,480
+There is no cost function or anything like that that we define. It is just
+
+212
+00:15:22,980 --> 00:15:26,900
+a heuristic. And it is not randomized in any
+
+213
+00:15:27,400 --> 00:15:30,787
+way. It is— Very deterministic, so the same
+
+214
+00:15:31,287 --> 00:15:33,460
+input will always result in the same output,
+
+215
+00:15:34,950 --> 00:15:38,480
+given the same drawing area. Of course, if you change the drawing area,
+
+216
+00:15:38,980 --> 00:15:43,010
+then it will yield a different layout.
+
+217
+00:15:44,310 --> 00:15:45,940
+Good questions about this?
+
+218
+00:15:58,110 --> 00:16:06,490
+And last question: which
+
+219
+00:16:06,990 --> 00:16:10,709
+one is not a step of the Sugiyama framework? Upward expansion,
+
+220
+00:16:11,209 --> 00:16:14,730
+crossing reduction, layer assignment, or horizontal assignment?
+
+221
+00:16:24,770 --> 00:16:27,860
+Okay, pretty much split here.
+
+222
+00:16:29,220 --> 00:16:33,226
+So the Sugiyama framework, you remember we have
+
+223
+00:16:33,726 --> 00:16:37,300
+our directed acyclic graph, our partially ordered
+
+224
+00:16:37,800 --> 00:16:41,411
+set, and the first thing we need to do is to create a hanging.
+
+225
+00:16:41,911 --> 00:16:45,630
+So we take all of our source nodes and put them up on the
+
+226
+00:16:46,130 --> 00:16:49,780
+first layer, and then we see, okay, everything that dangles from them
+
+227
+00:16:50,280 --> 00:16:53,420
+gets to the second layer, and everything that dangles from those gets onto the third
+
+228
+00:16:53,440 --> 00:16:56,060
+layer, etc. We have to maybe add some virtual nodes,
+
+229
+00:16:57,090 --> 00:16:59,740
+but that is the first step, the layer assignment.
+
+230
+00:17:00,380 --> 00:17:03,527
+Then the second step, after we have done the layer assignment,
+
+231
+00:17:04,027 --> 00:17:07,260
+so we know which nodes are on which layer, is the crossing reduction.
+
+232
+00:17:07,410 --> 00:17:11,242
+And that brings us back to the barycentre algorithm that we were just talking
+
+233
+00:17:11,742 --> 00:17:15,430
+about for one of the previous questions, where we compute the average
+
+234
+00:17:15,930 --> 00:17:19,550
+positions of a neighboring layer and then sort
+
+235
+00:17:19,564 --> 00:17:22,683
+the nodes based on these averages and
+
+236
+00:17:22,770 --> 00:17:26,073
+then kind of percolate up and down, up and down,
+
+237
+00:17:26,573 --> 00:17:31,255
+up and down until we get kind of a
+
+238
+00:17:31,755 --> 00:17:36,030
+stable order in each layer. That's the horizontal assignment,
+
+239
+00:17:36,180 --> 00:17:40,180
+the crossing reduction. And then once we have done the crossing reduction,
+
+240
+00:17:40,610 --> 00:17:44,380
+then we do in the 3rd step, the horizontal assignment and the horizontal assignment
+
+241
+00:17:44,410 --> 00:17:47,948
+meant that we don't change the order of the nodes on each layer anymore,
+
+242
+00:17:48,448 --> 00:17:51,628
+but we might kind of move the node out a little. So, in order to
+
+243
+00:17:52,128 --> 00:17:55,747
+reduce edge bends, so that we can actually draw a straight line instead
+
+244
+00:17:56,247 --> 00:17:59,220
+of having a bent line with multiple bends in it.
+
+245
+00:18:00,250 --> 00:18:03,762
+It reminds me I have to fix that slide with all the arrows going all
+
+246
+00:18:04,262 --> 00:18:07,286
+over the place. And upward expansion is just something I
+
+247
+00:18:07,786 --> 00:18:11,610
+made up. So, yeah, that's the— Right answer.
+
+248
+00:18:11,720 --> 00:18:13,200
+Questions about this?
+
+249
+00:18:16,010 --> 00:18:19,040
+Yeah, and just the way I just explained the Sugiyama layout
+
+250
+00:18:19,350 --> 00:18:22,460
+framework to you, that's exactly how you should do it in the exam as well,
+
+251
+00:18:22,690 --> 00:18:25,760
+right? And then if we want to go into depth, yeah,
+
+252
+00:18:25,763 --> 00:18:29,053
+we can do, but otherwise that's kind of a nice,
+
+253
+00:18:29,553 --> 00:18:32,783
+in a nutshell, you know, 2-minute explanation of what the Sugiyama
+
+254
+00:18:33,283 --> 00:18:36,240
+layout does. Good, then let's see.
+
+255
+00:18:36,800 --> 00:18:38,250
+Who takes the cake?
+
+256
+00:18:43,430 --> 00:18:46,410
+Watson. Who's Watson? Congrats.
+
+257
+00:18:49,760 --> 00:18:53,586
+Good. So then let
+
+258
+00:18:54,086 --> 00:18:57,490
+me end my screen share and invite
+
+259
+00:18:57,990 --> 00:18:59,290
+Steffi over here.
+
+260
+00:19:04,330 --> 00:19:08,513
+Perfect. So here is mic
+
+261
+00:19:09,013 --> 00:19:12,220
+number 1, and you have the other mic that you just long press, and then
+
+262
+00:19:12,720 --> 00:19:15,720
+it— yeah, perfect.
+
+263
+00:19:16,860 --> 00:19:17,700
+Good.
+
+264
+00:19:22,050 --> 00:19:22,900
+Right.
+
+265
+00:19:26,920 --> 00:19:30,166
+You share your screen. I get rid
+
+266
+00:19:30,666 --> 00:19:33,900
+of this and I put up
+
+267
+00:19:34,040 --> 00:19:36,300
+this so we can all see your screen.
+
+268
+00:19:37,870 --> 00:19:40,900
+Something like this. Can I put this in full screen? Yeah,
+
+269
+00:19:41,300 --> 00:19:45,078
+wonderful. And good,
+
+270
+00:19:45,578 --> 00:19:48,780
+I had here something prepared. Here it is. Good.
+
+271
+00:19:49,030 --> 00:19:52,430
+So I'm very happy to welcome Stefanie,
+
+272
+00:19:52,930 --> 00:19:56,118
+Stefanie Zollmann, my colleague, Also working here in
+
+273
+00:19:56,618 --> 00:19:59,400
+Aarhus at the Human-Centered Computing section.
+
+274
+00:20:00,690 --> 00:20:03,910
+Maybe you are actually taking her course right
+
+275
+00:20:04,410 --> 00:20:08,091
+now as well. Stefanie has
+
+276
+00:20:08,190 --> 00:20:11,696
+been an associate professor at the University of Otago in
+
+277
+00:20:12,196 --> 00:20:15,817
+New Zealand for quite a long time. Before coming here,
+
+278
+00:20:16,317 --> 00:20:19,527
+you have also worked in industry for Daimler Research,
+
+279
+00:20:20,027 --> 00:20:23,796
+for what's that called, Animation Research Limited. And we both met
+
+280
+00:20:24,296 --> 00:20:28,410
+at Graz University when many, many years back, 15 years
+
+281
+00:20:28,440 --> 00:20:32,282
+ago, when Stefanie was doing her PhD and I was— we actually
+
+282
+00:20:32,782 --> 00:20:36,450
+shared an office there. So it was kind of coincidence that
+
+283
+00:20:36,980 --> 00:20:40,460
+after 15 years or so, we again—
+
+284
+00:20:41,070 --> 00:20:43,500
+well, we are not sharing an office anymore, but a hallway.
+
+285
+00:20:43,940 --> 00:20:47,980
+Let's put it like that. Yes. And Stefanie is an expert
+
+286
+00:20:48,100 --> 00:20:50,836
+in anything, augmented reality,
+
+287
+00:20:51,336 --> 00:20:54,596
+extended reality. And with that comes of course also
+
+288
+00:20:55,096 --> 00:20:59,340
+a lot of 3D. Yeah. So Steffi's work is
+
+289
+00:20:59,970 --> 00:21:03,732
+mainly in 3D. I don't know if you actually do
+
+290
+00:21:04,232 --> 00:21:07,758
+anything in 2D. No, no, no, no, no. 2D is for the losers,
+
+291
+00:21:08,258 --> 00:21:11,360
+right? So, okay, that's the spirit. Well, I hand it over to you.
+
+292
+00:21:11,810 --> 00:21:15,373
+Thanks for being here today and we look forward to your lecture. Thanks for the
+
+293
+00:21:15,873 --> 00:21:19,336
+nice introduction. And yeah, actually I was just thinking
+
+294
+00:21:19,836 --> 00:21:22,925
+about like, you know, if I'm doing anything 2D and I have to say I
+
+295
+00:21:23,425 --> 00:21:27,230
+actually enjoy video games more in 2D than in 3D.
+
+296
+00:21:27,730 --> 00:21:31,070
+So that's maybe where I'm like, you know, a bit more towards the 2D.
+
+297
+00:21:31,980 --> 00:21:35,535
+Yeah. So I will talk about 3D visualisation
+
+298
+00:21:36,035 --> 00:21:39,700
+and maybe the first question that I have for you is
+
+299
+00:21:40,580 --> 00:21:43,914
+what is 3D visualisation for you? So If you, you know,
+
+300
+00:21:43,970 --> 00:21:47,423
+think about this topic, is there anything that comes to mind
+
+301
+00:21:47,923 --> 00:21:50,690
+to you? Are you experiencing anything? Yeah.
+
+302
+00:21:59,600 --> 00:22:02,880
+So moving across 3 axes, and this would be—
+
+303
+00:22:06,680 --> 00:22:09,980
+but this is about you moving around or the data is moving?
+
+304
+00:22:11,850 --> 00:22:15,040
+Yeah. Okay, very nice. Yeah,
+
+305
+00:22:15,540 --> 00:22:18,941
+so basically like, you know, moving around something can be, you know,
+
+306
+00:22:19,441 --> 00:22:22,030
+like a 3D visualization or supported by 3D visualization.
+
+307
+00:22:22,590 --> 00:22:27,069
+Actually, I have a bit of a, you know, funny voice
+
+308
+00:22:27,120 --> 00:22:29,980
+coming out of this. Any other ideas?
+
+309
+00:22:33,040 --> 00:22:34,220
+Yeah, yeah.
+
+310
+00:22:41,950 --> 00:22:45,050
+So you are thinking about like also 3 axes and
+
+311
+00:22:45,550 --> 00:22:49,370
+having like X, Y, and Z. Any particular
+
+312
+00:22:49,870 --> 00:22:53,130
+data that comes in mind or something from your daily life maybe?
+
+313
+00:23:02,640 --> 00:23:06,322
+Okay, that's pretty interesting. So you're talking about like space
+
+314
+00:23:06,822 --> 00:23:17,924
+data, like having maybe like— very
+
+315
+00:23:18,424 --> 00:23:22,249
+interesting. And any other maybe encounters that
+
+316
+00:23:22,749 --> 00:23:24,670
+you have in your daily life?
+
+317
+00:23:28,090 --> 00:23:30,460
+Nobody playing 3D video games?
+
+318
+00:23:32,490 --> 00:23:36,150
+Oh, wow, that's a bit disappointing. I hope everyone is still sleeping.
+
+319
+00:23:38,220 --> 00:23:41,587
+Yeah, so basically,
+
+320
+00:23:42,087 --> 00:23:46,406
+like, you know, there are, you know, different things that could now basically
+
+321
+00:23:46,906 --> 00:23:50,534
+describe 3D in the context of data and
+
+322
+00:23:50,580 --> 00:23:54,327
+visualisation. So we heard already
+
+323
+00:23:54,827 --> 00:23:58,110
+about, like, you know, that people were mentioning XYZ. So we have,
+
+324
+00:23:58,610 --> 00:24:01,970
+like, you know, some kind of 3 dimensions,
+
+325
+00:24:02,070 --> 00:24:05,660
+so to say. This could be something like, you know, we try
+
+326
+00:24:05,670 --> 00:24:08,943
+to maybe map independent variables to these
+
+327
+00:24:09,443 --> 00:24:13,043
+kind of 3 axes. So you could maybe like, you know, look into this example
+
+328
+00:24:13,543 --> 00:24:17,742
+up there where you have like a 3-dimensional coordinate system and one axis
+
+329
+00:24:18,242 --> 00:24:21,970
+is representing efficiency, another one is representing
+
+330
+00:24:22,470 --> 00:24:26,154
+displacement, and the other one is representing power. So really having
+
+331
+00:24:26,654 --> 00:24:30,210
+like abstract data, but it's basically 3-dimensional data and you try to visualise this
+
+332
+00:24:30,710 --> 00:24:34,510
+in a 3-dimensional coordinate system. But then we also
+
+333
+00:24:35,010 --> 00:24:38,430
+have this kind of so-called true 3D representations.
+
+334
+00:24:39,070 --> 00:24:42,286
+And here the difference is now that actually instead of having
+
+335
+00:24:42,300 --> 00:24:45,550
+abstract data that you try to now map to 3 dimensions,
+
+336
+00:24:46,080 --> 00:24:49,940
+you have true 3D data. So basically data
+
+337
+00:24:50,060 --> 00:24:52,990
+that is by its nature already 3-dimensional.
+
+338
+00:24:54,220 --> 00:24:57,742
+I have an example here with a terrain. So instead of
+
+339
+00:24:58,242 --> 00:25:01,819
+having like, you know, like map data that you are already familiar with, in this
+
+340
+00:25:01,860 --> 00:25:04,671
+case we would actually have like 3 dimensions. So you have like, you know,
+
+341
+00:25:05,171 --> 00:25:08,638
+like your geo coordinates, for instance. But then in
+
+342
+00:25:09,138 --> 00:25:12,578
+addition, you have some kind of height data or elevation
+
+343
+00:25:13,078 --> 00:25:16,758
+data. So in this case, basically the data itself would be like a
+
+344
+00:25:16,770 --> 00:25:21,470
+true 3D representation. So it's true 3D
+
+345
+00:25:21,970 --> 00:25:25,580
+data in this case, basically. Once you're visualising this type of data,
+
+346
+00:25:25,970 --> 00:25:29,620
+you would represent the nature of its data. And then we
+
+347
+00:25:30,120 --> 00:25:33,580
+have this kind of so-called gratuitous 3D data.
+
+348
+00:25:33,730 --> 00:25:36,860
+And it's maybe what Hans-Jörg is most afraid of.
+
+349
+00:25:37,090 --> 00:25:41,198
+So basically, where people are usually scared
+
+350
+00:25:41,698 --> 00:25:43,180
+of, hates it,
+
+351
+00:25:45,090 --> 00:25:47,260
+is not the biggest fan of maybe.
+
+352
+00:25:48,450 --> 00:25:52,050
+Or maybe this was what he thought I would talk about when I
+
+353
+00:25:52,210 --> 00:25:57,390
+was saying I can talk about 3D visualisation. So basically,
+
+354
+00:25:57,940 --> 00:26:01,217
+this is something that happened quite a lot in the early days
+
+355
+00:26:01,310 --> 00:26:05,070
+of 3D visualisation, where people were using 3D
+
+356
+00:26:05,570 --> 00:26:09,390
+as a special effect to basically make their visualisations more interesting,
+
+357
+00:26:10,390 --> 00:26:13,870
+basically adding depth to styling their
+
+358
+00:26:14,560 --> 00:26:18,410
+1D or 2D data without actually encoding any
+
+359
+00:26:18,820 --> 00:26:22,349
+third variable here. So you can see this as
+
+360
+00:26:22,849 --> 00:26:25,990
+an example. In the bottom, which is basically like, you know,
+
+361
+00:26:26,140 --> 00:26:30,151
+like a pie chart. And it's, you know, there's nothing that adds
+
+362
+00:26:30,200 --> 00:26:33,887
+to the visualization. It's basically just using the 3rd dimension to
+
+363
+00:26:34,387 --> 00:26:37,850
+now show something fancy. So it's maybe not
+
+364
+00:26:37,890 --> 00:26:41,742
+the best way to use
+
+365
+00:26:41,810 --> 00:26:45,230
+3D visualization. So that's basically, you know, could be
+
+366
+00:26:45,730 --> 00:26:48,630
+what 3D data and 3D visualization refers to.
+
+367
+00:26:49,100 --> 00:26:53,230
+As you can see here, there are many different ways, you know, what people understand
+
+368
+00:26:53,730 --> 00:26:56,560
+when you're talking about 3D data. So it's always a good idea to maybe double-check,
+
+369
+00:26:56,600 --> 00:27:00,314
+like, you know, what kind of 3D data visualisation do you
+
+370
+00:27:00,814 --> 00:27:04,410
+actually want to look into? Also here I have
+
+371
+00:27:04,910 --> 00:27:09,650
+like 2 examples where we actually have like a very similar data.
+
+372
+00:27:09,680 --> 00:27:13,695
+So we are working here with temperature data and this
+
+373
+00:27:13,750 --> 00:27:16,922
+temperature data has some kind of spatial location.
+
+374
+00:27:17,422 --> 00:27:21,650
+So it's basically temperature measurements in a room and
+
+375
+00:27:21,800 --> 00:27:25,604
+on the left-hand side, we basically
+
+376
+00:27:26,104 --> 00:27:29,407
+encode in this kind of 3D visualization where was a
+
+377
+00:27:29,907 --> 00:27:34,663
+measurement captured. And then in addition to
+
+378
+00:27:35,163 --> 00:27:38,860
+the coordinate that we are visualizing in 3D, we are also visualizing
+
+379
+00:27:39,150 --> 00:27:43,087
+the actual measurement. So that's like, you know, one option
+
+380
+00:27:43,587 --> 00:27:47,894
+how you could visualise 3D data. This data is also by its nature 3-dimensional
+
+381
+00:27:48,394 --> 00:27:52,490
+because you have the exact spatial coordinate. There's like an X, Y, Z coordinate,
+
+382
+00:27:53,010 --> 00:27:56,480
+which is representing the location where the temperature was
+
+383
+00:27:56,520 --> 00:27:59,970
+measured. And then on the right-hand side,
+
+384
+00:28:00,470 --> 00:28:04,130
+we basically have a different visualization of this type
+
+385
+00:28:04,150 --> 00:28:08,330
+of data. But now we're basically using the—
+
+386
+00:28:08,470 --> 00:28:13,303
+sorry, the Y-axis in this case as a tool
+
+387
+00:28:13,340 --> 00:28:16,682
+to basically visualize the temperature. So now
+
+388
+00:28:17,182 --> 00:28:19,880
+instead of showing the actual you know, height within the room where this was measured.
+
+389
+00:28:20,360 --> 00:28:23,720
+We're now showing the temperature as,
+
+390
+00:28:24,540 --> 00:28:28,293
+yeah, as the y-axis. So what you can basically see is that we can have
+
+391
+00:28:28,793 --> 00:28:31,320
+like, you know, 2 different options even if we are working with like, you know,
+
+392
+00:28:31,330 --> 00:28:34,920
+3-dimensional data or data that was captured in a spatial
+
+393
+00:28:35,420 --> 00:28:38,693
+sense. So on the left-hand side, that's basically like, you know, where you
+
+394
+00:28:39,193 --> 00:28:43,200
+really have this kind of geometry that is described by XYZ.
+
+395
+00:28:44,030 --> 00:28:47,830
+And we have like a sensor location, which was recorded
+
+396
+00:28:47,870 --> 00:28:51,389
+before. And then another option is that you have these
+
+397
+00:28:51,400 --> 00:28:54,574
+kind of visual encodings. They use this additional axis to
+
+398
+00:28:55,074 --> 00:28:57,930
+now visualise an additional data entry,
+
+399
+00:28:58,050 --> 00:28:59,980
+such as the temperature.
+
+400
+00:29:03,360 --> 00:29:04,570
+Any questions so far?
+
+401
+00:29:06,250 --> 00:29:07,000
+Yeah.
+
+402
+00:29:12,450 --> 00:29:16,052
+Yeah, it's not the best example, possibly. So yeah,
+
+403
+00:29:16,110 --> 00:29:18,530
+but yeah, that's— I think it's a good idea.
+
+404
+00:29:36,530 --> 00:29:39,695
+I mean, it's maybe a good question for Hans-Jörg because— so I'm not a data
+
+405
+00:29:40,195 --> 00:29:43,226
+visualization expert, but I would say like, you know, the temperature is actually quite linear
+
+406
+00:29:43,726 --> 00:29:51,620
+because you— is
+
+407
+00:29:52,120 --> 00:29:55,420
+it not? No, because— yeah,
+
+408
+00:30:00,420 --> 00:30:04,016
+that's a good question. Okay. Because 0 centigrades is kind of an
+
+409
+00:30:04,516 --> 00:30:08,120
+arbitrary point too. So you could also— in Fahrenheit, it would not be twice the
+
+410
+00:30:08,620 --> 00:30:12,070
+same. So it is— that's one thing. And the other thing is that
+
+411
+00:30:12,090 --> 00:30:15,431
+temperatures— but that is— that goes— it's not your point that you're trying to
+
+412
+00:30:15,931 --> 00:30:19,947
+make, but the temperatures are not an extensive quantity. So having 18 degrees and
+
+413
+00:30:20,447 --> 00:30:23,753
+having 20 degrees, they don't stack up. So we usually
+
+414
+00:30:24,253 --> 00:30:28,140
+don't like to show temperatures as bars because it is not something like an
+
+415
+00:30:28,640 --> 00:30:31,930
+amount of sugar or water that just You know, but if you have more— so
+
+416
+00:30:32,430 --> 00:30:35,562
+there are subtleties here. But I think for me,
+
+417
+00:30:36,062 --> 00:30:39,490
+the more egregious part is, of course, the perspective distortion that is
+
+418
+00:30:39,990 --> 00:30:43,141
+introduced by the 3D to bring it back to the topic
+
+419
+00:30:43,641 --> 00:30:47,330
+of today's lecture, right? And maybe that's what you were— Yeah,
+
+420
+00:30:47,530 --> 00:30:50,688
+so I mean, I think it's a good point. And I'm not a data visualization
+
+421
+00:30:51,188 --> 00:30:53,423
+expert, so I have to say I'm like, you know, like a 3D person,
+
+422
+00:30:53,923 --> 00:30:57,243
+but very good point. I basically, like, you know,
+
+423
+00:30:57,743 --> 00:31:00,980
+was more thinking about having like a temperature scale and you basically just show
+
+424
+00:31:01,480 --> 00:31:04,073
+like a similar, you know, visualization. But it's a good point to think about,
+
+425
+00:31:04,573 --> 00:31:08,180
+like, you know, does it actually make sense? Then for everyone in here,
+
+426
+00:31:08,680 --> 00:31:11,540
+of course, yeah, you have green and red in the center. Yeah. So yeah,
+
+427
+00:31:12,040 --> 00:31:15,153
+for the exam, you would have boom, boom, boom, boom, boom, right? And then I
+
+428
+00:31:15,653 --> 00:31:18,777
+would ask you how to improve that. Yeah. Yeah. I put them in
+
+429
+00:31:19,277 --> 00:31:22,553
+here on purpose so that you can, like, you know, now everyone is awake.
+
+430
+00:31:23,053 --> 00:31:26,348
+Yeah. Yeah. Perfect. Yeah, I actually, like, you know,
+
+431
+00:31:26,848 --> 00:31:29,911
+did them a bit quickly. So to just, like, you know,
+
+432
+00:31:30,411 --> 00:31:33,470
+show you a bit the idea of how we can actually visualise, you know,
+
+433
+00:31:33,580 --> 00:31:36,910
+different types in 3D. But there are basically, like, you know,
+
+434
+00:31:37,410 --> 00:31:40,826
+challenges around this. And yeah, basically what Hans-Jörg
+
+435
+00:31:41,326 --> 00:31:44,718
+was mentioning now here is this whole idea about, like, you know, what happens once
+
+436
+00:31:45,218 --> 00:31:48,838
+we have, like, you know, like a perspective distortion. Because basically measurements that are
+
+437
+00:31:49,338 --> 00:31:53,323
+further away will, you know, have like a smaller space on
+
+438
+00:31:53,823 --> 00:31:57,350
+your screen. So this is basically bringing additional challenges in
+
+439
+00:31:57,850 --> 00:32:01,189
+here. Also then we have actually like lots
+
+440
+00:32:01,689 --> 00:32:04,810
+of 3D datasets that are also coming as like,
+
+441
+00:32:04,840 --> 00:32:08,630
+you know, true 3D datasets such as datasets
+
+442
+00:32:09,130 --> 00:32:12,910
+that are coming out of medicine like CT scans or MRIs.
+
+443
+00:32:13,380 --> 00:32:17,130
+So basically something where you actually like, you know, scan data
+
+444
+00:32:17,630 --> 00:32:21,410
+and you get density measurements that are captured
+
+445
+00:32:21,720 --> 00:32:25,637
+in 3 dimensions. This could be other datasets
+
+446
+00:32:25,690 --> 00:32:28,210
+that are coming out of fluid dynamics.
+
+447
+00:32:29,030 --> 00:32:32,770
+You could look into geoscience. And I know that Hans-Jörg was actually
+
+448
+00:32:33,160 --> 00:32:36,130
+talking about geographic data before.
+
+449
+00:32:37,080 --> 00:32:41,524
+But in this case, it's going also then into 3 dimensions.
+
+450
+00:32:42,024 --> 00:32:45,770
+And you would also in addition to having like a map,
+
+451
+00:32:45,970 --> 00:32:49,530
+you would also have a 3rd dimension that represents, for instance,
+
+452
+00:32:50,220 --> 00:32:53,450
+terrain elevation and these kind of additional things.
+
+453
+00:32:54,680 --> 00:32:57,825
+Photogrammetry. So I see at least like one person
+
+454
+00:32:58,325 --> 00:33:01,770
+doing the visual computing course. So they encountered
+
+455
+00:33:03,440 --> 00:33:07,170
+the photogrammetry or the structured form motion already before that.
+
+456
+00:33:07,300 --> 00:33:11,890
+But it's basically this whole topic around how do we capture real
+
+457
+00:33:12,390 --> 00:33:15,750
+environments using cameras. So you So you basically
+
+458
+00:33:15,920 --> 00:33:19,590
+capture photographs and you use this input in order
+
+459
+00:33:19,630 --> 00:33:23,406
+to extract 3D structures and then render this or
+
+460
+00:33:23,906 --> 00:33:27,735
+use it for measurements later on. And then also molecular
+
+461
+00:33:28,235 --> 00:33:31,354
+structures, those could also be datasets that are
+
+462
+00:33:31,854 --> 00:33:35,446
+actually represented in 3D. So basically here really this kind of like, you know,
+
+463
+00:33:35,460 --> 00:33:38,974
+XYZ coordinate describes where is the data actually living.
+
+464
+00:33:39,474 --> 00:33:43,670
+Like, you know, what is the density of a certain point in your volume?
+
+465
+00:33:44,380 --> 00:33:48,118
+What is a certain, yeah, visual artefact on a 3D
+
+466
+00:33:48,618 --> 00:33:52,050
+model. All of these kind of things are basically encoded in X, Y, and Z
+
+467
+00:33:52,210 --> 00:33:55,450
+coordinates. What you can see
+
+468
+00:33:55,590 --> 00:33:58,453
+up there are like, you know, like these kind of more like medical datasets,
+
+469
+00:33:58,490 --> 00:34:01,969
+like CT scans of, for instance, like a skull. And you can actually,
+
+470
+00:34:02,010 --> 00:34:06,290
+like, you know, see exactly what is the bone density
+
+471
+00:34:06,790 --> 00:34:10,810
+and, you know, what is skin. And you would actually then render this output.
+
+472
+00:34:11,960 --> 00:34:15,260
+OK, so we basically now
+
+473
+00:34:15,760 --> 00:34:19,900
+had a bit of a look into what do we actually understand of 3D
+
+474
+00:34:20,400 --> 00:34:24,260
+data. And also coming a bit back to this whole criticism around
+
+475
+00:34:24,570 --> 00:34:28,420
+that 3D is maybe not the best option for everything.
+
+476
+00:34:29,420 --> 00:34:33,420
+This mostly relates back into the days where people
+
+477
+00:34:33,480 --> 00:34:36,927
+were encountering, ah, we can actually do 3D
+
+478
+00:34:37,427 --> 00:34:41,497
+renderings. We can create some kind of 3-dimensional worlds. And then they were putting
+
+479
+00:34:41,997 --> 00:34:45,137
+this into the area of data visualisation
+
+480
+00:34:45,637 --> 00:34:48,687
+as well. So in the early days,
+
+481
+00:34:49,187 --> 00:34:51,550
+and I have to say, like, you know, these kind of examples are not the
+
+482
+00:34:51,720 --> 00:34:55,030
+highest quality because they actually go, you know, quite back in
+
+483
+00:34:55,530 --> 00:34:58,342
+time. But the idea back then was that we,
+
+484
+00:34:58,842 --> 00:35:02,030
+you know, just use like 3-dimensional visualisation in order to
+
+485
+00:35:02,200 --> 00:35:05,230
+visualise abstract data. So for instance,
+
+486
+00:35:05,810 --> 00:35:09,284
+the image on the top on the left-hand side is showing
+
+487
+00:35:09,784 --> 00:35:13,167
+some kind of hierarchical data. And now this kind of hierarchical data
+
+488
+00:35:13,180 --> 00:35:16,540
+is basically shown in a 3D viewer. So you
+
+489
+00:35:17,040 --> 00:35:20,300
+can basically move around. So you can explore the data from
+
+490
+00:35:20,750 --> 00:35:24,650
+different perspectives. But you will encounter
+
+491
+00:35:25,120 --> 00:35:28,300
+problems around occlusion,
+
+492
+00:35:28,760 --> 00:35:30,860
+perspective distortion, and these kind of things.
+
+493
+00:35:31,810 --> 00:35:35,900
+Another example that was called Perspective Wall.
+
+494
+00:35:36,530 --> 00:35:40,833
+And here, a visualisation technique that comes
+
+495
+00:35:41,333 --> 00:35:45,112
+from data visualisation, focus and context, was basically
+
+496
+00:35:45,612 --> 00:35:49,077
+used in 3 dimensions. And it was
+
+497
+00:35:49,090 --> 00:35:52,670
+used in order to now view traditional 2D
+
+498
+00:35:53,170 --> 00:35:56,871
+tables. But you basically make use of the screen in terms
+
+499
+00:35:56,880 --> 00:36:00,455
+of visualising this in a 3-dimensional
+
+500
+00:36:00,955 --> 00:36:04,370
+space. And your focus area was basically in the middle of the screen.
+
+501
+00:36:04,870 --> 00:36:09,143
+Everything which was not as important would basically
+
+502
+00:36:09,160 --> 00:36:13,430
+be rendered further away. You have a question up there?
+
+503
+00:36:33,570 --> 00:36:37,010
+So you're wondering why they were using the shadows,
+
+504
+00:36:37,030 --> 00:36:49,350
+or— I
+
+505
+00:36:49,850 --> 00:36:53,072
+mean, it could basically create some kind of artifacts because it could actually,
+
+506
+00:36:53,572 --> 00:36:57,840
+like, you know, occlude data. But could you see any benefits of using
+
+507
+00:36:58,470 --> 00:37:01,650
+shadows in this kind of visualization? Would it add anything?
+
+508
+00:37:02,199 --> 00:37:06,310
+It's almost like a reduction,
+
+509
+00:37:06,679 --> 00:37:07,780
+like a dimensionality reduction.
+
+510
+00:37:10,820 --> 00:37:14,080
+It's a 2D projection. That's interesting. Yeah, yeah, yeah, exactly. And it's
+
+511
+00:37:14,580 --> 00:37:17,500
+the same principle that we had with the space-time cube, if you recall, right,
+
+512
+00:37:18,000 --> 00:37:22,096
+where we had the map and then we had that trajectory going into time,
+
+513
+00:37:22,596 --> 00:37:25,900
+winding its way up. And then there was also a shadow cast down
+
+514
+00:37:26,400 --> 00:37:30,619
+onto the map. So you could also see the trajectory in that 2D
+
+515
+00:37:31,119 --> 00:37:34,595
+space again. It's the same principle. Yeah,
+
+516
+00:37:35,095 --> 00:37:38,228
+it's very interesting because I think it's also in addition, it's basically like one of
+
+517
+00:37:38,728 --> 00:37:42,298
+these kind of depth cues that we as humans would actually use in order
+
+518
+00:37:42,798 --> 00:37:46,317
+to understand data. So I'm not
+
+519
+00:37:46,340 --> 00:37:49,670
+entirely sure what the main purpose was, why they actually
+
+520
+00:37:50,170 --> 00:37:53,647
+included the shadows. So my guess
+
+521
+00:37:54,147 --> 00:37:57,940
+was that were using this in order to provide additional depth
+
+522
+00:37:58,140 --> 00:38:02,750
+cues. But it could also be that they actually wanted to support the
+
+523
+00:38:02,770 --> 00:38:07,180
+visualization in addition as well. So that's an interesting question.
+
+524
+00:38:08,640 --> 00:38:12,380
+So, oh yeah, and the very infamous 3D
+
+525
+00:38:13,060 --> 00:38:16,516
+pies or bar charts. Again, I show a horrible
+
+526
+00:38:16,580 --> 00:38:17,980
+example down there.
+
+527
+00:38:19,750 --> 00:38:23,115
+So all of this was actually back in
+
+528
+00:38:23,615 --> 00:38:26,320
+the days visualised on flat 2D screens, like, you know,
+
+529
+00:38:27,360 --> 00:38:31,070
+on a desktop computer on a 2-dimensional screen.
+
+530
+00:38:31,230 --> 00:38:34,743
+So while initially people were actually quite excited about
+
+531
+00:38:35,243 --> 00:38:38,790
+this, like, you know, having the option of like showing something in 3D and also
+
+532
+00:38:39,060 --> 00:38:41,270
+it, you know, created some kind of engagement,
+
+533
+00:38:42,290 --> 00:38:46,137
+once they ran some, you know, user studies or more extensive studies
+
+534
+00:38:46,637 --> 00:38:49,713
+on this, they actually figured out that it also adds
+
+535
+00:38:49,760 --> 00:38:53,510
+to the complexity. And it made actually the researchers
+
+536
+00:38:54,010 --> 00:38:58,259
+more cautious in terms of where to use 3D visualisation, like in
+
+537
+00:38:58,280 --> 00:39:02,351
+particular, if it was about using this kind of additional depth for
+
+538
+00:39:02,851 --> 00:39:06,600
+abstract data where it was not really bringing any additional benefit.
+
+539
+00:39:07,580 --> 00:39:11,805
+Yeah, so the
+
+540
+00:39:12,305 --> 00:39:15,860
+question is a bit like, you know, why were people actually considering this to
+
+541
+00:39:16,360 --> 00:39:20,140
+be so challenging? And I think one aspect
+
+542
+00:39:20,370 --> 00:39:24,191
+that you already mentioned is you can end up in a situation
+
+543
+00:39:24,691 --> 00:39:28,480
+where some of the 3D content is actually occluding something
+
+544
+00:39:28,500 --> 00:39:32,639
+that you want to explore. So in 3D
+
+545
+00:39:33,139 --> 00:39:36,220
+scenes, you naturally have some kind of occlusion happening because
+
+546
+00:39:36,720 --> 00:39:39,900
+certain parts of your scene will occlude other parts.
+
+547
+00:39:40,420 --> 00:39:43,840
+And it might be like, you know, like just the 3D geometry itself, but it
+
+548
+00:39:43,880 --> 00:39:47,829
+could also be that, you know, maybe you have like shadows or additional parts
+
+549
+00:39:47,870 --> 00:39:50,680
+of your rendering that is basically occluding other parts.
+
+550
+00:39:52,130 --> 00:39:56,280
+Then, as Hans-Jörg was mentioning before, perspective distortion
+
+551
+00:39:56,670 --> 00:40:00,760
+and this kind of depth ambiguity. So often
+
+552
+00:40:01,260 --> 00:40:04,120
+users actually struggle when they have to, you know,
+
+553
+00:40:05,180 --> 00:40:08,440
+perceive depth without additional
+
+554
+00:40:08,830 --> 00:40:12,240
+cues. Cues or additional depth cues. And also like having this
+
+555
+00:40:12,740 --> 00:40:16,224
+kind of perspective distortion really challenges how
+
+556
+00:40:16,724 --> 00:40:19,665
+we are understanding the data. In addition,
+
+557
+00:40:20,165 --> 00:40:23,680
+you are now adding a 3rd dimension and this makes it of
+
+558
+00:40:23,780 --> 00:40:28,440
+course more complex. So if you want to navigate to a certain part
+
+559
+00:40:28,590 --> 00:40:32,040
+of your dataset, it will cost you
+
+560
+00:40:33,850 --> 00:40:37,520
+more workload. So more cognitive load because you actually have
+
+561
+00:40:37,540 --> 00:40:41,880
+to understand, like, you know, how do I now navigate to this certain position?
+
+562
+00:40:42,350 --> 00:40:44,440
+How are certain parts related to each other?
+
+563
+00:40:45,600 --> 00:40:50,018
+And then also we are working often like with high data
+
+564
+00:40:50,518 --> 00:40:54,070
+sizes. So you like, you know, have like larger datasets because you often have
+
+565
+00:40:54,100 --> 00:40:57,956
+to store now 3-dimensional data. So lots of, you know,
+
+566
+00:40:58,456 --> 00:41:01,650
+entries per, per dataset.
+
+567
+00:41:03,160 --> 00:41:06,730
+So this is basically then, you know, often solved with
+
+568
+00:41:06,890 --> 00:41:10,130
+using special hardware such as GPUs
+
+569
+00:41:10,240 --> 00:41:13,941
+for the rendering where you can optimise quite a lot. This will
+
+570
+00:41:14,441 --> 00:41:18,650
+not be the topic of today because, yeah, actually Hans-Jörg
+
+571
+00:41:19,150 --> 00:41:22,546
+reminded me that I should maybe be not too technical about some of these kind
+
+572
+00:41:23,046 --> 00:41:26,143
+of topics. So we will not go into GPU rendering here, but if you're
+
+573
+00:41:26,643 --> 00:41:29,700
+interested in this, join the visual computing course because then you
+
+574
+00:41:29,710 --> 00:41:33,274
+will learn something about GPUs and shader programming
+
+575
+00:41:33,774 --> 00:41:37,191
+and these kind of things. So, but overall
+
+576
+00:41:37,691 --> 00:41:41,222
+we can basically say that there is a special, you know, visualization technique
+
+577
+00:41:41,250 --> 00:41:44,920
+or special visualization techniques needed if we want to
+
+578
+00:41:45,300 --> 00:41:48,937
+render 3-dimensional data. So it's not only about, you know, taking the
+
+579
+00:41:48,970 --> 00:41:52,160
+stuff that we know from 2D and expanding this to 3D.
+
+580
+00:41:52,660 --> 00:41:55,649
+We really need to think about how can we actually implement this in a meaningful
+
+581
+00:41:56,149 --> 00:41:59,504
+way. Any questions so
+
+582
+00:42:05,560 --> 00:42:07,000
+Now I'm getting scared.
+
+583
+00:42:08,750 --> 00:42:12,354
+So what we basically have to now
+
+584
+00:42:12,854 --> 00:42:16,621
+look a bit into are these kind of depth cues. So like,
+
+585
+00:42:17,121 --> 00:42:20,226
+you know, what are we as humans using in order to
+
+586
+00:42:20,726 --> 00:42:24,188
+understand depth and also how to deal with this? So a
+
+587
+00:42:24,210 --> 00:42:27,328
+question from my side for you would be, this is like a,
+
+588
+00:42:27,828 --> 00:42:32,210
+you know, very simple picture of a bridge and
+
+589
+00:42:32,920 --> 00:42:36,010
+there are actually lots of depth cues that
+
+590
+00:42:36,510 --> 00:42:39,859
+we as humans are using in order to make sense of the spatial
+
+591
+00:42:40,359 --> 00:42:43,800
+arrangement of the scene. So is there anything that
+
+592
+00:42:43,850 --> 00:42:47,300
+you can see what we are using in terms of
+
+593
+00:42:47,380 --> 00:42:50,500
+a depth cue? And yeah, you're very fast.
+
+594
+00:43:03,130 --> 00:43:06,593
+So you're mentioning like, yeah, known objects such
+
+595
+00:43:07,093 --> 00:43:07,620
+as a tree.
+
+596
+00:43:14,340 --> 00:43:18,710
+So you have some kind of special understanding how big they would be. And also
+
+597
+00:43:19,210 --> 00:43:22,450
+once you see them in the image being larger or smaller, you can
+
+598
+00:43:22,950 --> 00:43:25,220
+basically infer some kind of size from them.
+
+599
+00:43:46,400 --> 00:43:49,707
+So basically using some assumptions. Yeah, like patterns.
+
+600
+00:43:49,810 --> 00:43:50,430
+Yeah.
+
+601
+00:44:02,570 --> 00:44:05,741
+Yeah, no, but I think it's certainly something that we are
+
+602
+00:44:06,241 --> 00:44:09,920
+using. Like, you know, we use some kind of patterns and priors
+
+603
+00:44:10,600 --> 00:44:11,110
+Yeah.
+
+604
+00:44:13,640 --> 00:44:17,307
+So the parallel— sorry, the perspective views.
+
+605
+00:44:17,807 --> 00:44:21,526
+Yeah. So basically what we can see is that parallel
+
+606
+00:44:22,026 --> 00:44:25,772
+lines are converging. So they are ending up in certain
+
+607
+00:44:26,272 --> 00:44:31,906
+points. And that's something that we use as a perspective distortion
+
+608
+00:44:32,406 --> 00:44:34,920
+here. Any other things?
+
+609
+00:44:38,380 --> 00:44:39,250
+Yeah.
+
+610
+00:44:51,620 --> 00:44:54,416
+Yeah, I think, I mean, maybe the sun itself,
+
+611
+00:44:54,916 --> 00:44:56,820
+it's a bit like, you know, hard to guess. I think like some people are
+
+612
+00:44:57,320 --> 00:44:59,254
+a bit better with this, but I think what you're saying, like the shadows,
+
+613
+00:44:59,754 --> 00:45:03,114
+they are actually like, you know, something that we mentioned already beforehand. And now we
+
+614
+00:45:03,120 --> 00:45:06,755
+can actually see how they are helping us in terms of understanding,
+
+615
+00:45:07,255 --> 00:45:11,233
+you know, that this kind of bridge structure is above the
+
+616
+00:45:11,733 --> 00:45:14,819
+road, for instance. Like, you know, it's basically giving us some indications because we assume
+
+617
+00:45:15,319 --> 00:45:18,190
+that the sun is sitting on top of the scene.
+
+618
+00:45:28,590 --> 00:45:31,914
+Yeah, yeah, and it's exactly right. Like, you know, the vanishing points,
+
+619
+00:45:32,414 --> 00:45:36,295
+the shadows. Then we had like this, like, you know, some kind of assumptions
+
+620
+00:45:36,795 --> 00:45:40,490
+about like the height of objects. So I think that's
+
+621
+00:45:40,500 --> 00:45:44,700
+like lots of the, you know, relevant information that actually comes out
+
+622
+00:45:44,930 --> 00:45:48,073
+of just like a single picture. Like, you know, we're not talking about like a
+
+623
+00:45:48,573 --> 00:45:52,403
+3D scene at this stage, but we're just talking about like a 2-dimensional
+
+624
+00:45:52,440 --> 00:45:55,796
+picture. Should we take a
+
+625
+00:45:56,040 --> 00:45:59,614
+break? How are you usually at saying
+
+626
+00:46:00,114 --> 00:46:03,530
+10:01? I think it's
+
+627
+00:46:04,030 --> 00:46:06,730
+maybe good. So, and then we can like, you know, come fresh back to the
+
+628
+00:46:07,230 --> 00:46:10,070
+depth cues after this. And yeah, cool.
+
+629
+00:46:10,380 --> 00:46:14,590
+Okay. I hope everyone had a bit of a break and we
+
+630
+00:46:14,600 --> 00:46:18,398
+can just go straight back into the topic. So I
+
+631
+00:46:18,898 --> 00:46:22,590
+think we had a good good discussion before about depth cues and how much
+
+632
+00:46:22,760 --> 00:46:26,372
+we can actually already derive from just looking
+
+633
+00:46:26,872 --> 00:46:28,480
+at a 2-dimensional picture.
+
+634
+00:46:30,030 --> 00:46:34,307
+But then if we look into everything that we as humans
+
+635
+00:46:34,807 --> 00:46:38,680
+are using in terms of supporting our depth understanding,
+
+636
+00:46:39,270 --> 00:46:42,516
+there is even way more. Like, there's more that you can only
+
+637
+00:46:42,550 --> 00:46:45,200
+render on a 2D screen.
+
+638
+00:46:45,830 --> 00:46:50,880
+So I think what we covered so far from our 2-dimensional image were occlusions,
+
+639
+00:46:51,650 --> 00:46:56,243
+Relative size, so like, you know, how small or large are items
+
+640
+00:46:56,743 --> 00:47:00,220
+or objects rendered on a 2D screen. Then we
+
+641
+00:47:00,720 --> 00:47:04,424
+have relative density. I think we didn't mention this, but it's basically the further
+
+642
+00:47:04,924 --> 00:47:08,875
+away something is, you, you know, will basically have like finer details
+
+643
+00:47:09,375 --> 00:47:12,808
+that are not as, you know, like visible anymore. And they basically
+
+644
+00:47:13,308 --> 00:47:17,860
+like, you know, blur. So like, you know, these kind of things are getting included
+
+645
+00:47:17,980 --> 00:47:21,382
+in our depth understanding. Then the height in visual field
+
+646
+00:47:21,882 --> 00:47:25,880
+is basically like, you know, how high in my visual field am I showing
+
+647
+00:47:26,380 --> 00:47:29,490
+a certain object? Like the higher it is, the further away it will be.
+
+648
+00:47:31,130 --> 00:47:34,450
+Aerial perspective, it's also like, yeah, certain like, you know,
+
+649
+00:47:35,960 --> 00:47:39,350
+density effects that you will have. Like once you have like,
+
+650
+00:47:39,370 --> 00:47:42,668
+you know, foggy scenes, things that are further away will
+
+651
+00:47:43,168 --> 00:47:46,970
+disappear in the fog. And then we
+
+652
+00:47:48,400 --> 00:47:51,837
+also briefly talked about the shadows. But then
+
+653
+00:47:52,337 --> 00:47:56,103
+we have a lot of additional cues that we can't really show
+
+654
+00:47:56,603 --> 00:48:00,490
+in a pure 2-dimensional rendering. And this includes
+
+655
+00:48:01,020 --> 00:48:04,270
+things like motion parallax. So basically,
+
+656
+00:48:04,300 --> 00:48:07,298
+you know, what happens when you're moving your head around.
+
+657
+00:48:07,798 --> 00:48:11,850
+Binocular disparity, which relates to what we see in each eye.
+
+658
+00:48:12,970 --> 00:48:16,170
+Accommodation, basically where is your eye focusing,
+
+659
+00:48:16,990 --> 00:48:20,170
+convergence, what is the angle of your eye. All these kind of
+
+660
+00:48:20,190 --> 00:48:24,157
+things are basically contributing to our understanding of depth. And then
+
+661
+00:48:24,657 --> 00:48:28,232
+in addition, these kind of depth cues are actually working differently depending
+
+662
+00:48:28,732 --> 00:48:32,040
+on how far away are certain objects in the scene.
+
+663
+00:48:32,540 --> 00:48:36,570
+And depending on this, they will basically contribute more or less to your depth understanding.
+
+664
+00:48:37,020 --> 00:48:39,662
+So what you can see here is that actually like, you know, just having a
+
+665
+00:48:40,162 --> 00:48:43,960
+2-dimensional screen screen is often not enough in terms of giving
+
+666
+00:48:44,010 --> 00:48:48,101
+us enough depth understanding. So pictorial
+
+667
+00:48:48,601 --> 00:48:51,120
+depth cues, the ones that are just coming from like a 2-dimensional image,
+
+668
+00:48:51,990 --> 00:48:55,360
+occlusion, you know, what is in front of something,
+
+669
+00:48:55,750 --> 00:48:59,250
+what object occludes another one, gives us information about the
+
+670
+00:48:59,750 --> 00:49:03,200
+order of things. Perspective changes, especially this kind of projective
+
+671
+00:49:03,220 --> 00:49:06,904
+size, and it makes parallel lines appear to
+
+672
+00:49:07,404 --> 00:49:10,725
+converge. Which is something that we discussed before, and shading,
+
+673
+00:49:11,225 --> 00:49:13,940
+shadow, and texture, also something that is quite important for us,
+
+674
+00:49:14,490 --> 00:49:17,620
+as we have seen in this image before.
+
+675
+00:49:18,150 --> 00:49:22,391
+So we are able to show exactly this in a 2-dimensional
+
+676
+00:49:22,891 --> 00:49:26,310
+rendering. But then these kind of additional things like
+
+677
+00:49:26,330 --> 00:49:29,540
+binocular disparity, they actually now come
+
+678
+00:49:30,040 --> 00:49:34,312
+from rendering different content for each eye. So we basically
+
+679
+00:49:34,812 --> 00:49:38,434
+show the same scene but at different from
+
+680
+00:49:38,934 --> 00:49:42,200
+different perspectives. So slightly different perspectives for the left and the right eye.
+
+681
+00:49:42,870 --> 00:49:46,627
+And the disparity is basically this kind of difference between the 2 eyes.
+
+682
+00:49:47,127 --> 00:49:49,920
+So like, you know, what— how much are the eyes away from each other?
+
+683
+00:49:50,370 --> 00:49:53,498
+So don't get sick, but I will just show you like a little, you know,
+
+684
+00:49:53,510 --> 00:49:57,546
+animation here about like the disparity. So what you can see here is basically like
+
+685
+00:49:58,046 --> 00:50:01,360
+the rendering of the left and the right eye, and you basically see how this,
+
+686
+00:50:01,860 --> 00:50:05,350
+like, you know, slightly shifts. You can also like, you know, simulate this
+
+687
+00:50:05,390 --> 00:50:08,528
+by just like, you know, putting like a finger in front of you and closing
+
+688
+00:50:09,028 --> 00:50:12,119
+the left and the right eye. This is basically what we talk about when we're
+
+689
+00:50:12,619 --> 00:50:16,980
+talking about binocular disparity. Motion parallax.
+
+690
+00:50:17,350 --> 00:50:20,090
+Once you are moving, you know, through a scene,
+
+691
+00:50:20,600 --> 00:50:24,660
+objects that are closer to you will move
+
+692
+00:50:25,080 --> 00:50:28,660
+much faster compared to things that are further in the back.
+
+693
+00:50:29,310 --> 00:50:33,320
+So we can see this in an example here. The sky And
+
+694
+00:50:33,820 --> 00:50:37,107
+the clouds are moving way slower. And then we
+
+695
+00:50:37,607 --> 00:50:40,880
+have like, you know, these kind of whatever it is, like little mountains
+
+696
+00:50:41,270 --> 00:50:44,954
+moving a bit faster. And then like our trees and scrubs in
+
+697
+00:50:45,454 --> 00:50:49,040
+the front are moving quite fast. So that's basically what we call the motion parallax.
+
+698
+00:50:49,590 --> 00:50:52,960
+And when you're using, for instance, head tracking
+
+699
+00:50:53,140 --> 00:50:55,530
+like in a VR headset or also with like, you know,
+
+700
+00:50:56,270 --> 00:50:59,650
+certain display setups where you are tracking the movement of
+
+701
+00:50:59,800 --> 00:51:03,154
+the head, Here you can actually simulate this. You can
+
+702
+00:51:03,654 --> 00:51:06,660
+also use a mouse or controller where you move a virtual camera.
+
+703
+00:51:06,762 --> 00:51:10,000
+Also here you can actually simulate these
+
+704
+00:51:10,020 --> 00:51:14,527
+kind of effects. You could also use
+
+705
+00:51:14,620 --> 00:51:17,150
+object manipulation where you move an object around.
+
+706
+00:51:17,290 --> 00:51:21,083
+And also there you will actually be able to create depth cues
+
+707
+00:51:21,140 --> 00:51:24,963
+for motion. So the question is now
+
+708
+00:51:25,463 --> 00:51:28,780
+a bit which of these kind of depth cues can
+
+709
+00:51:29,020 --> 00:51:31,410
+certain types of displays now provide?
+
+710
+00:51:32,696 --> 00:51:36,570
+I already mentioned like a 2D image is basically limited to these kind of pictorial
+
+711
+00:51:36,580 --> 00:51:40,227
+cues such as occlusion and perspective, maybe some
+
+712
+00:51:40,727 --> 00:51:44,291
+shadows. But then if we are moving a bit further into like a 3D
+
+713
+00:51:44,791 --> 00:51:48,660
+desktop viewer where we can like, you know, maybe change the position,
+
+714
+00:51:49,270 --> 00:51:53,220
+we can for instance create a motion parallax when you move the virtual
+
+715
+00:51:53,330 --> 00:51:56,773
+camera An example is
+
+716
+00:51:57,273 --> 00:52:01,080
+here from my old workplace. Here we had like a 3D visualisation of
+
+717
+00:52:01,630 --> 00:52:05,246
+actually the rebuild of Christchurch, which was a town in New Zealand which was
+
+718
+00:52:05,746 --> 00:52:09,420
+heavily affected by earthquake. And we had like a 3D viewer where we just
+
+719
+00:52:09,480 --> 00:52:13,080
+tried to visualise like, you know, how the city was looking before and
+
+720
+00:52:13,580 --> 00:52:16,624
+after. And as you can see here, we get this kind of motion parallax by
+
+721
+00:52:17,124 --> 00:52:19,916
+actually just moving the virtual camera around in the scene.
+
+722
+00:52:23,310 --> 00:52:26,689
+You can also use something which is called fish-tank VR. And you can
+
+723
+00:52:27,189 --> 00:52:30,660
+hopefully see this in this example here. So here we just have a
+
+724
+00:52:30,740 --> 00:52:34,670
+mobile phone, but you can also show this on a normal screen where
+
+725
+00:52:35,170 --> 00:52:38,458
+you create the impression of a 3-dimensional structure by
+
+726
+00:52:38,958 --> 00:52:42,522
+actually tracking the user or the head movement of
+
+727
+00:52:42,560 --> 00:52:46,463
+the user that is watching this. So by basically doing this, you are able to
+
+728
+00:52:46,963 --> 00:52:51,100
+then visualise a certain perspective in creating this kind of motion parallax.
+
+729
+00:52:52,180 --> 00:52:56,185
+Other objects are you could use like head-tracked stereo headsets. So basically
+
+730
+00:52:56,685 --> 00:53:00,740
+like a VR headset. Also here you can basically simulate
+
+731
+00:53:01,380 --> 00:53:05,119
+binocular disparity and motion parallax. Or you could even have like
+
+732
+00:53:05,619 --> 00:53:09,466
+a variable-focus headset where you also then accommodate for accommodation.
+
+733
+00:53:09,966 --> 00:53:13,978
+So really looking into how can we replicate the accommodation
+
+734
+00:53:14,478 --> 00:53:16,230
+effect in a VR rendering.
+
+735
+00:53:18,870 --> 00:53:22,404
+The main advantage now with the stereo VR
+
+736
+00:53:22,904 --> 00:53:26,420
+headsets is that we are supplying actually separate images per
+
+737
+00:53:26,920 --> 00:53:29,870
+eye. So we have like a left and a right eye,
+
+738
+00:53:30,370 --> 00:53:33,980
+which basically gives us this disparity. And then the head tracking is actually
+
+739
+00:53:34,480 --> 00:53:37,170
+updating where is the user looking.
+
+740
+00:53:37,970 --> 00:53:41,900
+Often they are limited to these kind of standard fixed-focus
+
+741
+00:53:42,400 --> 00:53:46,010
+optics. Optics, which means that you have only like a fixed
+
+742
+00:53:46,690 --> 00:53:49,830
+or constrained accommodation. Like, you know, you don't really move this
+
+743
+00:53:49,910 --> 00:53:51,580
+kind of focus area around.
+
+744
+00:53:53,450 --> 00:53:56,790
+Other options are these kind of like, you know, stereo CAVEs that you have like
+
+745
+00:53:57,290 --> 00:54:01,309
+a massive room filled with different screens or
+
+746
+00:54:01,809 --> 00:54:05,060
+display walls and tiled displays, which is a bit what we can see up
+
+747
+00:54:05,230 --> 00:54:09,394
+here. Very like the visualization, the 3D visualization is around
+
+748
+00:54:09,894 --> 00:54:13,240
+a user. And then the
+
+749
+00:54:13,920 --> 00:54:17,720
+next thing, or even going a bit more into
+
+750
+00:54:18,190 --> 00:54:22,496
+the future, are AR and also physical displays.
+
+751
+00:54:22,996 --> 00:54:26,500
+So here we are actually adding additional graphics to
+
+752
+00:54:27,000 --> 00:54:30,990
+either a camera capture of the real world
+
+753
+00:54:31,007 --> 00:54:34,503
+or even having an optical-see-through where you see the
+
+754
+00:54:35,003 --> 00:54:38,330
+real world and then the display is only showing some additional graphics on top
+
+755
+00:54:38,350 --> 00:54:42,080
+of this. Here it's often quite important that you
+
+756
+00:54:42,210 --> 00:54:45,870
+find like a, you know, really accurate registration between the real world
+
+757
+00:54:46,370 --> 00:54:49,560
+and the content that you want to display, because otherwise the content or
+
+758
+00:54:50,060 --> 00:54:54,120
+your visualization wouldn't really match the scene. I'm using like, you know, my very
+
+759
+00:54:54,620 --> 00:54:57,600
+horrible example here with the temperature visualization,
+
+760
+00:54:57,900 --> 00:55:01,492
+but now basically showing this on a street scene. And the idea is that
+
+761
+00:55:01,992 --> 00:55:05,110
+the user can actually explore my temperature readings
+
+762
+00:55:05,640 --> 00:55:09,663
+now with a heatmap, I think, just directly in
+
+763
+00:55:10,163 --> 00:55:13,423
+their real environment. But I hope, you know, you get the idea.
+
+764
+00:55:13,923 --> 00:55:17,618
+It's not the best visualization here, but we
+
+765
+00:55:18,118 --> 00:55:21,600
+basically try to embed the information directly into the field of view of the user.
+
+766
+00:55:22,300 --> 00:55:25,700
+Or even like, you know, one step further, you could actually use
+
+767
+00:55:26,200 --> 00:55:29,360
+something which is called physical visualization, where you give your
+
+768
+00:55:29,390 --> 00:55:33,566
+data a tangible form. So you could use something like For
+
+769
+00:55:34,066 --> 00:55:37,700
+instance, strings, like we can see here in the example on the bottom image,
+
+770
+00:55:38,200 --> 00:55:41,901
+where you try to create a physical representation
+
+771
+00:55:42,401 --> 00:55:45,639
+of your data so that the user can actually touch this
+
+772
+00:55:46,139 --> 00:55:47,070
+and really move around this.
+
+773
+00:55:51,260 --> 00:55:54,950
+So in this research, they actually used strings, but also
+
+774
+00:55:55,010 --> 00:55:58,960
+3D prints and different other materials to really make it tangible.
+
+775
+00:56:00,420 --> 00:56:04,530
+Which means you can move around and really explore this in more
+
+776
+00:56:04,550 --> 00:56:08,659
+detail. So if
+
+777
+00:56:09,159 --> 00:56:11,994
+we now want to bring this all together, like the depth cues that we talked
+
+778
+00:56:12,494 --> 00:56:15,596
+about before and then the different device types,
+
+779
+00:56:16,096 --> 00:56:19,725
+so we can actually end up with this kind of really complex metrics
+
+780
+00:56:19,740 --> 00:56:23,580
+that is in the Marriott chapter that was basically
+
+781
+00:56:23,620 --> 00:56:26,950
+one of the readings or the reading for this lecture.
+
+782
+00:56:27,260 --> 00:56:31,200
+So here you can basically see that all these kind of different devices
+
+783
+00:56:31,610 --> 00:56:34,960
+are supporting different depth cues and
+
+784
+00:56:35,110 --> 00:56:38,240
+basically help us to support the general
+
+785
+00:56:38,460 --> 00:56:42,320
+understanding of the 3D scene and the depth in our scene.
+
+786
+00:56:42,870 --> 00:56:45,772
+I just want to highlight here, because I don't want to go into like,
+
+787
+00:56:45,810 --> 00:56:49,640
+you know, all the details, but basically like, you know, the most simplest form was
+
+788
+00:56:50,140 --> 00:56:52,880
+our like, you know, 2D print or two-dimensional screen.
+
+789
+00:56:53,350 --> 00:56:56,170
+As we can see here, we have like all these kind of pictorial depth cues
+
+790
+00:56:56,290 --> 00:56:59,775
+cues that we talked about before, but you don't get any accommodation.
+
+791
+00:57:00,275 --> 00:57:03,551
+You don't get the convergence. You don't get the disparity, of course. Then once
+
+792
+00:57:04,051 --> 00:57:08,100
+you're moving into desktop VR, you get
+
+793
+00:57:08,110 --> 00:57:11,440
+some of these aspects like motion parallax or motion perspective.
+
+794
+00:57:12,630 --> 00:57:15,960
+And depending on if you're working with stereo displays or not,
+
+795
+00:57:16,630 --> 00:57:19,840
+you could also support disparity.
+
+796
+00:57:20,230 --> 00:57:23,606
+And then if we are moving into augmented reality, augmented reality,
+
+797
+00:57:24,106 --> 00:57:27,900
+for instance, here we are actually able to create this
+
+798
+00:57:28,400 --> 00:57:32,207
+kind of motion perspective. And if you have like a stereo AR
+
+799
+00:57:32,707 --> 00:57:35,950
+setup, you can actually render like different images per eye and
+
+800
+00:57:36,450 --> 00:57:38,670
+you are able to create this kind of disparity.
+
+801
+00:57:40,510 --> 00:57:44,562
+Okay. So with this, we basically can look
+
+802
+00:57:45,062 --> 00:57:49,150
+a bit into like what are the opportunities of now using the
+
+803
+00:57:49,650 --> 00:57:51,810
+different types of devices that we talked about before.
+
+804
+00:57:53,270 --> 00:57:57,002
+So, like, you know, what basically allows— like, what 3D
+
+805
+00:57:57,502 --> 00:58:01,490
+visualization allows us to do is now to use depth to show an
+
+806
+00:58:01,990 --> 00:58:05,537
+additional data dimension. And we talked about this before. We had a bit of discussion,
+
+807
+00:58:06,037 --> 00:58:09,410
+like, you know, when does it make sense and when does it not make sense?
+
+808
+00:58:10,640 --> 00:58:14,130
+But you can basically, like, you know, use it for encoding an abstract variable
+
+809
+00:58:14,360 --> 00:58:17,947
+with depth, or you basically could also, like, you know, use it
+
+810
+00:58:18,447 --> 00:58:22,230
+in terms of arranging 2D layers along and access.
+
+811
+00:58:23,180 --> 00:58:26,540
+Then we have the option for actually putting
+
+812
+00:58:26,740 --> 00:58:30,201
+the user inside the data. So for instance, using like curved
+
+813
+00:58:30,220 --> 00:58:34,057
+displays where you wrap a view around
+
+814
+00:58:34,557 --> 00:58:38,110
+the curved surface and basically allow the user to explore the data
+
+815
+00:58:38,610 --> 00:58:42,630
+like this. Then furthermore, you can also show abstract
+
+816
+00:58:42,740 --> 00:58:46,457
+data in its spatial context where you So for instance,
+
+817
+00:58:46,957 --> 00:58:50,922
+in the AR display example that I showed before, where you show, for instance,
+
+818
+00:58:51,422 --> 00:58:54,580
+the temperature readings directly on the street
+
+819
+00:58:54,620 --> 00:58:58,916
+or in a room in front of you. Also, you can actually
+
+820
+00:58:59,010 --> 00:59:03,011
+now use the 3D visualisation in terms of arranging multiple views
+
+821
+00:59:03,511 --> 00:59:07,200
+in a 3D space and then maybe arranging and linking different
+
+822
+00:59:07,430 --> 00:59:11,215
+views together and exploring it like this. And another
+
+823
+00:59:11,240 --> 00:59:15,213
+option or another opportunity that came out of the Marriott
+
+824
+00:59:15,713 --> 00:59:19,344
+work was basically supporting engagement. So like often people
+
+825
+00:59:19,360 --> 00:59:22,410
+are a bit more excited about having something in 3D.
+
+826
+00:59:23,250 --> 00:59:26,290
+So we, like, you know, we talked about this before,
+
+827
+00:59:26,790 --> 00:59:30,425
+like the depth as a data channel where we now use the 3rd spatial
+
+828
+00:59:30,460 --> 00:59:33,730
+axis for a variable. And this might be like, you know,
+
+829
+00:59:34,230 --> 00:59:37,730
+some kind of like, you know, time measurement or some kind of quantity.
+
+830
+00:59:38,150 --> 00:59:41,663
+Here, you know, the question is always, does it make sense? Does it really
+
+831
+00:59:41,680 --> 00:59:45,150
+add anything Or is it making things more complicated
+
+832
+00:59:45,270 --> 00:59:47,150
+once we're adding this kind of third dimension?
+
+833
+00:59:48,700 --> 00:59:52,470
+You can also use it in terms like network visualisations. So you maybe try to
+
+834
+00:59:52,970 --> 00:59:56,566
+link multiple layers of a network and you want to show some kind of relationships
+
+835
+00:59:56,600 --> 01:00:00,750
+between them. So the extra axis
+
+836
+01:00:01,060 --> 01:00:05,062
+can be useful at times when it
+
+837
+01:00:05,562 --> 01:00:08,766
+actually reveals additional information. But it's always something where you need
+
+838
+01:00:09,266 --> 01:00:12,880
+to be cautious when you want to use it. Then we have this
+
+839
+01:00:12,900 --> 01:00:17,850
+opportunity around having these kind of curved surrounding
+
+840
+01:00:17,990 --> 01:00:21,530
+views. An example could be that you have maybe like
+
+841
+01:00:22,120 --> 01:00:25,610
+a time slider which is representing 24 hours and you want to
+
+842
+01:00:26,640 --> 01:00:31,454
+surround the user completely with this information and creating basically a
+
+843
+01:00:31,510 --> 01:00:35,610
+closure to the gap that would actually come from like a simple 2D
+
+844
+01:00:36,160 --> 01:00:39,597
+representation of these kind of representations. It could also
+
+845
+01:00:40,097 --> 01:00:43,167
+be some kind of globe information, so everything, or like, you know, like some kind
+
+846
+01:00:43,667 --> 01:00:47,044
+of panoramic mapping. In this case, you really want to put like the user in
+
+847
+01:00:47,544 --> 01:00:51,266
+the center of the visualization, and the curved screen around
+
+848
+01:00:51,766 --> 01:00:55,403
+them would actually benefit in the sense that they actually could explore
+
+849
+01:00:55,903 --> 01:00:58,970
+this data without seeing the map seam, for instance.
+
+850
+01:01:00,620 --> 01:01:04,183
+So the difference to exocentric views is
+
+851
+01:01:04,683 --> 01:01:08,134
+that, you know, instead of looking at the data from the outside, you now can
+
+852
+01:01:08,634 --> 01:01:11,943
+actually use an egocentric view where you're standing inside the data and you just like,
+
+853
+01:01:12,443 --> 01:01:13,650
+you know, get surrounded by all of this.
+
+854
+01:01:15,540 --> 01:01:19,170
+And yeah, you can basically preserve these kind of neighborhoods.
+
+855
+01:01:19,970 --> 01:01:23,930
+And the important thing is that it can be quite challenging in terms of
+
+856
+01:01:23,940 --> 01:01:26,730
+like looking into what is visible. You know,
+
+857
+01:01:26,760 --> 01:01:30,264
+maybe interesting data is behind you. So the question here
+
+858
+01:01:30,764 --> 01:01:34,290
+often is how can we point the user to the right position.
+
+859
+01:01:35,550 --> 01:01:39,560
+Then the third opportunity was kind of the idea of now spatially
+
+860
+01:01:40,060 --> 01:01:43,512
+embedding data. And that's basically something that we can now do with 3D
+
+861
+01:01:44,012 --> 01:01:47,754
+visualisation. So for instance, coming back to my example of
+
+862
+01:01:48,254 --> 01:01:52,450
+the temperature, now we can think about, you know, having a building and,
+
+863
+01:01:52,950 --> 01:01:56,497
+you know, we have these kind of sensor readings that are relating to certain positions
+
+864
+01:01:56,500 --> 01:01:58,520
+in my in my room.
+
+865
+01:01:59,780 --> 01:02:03,040
+And we can now use this in terms of putting the
+
+866
+01:02:03,540 --> 01:02:06,810
+sensor reading directly to where it was capturing the data. Or you
+
+867
+01:02:07,310 --> 01:02:11,126
+could, you know, use the height to visualise the measured
+
+868
+01:02:11,150 --> 01:02:15,067
+value, which might not be the best option in lots
+
+869
+01:02:15,567 --> 01:02:19,280
+of cases. But basically, like, the interesting thing is here that
+
+870
+01:02:19,380 --> 01:02:23,131
+we can have this kind of reference space which
+
+871
+01:02:23,631 --> 01:02:27,240
+is now connected to a certain attribute. And we can basically show these
+
+872
+01:02:27,270 --> 01:02:30,650
+kind of attributes directly where they are relevant.
+
+873
+01:02:31,200 --> 01:02:35,050
+This can be like a linked plan. It can be like a table or plot.
+
+874
+01:02:35,760 --> 01:02:39,690
+Or, you know, if you look into AR, augmented reality applications,
+
+875
+01:02:40,030 --> 01:02:44,278
+here you can basically anchor the data directly to
+
+876
+01:02:44,778 --> 01:02:48,691
+where it's, you know, having like a physical reference
+
+877
+01:02:49,191 --> 01:02:53,619
+in the real world. So these
+
+878
+01:02:53,630 --> 01:02:56,960
+kind of different options are nicely represented
+
+879
+01:02:56,980 --> 01:03:00,410
+in this kind of dimensionality space or reference space
+
+880
+01:03:01,240 --> 01:03:04,690
+by Dübel et al., which was then extended by the
+
+881
+01:03:05,330 --> 01:03:08,703
+Marriott work. And here you can basically see this kind of difference. Like we
+
+882
+01:03:09,203 --> 01:03:13,170
+have 2D references, we have 3D references,
+
+883
+01:03:13,360 --> 01:03:17,030
+and then we have our 2D attributes. And the 3D attributes.
+
+884
+01:03:17,460 --> 01:03:20,670
+And what we can basically see now here is that, you know,
+
+885
+01:03:21,170 --> 01:03:24,721
+like a 2D reference could be like a flat map or
+
+886
+01:03:25,221 --> 01:03:28,670
+like, you know, like a flat screen or a flat plan. And here
+
+887
+01:03:28,690 --> 01:03:31,935
+on the flat plan, you can, you know, put either like 2-dimensional
+
+888
+01:03:32,435 --> 01:03:36,400
+references, but you could actually also put like 3-dimensional attributes on
+
+889
+01:03:36,900 --> 01:03:41,030
+top of this kind of 2D reference, which would then basically
+
+890
+01:03:41,150 --> 01:03:45,343
+match with the dimension
+
+891
+01:03:45,843 --> 01:03:49,500
+here on the bottom on the left-hand side. On the other hand, on the
+
+892
+01:03:50,000 --> 01:03:54,140
+right-hand side, we have this kind of 3D reference. And now we basically can,
+
+893
+01:03:54,640 --> 01:03:57,780
+you know, talk about like terrain data, or it could be like, you know,
+
+894
+01:03:58,280 --> 01:04:01,354
+an actual room in front of you. It could be a globe, all these kind
+
+895
+01:04:01,854 --> 01:04:05,400
+of different things. And you can still work with 2-dimensional
+
+896
+01:04:05,900 --> 01:04:10,245
+data or 2-dimensional attributes and put them basically on your terrain
+
+897
+01:04:10,745 --> 01:04:14,591
+data, you could show some kind of like, you know, like marks on
+
+898
+01:04:15,091 --> 01:04:18,492
+there. And the other option is that
+
+899
+01:04:18,510 --> 01:04:22,630
+you're actually working with 3D attributes where you put like 3-dimensional attributes
+
+900
+01:04:22,930 --> 01:04:26,220
+on your 3-dimensional reference. And this basically brings us
+
+901
+01:04:26,250 --> 01:04:30,294
+to this kind of last dimension down here where
+
+902
+01:04:30,794 --> 01:04:33,668
+we could then basically like, you know, show some kind of spatial data that is
+
+903
+01:04:33,710 --> 01:04:37,270
+directly embedded on top of our terrain,
+
+904
+01:04:37,770 --> 01:04:39,430
+for instance, or on top of a globe.
+
+905
+01:04:44,220 --> 01:04:47,310
+Then we had this kind of option about, like, yeah, basically now
+
+906
+01:04:47,810 --> 01:04:51,535
+having multiple views in a 3D workspace.
+
+907
+01:04:52,035 --> 01:04:55,670
+So this could now mean that you have, for instance, like, you know, flat charts.
+
+908
+01:04:55,980 --> 01:04:59,207
+You have them maybe placed around the viewer or on a wall.
+
+909
+01:04:59,707 --> 01:05:03,470
+But now with your 3D visualisation, you can actually connect multiple
+
+910
+01:05:03,970 --> 01:05:07,616
+of them at the same time and you can use techniques that you know
+
+911
+01:05:08,116 --> 01:05:12,580
+already from 2D visualisations to use highlighting
+
+912
+01:05:12,730 --> 01:05:16,220
+such as brushing. And you
+
+913
+01:05:16,240 --> 01:05:20,660
+can basically have these kind of visible connectors to visualise relationships
+
+914
+01:05:21,160 --> 01:05:24,767
+between different views
+
+915
+01:05:25,267 --> 01:05:29,020
+of the data. Also here, one of the challenges would be how
+
+916
+01:05:29,520 --> 01:05:33,220
+can we make sure that the user is actually able to find
+
+917
+01:05:33,980 --> 01:05:37,213
+a chart which is maybe behind them? So, like, you know, how do we make
+
+918
+01:05:37,713 --> 01:05:41,163
+sure that we maybe point them into the right direction to really explore the data
+
+919
+01:05:41,663 --> 01:05:44,711
+in a meaningful way? And then this kind
+
+920
+01:05:45,211 --> 01:05:48,803
+of idea around, like, you know, engagement. So what is the preference
+
+921
+01:05:49,303 --> 01:05:53,070
+of users? So what do they prefer to use? But also
+
+922
+01:05:53,490 --> 01:05:56,949
+how, you know, accurate or how quickly can they
+
+923
+01:05:57,449 --> 01:06:02,110
+actually work with the data? And does the 3D visualization help them to
+
+924
+01:06:02,420 --> 01:06:05,490
+actually work efficiently here?
+
+925
+01:06:07,080 --> 01:06:10,335
+Are they just, you know, excited to use the 3D visualization,
+
+926
+01:06:10,835 --> 01:06:14,080
+or is this really something where they maybe remember more? Maybe they have, like,
+
+927
+01:06:14,100 --> 01:06:18,140
+you know, some kind of spatial mapping or spatial
+
+928
+01:06:18,370 --> 01:06:22,153
+memory here. So the question is really, like, you know, will it be
+
+929
+01:06:22,653 --> 01:06:25,260
+helpful for them, maybe also in terms of collaboration?
+
+930
+01:06:28,621 --> 01:06:32,190
+So I have like a little exercise for you guys. And this
+
+931
+01:06:32,210 --> 01:06:35,540
+will again, like, you know, use my little temperature example.
+
+932
+01:06:35,940 --> 01:06:39,690
+So maybe let's say that you are now—
+
+933
+01:06:40,190 --> 01:06:43,728
+maybe you're a building inspector for, I don't know, like a property
+
+934
+01:06:44,228 --> 01:06:47,910
+management. And you are supposed to investigate a cold
+
+935
+01:06:48,030 --> 01:06:50,830
+spot in a room. And the room maybe looks a bit like this.
+
+936
+01:06:52,420 --> 01:06:55,962
+What kind of data visualisation would be helpful
+
+937
+01:06:56,030 --> 01:06:59,550
+for you? And how would you like, you know, implement this? You want
+
+938
+01:07:00,050 --> 01:07:03,570
+to also compare like, you know, temperatures between different rooms
+
+939
+01:07:03,710 --> 01:07:07,304
+and what kind of design would actually
+
+940
+01:07:07,320 --> 01:07:10,050
+be helpful for you. So for this,
+
+941
+01:07:10,797 --> 01:07:14,054
+I would just like, you know, like use 2 minutes of your time, but maybe
+
+942
+01:07:14,554 --> 01:07:17,507
+like, you know, like take a neighbor and have a bit of a chat.
+
+943
+01:07:17,540 --> 01:07:20,015
+And then we just try to collect a couple of ideas like, you know,
+
+944
+01:07:20,370 --> 01:07:24,390
+what would be like a meaningful way in terms of visualization.
+
+945
+01:07:24,400 --> 01:07:27,330
+You can also say, I just want to use like 2D data.
+
+946
+01:07:27,780 --> 01:07:31,338
+That's totally fine. I will not be offended by this. But maybe think about,
+
+947
+01:07:31,838 --> 01:07:34,519
+like, you know, what are the options that we actually have? What would be meaningful
+
+948
+01:07:35,019 --> 01:07:39,270
+for you? Cool. And I will just have
+
+949
+01:07:39,770 --> 01:07:40,590
+a little timer.
+
+950
+01:09:32,090 --> 01:09:35,886
+Hey, I think I heard some people discussing temperatures
+
+951
+01:09:36,386 --> 01:09:39,559
+and some readings. So what are your ideas?
+
+952
+01:09:40,059 --> 01:09:43,232
+And again, like, you know, don't feel that you have to use 3D. You can
+
+953
+01:09:43,732 --> 01:09:46,089
+also use anything else. Any ideas?
+
+954
+01:09:47,079 --> 01:09:49,089
+You're very active. That's great.
+
+955
+01:10:20,370 --> 01:10:23,580
+So you basically get your 2D camera, like the infrared.
+
+956
+01:10:24,130 --> 01:10:27,454
+It would be like a heat map on top of the camera view or showing
+
+957
+01:10:27,954 --> 01:10:29,580
+like some kind of overlays there.
+
+958
+01:10:34,850 --> 01:10:38,127
+Yeah. So do you think this will be 3D or
+
+959
+01:10:38,627 --> 01:10:41,840
+some kind of embedded visualisation?
+
+960
+01:10:44,280 --> 01:10:44,830
+Yeah.
+
+961
+01:10:48,890 --> 01:10:52,253
+Yeah, yeah. I think somehow, I don't know, I would consider this to be somehow
+
+962
+01:10:52,753 --> 01:10:55,969
+like, you know, 3D in a sense that you are actually there and you're
+
+963
+01:10:56,469 --> 01:10:59,010
+moving around. So there will be some kind of motion parallax, I think.
+
+964
+01:11:00,940 --> 01:11:04,593
+Yeah, maybe no, like, you know, like disparities,
+
+965
+01:11:05,093 --> 01:11:08,090
+but I think it's like a good, yeah, good way of doing this. So exploring
+
+966
+01:11:08,590 --> 01:11:11,861
+the space with a 2D camera in a very active way. So you actually would
+
+967
+01:11:12,361 --> 01:11:16,850
+go there if I understand this correctly. Very cool. Any other ideas?
+
+968
+01:11:28,190 --> 01:11:31,885
+Okay, cool. So like your visualisation,
+
+969
+01:11:32,385 --> 01:11:35,986
+would it be like a, just like a volumetric dataset, or would it be something
+
+970
+01:11:36,486 --> 01:11:39,400
+which is more like an actual 3D model, for instance?
+
+971
+01:11:39,890 --> 01:11:41,660
+In slices? Okay, okay,
+
+972
+01:11:43,090 --> 01:11:46,791
+that's interesting. So you would basically like slice through the
+
+973
+01:11:47,291 --> 01:11:50,220
+temperature data, so to say. Okay, interesting. Yeah.
+
+974
+01:11:52,610 --> 01:11:55,350
+Yeah. Any other ideas?
+
+975
+01:11:57,250 --> 01:12:00,230
+Would anyone prefer like 2D visualisations for this?
+
+976
+01:12:01,450 --> 01:12:04,900
+Or maybe AR? Who would be interested in implementing
+
+977
+01:12:05,400 --> 01:12:06,180
+this in augmented reality?
+
+978
+01:12:08,770 --> 01:12:10,050
+I would be.
+
+979
+01:12:15,330 --> 01:12:18,111
+Yeah, and I mean, it could even like, you know, if you combine this,
+
+980
+01:12:18,611 --> 01:12:22,453
+you could actually directly map the data onto a 3D model with doing
+
+981
+01:12:22,953 --> 01:12:26,391
+some kind of like, you know, online 3D reconstructions. I think this
+
+982
+01:12:26,891 --> 01:12:29,990
+would be pretty cool. Oh yeah. Just to tag on
+
+983
+01:12:30,490 --> 01:12:33,680
+to the first answer about the heatmap, just want to draw
+
+984
+01:12:34,180 --> 01:12:37,606
+your attention again to this wireless signal map example that we had in one
+
+985
+01:12:38,106 --> 01:12:41,554
+of our visualisation critiques. Yeah. And you could
+
+986
+01:12:42,054 --> 01:12:44,260
+do the same thing here because it clearly says we are only interested in the
+
+987
+01:12:44,300 --> 01:12:47,989
+cold spots, right? So we could make everything that is warmer than something
+
+988
+01:12:48,489 --> 01:12:51,956
+also transparent. So that it does not occlude because
+
+989
+01:12:52,456 --> 01:12:54,667
+we don't want to see the warm spots. We were interested in the cold ones,
+
+990
+01:12:54,710 --> 01:12:57,800
+right? So you can employ these tricks and
+
+991
+01:12:58,190 --> 01:13:01,560
+everything you've learned throughout the semester for different,
+
+992
+01:13:01,870 --> 01:13:05,486
+I guess, scenarios also then to questions like this. Yeah. So when
+
+993
+01:13:05,986 --> 01:13:08,204
+you come to the exam and I ask you, okay, so how can you improve
+
+994
+01:13:08,240 --> 01:13:12,301
+this visualization? You have now seen a whole variety of different things
+
+995
+01:13:12,801 --> 01:13:17,397
+that you could do. Make use of those. Yeah. It's a, it's a you
+
+996
+01:13:17,897 --> 01:13:21,540
+have a broad range in your toolbox now that you can employ. So that—
+
+997
+01:13:21,650 --> 01:13:24,616
+and it's— I think it's a very important point because I think like lots of,
+
+998
+01:13:25,116 --> 01:13:28,393
+you know, visualization techniques that you already know, you can actually
+
+999
+01:13:28,893 --> 01:13:32,640
+like, you know, reuse them in 3D if you are, you know,
+
+1000
+01:13:32,650 --> 01:13:36,340
+careful about like, you know, these kind of aspects about occlusion and
+
+1001
+01:13:36,570 --> 01:13:39,963
+what we discussed before. But in theory, you can actually reuse quite
+
+1002
+01:13:40,463 --> 01:13:43,226
+a lot there. So in that case, it was actually a 3D visualization. That we
+
+1003
+01:13:43,726 --> 01:13:47,410
+analyzed. Yeah. Oh yeah. Yeah. But, but it was about
+
+1004
+01:13:47,560 --> 01:13:50,770
+signal strength and finding, finding out, I guess,
+
+1005
+01:13:50,880 --> 01:13:53,810
+spots that I guess were not covered well.
+
+1006
+01:13:54,920 --> 01:13:58,227
+And you couldn't see anything because they basically plotted the whole heat
+
+1007
+01:13:58,727 --> 01:14:01,200
+map and did. Yeah. But if you were only interested in the spots that,
+
+1008
+01:14:01,610 --> 01:14:04,610
+you know, had filtering them. Yeah, exactly. That would make a lot of sense.
+
+1009
+01:14:04,980 --> 01:14:08,410
+The FLIR cameras can't do that by themselves, but I guess if you took
+
+1010
+01:14:08,440 --> 01:14:11,980
+those images and fed them into some post-processing.
+
+1011
+01:14:12,430 --> 01:14:16,160
+That should certainly be possible. Yeah, I think also maybe like
+
+1012
+01:14:16,660 --> 01:14:20,569
+a lot of like, you know, computer vision methods could be quite useful for this,
+
+1013
+01:14:21,069 --> 01:14:24,630
+which like, you know, like doing image filtering and stuff like this, which is also
+
+1014
+01:14:25,130 --> 01:14:27,444
+something that we cover in the visual computing course, just to like, you know,
+
+1015
+01:14:27,610 --> 01:14:30,956
+put a bit of advertisement. The second question is more interesting: compare
+
+1016
+01:14:31,456 --> 01:14:35,230
+temperature trends across rooms. That's really a tough one. So are
+
+1017
+01:14:35,730 --> 01:14:36,960
+there any good solutions in the room for that one?
+
+1018
+01:14:45,320 --> 01:14:48,378
+This, this, this comparison, comparison on the,
+
+1019
+01:14:48,878 --> 01:14:52,370
+on the, on the slide there to compare temperature trends across rooms,
+
+1020
+01:14:52,870 --> 01:14:55,410
+right? So where it says that on the third one, maybe to find the room
+
+1021
+01:14:55,910 --> 01:14:58,690
+with the steepest drop. Yeah,
+
+1022
+01:15:00,040 --> 01:15:03,820
+I mean, maybe horizon graphs come to mind or something like this where
+
+1023
+01:15:04,320 --> 01:15:07,640
+you have a little line chart, so to speak, a little horizon
+
+1024
+01:15:08,140 --> 01:15:11,321
+graph for each room. But still, I find that it's
+
+1025
+01:15:11,821 --> 01:15:13,690
+a challenging setup. I don't have anything.
+
+1026
+01:15:51,940 --> 01:15:55,717
+But I'm already busy with navigating the 3D space.
+
+1027
+01:15:56,217 --> 01:15:58,715
+I don't want to navigate the time on top of that because then I'm completely
+
+1028
+01:15:59,215 --> 01:16:21,014
+overburdened, right? So something I
+
+1029
+01:16:21,030 --> 01:16:24,102
+know, I mean, I think a shadow, like, I mean, it has like a trace
+
+1030
+01:16:24,602 --> 01:16:27,624
+that, you know, it's like a ghost in the wall, right? You can kind of
+
+1031
+01:16:28,124 --> 01:16:31,355
+see, okay, this is what where the spot has been yesterday. This is where the
+
+1032
+01:16:31,855 --> 01:16:33,820
+spot has been the day before, and you can kind of see it move.
+
+1033
+01:16:34,320 --> 01:16:40,660
+I don't know what it's— yeah,
+
+1034
+01:16:42,400 --> 01:16:45,518
+something like that. I don't know. But did you have anything in mind? No,
+
+1035
+01:16:46,018 --> 01:16:49,130
+no, it's completely open. And I mean, like, so I'm like, you know, like an
+
+1036
+01:16:49,630 --> 01:16:51,601
+AR person. So I would like, you know, think about maybe like, you know,
+
+1037
+01:16:52,101 --> 01:16:54,370
+like some kind of view transition. So I would maybe like, you know, try to
+
+1038
+01:16:55,180 --> 01:16:58,370
+AR view, transition out into like an overview model,
+
+1039
+01:16:58,720 --> 01:17:03,103
+and then exploring how the
+
+1040
+01:17:03,120 --> 01:17:06,703
+temperature changes between the rooms from like a bird's-eye view.
+
+1041
+01:17:07,203 --> 01:17:10,829
+So I think those were the things that I had in mind. But again,
+
+1042
+01:17:10,840 --> 01:17:14,446
+there might be some— It could be. I mean, I was actually thinking of
+
+1043
+01:17:14,946 --> 01:17:18,477
+solving this more in the preprocessing to compute something like the first derivative
+
+1044
+01:17:18,977 --> 01:17:22,370
+or something like this to just kind of see, is it going upwards and how
+
+1045
+01:17:22,470 --> 01:17:26,112
+steeply and encoding that instead of just the
+
+1046
+01:17:26,612 --> 01:17:30,273
+temperature to— I don't know.
+
+1047
+01:17:30,773 --> 01:17:34,413
+I'm just— I think it's a very interesting question.
+
+1048
+01:17:34,913 --> 01:17:36,660
+We could do a TA session about that.
+
+1049
+01:17:42,840 --> 01:17:46,580
+That should be easy. That's— yeah, I think that's not a problem.
+
+1050
+01:17:47,130 --> 01:17:50,580
+But yeah, so I think there are lots of different things to maybe
+
+1051
+01:17:50,730 --> 01:17:54,320
+think about. And certainly having 3D
+
+1052
+01:17:54,370 --> 01:17:57,690
+can be something that could be helpful. But it could also be that you just
+
+1053
+01:17:58,190 --> 01:18:01,420
+use something in 2D or maybe a combination, like a hybrid approach where
+
+1054
+01:18:01,920 --> 01:18:04,320
+you switch between different things.
+
+1055
+01:18:06,230 --> 01:18:09,703
+I put an additional thing in here which was not in the Marriott chapter or
+
+1056
+01:18:10,203 --> 01:18:13,480
+not actually highlighted. It was a bit hidden in the text.
+
+1057
+01:18:14,040 --> 01:18:17,667
+Something that 3D also gives you is this kind of idea
+
+1058
+01:18:18,167 --> 01:18:21,806
+of collaboration. And this could be, like with our example of the temperature readings,
+
+1059
+01:18:21,850 --> 01:18:25,560
+maybe there's a second worker and you're discussing these kind of values on
+
+1060
+01:18:26,060 --> 01:18:30,678
+site with your fancy AR device. Or here they basically have users
+
+1061
+01:18:31,178 --> 01:18:34,640
+that are using VR glasses. And they are all together
+
+1062
+01:18:34,680 --> 01:18:37,900
+in an actual room and exploring the same
+
+1063
+01:18:38,400 --> 01:18:41,850
+data together and see virtual representations of each
+
+1064
+01:18:42,350 --> 01:18:45,980
+other. And this helps them to basically understand what are the colleagues then
+
+1065
+01:18:46,140 --> 01:18:50,060
+exploring. So I will just try to briefly show this video here.
+
+1066
+01:18:51,410 --> 01:18:54,980
+So that's work from Tim Dwyer's lab
+
+1067
+01:18:55,010 --> 01:18:58,350
+and Monash And as you can see here,
+
+1068
+01:18:58,660 --> 01:19:01,970
+the users with their VR glasses, they're just in a white room. There is no
+
+1069
+01:19:02,470 --> 01:19:06,224
+actual display around them. Then once they're switching
+
+1070
+01:19:06,724 --> 01:19:10,120
+on their VR headsets, they are actually in the same virtual space together
+
+1071
+01:19:10,460 --> 01:19:14,070
+and can now explore the same data together and discuss this data.
+
+1072
+01:19:14,570 --> 01:19:18,333
+So I think a really big advantage of having the
+
+1073
+01:19:18,833 --> 01:19:22,550
+data in 3D around you is that you can actually collaborate and talk
+
+1074
+01:19:22,710 --> 01:19:25,933
+to other people as well. And you are going through the
+
+1075
+01:19:26,433 --> 01:19:30,065
+data together. Again, like, you know, some of these kind of visualisations
+
+1076
+01:19:30,565 --> 01:19:34,450
+might not fulfil all the requirements that we— that you have
+
+1077
+01:19:34,600 --> 01:19:37,693
+discussed in this course. But they are certainly, like, you know,
+
+1078
+01:19:38,193 --> 01:19:41,623
+opening some interesting aspects here. Okay,
+
+1079
+01:19:42,123 --> 01:19:46,990
+so with this, I think we— I just want to touch briefly
+
+1080
+01:19:47,040 --> 01:19:50,717
+on a topic which is now extending this
+
+1081
+01:19:51,217 --> 01:19:54,730
+whole idea of 3D visualisation, but also immersive visualisation.
+
+1082
+01:19:55,440 --> 01:19:59,522
+Where we actually do a visualization that is situated.
+
+1083
+01:19:59,590 --> 01:20:03,147
+So the idea is that you are presenting the data where
+
+1084
+01:20:03,647 --> 01:20:07,659
+it actually belongs to
+
+1085
+01:20:08,159 --> 01:20:11,517
+the physical referent. And this term was introduced by Sean
+
+1086
+01:20:12,017 --> 01:20:17,370
+White and Feiner in 2009.
+
+1087
+01:20:17,920 --> 01:20:22,192
+And the idea is basically that you have data in
+
+1088
+01:20:22,692 --> 01:20:26,347
+the visualization that is related to its physical context. So an example could, for instance,
+
+1089
+01:20:26,847 --> 01:20:30,800
+here be you want to learn guitar playing, and the visualization is
+
+1090
+01:20:30,810 --> 01:20:34,600
+now, you know, showing instructions directly on top of the
+
+1091
+01:20:34,770 --> 01:20:38,600
+guitar to visualize and highlight which strings
+
+1092
+01:20:39,100 --> 01:20:41,278
+you have to pull and what, you know, is the next step.
+
+1093
+01:20:42,790 --> 01:20:46,284
+The visualization here is based on the relevance of the data to the
+
+1094
+01:20:46,784 --> 01:20:50,084
+physical context, so there's always like, you know, like a strong connection to So what
+
+1095
+01:20:50,584 --> 01:20:53,690
+is in front of the user? What is in their surroundings? And the display and
+
+1096
+01:20:53,740 --> 01:20:57,570
+the presentation of the visualization lie together in the physical
+
+1097
+01:20:57,740 --> 01:21:02,289
+context. This idea of situated visualisations
+
+1098
+01:21:02,789 --> 01:21:07,750
+was then also later on expanded or more detailed discussed
+
+1099
+01:21:07,880 --> 01:21:11,570
+by Willett et al. So they basically looked into these kind of different
+
+1100
+01:21:12,070 --> 01:21:15,830
+aspects here, like starting with non-situated visualization, where we basically
+
+1101
+01:21:15,910 --> 01:21:19,920
+you know, just have like a 2D traditional screen and we see our
+
+1102
+01:21:20,030 --> 01:21:23,231
+data being displayed there. The next step would be that
+
+1103
+01:21:23,240 --> 01:21:26,751
+you're actually going on site, similar to our temperature example.
+
+1104
+01:21:26,780 --> 01:21:30,212
+We are now going on site, we're going into the room, we're going into
+
+1105
+01:21:30,712 --> 01:21:34,080
+the building or here into the supermarket, and the data is visualised
+
+1106
+01:21:34,210 --> 01:21:37,645
+where it is relevant to the user. So you're not sitting somewhere
+
+1107
+01:21:38,145 --> 01:21:41,550
+else, but you're actually going to where the data is relevant.
+
+1108
+01:21:42,460 --> 01:21:46,002
+And then the next step would be that you're actually embedding
+
+1109
+01:21:46,502 --> 01:21:50,683
+your visualization. So this means now you're overlaying the data directly
+
+1110
+01:21:51,183 --> 01:21:55,630
+onto the physical world and highlight, for instance, certain aspects on a supermarket
+
+1111
+01:21:56,130 --> 01:21:59,546
+shelf. And then the last extreme
+
+1112
+01:22:00,046 --> 01:22:03,383
+case here is called the embedded physicalisation. And this would mean that
+
+1113
+01:22:03,400 --> 01:22:06,710
+you're actually changing the colour of the shelf. So you really change
+
+1114
+01:22:07,210 --> 01:22:11,519
+the actual physical environment of the user, which is somehow a bit connected
+
+1115
+01:22:12,019 --> 01:22:16,090
+to the physical data visualization that we discussed before.
+
+1116
+01:22:16,280 --> 01:22:19,366
+So you really have these kind of different options. And the main
+
+1117
+01:22:19,380 --> 01:22:23,204
+purpose here is that you are actually presenting the data where
+
+1118
+01:22:23,704 --> 01:22:27,044
+it is relevant to the user. An example for
+
+1119
+01:22:27,544 --> 01:22:31,050
+this could be, for instance, you want to visualise street pollution levels.
+
+1120
+01:22:31,060 --> 01:22:34,850
+So here the researchers were going with a little mobile
+
+1121
+01:22:35,350 --> 01:22:39,390
+device showing an AR view. And the
+
+1122
+01:22:39,890 --> 01:22:43,615
+pollution levels were basically visualised with different colour
+
+1123
+01:22:43,640 --> 01:22:46,430
+codings. Again, this is not colour deficiency,
+
+1124
+01:22:47,670 --> 01:22:51,249
+colour blindness robust, but it's basically like, you know, showing this kind
+
+1125
+01:22:51,749 --> 01:22:55,430
+of purpose of going somewhere and showing the data where it was actually captured directly
+
+1126
+01:22:55,640 --> 01:22:58,350
+on top of the real world of the user.
+
+1127
+01:23:00,260 --> 01:23:03,750
+Something from my own work is related to construction
+
+1128
+01:23:04,250 --> 01:23:08,030
+site monitoring. And here the idea was that you actually visualise
+
+1129
+01:23:08,260 --> 01:23:12,590
+the progress of a construction site with different visualisation techniques
+
+1130
+01:23:12,700 --> 01:23:16,299
+to basically document what was the status of a construction site
+
+1131
+01:23:16,370 --> 01:23:19,510
+and how were certain steps actually conducted.
+
+1132
+01:23:20,330 --> 01:23:23,339
+So you could use like, you know, some kind of colour codings here. All the
+
+1133
+01:23:23,839 --> 01:23:27,094
+data was captured with a drone. Yeah, basically doing
+
+1134
+01:23:27,594 --> 01:23:30,590
+like 3D reconstruction and then doing data processing on top of this.
+
+1135
+01:23:31,190 --> 01:23:34,830
+And later on using the input data for
+
+1136
+01:23:35,330 --> 01:23:39,680
+the visualization purposes. So for instance, here the example is showing what
+
+1137
+01:23:39,710 --> 01:23:43,430
+was the progress of this kind of data or of this kind of construction site
+
+1138
+01:23:43,450 --> 01:23:46,790
+over time. And you could basically scroll through the time
+
+1139
+01:23:47,340 --> 01:23:51,103
+while basically being directly on site to really
+
+1140
+01:23:51,603 --> 01:23:55,167
+show how it was progressing over time. So in this case,
+
+1141
+01:23:55,230 --> 01:23:58,264
+basically, the Visualisation
+
+1142
+01:23:58,764 --> 01:24:01,150
+allows us to bring together like the spatial location,
+
+1143
+01:24:01,780 --> 01:24:05,814
+time, and also like the, you know, current state which is observed
+
+1144
+01:24:06,314 --> 01:24:09,195
+on site. And you basically try to put like all of this together. So you
+
+1145
+01:24:09,695 --> 01:24:12,893
+have like the space, which would be like your buildings. Then you have like the
+
+1146
+01:24:13,393 --> 01:24:17,550
+time, which is basically you capture the building during different steps of your construction.
+
+1147
+01:24:17,930 --> 01:24:21,096
+And the context would be like your physical
+
+1148
+01:24:21,596 --> 01:24:23,950
+structure where the work is actually happening.
+
+1149
+01:24:26,300 --> 01:24:29,789
+Here you can then also, like, you know, use certain techniques
+
+1150
+01:24:30,289 --> 01:24:33,715
+that we know from data
+
+1151
+01:24:34,215 --> 01:24:37,437
+visualisation such as overview and detail, where you basically,
+
+1152
+01:24:37,937 --> 01:24:41,184
+like, you know, explore some kind of overview of the scene and then maybe you
+
+1153
+01:24:41,684 --> 01:24:45,302
+want to drill a bit further into what happened at a certain point in time
+
+1154
+01:24:45,802 --> 01:24:49,507
+where you really try to get, like, more precise data. And maybe, like, the highest
+
+1155
+01:24:49,550 --> 01:24:53,157
+level of detail would be that you can look at certain 3D
+
+1156
+01:24:53,657 --> 01:24:58,491
+reconstructions at different points in time to get really like a high level
+
+1157
+01:24:58,991 --> 01:25:02,545
+of detail to visualise maybe like a mistake
+
+1158
+01:25:03,045 --> 01:25:06,667
+that people were doing to maybe find like the responsible worker at
+
+1159
+01:25:06,690 --> 01:25:10,208
+this stage. And then the last example, which is the one
+
+1160
+01:25:10,708 --> 01:25:13,730
+that I want to conclude here, is also really going into the wild.
+
+1161
+01:25:14,230 --> 01:25:17,758
+So here, this was like one of my research projects. Still from New
+
+1162
+01:25:18,258 --> 01:25:22,070
+Zealand, where we actually used situated visualization for sports events.
+
+1163
+01:25:22,220 --> 01:25:25,785
+And the idea was that we wanted to bring basically like the data
+
+1164
+01:25:25,810 --> 01:25:29,910
+visualization directly to stadium spectators to
+
+1165
+01:25:30,700 --> 01:25:34,150
+do something similar that people are used from broadcasting,
+
+1166
+01:25:34,460 --> 01:25:38,150
+where we often get a lot of additional explanation and data
+
+1167
+01:25:38,570 --> 01:25:41,622
+being represented on broadcast cameras. But as soon as
+
+1168
+01:25:42,122 --> 01:25:45,748
+you are going into a sports stadium, you will only see like
+
+1169
+01:25:46,248 --> 01:25:48,717
+a live action. And there's like a bit of a disconnect between the data that
+
+1170
+01:25:49,217 --> 01:25:51,740
+is actually there because like player tracking data is available,
+
+1171
+01:25:52,370 --> 01:25:55,673
+statistics are available, but they are not really connected to
+
+1172
+01:25:56,173 --> 01:25:59,910
+what we are seeing on the field with our, you know, current sport
+
+1173
+01:25:59,940 --> 01:26:03,460
+event. I have to say this is rugby, which is maybe not too relevant for
+
+1174
+01:26:03,960 --> 01:26:07,108
+people here. So maybe just imagine this to be like, you know, soccer. I was
+
+1175
+01:26:07,190 --> 01:26:10,226
+working a lot with like, you know, rugby back then because it was in New
+
+1176
+01:26:10,726 --> 01:26:14,463
+Zealand. Even if they actually performed not that great last night in
+
+1177
+01:26:14,963 --> 01:26:18,280
+Wales. But yeah, I will not talk about this because maybe nobody's interested
+
+1178
+01:26:18,780 --> 01:26:22,368
+in this. But in order to build such
+
+1179
+01:26:22,868 --> 01:26:26,011
+a system, and I don't want to scare you away with this, but it's actually
+
+1180
+01:26:26,040 --> 01:26:29,712
+getting now a bit more complex because we really need to
+
+1181
+01:26:30,212 --> 01:26:34,161
+now integrate a lot of different data sources in terms of implementing our
+
+1182
+01:26:34,210 --> 01:26:37,450
+3D visualisation or situated visualisation. So we have
+
+1183
+01:26:37,470 --> 01:26:41,154
+to integrate player tracking. We have to integrate some kind
+
+1184
+01:26:41,654 --> 01:26:45,460
+of on-device tracking. Where is every user in the stadium
+
+1185
+01:26:45,960 --> 01:26:49,730
+looking at? What is the 3D shape of my sports event
+
+1186
+01:26:50,330 --> 01:26:54,129
+site? How is the data related to this? So what are the spatial
+
+1187
+01:26:54,629 --> 01:26:57,948
+mappings between those? So we really now move into
+
+1188
+01:26:58,448 --> 01:27:01,820
+a space where we have to connect lots of different data sources which make
+
+1189
+01:27:02,360 --> 01:27:04,670
+the idea of situated visualisations,
+
+1190
+01:27:05,460 --> 01:27:08,920
+yeah, sometimes a bit challenging, in particular if you're going outside into
+
+1191
+01:27:09,420 --> 01:27:12,967
+the wild. So, but also for this, you can basically
+
+1192
+01:27:13,467 --> 01:27:17,675
+think about different types of visualisations. So you could basically,
+
+1193
+01:27:18,175 --> 01:27:22,030
+like, you know, take something which is more coming from traditional broadcasting,
+
+1194
+01:27:22,610 --> 01:27:26,161
+just showing, like, you know, like bar charts and so on. Or what
+
+1195
+01:27:26,170 --> 01:27:30,295
+you could do is you could actually directly embed the visualisations
+
+1196
+01:27:30,795 --> 01:27:34,109
+on site. So for instance, using the different sides of the teams to
+
+1197
+01:27:34,609 --> 01:27:37,440
+visualise certain ball possession, for instance,
+
+1198
+01:27:37,880 --> 01:27:41,110
+or the scoring. And you really make it connected
+
+1199
+01:27:41,130 --> 01:27:43,880
+to what happens on the field.
+
+1200
+01:27:44,440 --> 01:27:48,720
+So we have this kind of additional option of having object-referenced
+
+1201
+01:27:48,740 --> 01:27:50,410
+and world-referenced data here.
+
+1202
+01:27:51,630 --> 01:27:53,990
+So this is an example for this.
+
+1203
+01:27:54,830 --> 01:27:58,486
+And you can basically see how we have the players that are performing
+
+1204
+01:27:58,986 --> 01:28:02,850
+the activities on the field. And in addition, you basically see different
+
+1205
+01:28:03,750 --> 01:28:07,410
+data marks on the field and also bar charts.
+
+1206
+01:28:07,540 --> 01:28:10,600
+Again, this is not the best visualization from a point of view of a
+
+1207
+01:28:11,100 --> 01:28:14,050
+data science or data visualization person.
+
+1208
+01:28:14,600 --> 01:28:18,159
+I was mostly focusing on AR tracking for this and
+
+1209
+01:28:18,659 --> 01:28:22,292
+then integrating the data as well, which was very interesting for myself back
+
+1210
+01:28:22,340 --> 01:28:25,800
+then. But if you're interested in this and you see any potential for improving the
+
+1211
+01:28:26,300 --> 01:28:31,381
+visualization, please come and talk to me. We also offer some bachelor
+
+1212
+01:28:31,881 --> 01:28:35,403
+and master projects for this. So to conclude
+
+1213
+01:28:35,903 --> 01:28:39,130
+for this, we then ran different studies in the lab,
+
+1214
+01:28:39,440 --> 01:28:43,042
+but also really going into different
+
+1215
+01:28:43,060 --> 01:28:47,450
+venues here. So for instance, having demonstrations
+
+1216
+01:28:48,080 --> 01:28:52,080
+at different conferences, but also very important, really going outside
+
+1217
+01:28:52,120 --> 01:28:55,920
+into the wild and exploring this with actual users in
+
+1218
+01:28:56,420 --> 01:29:00,187
+user studies to provide us feedback on how they are actually engaging
+
+1219
+01:29:00,687 --> 01:29:04,754
+with the data. And here we found, for instance, that there
+
+1220
+01:29:05,254 --> 01:29:08,436
+is certainly, you know, some benefit in terms of the, you know,
+
+1221
+01:29:08,936 --> 01:29:12,673
+overall game understanding. The overall fan experience
+
+1222
+01:29:13,173 --> 01:29:15,810
+is much better if you just, you know, go there. But if you want to
+
+1223
+01:29:16,310 --> 01:29:18,360
+understand a bit, like, you know, what's going on in terms of the data,
+
+1224
+01:29:18,720 --> 01:29:22,610
+and the sports data, then having an AR visualization
+
+1225
+01:29:22,940 --> 01:29:26,660
+on site can be beneficial. And with this,
+
+1226
+01:29:26,690 --> 01:29:30,541
+I would like to conclude. So the main question that I tried to answer
+
+1227
+01:29:31,041 --> 01:29:34,290
+today was a bit, you know, what does 3D actually add?
+
+1228
+01:29:34,700 --> 01:29:37,930
+And is it only about, you know, showing an additional
+
+1229
+01:29:38,430 --> 01:29:41,506
+variable? Or is it more about actually, you know,
+
+1230
+01:29:42,006 --> 01:29:46,713
+understanding spatial relationships to use, for instance, like a 3D view to
+
+1231
+01:29:46,750 --> 01:29:50,676
+put the data where it actually belongs to. And this
+
+1232
+01:29:50,690 --> 01:29:54,750
+could be anything like temperature, maybe construction
+
+1233
+01:29:55,250 --> 01:29:58,740
+site information where you really want to show what is the progress,
+
+1234
+01:29:58,850 --> 01:30:02,290
+or the example that I showed before where you can actually use
+
+1235
+01:30:02,510 --> 01:30:06,361
+augmented reality to let spectators see statistics
+
+1236
+01:30:06,380 --> 01:30:09,970
+and game-related data directly where the action is happening.
+
+1237
+01:30:10,580 --> 01:30:13,960
+So at the end, you need to ask yourself, Is the
+
+1238
+01:30:14,020 --> 01:30:18,790
+data visualisation in 3D really adding something to your application?
+
+1239
+01:30:19,100 --> 01:30:22,261
+And if this is the case, go for it. And if it's only
+
+1240
+01:30:22,761 --> 01:30:26,366
+about making it fancy, maybe stay away because actually we're
+
+1241
+01:30:26,866 --> 01:30:30,220
+adding quite a lot of challenges to your implementations.
+
+1242
+01:30:30,700 --> 01:30:33,000
+And with this, I'm concluding. And you have a question?
+
+1243
+01:30:39,660 --> 01:30:42,080
+That's the really cool thing with this. Yeah,
+
+1244
+01:30:43,690 --> 01:30:47,238
+yeah, no, that's definitely like a very big advantage. Like, you know,
+
+1245
+01:30:47,738 --> 01:30:51,340
+like with this kind of— in particular with the situated visualization, you can actually really
+
+1246
+01:30:51,840 --> 01:30:55,260
+go into the wild and, you know, show data where
+
+1247
+01:30:55,760 --> 01:30:59,520
+it's relevant. And this can be like, you know, lots of practical applications. We also
+
+1248
+01:31:00,020 --> 01:31:03,656
+work with like training applications, for instance, like, you know, where you try
+
+1249
+01:31:04,156 --> 01:31:07,986
+to learn like a new skill, for instance, maybe like karate or some
+
+1250
+01:31:08,486 --> 01:31:11,980
+sports skills. With situated visualisation, you can actually
+
+1251
+01:31:12,100 --> 01:31:15,300
+go into the gym or go to where the user is actually
+
+1252
+01:31:15,370 --> 01:31:19,190
+practising and show it directly as an overlay to their
+
+1253
+01:31:19,690 --> 01:31:22,640
+own body or in front of them. So it can be something that can be
+
+1254
+01:31:23,200 --> 01:31:26,810
+helpful for lots of practical and daily applications.
+
+1255
+01:31:29,100 --> 01:31:32,660
+Cool. Right. Thank you very much, Debbie.
+
+1256
+01:31:33,610 --> 01:31:34,820
+Thanks for coming.
+
+1257
+01:31:36,970 --> 01:31:40,494
+That's wonderful. There was a mistake that
+
+1258
+01:31:40,994 --> 01:31:42,820
+you made. I don't know,
+
+1259
+01:31:44,620 --> 01:31:47,830
+what's your name? Elias. Elias, you made a mistake.
+
+1260
+01:31:48,750 --> 01:31:52,626
+Yeah, you said time-space cube instead of space-time
+
+1261
+01:31:53,126 --> 01:31:56,170
+cube. And I think that's really interesting. I think there is a master thesis topic
+
+1262
+01:31:56,180 --> 01:31:59,729
+in that. No one has explored that of actually putting the time at the And
+
+1263
+01:32:00,229 --> 01:32:03,852
+then using space in the other direction. So if
+
+1264
+01:32:04,352 --> 01:32:07,032
+you or anyone else is interested in exploring this option, I think that could be
+
+1265
+01:32:07,532 --> 01:32:11,550
+really interesting to put a calendar view or spiral at the bottom
+
+1266
+01:32:11,770 --> 01:32:15,612
+and then just have like a path as kind of a
+
+1267
+01:32:16,112 --> 01:32:19,590
+spatial, I guess, progression in the
+
+1268
+01:32:19,640 --> 01:32:23,311
+third dimension. So very good for giving me this idea. Thank you so
+
+1269
+01:32:23,811 --> 01:32:27,650
+much. That was wonderful. Good. We take a
+
+1270
+01:32:27,900 --> 01:32:32,523
+break, 15 minutes until 17
+
+1271
+01:32:33,023 --> 01:32:36,582
+past 11, and then we look at the 2
+
+1272
+01:32:37,082 --> 01:32:38,350
+remaining examples.
+

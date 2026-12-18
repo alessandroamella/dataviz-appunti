@@ -1,0 +1,196 @@
+1
+00:00:00,790 --> 00:00:04,640
+We have 4 main areas: the heatmap itself,
+
+2
+00:00:05,700 --> 00:00:09,030
+searching tools and buttons, a little bit of information,
+
+3
+00:00:09,770 --> 00:00:11,930
+and more space for detailed view.
+
+4
+00:00:13,510 --> 00:00:17,490
+So what do we have in the heatmap? We have different
+
+5
+00:00:17,990 --> 00:00:20,320
+parties, we have total,
+
+6
+00:00:21,620 --> 00:00:25,384
+on the x-axis we have all the approvals
+
+7
+00:00:25,884 --> 00:00:29,320
+since all the proposals since 2007,
+
+8
+00:00:30,000 --> 00:00:34,100
+and we also have a timeline. What we have here is
+
+9
+00:00:34,150 --> 00:00:37,811
+the color scale and the rating. At the moment it's
+
+10
+00:00:38,311 --> 00:00:41,730
+approval rating, which you can select here. You can also select,
+
+11
+00:00:41,750 --> 00:00:44,610
+for example, not handed in at all,
+
+12
+00:00:45,720 --> 00:00:49,620
+so the heatmap then gets refreshed. And when we select
+
+13
+00:00:49,670 --> 00:00:53,520
+approval, this scale just means 0 nobody
+
+14
+00:00:54,020 --> 00:00:57,450
+voted for it, and one everybody voted for it.
+
+15
+00:00:58,220 --> 00:01:02,100
+And the approval rate is for each proposal,
+
+16
+00:01:03,360 --> 00:01:05,370
+for each party, and also in total.
+
+17
+00:01:07,840 --> 00:01:11,460
+At the left, you can also select different topics you want to filter on.
+
+18
+00:01:11,480 --> 00:01:13,770
+For example, you can select taxes,
+
+19
+00:01:14,920 --> 00:01:18,410
+then the heatmap gets refreshed and just the
+
+20
+00:01:18,750 --> 00:01:23,400
+proposals that have the topic taxes are
+
+21
+00:01:23,900 --> 00:01:27,880
+not great at. You can also use the zoom-in button
+
+22
+00:01:28,230 --> 00:01:31,921
+to refresh the heatmap to get it more compact. So you do— so you
+
+23
+00:01:32,000 --> 00:01:34,940
+just zoom in. You can also zoom out again.
+
+24
+00:01:36,280 --> 00:01:39,880
+And when you selected one main topic, you can go
+
+25
+00:01:40,380 --> 00:01:44,149
+in further and select another subtopic of the
+
+26
+00:01:44,649 --> 00:01:48,300
+main topic. And then the heatmap gets refreshed again.
+
+27
+00:01:49,940 --> 00:01:53,780
+You can also use the free search.
+
+28
+00:01:54,020 --> 00:01:58,153
+So for example, if you're searching for money— zoom
+
+29
+00:01:58,653 --> 00:02:02,660
+out again— every proposal with the topic money
+
+30
+00:02:02,830 --> 00:02:06,370
+will get selected or not grayed out, and the other ones also grayed
+
+31
+00:02:06,870 --> 00:02:10,330
+out. Let's search for
+
+32
+00:02:10,830 --> 00:02:14,180
+money again. Zoom in. So if you select now,
+
+33
+00:02:14,970 --> 00:02:19,500
+what happens is that the view will get centered down
+
+34
+00:02:20,000 --> 00:02:23,440
+here on the bar chart for further details. On the right you have the
+
+35
+00:02:23,940 --> 00:02:28,260
+whole topic, on the left you have the
+
+36
+00:02:28,320 --> 00:02:30,340
+total amount of seats for each party,
+
+37
+00:02:33,190 --> 00:02:36,530
+and also stacked all kinds of
+
+38
+00:02:36,980 --> 00:02:40,880
+voting behavior. So for example, yellow is approval
+
+39
+00:02:41,900 --> 00:02:45,105
+and purple is rejection. And if you hover
+
+40
+00:02:45,605 --> 00:02:46,810
+over, you can see the exact numbers.
+
+41
+00:02:48,970 --> 00:02:52,030
+Also, for example, if you selected
+
+42
+00:02:52,380 --> 00:02:55,726
+different topics and you want to
+
+43
+00:02:56,226 --> 00:02:59,840
+go back, you can also have a Clear View button so the
+
+44
+00:02:59,930 --> 00:03:02,590
+whole page gets refreshed. So it's a starting point.
+
+45
+00:03:04,050 --> 00:03:08,185
+And also you have further interaction
+
+46
+00:03:08,685 --> 00:03:12,253
+tools here in the graph. For example, you can also zoom in on
+
+47
+00:03:12,753 --> 00:03:16,740
+your own and also select on the timeline
+
+48
+00:03:17,670 --> 00:03:19,840
+which time frame you want to search in.
+
+49
+00:03:20,970 --> 00:03:23,040
+Yeah, that's our final tool.
+

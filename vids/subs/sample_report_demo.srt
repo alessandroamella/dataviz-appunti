@@ -1,0 +1,284 @@
+1
+00:00:00,690 --> 00:00:04,250
+Jimmy runs one ice cream truck around Aarhus University.
+
+2
+00:00:04,900 --> 00:00:09,090
+Every morning he decides where to park and what to load. Every Sunday
+
+3
+00:00:09,590 --> 00:00:13,244
+he orders, all from memory. We interviewed him and built
+
+4
+00:00:13,744 --> 00:00:16,710
+a dashboard for his phone around the moments when he decides.
+
+5
+00:00:17,170 --> 00:00:21,180
+A day with it: the morning, Sunday evening, and looking back.
+
+6
+00:00:22,830 --> 00:00:27,558
+7:30, the Today tab. The dashboard does not forecast.
+
+7
+00:00:28,058 --> 00:00:30,890
+It filters his own record to the days that looked like today.
+
+8
+00:00:31,260 --> 00:00:34,250
+Same weekday kind, exam status, rain,
+
+9
+00:00:34,400 --> 00:00:37,530
+temperature, and summarizes them in words.
+
+10
+00:00:38,180 --> 00:00:41,700
+Days like this have brought you 3,390 kroner,
+
+11
+00:00:42,030 --> 00:00:45,410
+best at Nobelparken, around 120 scoops
+
+12
+00:00:45,490 --> 00:00:49,410
+and 1,266 kroner in cash. Under it,
+
+13
+00:00:49,490 --> 00:00:53,600
+those days as a strip plot, one dot per day, position is revenue,
+
+14
+00:00:53,800 --> 00:00:57,810
+a row per spot, the red line the quoted average, the spread behind
+
+15
+00:00:58,310 --> 00:01:02,342
+the number. He taps a dot for that day. Right, the pack list.
+
+16
+00:01:02,842 --> 00:01:05,630
+Colored bars are what such days sold per flavor.
+
+17
+00:01:05,750 --> 00:01:09,930
+Gray bars what he counted in the freezer. A red outline means
+
+18
+00:01:09,980 --> 00:01:13,626
+short. Any past day works as
+
+19
+00:01:14,126 --> 00:01:17,792
+a check. Festuge Monday. The text rests on the 15
+
+20
+00:01:18,292 --> 00:01:21,707
+previous Festuge days. The dashed line is what he actually
+
+21
+00:01:22,207 --> 00:01:26,280
+took. Ny Munkegade: 6,159 kroner,
+
+22
+00:01:26,430 --> 00:01:30,660
+206 sales. Past the dots. A trend from his record,
+
+23
+00:01:30,720 --> 00:01:34,630
+not a prediction. Sunday evening.
+
+24
+00:01:34,830 --> 00:01:37,530
+He counts the freezer and types 11 numbers.
+
+25
+00:01:38,140 --> 00:01:41,385
+How long will it last? Per flavour. The coloured bar
+
+26
+00:01:41,885 --> 00:01:45,160
+is what he has. The dark tick what tomorrow usually sells.
+
+27
+00:01:45,330 --> 00:01:49,176
+The pale bar behind the next 7 days added up, all on
+
+28
+00:01:49,676 --> 00:01:53,730
+one scale. A bar that ends short of its pale bar runs out and turns
+
+29
+00:01:54,230 --> 00:01:57,704
+red. The gap, rounded up to tubs, is already written as
+
+30
+00:01:58,204 --> 00:02:01,080
+the WhatsApp order. He Taps copy and sends it.
+
+31
+00:02:01,660 --> 00:02:04,220
+Below, the week ahead, day by day.
+
+32
+00:02:06,000 --> 00:02:09,470
+Look back for a slow evening opens with an overview:
+
+33
+00:02:09,780 --> 00:02:13,236
+a calendar, one square per day, weeks as columns,
+
+34
+00:02:13,736 --> 00:02:18,037
+weekdays as rows. Colour is revenue on one orange-red
+
+35
+00:02:18,537 --> 00:02:22,340
+scale. Gaps are drawn, not hidden: grey closed season,
+
+36
+00:02:22,840 --> 00:02:26,360
+hatching a day he never exported, red hatching the tablet
+
+37
+00:02:26,410 --> 00:02:29,914
+crash, triangles event days, purple lines exam
+
+38
+00:02:30,414 --> 00:02:34,200
+weeks. All views share one filter: he drags across
+
+39
+00:02:34,700 --> 00:02:37,920
+a stretch of days— 61 days of early summer—
+
+40
+00:02:38,420 --> 00:02:42,220
+and the map, matrix, and bars recompute for just those.
+
+41
+00:02:43,970 --> 00:02:47,540
+Good day or just lucky? The scatterplot:
+
+42
+00:02:47,660 --> 00:02:51,210
+one dot per trading day, temperature across, revenue up,
+
+43
+00:02:51,270 --> 00:02:54,784
+colour for the kind of day— red event, blue rain,
+
+44
+00:02:55,284 --> 00:02:58,971
+purple exam, grey ordinary. He taps a legend entry
+
+45
+00:02:58,980 --> 00:03:02,510
+to hide the ordinary days. The pattern stands out.
+
+46
+00:03:02,830 --> 00:03:06,750
+The dashed line is his own rule— warmer is better— fitted
+
+47
+00:03:06,780 --> 00:03:10,810
+to the data. Dots far above it, the rule cannot explain.
+
+48
+00:03:11,230 --> 00:03:14,453
+He brushes the warm, high-revenue corner— 26
+
+49
+00:03:14,953 --> 00:03:19,190
+days, nearly all red event days. Linked brushing—
+
+50
+00:03:19,255 --> 00:03:22,170
+the map and matrix now show where those days were.
+
+51
+00:03:23,890 --> 00:03:26,840
+Where to park? Each spot is a ring.
+
+52
+00:03:27,017 --> 00:03:29,920
+Its area is the average take per day there,
+
+53
+00:03:30,160 --> 00:03:34,160
+the ring a donut of which flavours sold there. A spot keeps
+
+54
+00:03:34,660 --> 00:03:39,010
+its colour in every view. He taps the harbour, a weekend-only
+
+55
+00:03:39,080 --> 00:03:42,753
+pitch and his best per day. Every view focuses on
+
+56
+00:03:43,253 --> 00:03:46,154
+it, a second tap releases it. Beside it,
+
+57
+00:03:46,190 --> 00:03:48,720
+spot-by-weekday as a matrix.
+
+58
+00:03:49,140 --> 00:03:52,399
+Colour is the average take, the small number how often he
+
+59
+00:03:52,410 --> 00:03:56,040
+tried it. A tap on a weekday Filters everything.
+
+60
+00:03:56,420 --> 00:03:59,837
+And what a rainy, exam, event, or ordinary
+
+61
+00:03:59,860 --> 00:04:01,980
+day is worth at each spot.
+
+62
+00:04:03,620 --> 00:04:07,690
+Flavours. The till exported them in only 3 weeks.
+
+63
+00:04:08,070 --> 00:04:11,630
+3 small multiples on the same axis. 1 bar
+
+64
+00:04:11,640 --> 00:04:16,144
+per day, stacked by flavour in ice cream colours, the day's temperature
+
+65
+00:04:16,644 --> 00:04:20,470
+on top. Below, orders against sales, per flavour—
+
+66
+00:04:20,569 --> 00:04:24,320
+grey is its share of tubs in his written orders, coloured its
+
+67
+00:04:24,820 --> 00:04:28,260
+share of scoops sold. Vanilla, far more ordered than sold.
+
+68
+00:04:28,770 --> 00:04:32,555
+Last, coverage. One row per data source. Bars for
+
+69
+00:04:33,055 --> 00:04:36,500
+continuous records, ticks for single entries, hatching for the
+
+70
+00:04:37,000 --> 00:04:40,020
+outage. The tool is only as sure as those rows.
+
+71
+00:04:41,590 --> 00:04:43,910
+Jimmy's Scoop Sheet. Thanks for watching.
+

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Re-subtitle every recording in videos/ with AssemblyAI universal-3-5-pro,
+"""Re-subtitle every recording in videos/ with AssemblyAI assemblyai-stt-3-7,
 using the session's slide decks (../docs) as context.
 
 Pipeline, per recording (several in parallel):
@@ -37,16 +37,26 @@ DOCS = HERE.parent / "docs"
 
 COURSE_NAME = "Data Visualization (DataVis), Fall 2026, at Aarhus University, taught by Hans-Jörg Schulz"
 
-ASR_MODEL = "universal-3-5-pro"
+ASR_MODEL = "assemblyai-stt-3-7"
 ASR_PRICE_PER_HOUR = 0.21
 LLM_MODEL = "gpt-6-astra"
 LLM_PRICE_PER_M = {"input": 10.0, "output": 50.0}  # $ per 1M tokens, Standard tier
 KEYTERMS_MAX_WORDS = 900  # API cap is 1000 words, minus some headroom for tokenization
 
-# Critique recordings whose decks don't share the session prefix.
-CRIT_DECKS = {
+# Recordings whose decks don't share the session prefix.
+EXTRA_DECKS = {
     "lecture08_crit": ["viscrit07.pdf", "viscrit08.pdf"],
     "lecture09_crit": ["viscrit09.pdf", "viscrit10.pdf"],
+    "lecture10_crit": ["viscrit11.pdf", "viscrit12.pdf"],
+    "lecture11_crit": ["viscrit13.pdf", "viscrit14.pdf"],
+    "lecture12_crit": ["viscrit15.pdf", "viscrit16.pdf"],
+    # lecture14.pdf is the "Project Possibilities" deck; the lecture itself recaps 8-13.
+    "lecture14": ["chart_lexicon.pdf"] + [f"lecture{n:02}.pdf" for n in range(8, 14)],
+    "lecture14_projects": ["lecture14.pdf"],
+    "tasession06": ["blackhat.pdf"],
+    "tasession09": ["tasession09.pdf", "tasession09_board.pdf", "speedcrit1.pdf", "speedcrit2.pdf",
+                    "speedcrit3.pdf", "liefactor.pdf", "viscrit.pdf"],
+    "sample_report_demo": ["sample_report_jimmy.pdf"],
 }
 
 # Used on their own when a session has no deck, and appended to the LLM's list otherwise.
@@ -79,8 +89,8 @@ def load_env():
 def decks_for(name):
     """lecture04 -> lecture04.pdf; lecture04_crit -> lecture04_viscrit*.pdf;
     lecture05_crit_02 -> lesson05_viscrit*.pdf; tasession02 -> tasession02*.pdf."""
-    if name in CRIT_DECKS:
-        return [DOCS / f for f in CRIT_DECKS[name]]
+    if name in EXTRA_DECKS:
+        return [DOCS / f for f in EXTRA_DECKS[name]]
     m = re.match(r"(lecture|tasession)(\d+)", name)
     if not m:
         return []
@@ -226,7 +236,8 @@ def transcribe(name):
 
     ctx = asr_context(name)
     audio = extract_audio(name)
-    config = {"speech_models": [ASR_MODEL], "language_code": "en", "prompt": ctx["prompt"]}
+    config = {"speech_models": [ASR_MODEL], "language_code": "en", "prompt": ctx["prompt"],
+              "disfluencies": False}  # stt-3-7 keeps fillers and false starts by default
     if ctx["keyterms"]:
         config["keyterms_prompt"] = ctx["keyterms"]
     transcriber = aai.Transcriber(

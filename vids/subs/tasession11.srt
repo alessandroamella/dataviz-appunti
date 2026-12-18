@@ -1,0 +1,1808 @@
+1
+00:00:00,180 --> 00:00:03,830
+So the lie factor is a way for us to
+
+2
+00:00:04,340 --> 00:00:07,970
+quantify how bad
+
+3
+00:00:08,470 --> 00:00:12,270
+a visualization is. And the
+
+4
+00:00:12,770 --> 00:00:16,537
+lie factor here says the representation of numbers as
+
+5
+00:00:17,037 --> 00:00:21,150
+physically measured on the surface of the graphic itself should
+
+6
+00:00:21,650 --> 00:00:24,480
+be directly proportional to the quantities represented.
+
+7
+00:00:26,370 --> 00:00:30,690
+Lie factors below 0.95 or above 1.05
+
+8
+00:00:31,180 --> 00:00:34,379
+are signs of substantial distortion that cannot be
+
+9
+00:00:34,879 --> 00:00:37,880
+attributed to inaccuracies in the production of the chart.
+
+10
+00:00:38,590 --> 00:00:42,192
+So yes, the lie factor can be introduced also through
+
+11
+00:00:42,692 --> 00:00:46,150
+the printing process and other— yeah, the projector
+
+12
+00:00:46,670 --> 00:00:49,550
+not doing its job. But otherwise,
+
+13
+00:00:50,860 --> 00:00:54,300
+yeah, so we have a little bit of leeway. Of 0.05
+
+14
+00:00:54,890 --> 00:00:58,680
+around 1, which is the ideal lie factor.
+
+15
+00:00:59,180 --> 00:01:02,260
+So meaning there is no lie, yeah, it's directly proportional.
+
+16
+00:01:03,530 --> 00:01:07,620
+But everything above that or below that is,
+
+17
+00:01:09,540 --> 00:01:13,020
+is a mismatch, is a mapping mistake.
+
+18
+00:01:16,070 --> 00:01:20,420
+Here you can see one of the original examples
+
+19
+00:01:20,610 --> 00:01:24,500
+that Tufte put in his book to illustrate the lie factor.
+
+20
+00:01:25,030 --> 00:01:28,977
+And you see the lie factor here illustrated with perspective
+
+21
+00:01:29,477 --> 00:01:34,413
+distortion. So we have this 3D
+
+22
+00:01:34,913 --> 00:01:38,449
+road which also kind of doubles
+
+23
+00:01:38,949 --> 00:01:42,325
+as a bar graph in this chart from
+
+24
+00:01:42,825 --> 00:01:43,580
+the New York Times.
+
+25
+00:01:45,510 --> 00:01:49,810
+And What you do here is you just pick
+
+26
+00:01:50,140 --> 00:01:53,790
+2 data points in the chart.
+
+27
+00:01:55,240 --> 00:02:00,561
+So here they are,
+
+28
+00:02:01,800 --> 00:02:03,350
+I guess, what is this?
+
+29
+00:02:06,520 --> 00:02:09,890
+What are we looking for? 18 miles per gallon.
+
+30
+00:02:10,120 --> 00:02:13,686
+Yeah, here I have, I, I have basically So you get
+
+31
+00:02:14,186 --> 00:02:17,558
+0.6 inches. This is this part here,
+
+32
+00:02:18,058 --> 00:02:20,290
+right? So in 1973,
+
+33
+00:02:21,890 --> 00:02:25,289
+fuel efficiency was at 18 miles per gallon, and these
+
+34
+00:02:25,789 --> 00:02:28,980
+18 miles per gallon are shown as 0.6
+
+35
+00:02:29,480 --> 00:02:33,967
+inches. That's what it says here. And then down here in
+
+36
+00:02:34,467 --> 00:02:38,240
+1985, fuel efficiency of
+
+37
+00:02:38,540 --> 00:02:42,179
+27.5 miles per gallon are
+
+38
+00:02:42,679 --> 00:02:47,095
+illustrated with a width of 5.3 inches
+
+39
+00:02:47,595 --> 00:02:47,770
+instead.
+
+40
+00:02:50,850 --> 00:02:54,060
+So how do we, from these numbers,
+
+41
+00:02:54,700 --> 00:02:58,320
+compute the lie factor? So you see we have 2 numbers,
+
+42
+00:02:58,332 --> 00:03:02,921
+the numbers that are the actual data. So 18
+
+43
+00:03:03,421 --> 00:03:06,723
+miles per gallon and 27.5 miles per gallon, that's what we actually
+
+44
+00:03:07,223 --> 00:03:10,290
+want to show. That's what the graphics need to be proportional to.
+
+45
+00:03:10,730 --> 00:03:14,270
+And then we have the actual graphics, 0.6 inches and
+
+46
+00:03:14,770 --> 00:03:18,465
+5.3 inches. You can also use pixels, you can use whatever,
+
+47
+00:03:18,965 --> 00:03:22,560
+right? And if it's not length, there is an example coming up.
+
+48
+00:03:23,160 --> 00:03:26,799
+It might be area, for example, or it might be angle depending on
+
+49
+00:03:27,299 --> 00:03:30,650
+which channel it maps. You need to measure that channel.
+
+50
+00:03:32,440 --> 00:03:36,020
+So, and then we compute the graphical increase.
+
+51
+00:03:37,360 --> 00:03:43,383
+And that graphical increase is 0.6,
+
+52
+00:03:43,883 --> 00:03:47,730
+from 0.6 to 5.3. So that
+
+53
+00:03:48,230 --> 00:03:53,059
+is 5.3 inches
+
+54
+00:03:53,559 --> 00:03:57,480
+divided by 0.6 inches. So the inches
+
+55
+00:04:00,640 --> 00:04:04,440
+strike out anyway. And then you get to
+
+56
+00:04:09,810 --> 00:04:10,700
+883%.
+
+57
+00:04:13,490 --> 00:04:17,215
+What Tufte now says is we are only interested
+
+58
+00:04:17,715 --> 00:04:21,045
+in the increase, so we need to subtract
+
+59
+00:04:21,545 --> 00:04:23,890
+100% from that. That kind of,
+
+60
+00:04:25,330 --> 00:04:28,670
+is responsible for this. So this leads us to
+
+61
+00:04:30,730 --> 00:04:34,600
+783%. You can also do
+
+62
+00:04:35,100 --> 00:04:38,320
+it by actually looking at the increase.
+
+63
+00:04:38,820 --> 00:04:42,208
+So you take the actual graphical increase.
+
+64
+00:04:42,708 --> 00:04:46,660
+So the increase from 0.6 to 5.3 is 4.7,
+
+65
+00:04:48,270 --> 00:04:52,850
+and then you just compute 4.7 inches
+
+66
+00:04:53,310 --> 00:04:57,190
+divided by 0.6 inches, and And then you land directly
+
+67
+00:04:57,520 --> 00:05:01,308
+at 783%. I prefer
+
+68
+00:05:01,808 --> 00:05:05,821
+this way because I usually find it easier to just subtract 100 than
+
+69
+00:05:06,321 --> 00:05:09,461
+to kind of subtract these numbers from each other, in particular if they are more
+
+70
+00:05:09,961 --> 00:05:13,420
+complicated than these simple ones. Yeah, but the— how
+
+71
+00:05:13,920 --> 00:05:16,810
+you kind of skin the cat is completely up to you.
+
+72
+00:05:17,690 --> 00:05:21,300
+So we have a graphical increase of
+
+73
+00:05:21,970 --> 00:05:25,300
+783%. Now about the data
+
+74
+00:05:25,800 --> 00:05:29,910
+increase. So the data increase is from 18 miles per gallon
+
+75
+00:05:30,180 --> 00:05:34,910
+to 27.5. So we have 27.5 miles
+
+76
+00:05:35,410 --> 00:05:39,470
+per gallon and 18 miles
+
+77
+00:05:39,970 --> 00:05:43,080
+per gallon. Again, these cross out,
+
+78
+00:05:43,560 --> 00:05:48,060
+and this leaves us with—
+
+79
+00:05:48,560 --> 00:05:49,480
+what do I have here?
+
+80
+00:05:53,600 --> 00:05:54,490
+153%.
+
+81
+00:05:58,080 --> 00:06:00,740
+And if we subtract the 100% again,
+
+82
+00:06:01,040 --> 00:06:04,110
+this gives us 53%. Yeah,
+
+83
+00:06:05,630 --> 00:06:09,540
+so 18 miles per gallon would be a— would be
+
+84
+00:06:10,040 --> 00:06:12,970
+100%, and comes to the top.
+
+85
+00:06:14,080 --> 00:06:17,986
+So, and what you do then is you just set these 2 numbers in relation
+
+86
+00:06:18,486 --> 00:06:22,160
+to each other. So you divide the graphical increase,
+
+87
+00:06:22,480 --> 00:06:25,920
+which was 7.83%,
+
+88
+00:06:27,250 --> 00:06:29,840
+by 53%.
+
+89
+00:06:31,640 --> 00:06:36,320
+The percentages cross out and you get
+
+90
+00:06:37,430 --> 00:06:41,510
+14.77 as the lie factor
+
+91
+00:06:42,000 --> 00:06:44,160
+for this particular mapping.
+
+92
+00:06:46,000 --> 00:06:49,779
+This is way beyond our grace interval
+
+93
+00:06:50,279 --> 00:06:53,900
+of 0.95 to 1.05,
+
+94
+00:06:55,780 --> 00:07:00,090
+and that the number is much larger than 1 means
+
+95
+00:07:00,340 --> 00:07:04,270
+that of course the change in the data
+
+96
+00:07:04,390 --> 00:07:08,338
+is overemphasized. So the graphical
+
+97
+00:07:08,838 --> 00:07:10,740
+change is much larger than it should be.
+
+98
+00:07:12,620 --> 00:07:16,200
+If we got a lie factor that is below 1,
+
+99
+00:07:16,770 --> 00:07:19,969
+say 0.2 or something like this, this would mean
+
+100
+00:07:20,469 --> 00:07:23,490
+that the change in data is underemphasized.
+
+101
+00:07:24,270 --> 00:07:28,164
+Yeah, so it is shown as much smaller than
+
+102
+00:07:28,664 --> 00:07:30,310
+it should be according to the data.
+
+103
+00:07:32,840 --> 00:07:36,478
+Good, we're going to practice this. So any questions up to this point?
+
+104
+00:07:36,978 --> 00:07:40,382
+This is, this is already all there is to it. It's like high school
+
+105
+00:07:40,882 --> 00:07:44,470
+math, if at all. Yeah, we just
+
+106
+00:07:44,970 --> 00:07:48,790
+have to remember graphical increase over data increase. That's,
+
+107
+00:07:48,910 --> 00:07:51,750
+that's the big thing to compute. Yeah.
+
+108
+00:07:59,650 --> 00:08:03,210
+Well, hopefully you don't have a lie factor in your own data visualization.
+
+109
+00:08:03,300 --> 00:08:06,943
+So the examples you're going to see are just the ones, you know,
+
+110
+00:08:07,443 --> 00:08:10,530
+the, the really crazy ones that usually— yeah.
+
+111
+00:08:11,660 --> 00:08:15,630
+And of course, you will get a lie factor if you do something
+
+112
+00:08:15,730 --> 00:08:18,863
+3D, for example. Yeah, that's just perspective distortion
+
+113
+00:08:19,363 --> 00:08:22,230
+is built into 3D. There's nothing you can do about this.
+
+114
+00:08:22,520 --> 00:08:26,291
+Yeah. And there are also some mistakes that
+
+115
+00:08:26,310 --> 00:08:29,667
+you cannot capture with the lie factor. We're going to get to that
+
+116
+00:08:30,167 --> 00:08:33,513
+in a moment, but I think it's
+
+117
+00:08:34,013 --> 00:08:37,564
+more important to run your own visualization through the color blindness simulator
+
+118
+00:08:38,064 --> 00:08:41,362
+than to compute the lie factor. You only compute the lie factor if
+
+119
+00:08:41,862 --> 00:08:45,366
+you already detected a mistake, and now you want to quantify that
+
+120
+00:08:45,430 --> 00:08:49,673
+mistake. Yeah, or you have 2 bad visualizations
+
+121
+00:08:50,173 --> 00:08:52,599
+and you want to see, okay, which one of them is worse than the other?
+
+122
+00:08:53,099 --> 00:08:57,150
+Something like that. More questions?
+
+123
+00:09:00,900 --> 00:09:04,720
+Good. Then let's do another
+
+124
+00:09:05,220 --> 00:09:08,840
+example together. This one.
+
+125
+00:09:09,950 --> 00:09:13,880
+So the mistake is obvious in this chart. What is the mistake?
+
+126
+00:09:16,870 --> 00:09:18,930
+Anyone? Yeah,
+
+127
+00:09:20,750 --> 00:09:23,680
+it's not shifted. What have they done with the y-axis?
+
+128
+00:09:24,250 --> 00:09:27,620
+It's cut. Exactly. And you never cut a y-axis on a bar
+
+129
+00:09:28,120 --> 00:09:31,472
+graph because it leaves you with a lie factor, with a
+
+130
+00:09:31,972 --> 00:09:35,824
+distortion. And now it's our job to quantify
+
+131
+00:09:36,324 --> 00:09:40,003
+that distortion. So again, graphical increase or
+
+132
+00:09:40,503 --> 00:09:43,690
+graphical change over the change in
+
+133
+00:09:44,190 --> 00:09:47,510
+data. Graphical change, I have here counted the pixel in
+
+134
+00:09:48,010 --> 00:09:51,967
+height. Yeah, so we have we
+
+135
+00:09:52,467 --> 00:09:56,021
+have 114 pixels over
+
+136
+00:09:56,521 --> 00:09:57,420
+41 pixels.
+
+137
+00:10:00,630 --> 00:10:03,870
+That is, I believe I have the— this on the
+
+138
+00:10:04,370 --> 00:10:04,810
+slide already.
+
+139
+00:10:08,810 --> 00:10:14,600
+This is 100, so this would be 278
+
+140
+00:10:15,570 --> 00:10:19,163
+minus 100% is then 178, because we are
+
+141
+00:10:19,663 --> 00:10:22,770
+only interested in the increase or the change.
+
+142
+00:10:25,150 --> 00:10:32,330
+Data increase. So we have 7,066,000
+
+143
+00:10:33,210 --> 00:10:34,600
+over 6 million,
+
+144
+00:10:37,790 --> 00:10:41,081
+and that's an increase of— so this
+
+145
+00:10:41,581 --> 00:10:45,289
+one here is 118% of this one, so the change
+
+146
+00:10:45,789 --> 00:10:47,030
+is 80%.
+
+147
+00:10:49,460 --> 00:10:52,980
+And lie factor now, graphical increase
+
+148
+00:10:53,100 --> 00:10:56,152
+over data increase, it would then be
+
+149
+00:10:56,652 --> 00:10:59,680
+178% over 18%,
+
+150
+00:11:00,540 --> 00:11:05,280
+and that leaves you with a lie factor of 9.989.
+
+151
+00:11:07,440 --> 00:11:07,860
+Yeah,
+
+152
+00:11:11,780 --> 00:11:13,780
+easy peasy lemon squeezy.
+
+153
+00:11:17,740 --> 00:11:20,943
+All right, and now it's your turn. I hope you brought your
+
+154
+00:11:21,443 --> 00:11:24,740
+calculators. You know the chart already.
+
+155
+00:11:25,460 --> 00:11:28,860
+Now let's quantify the mistake they
+
+156
+00:11:29,360 --> 00:11:31,830
+made here. So again, apart from the, of course,
+
+157
+00:11:32,610 --> 00:11:36,420
+mistake that's built in of the percentages not adding up,
+
+158
+00:11:36,440 --> 00:11:41,163
+we cannot fix that. We cannot quantify that, but If this
+
+159
+00:11:41,663 --> 00:11:45,833
+was a proper pie chart, then they have mapped the
+
+160
+00:11:46,333 --> 00:11:50,310
+number 38 on 30 degrees and they have mapped the number
+
+161
+00:11:50,530 --> 00:11:54,339
+55 on 330 degrees. What's the lie
+
+162
+00:11:54,839 --> 00:11:59,290
+factor of this? I give you a few moments to—
+
+163
+00:11:59,810 --> 00:12:01,070
+yeah, there's a question.
+
+164
+00:12:03,400 --> 00:12:05,100
+Yeah, we just a moment.
+
+165
+00:12:07,210 --> 00:12:10,960
+Give everyone a chance to do that.
+
+166
+00:12:48,550 --> 00:12:54,970
+嗯， 好
+
+167
+00:12:55,160 --> 00:12:58,962
+，我 看 这个 没 啥 问题， 暂 时 没有 点 儿
+
+168
+00:12:59,462 --> 00:13:37,966
+time this month All
+
+169
+00:13:38,466 --> 00:13:41,510
+right, let's take a few. So you said 7.6? Yeah,
+
+170
+00:13:41,800 --> 00:13:45,611
+good. So 7.6 is the first.
+
+171
+00:13:46,111 --> 00:13:47,560
+Anyone else has a different number?
+
+172
+00:13:51,140 --> 00:13:51,840
+Anyone?
+
+173
+00:13:55,890 --> 00:13:59,922
+Okay, and let's see graphical change
+
+174
+00:14:00,422 --> 00:14:04,320
+over data change. So we have 330
+
+175
+00:14:05,840 --> 00:14:09,810
+degrees over 30 degrees,
+
+176
+00:14:10,330 --> 00:14:14,330
+that's 1,100%,
+
+177
+00:14:15,680 --> 00:14:19,426
+and remove 100%,
+
+178
+00:14:19,926 --> 00:14:21,660
+so it's 1,000%, right?
+
+179
+00:14:23,250 --> 00:14:26,400
+And then we have the change in data here. You need to help me.
+
+180
+00:14:26,490 --> 00:14:31,340
+So we have 55
+
+181
+00:14:32,050 --> 00:14:34,620
+divided by 38.
+
+182
+00:14:39,050 --> 00:14:41,360
+What does that give? Yeah,
+
+183
+00:14:44,490 --> 00:14:48,214
+1.447 minus the 1 is
+
+184
+00:14:48,714 --> 00:14:52,670
+447, so this would be 44.7%.
+
+185
+00:14:55,640 --> 00:14:57,090
+Still on the same page?
+
+186
+00:14:59,650 --> 00:15:03,126
+Good. And then we need to set those into relation
+
+187
+00:15:03,170 --> 00:15:06,540
+to each other. So 1,000—
+
+188
+00:15:08,040 --> 00:15:08,470
+yeah.
+
+189
+00:15:15,950 --> 00:15:19,840
+Minus 100. That's why I did not put
+
+190
+00:15:20,340 --> 00:15:24,040
+the equal sign here. So we only, we only use the increase.
+
+191
+00:15:25,700 --> 00:15:29,828
+Yeah, so that's why I also subtracted
+
+192
+00:15:30,328 --> 00:15:33,753
+100% here, because otherwise you get, if you compute
+
+193
+00:15:34,253 --> 00:15:37,634
+this, you get to 144.7%. But since we're only
+
+194
+00:15:38,134 --> 00:15:41,343
+interested in increase, Then we take,
+
+195
+00:15:41,636 --> 00:15:45,170
+this rate, keeps 44.7%.
+
+196
+00:15:47,540 --> 00:15:52,530
+So then we have 1,000% divided by 44.7%.
+
+197
+00:15:53,030 --> 00:15:55,980
+Percentages cross out. And then here,
+
+198
+00:15:56,700 --> 00:15:58,850
+this looks more than 7.6.
+
+199
+00:16:00,620 --> 00:16:04,840
+What does that give? 22.24. 22 point something.
+
+200
+00:16:10,760 --> 00:16:13,270
+Yeah, that's why we are practicing this.
+
+201
+00:16:14,180 --> 00:16:18,278
+Exactly. Good questions
+
+202
+00:16:18,778 --> 00:16:22,130
+about this. Yeah,
+
+203
+00:16:22,630 --> 00:16:26,450
+so we again have a distortion
+
+204
+00:16:26,950 --> 00:16:30,505
+that grossly overemphasizes the
+
+205
+00:16:31,005 --> 00:16:34,690
+underlying difference in the data. Yeah, the difference in the data is actually quite
+
+206
+00:16:35,190 --> 00:16:39,010
+small. Between 38 and 55, but the visual
+
+207
+00:16:39,510 --> 00:16:42,000
+completely overemphasizes that difference.
+
+208
+00:16:45,440 --> 00:16:45,990
+Yeah.
+
+209
+00:17:01,950 --> 00:17:02,470
+Yeah,
+
+210
+00:17:13,110 --> 00:17:16,109
+yeah, that's, that's how I guess Tufte has put it,
+
+211
+00:17:16,609 --> 00:17:19,707
+right? But you could also say data change or graphical change, as long as you're
+
+212
+00:17:20,207 --> 00:17:23,294
+looking in the same direction for both, that's fine. I just find it easier to
+
+213
+00:17:23,794 --> 00:17:25,600
+compute it that way. Yeah.
+
+214
+00:17:27,819 --> 00:17:28,269
+Same.
+
+215
+00:17:33,689 --> 00:17:36,249
+Yeah, yes, yes, yes, yes, exactly.
+
+216
+00:17:40,719 --> 00:17:45,529
+Good. Yeah, more questions?
+
+217
+00:17:47,279 --> 00:17:50,069
+Everyone on the same page here? Next example then.
+
+218
+00:18:06,970 --> 00:18:09,030
+So 2 visuals here,
+
+219
+00:18:10,890 --> 00:18:15,380
+one circle with a radius of 28.5,
+
+220
+00:18:15,510 --> 00:18:18,500
+one circle with a radius of 17.
+
+221
+00:18:18,940 --> 00:18:21,659
+2 pixels, I don't know,
+
+222
+00:18:22,159 --> 00:18:26,270
+centimeters, I forgot what I did here, but I measured it somehow.
+
+223
+00:18:26,580 --> 00:18:28,780
+And then the 2 numbers associated to it.
+
+224
+00:19:35,400 --> 00:19:38,110
+Yeah, you have a solution already, or is it better?
+
+225
+00:19:38,620 --> 00:19:40,170
+Just, just a moment.
+
+226
+00:20:04,350 --> 00:20:08,028
+All right, and let's collect a few solutions.
+
+227
+00:20:08,528 --> 00:20:10,540
+What would you say is the lie factor here?
+
+228
+00:20:10,710 --> 00:20:12,310
+2.87.
+
+229
+00:20:13,670 --> 00:20:17,190
+2.87, yes. What would you say?
+
+230
+00:20:19,470 --> 00:20:20,800
+2.52.
+
+231
+00:20:21,450 --> 00:20:23,440
+3.52.
+
+232
+00:20:26,580 --> 00:20:30,240
+Other opinions? I would go closer to the first one, 2.89.
+
+233
+00:20:30,900 --> 00:20:32,430
+2.89. Yeah,
+
+234
+00:20:34,300 --> 00:20:36,410
+okay, might be a rounding thing.
+
+235
+00:20:37,280 --> 00:20:41,560
+2.89. Other ideas?
+
+236
+00:20:47,480 --> 00:20:51,270
+All right, then let's see. Yeah, what would you say? Probably around
+
+237
+00:20:51,770 --> 00:20:53,643
+10, but maybe I can't put it on around 10.
+
+238
+00:20:54,143 --> 00:20:57,780
+Okay. Why not?
+
+239
+00:20:58,430 --> 00:21:00,200
+That's why we're doing this.
+
+240
+00:21:03,870 --> 00:21:07,620
+So graphical increase
+
+241
+00:21:07,790 --> 00:21:11,520
+over data increase. What's our
+
+242
+00:21:12,020 --> 00:21:18,180
+graphical increase here? So we have— what's
+
+243
+00:21:18,680 --> 00:21:21,440
+our graphical increase? What are we seeing when we look at these?
+
+244
+00:21:21,940 --> 00:21:22,140
+Yeah.
+
+245
+00:21:27,170 --> 00:21:31,340
+Yes, so we have to, we have to compute the areas of these
+
+246
+00:21:31,840 --> 00:21:35,753
+2 circles, right? Because that's what we perceive. So it's the area
+
+247
+00:21:36,253 --> 00:21:39,090
+of this circle versus the area of that circle. Yeah,
+
+248
+00:21:40,270 --> 00:21:43,460
+so the area of the first circle,
+
+249
+00:21:44,030 --> 00:21:50,790
+that is then 28.5 squared,
+
+250
+00:21:51,000 --> 00:21:54,762
+and then that's, that's the area of
+
+251
+00:21:55,262 --> 00:21:59,930
+the first circle, and the area of the second circle is
+
+252
+00:22:00,430 --> 00:22:03,800
+pi times 72 squared.
+
+253
+00:22:04,680 --> 00:22:08,809
+Now the pi's cancel out, that's wonderful, which leaves
+
+254
+00:22:09,309 --> 00:22:12,730
+us with this computation that I can't do in my head.
+
+255
+00:22:13,640 --> 00:22:17,410
+Anyone? Helping me here? Yes, so down in,
+
+256
+00:22:17,987 --> 00:22:26,120
+section where you say 5.38,
+
+257
+00:22:26,620 --> 00:22:29,650
+so that would be— that is, that is signal variation.
+
+258
+00:22:31,030 --> 00:22:34,350
+That is signal variation and increasing the mark variation.
+
+259
+00:22:35,630 --> 00:22:36,060
+Yeah.
+
+260
+00:22:41,470 --> 00:22:44,930
+Everyone on the same page here, or do you have other numbers? Okay,
+
+261
+00:22:45,430 --> 00:22:49,165
+I get a thumbs up there. That's good. Let's crowdsource
+
+262
+00:22:49,665 --> 00:22:52,850
+this. So that's our graphical increase,
+
+263
+00:22:54,950 --> 00:22:58,910
+and then we get to our data increase, and our data increase is
+
+264
+00:23:00,080 --> 00:23:04,090
+726 over 474.
+
+265
+00:23:06,400 --> 00:23:10,577
+And that is— oh
+
+266
+00:23:11,077 --> 00:23:16,310
+yeah, 1.53. 1.53 minus
+
+267
+00:23:16,810 --> 00:23:21,870
+1 is 53%.
+
+268
+00:23:25,590 --> 00:23:27,910
+Everyone agrees? Good.
+
+269
+00:23:28,980 --> 00:23:32,765
+So it looks like around 10 is the correct
+
+270
+00:23:33,265 --> 00:23:36,770
+answer, right? So we have the graphical increase 5 through
+
+271
+00:23:37,270 --> 00:23:39,810
+8% over 53%,
+
+272
+00:23:40,870 --> 00:23:43,570
+and that is 17.
+
+273
+00:23:44,970 --> 00:23:48,506
+Yeah, I don't know
+
+274
+00:23:49,006 --> 00:23:52,075
+why I'm wrong with it. That's why we're practicing this,
+
+275
+00:23:52,575 --> 00:23:56,397
+because I know it looks easy, but then when I ask you in
+
+276
+00:23:56,897 --> 00:24:01,010
+the exam, suddenly gets
+
+277
+00:24:01,330 --> 00:24:05,010
+iffy. Yeah, so it would be good
+
+278
+00:24:05,510 --> 00:24:07,480
+if you practice this a little bit. Yeah,
+
+279
+00:24:14,040 --> 00:24:15,390
+questions about this?
+
+280
+00:24:19,560 --> 00:24:21,450
+All right, let's see if I have another one.
+
+281
+00:24:25,660 --> 00:24:27,130
+Ah yeah, this guy.
+
+282
+00:24:35,030 --> 00:24:38,000
+I don't know if we want to do that. Do we want to do this?
+
+283
+00:24:41,910 --> 00:24:45,360
+I don't think so. Let's just move on. This is,
+
+284
+00:24:46,020 --> 00:24:50,360
+this is tedious. So yeah,
+
+285
+00:24:50,860 --> 00:24:53,860
+so this is also where it applies, of course,
+
+286
+00:24:54,110 --> 00:24:58,265
+That when we have visualizations that map onto
+
+287
+00:24:58,765 --> 00:25:02,027
+the radius or the diameter instead of the area,
+
+288
+00:25:02,527 --> 00:25:05,530
+we will always have this lie factor. Yeah,
+
+289
+00:25:05,980 --> 00:25:09,280
+so this is the case here. This is the case
+
+290
+00:25:09,780 --> 00:25:12,750
+here. Yeah, you all remember those guys. Yeah,
+
+291
+00:25:15,650 --> 00:25:16,790
+this is the case here.
+
+292
+00:25:19,050 --> 00:25:21,850
+Yeah, cut off y-axis. We already had that case.
+
+293
+00:25:22,030 --> 00:25:25,913
+Yeah, so also a lie factor. 3D perspective
+
+294
+00:25:26,413 --> 00:25:29,802
+distortion. You've already— here we had another lie factor.
+
+295
+00:25:30,302 --> 00:25:34,283
+That's actually quite interesting, right? Where we have the bar cut off
+
+296
+00:25:34,300 --> 00:25:38,140
+here, then you would probably just take this, this particular
+
+297
+00:25:38,770 --> 00:25:42,020
+guy here and compare it maybe to this blue one that is uncut
+
+298
+00:25:42,070 --> 00:25:45,340
+down here to kind of see how much it actually is
+
+299
+00:25:45,840 --> 00:25:46,100
+diminished.
+
+300
+00:25:53,170 --> 00:25:56,359
+Maybe that's actually interesting to do. Let's see if
+
+301
+00:25:56,859 --> 00:26:00,371
+I can, let's, let's do this. Let's see, do we have
+
+302
+00:26:00,871 --> 00:26:04,712
+the numbers, the blue numbers? 490.
+
+303
+00:26:05,212 --> 00:26:08,210
+So the 490.1, the blue bar.
+
+304
+00:26:08,900 --> 00:26:12,257
+Let's do this one here, this first bar. So the blue
+
+305
+00:26:12,757 --> 00:26:16,530
+bar Blue is—
+
+306
+00:26:17,030 --> 00:26:22,250
+it says that on the side— $490.1
+
+307
+00:26:22,720 --> 00:26:25,970
+Canadian dollars. And the
+
+308
+00:26:26,470 --> 00:26:32,010
+red bar is $1,000—
+
+309
+00:26:32,240 --> 00:26:36,110
+so millions, of course, right? But that cancels
+
+310
+00:26:36,610 --> 00:26:41,069
+out. 3.7 And
+
+311
+00:26:41,569 --> 00:26:43,600
+then we need the measurements.
+
+312
+00:26:45,940 --> 00:26:49,853
+Let's take the measurements. Where is
+
+313
+00:26:50,353 --> 00:26:54,920
+this guy here? So let's measure this in
+
+314
+00:26:55,420 --> 00:26:59,200
+height. This is roughly— what do we have here?
+
+315
+00:27:01,990 --> 00:27:05,010
+325 pixels for the blue bar.
+
+316
+00:27:08,440 --> 00:27:09,930
+So the blue bar is,
+
+317
+00:27:12,680 --> 00:27:16,050
+325 pixels, and the
+
+318
+00:27:16,550 --> 00:27:32,418
+red bar Let's
+
+319
+00:27:32,918 --> 00:27:34,780
+make it 225 pixels.
+
+320
+00:27:43,260 --> 00:27:45,360
+All right, let's do this.
+
+321
+00:27:47,250 --> 00:27:48,610
+Few minutes for you.
+
+322
+00:29:28,270 --> 00:29:30,730
+Some of you are still typing. I give you a few more moments.
+
+323
+00:30:02,720 --> 00:30:04,890
+All right, let's collect a few numbers.
+
+324
+00:30:06,400 --> 00:30:07,900
+Jacob, you had your hand up. Yeah.
+
+325
+00:30:09,210 --> 00:30:12,700
+Again, 0.3. 0.3, yes.
+
+326
+00:30:17,220 --> 00:30:21,130
+Other numbers? Yeah, 0.3, 0.2.
+
+327
+00:30:25,590 --> 00:30:26,740
+Other numbers?
+
+328
+00:30:34,160 --> 00:30:38,390
+All right, and let's see, make like this. So we
+
+329
+00:30:38,890 --> 00:30:42,020
+have the graphical change. So from,
+
+330
+00:30:42,800 --> 00:30:44,120
+from blue to red,
+
+331
+00:30:46,780 --> 00:30:51,150
+the change from blue to red is then
+
+332
+00:30:53,060 --> 00:30:56,670
+2 to 5 pixels over
+
+333
+00:30:57,940 --> 00:31:00,680
+325 pixels,
+
+334
+00:31:01,660 --> 00:31:04,700
+and that gives us what?
+
+335
+00:31:05,780 --> 00:31:06,380
+Yeah,
+
+336
+00:31:08,950 --> 00:31:13,080
+30.77. So here, of course, we cannot—
+
+337
+00:31:16,930 --> 00:31:20,305
+let's— here we actually need to, because it's going in the negative, we cannot
+
+338
+00:31:20,805 --> 00:31:24,600
+just subtract 100%, right? So we need to
+
+339
+00:31:25,140 --> 00:31:29,984
+to actually look at the, the change. And the change is— what
+
+340
+00:31:30,484 --> 00:31:34,030
+is that change? That change
+
+341
+00:31:34,530 --> 00:31:37,772
+is 100 exactly. So we
+
+342
+00:31:38,272 --> 00:31:40,290
+have 100 is the change,
+
+343
+00:31:44,300 --> 00:31:47,520
+100 pixels is the change over,
+
+344
+00:31:49,000 --> 00:31:52,230
+over this space Does that make sense?
+
+345
+00:31:54,690 --> 00:31:58,115
+And that gives us— so that's your 30. Yeah, yeah, okay,
+
+346
+00:31:58,615 --> 00:32:01,740
+perfect. Yeah, you had 30.
+
+347
+00:32:03,070 --> 00:32:06,687
+What was that? 30 minus 30 minus—
+
+348
+00:32:07,187 --> 00:32:11,100
+because it would say 225 minus 325
+
+349
+00:32:12,720 --> 00:32:16,339
+on the top, so it would be minus 100. But you can
+
+350
+00:32:16,839 --> 00:32:20,058
+also just do— yeah, so it would be
+
+351
+00:32:20,558 --> 00:32:22,511
+minus 30— what do you say? 77.
+
+352
+00:32:23,011 --> 00:32:24,210
+30.77%.
+
+353
+00:32:27,890 --> 00:32:30,430
+And then we have the change in the values.
+
+354
+00:32:30,610 --> 00:32:32,930
+Yeah, so that would then be,
+
+355
+00:32:34,550 --> 00:32:39,030
+$1,007 million
+
+356
+00:32:40,180 --> 00:32:44,490
+over 490 $1.1 million,
+
+357
+00:32:46,240 --> 00:33:10,810
+and that gives us Again,
+
+358
+00:33:14,000 --> 00:33:17,370
+147.64%.
+
+359
+00:33:17,990 --> 00:33:21,260
+Oops, 64%. Good.
+
+360
+00:33:22,620 --> 00:33:26,018
+And then we put this in
+
+361
+00:33:26,518 --> 00:33:31,106
+relation to each other. So that would then be graphical
+
+362
+00:33:31,606 --> 00:33:36,648
+change 30.77 minus
+
+363
+00:33:36,690 --> 00:33:41,230
+30.77 over 147.64%,
+
+364
+00:33:46,260 --> 00:33:49,450
+and that is then rather 0.3 or 0.2?
+
+365
+00:33:50,170 --> 00:33:52,360
+0.3, 0.21,
+
+366
+00:33:53,380 --> 00:33:55,780
+0.1. Again,
+
+367
+00:33:56,820 --> 00:33:59,580
+0.521.
+
+368
+00:34:03,630 --> 00:34:07,278
+0.21. Yeah, minus 0. Yeah, so they're
+
+369
+00:34:07,778 --> 00:34:10,400
+giving you the direction because it's not only,
+
+370
+00:34:12,850 --> 00:34:17,228
+it's not only diminishing that difference, but it's actually reverting
+
+371
+00:34:17,728 --> 00:34:20,992
+it. So the smaller number gets the larger bar and the larger number
+
+372
+00:34:21,492 --> 00:34:24,140
+gets the smaller bar, right? So it's even worse than that. It goes into the
+
+373
+00:34:24,640 --> 00:34:27,890
+negatives. Yeah. So way,
+
+374
+00:34:28,360 --> 00:34:32,600
+way below the
+
+375
+00:34:33,100 --> 00:34:36,922
+1. Yes. Why wouldn't it work to just look at the actual pixel
+
+376
+00:34:37,422 --> 00:34:40,030
+values and calculate the graphical change?
+
+377
+00:34:41,980 --> 00:34:44,460
+Why did you choose to do the change?
+
+378
+00:34:47,990 --> 00:34:51,740
+That's just how the lie factor is
+
+379
+00:34:52,299 --> 00:34:55,849
+is defined. That's how Tufte defined it,
+
+380
+00:34:56,349 --> 00:35:00,240
+to use the change instead of doing the pixel values to each
+
+381
+00:35:00,740 --> 00:35:04,313
+other. I am not entirely sure why
+
+382
+00:35:04,813 --> 00:35:08,142
+he did it that way. I can see that it could
+
+383
+00:35:08,642 --> 00:35:12,219
+also be the other way around. I'm not sure whether you actually
+
+384
+00:35:12,719 --> 00:35:16,783
+end up at the, at the 1 then as kind
+
+385
+00:35:17,283 --> 00:35:20,700
+of the demarcation point. But in this case, you can
+
+386
+00:35:21,200 --> 00:35:24,840
+still use the variant of calculating it with the actual values and decreasing
+
+387
+00:35:25,340 --> 00:35:28,649
+by 100%, right? Because you didn't— yes, yes, yes, yes,
+
+388
+00:35:29,149 --> 00:35:31,870
+yes, yes, you could. Yeah, yeah, yeah, yeah, yeah, yeah, yes, you did it.
+
+389
+00:35:31,910 --> 00:35:35,787
+So this is actually a nice example because it's not
+
+390
+00:35:36,287 --> 00:35:40,359
+only below 1, but it's actually not just diminishing
+
+391
+00:35:40,859 --> 00:35:44,503
+the difference, but it's actually reverting this. So that's why it turns
+
+392
+00:35:45,003 --> 00:35:46,610
+into the negatives. Yeah,
+
+393
+00:35:49,560 --> 00:35:50,230
+good.
+
+394
+00:35:55,080 --> 00:35:57,832
+So just as an example here, yeah,
+
+395
+00:35:58,332 --> 00:36:02,214
+again, perspective distortion. Not that you can actually compare these numbers,
+
+396
+00:36:02,714 --> 00:36:05,761
+we've talked about this, these are version numbers, they are not comparable to each
+
+397
+00:36:06,261 --> 00:36:09,730
+other, but if they were actual quantities,
+
+398
+00:36:10,200 --> 00:36:13,640
+then you could take the height
+
+399
+00:36:13,770 --> 00:36:17,280
+here and then maybe the height up from there
+
+400
+00:36:17,510 --> 00:36:20,810
+to kind of quantify the perspective distortion that they
+
+401
+00:36:21,310 --> 00:36:25,315
+have introduced to make this bar appear
+
+402
+00:36:25,815 --> 00:36:29,250
+smaller than it should be. So this would also be— or
+
+403
+00:36:29,750 --> 00:36:34,010
+to make this bar appear larger than
+
+404
+00:36:34,510 --> 00:36:37,340
+it should be, yeah, depending on from which angle you're looking at it.
+
+405
+00:36:37,860 --> 00:36:42,140
+Yeah, so again, this is a good example for where
+
+406
+00:36:42,930 --> 00:36:46,920
+this could be used. Here's an example of
+
+407
+00:36:46,950 --> 00:36:50,153
+a problematic
+
+408
+00:36:50,653 --> 00:36:55,260
+visualization where we cannot use the
+
+409
+00:36:55,760 --> 00:36:59,580
+lie factor because this is not about mapping something onto a
+
+410
+00:37:00,080 --> 00:37:02,070
+channel. This is about unequal binning.
+
+411
+00:37:03,160 --> 00:37:06,750
+Yeah, and this is not captured by this concept of the lie factor.
+
+412
+00:37:07,660 --> 00:37:11,725
+So the issue here is not the mapping onto the channel. It's not the mapping
+
+413
+00:37:12,225 --> 00:37:15,410
+onto height. They have accurately mapped onto the height,
+
+414
+00:37:15,750 --> 00:37:19,270
+but at the basis, these bins that they have created are
+
+415
+00:37:19,770 --> 00:37:22,670
+unequal, and that's not something that you can capture with that lie factor.
+
+416
+00:37:25,990 --> 00:37:30,070
+Yeah, that was my slides. On this.
+
+417
+00:37:32,110 --> 00:37:34,380
+Good. Any questions about this?
+
+418
+00:37:39,690 --> 00:37:43,151
+So try to practice this at home when you
+
+419
+00:37:43,651 --> 00:37:46,798
+practice visualization critiques and you see, okay,
+
+420
+00:37:47,298 --> 00:37:51,756
+there is a distortion in how the data is mapped
+
+421
+00:37:51,790 --> 00:37:54,760
+onto the visual channel, whatever that channel is.
+
+422
+00:37:54,940 --> 00:37:55,830
+May it be height,
+
+423
+00:37:59,280 --> 00:38:02,930
+may it be angle. Yeah, it's a little
+
+424
+00:38:03,430 --> 00:38:06,690
+harder for color to quantify the visual difference between color.
+
+425
+00:38:07,190 --> 00:38:11,374
+How do you actually do this? So, it's usually something that you can measure
+
+426
+00:38:11,874 --> 00:38:15,524
+like I did on the screen in terms of pixels that allows
+
+427
+00:38:16,024 --> 00:38:19,192
+you to. And I also, for angles,
+
+428
+00:38:19,692 --> 00:38:23,710
+there is a tool online with which you can actually measured angles,
+
+429
+00:38:23,940 --> 00:38:27,650
+which is quite helpful if you run into this
+
+430
+00:38:27,725 --> 00:38:31,350
+issue. Yeah, but these are the common examples that we have here.
+
+431
+00:38:31,720 --> 00:38:35,670
+Yeah, so try this out, and if you run into problems,
+
+432
+00:38:36,170 --> 00:38:39,589
+feel free to raise the question either in the discussion forum or
+
+433
+00:38:40,089 --> 00:38:43,310
+in the office hour. We can surely go through your examples.
+
+434
+00:38:43,780 --> 00:38:47,229
+Yeah, if you don't remember
+
+435
+00:38:47,729 --> 00:38:50,950
+anything at all from this TA session, then the only thing you should remember
+
+436
+00:38:51,450 --> 00:38:54,716
+is graphical change over data change. Yeah,
+
+437
+00:38:55,216 --> 00:38:57,570
+that's, that's the main principle behind this.
+
+438
+00:38:59,800 --> 00:39:02,790
+Questions? You? Comments?
+
+439
+00:39:08,070 --> 00:39:08,960
+Yeah.
+
+440
+00:39:18,070 --> 00:39:19,490
+So, oh,
+
+441
+00:39:21,990 --> 00:39:25,800
+you can do both. If you take the increase, then you just don't
+
+442
+00:39:25,840 --> 00:39:29,743
+subtract 100% afterwards. But if you take
+
+443
+00:39:30,243 --> 00:39:34,374
+the actual sizes, then you have to subtract
+
+444
+00:39:34,874 --> 00:39:37,680
+100%. Yeah, yeah,
+
+445
+00:39:37,830 --> 00:39:40,988
+good. All right, and thanks for
+
+446
+00:39:41,488 --> 00:39:44,890
+this TA session today. We'll meet again next Monday.
+
+447
+00:39:45,520 --> 00:39:49,805
+At INANO for the lecture on 3D visualization
+
+448
+00:39:50,305 --> 00:39:53,942
+by Steffi. And then we have another round of
+
+449
+00:39:53,960 --> 00:39:57,367
+project presentations next Wednesday. I believe there are still 2
+
+450
+00:39:57,867 --> 00:40:01,010
+presentation slots open for next Wednesday. So, should you
+
+451
+00:40:01,510 --> 00:40:05,231
+decide, that's for you, feel free to sign up. Thanks for
+
+452
+00:40:05,731 --> 00:40:05,800
+today.
+

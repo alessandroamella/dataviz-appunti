@@ -1,0 +1,22 @@
+{
+  "prompt": "Demo video of a student course project in Data Visualization at Aarhus University, presenting an interactive visualization of data about the German parliament and government.",
+  "keyterms": [
+    "Bundestag",
+    "German Parliament",
+    "Aarhus University",
+    "data visualization",
+    "CDU",
+    "CSU",
+    "SPD",
+    "FDP",
+    "AfD",
+    "Die Linke",
+    "Bündnis 90/Die Grünen"
+  ],
+  "recording": "example_project_german_parliament",
+  "decks": [],
+  "model": null,
+  "transcript_id": "c932c384-4fb8-4c7f-a777-940065638603",
+  "asr_model": "assemblyai-stt-3-7",
+  "audio_duration": 205
+}

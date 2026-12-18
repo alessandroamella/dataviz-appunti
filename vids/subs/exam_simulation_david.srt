@@ -1,0 +1,1216 @@
+1
+00:00:01,750 --> 00:00:05,470
+Hi, today I'm going to present our project
+
+2
+00:00:06,180 --> 00:00:10,110
+on transport, education, and employment as a barrier to talent in Indiana.
+
+3
+00:00:10,460 --> 00:00:14,504
+So we analyzed that 3 perspectives to see if they became
+
+4
+00:00:15,004 --> 00:00:17,950
+a problem for people to stay and work in Indiana.
+
+5
+00:00:18,900 --> 00:00:22,251
+So first, we got most of the data from official
+
+6
+00:00:22,751 --> 00:00:27,220
+Indiana government website. So the first part transportation,
+
+7
+00:00:27,500 --> 00:00:31,140
+we got the data for county, way of transportation, and the number of
+
+8
+00:00:31,170 --> 00:00:34,513
+people. And it helped us to identify the
+
+9
+00:00:35,013 --> 00:00:38,380
+common transportation in each county and which areas need
+
+10
+00:00:38,880 --> 00:00:42,579
+more investment in transportation of work. So here we can
+
+11
+00:00:43,079 --> 00:00:46,090
+see that in most counties, most people drive to work.
+
+12
+00:00:46,830 --> 00:00:50,820
+However, if we start to filter out driving, we'll see that
+
+13
+00:00:51,610 --> 00:00:55,349
+most people still choose to carpool. So this means
+
+14
+00:00:55,430 --> 00:00:58,796
+that a lot— not many people actually
+
+15
+00:00:59,296 --> 00:01:03,270
+walk or take bus or public transportation
+
+16
+00:01:03,770 --> 00:01:07,590
+in general to work. So that might be a barrier for people
+
+17
+00:01:08,090 --> 00:01:11,930
+to get to work. But if you see at certain areas like
+
+18
+00:01:12,100 --> 00:01:15,952
+Purdue University and IU, you'll see that more people walk. So that
+
+19
+00:01:16,452 --> 00:01:20,140
+means that— and also more people take bus. So that means that in those
+
+20
+00:01:20,640 --> 00:01:24,460
+areas, maybe there is a better sidewalk and also bus
+
+21
+00:01:25,060 --> 00:01:28,689
+system. And also in the corner part to other
+
+22
+00:01:29,189 --> 00:01:33,653
+states, a lot of people take railroads. So that means that that
+
+23
+00:01:34,153 --> 00:01:37,780
+railway system might help them to go to work. And in the majority
+
+24
+00:01:38,280 --> 00:01:42,402
+of Indiana, most people don't have those access easily to go to work. And that
+
+25
+00:01:42,902 --> 00:01:45,220
+means that we need more help in that area.
+
+26
+00:01:46,580 --> 00:01:49,940
+And the second one is, do students stay in Vienna after graduation?
+
+27
+00:01:50,380 --> 00:01:54,051
+So we got the data from LinkedIn and also official
+
+28
+00:01:54,551 --> 00:01:58,060
+enrollment data in Vienna, and we analyzed this data
+
+29
+00:01:58,560 --> 00:02:02,020
+from type of colleges too, and also
+
+30
+00:02:02,620 --> 00:02:06,200
+with respect to the percentage of in-state students of
+
+31
+00:02:06,700 --> 00:02:09,780
+enrollment and then in-state employment after graduation.
+
+32
+00:02:10,890 --> 00:02:14,790
+So in this way we can see how many people who
+
+33
+00:02:15,290 --> 00:02:17,633
+came to different universities are from Indiana to begin with,
+
+34
+00:02:19,200 --> 00:02:22,800
+but also how many stayed, so that we can see how each university
+
+35
+00:02:23,300 --> 00:02:26,679
+helped to establish students in Indiana to find a job and
+
+36
+00:02:27,179 --> 00:02:30,405
+also attract out-of-state students to stay in
+
+37
+00:02:30,905 --> 00:02:34,073
+Indiana after graduation. So in this graph, you can see
+
+38
+00:02:34,573 --> 00:02:38,810
+that this is in-state students enrollment, and this is working
+
+39
+00:02:39,310 --> 00:02:43,129
+in-state after graduation. So if they're above this For a
+
+40
+00:02:43,629 --> 00:02:46,980
+line, it means that it attracts more in-state students after
+
+41
+00:02:47,010 --> 00:02:50,609
+graduation. So we might be able to analyze
+
+42
+00:02:51,109 --> 00:02:54,420
+more in depth of those universities who are above the line
+
+43
+00:02:54,920 --> 00:02:59,058
+to see what experiences we can borrow from
+
+44
+00:02:59,558 --> 00:03:02,480
+them to attract more students to stay in-state and work afterwards.
+
+45
+00:03:03,020 --> 00:03:06,360
+Okay, thank you very much. So maybe
+
+46
+00:03:06,860 --> 00:03:10,360
+you can go back to the visualization with the map and the in-state
+
+47
+00:03:10,410 --> 00:03:12,890
+the glyphs you showed before. Yes.
+
+48
+00:03:14,560 --> 00:03:17,720
+So just a quick question. So what
+
+49
+00:03:18,350 --> 00:03:22,360
+led you to design the glyphs in the way they are currently?
+
+50
+00:03:22,910 --> 00:03:26,603
+Which tasks do you want to support with those glyphs? Maybe you
+
+51
+00:03:26,630 --> 00:03:30,240
+can detail this a little bit. So we want
+
+52
+00:03:30,740 --> 00:03:35,863
+to help people to have an overview of how
+
+53
+00:03:36,363 --> 00:03:40,349
+each county differs in the way of transportation to work. So we think
+
+54
+00:03:40,849 --> 00:03:44,360
+that using color will help you to— help people
+
+55
+00:03:44,860 --> 00:03:48,300
+to identify the differences visually more easily.
+
+56
+00:03:48,710 --> 00:03:52,068
+And also the depths or
+
+57
+00:03:52,568 --> 00:03:57,160
+the hue of each county is depending
+
+58
+00:03:57,180 --> 00:04:00,740
+on the estimates of people transporting to work.
+
+59
+00:04:01,060 --> 00:04:04,700
+So that will also help people to read into
+
+60
+00:04:05,200 --> 00:04:09,214
+this information a bit more too. So coming
+
+61
+00:04:09,714 --> 00:04:13,270
+back to the glyph though, so you chose this,
+
+62
+00:04:13,580 --> 00:04:17,920
+I guess, pie chart-y kind of form,
+
+63
+00:04:19,500 --> 00:04:22,370
+and you did so for a comparison task. Yeah.
+
+64
+00:04:22,494 --> 00:04:25,650
+Based on which grounds did you do so?
+
+65
+00:04:25,890 --> 00:04:30,546
+So since
+
+66
+00:04:31,046 --> 00:04:34,900
+each state have very different number of transports
+
+67
+00:04:35,450 --> 00:04:39,530
+If you use bar chart, it will be very hard to
+
+68
+00:04:39,720 --> 00:04:42,820
+compare that because it's absolute value,
+
+69
+00:04:43,320 --> 00:04:46,967
+and then you will see in big cities it's all very high and in smaller
+
+70
+00:04:47,467 --> 00:04:51,035
+counties is all very low. So use pie charts will help you to see
+
+71
+00:04:51,535 --> 00:04:54,930
+the percentage of each transportation,
+
+72
+00:04:55,430 --> 00:04:58,900
+so that help people to identify
+
+73
+00:05:01,470 --> 00:05:04,840
+Yeah, the percentage of people using each transport.
+
+74
+00:05:05,860 --> 00:05:10,483
+Yeah. What prevents you from using normalized
+
+75
+00:05:10,983 --> 00:05:14,230
+or relative values in the bar charts as well?
+
+76
+00:05:22,800 --> 00:05:26,790
+It would be hard again to see which
+
+77
+00:05:27,390 --> 00:05:31,232
+transportation, how much each transportation takes up in
+
+78
+00:05:31,732 --> 00:05:33,540
+the whole space in the county.
+
+79
+00:05:35,630 --> 00:05:39,240
+What do you mean by that? That, for example, here we can
+
+80
+00:05:39,740 --> 00:05:44,010
+see that the light bluish color
+
+81
+00:05:44,180 --> 00:05:47,600
+is carpool, and in some
+
+82
+00:05:48,100 --> 00:05:51,763
+states you can see that it's around a quarter, in some states it's half,
+
+83
+00:05:52,263 --> 00:05:55,350
+in some states it's is nearly,
+
+84
+00:05:56,480 --> 00:05:59,952
+you know, 75%. Yeah, I completely agree.
+
+85
+00:06:00,452 --> 00:06:02,730
+When the discrepancies are so large,
+
+86
+00:06:03,920 --> 00:06:06,250
+then the comparison works.
+
+87
+00:06:08,030 --> 00:06:11,440
+The problems start when the discrepancies aren't so large.
+
+88
+00:06:11,580 --> 00:06:15,680
+So when there is only—
+
+89
+00:06:16,240 --> 00:06:20,112
+in particular, if you're not using the the light
+
+90
+00:06:20,612 --> 00:06:24,010
+blue segment because that always starts at
+
+91
+00:06:24,050 --> 00:06:27,510
+the same point. But let's compare the red segments, for example.
+
+92
+00:06:27,640 --> 00:06:32,290
+Right. So if you take 2 pie charts here
+
+93
+00:06:32,790 --> 00:06:36,486
+with red segments that, you know, look around
+
+94
+00:06:36,986 --> 00:06:40,754
+equal size, how would you be able to
+
+95
+00:06:41,254 --> 00:06:44,877
+determine exactly which one is larger
+
+96
+00:06:45,377 --> 00:06:48,690
+and which one is smaller? Smaller and by how much? I think the
+
+97
+00:06:48,700 --> 00:06:51,570
+task here is to identify overall trend,
+
+98
+00:06:51,800 --> 00:06:55,090
+so it's not to identify
+
+99
+00:06:55,320 --> 00:06:59,770
+very specific and small difference, but more
+
+100
+00:07:00,270 --> 00:07:03,790
+in particular which counties have very different patterns than the rest
+
+101
+00:07:03,890 --> 00:07:07,690
+of the state, so that we might be able to look into deeper
+
+102
+00:07:08,250 --> 00:07:12,217
+data to analyze their public transportation
+
+103
+00:07:12,717 --> 00:07:16,452
+and such. So it's not to exactly compare
+
+104
+00:07:16,952 --> 00:07:20,088
+the detailed differences, but, but more
+
+105
+00:07:20,588 --> 00:07:23,810
+the overall difference among each county. Okay, thank you very much.
+
+106
+00:07:25,090 --> 00:07:28,660
+Thank you. All right, let's talk
+
+107
+00:07:29,160 --> 00:07:32,541
+text visualization. Which forms of text visualization do
+
+108
+00:07:33,041 --> 00:07:35,900
+you know? When would you use which?
+
+109
+00:07:36,980 --> 00:07:41,178
+Maybe you can elaborate a little on this. Area? Text visualization?
+
+110
+00:07:41,678 --> 00:07:44,465
+Yes, so for documents, document collections,
+
+111
+00:07:44,965 --> 00:07:48,000
+etc. So text visualization,
+
+112
+00:07:49,530 --> 00:07:52,720
+the one we learned from the TA class was the word cloud,
+
+113
+00:07:55,990 --> 00:07:59,561
+and then also there are document visualization where you
+
+114
+00:08:00,061 --> 00:08:03,669
+can visualize the documents
+
+115
+00:08:04,169 --> 00:08:07,537
+in a with different colors
+
+116
+00:08:08,037 --> 00:08:08,750
+and different highlights.
+
+117
+00:08:12,950 --> 00:08:17,048
+And also you can visualize
+
+118
+00:08:17,548 --> 00:08:20,590
+text in a way that you,
+
+119
+00:08:21,300 --> 00:08:24,906
+you analyze those texts first using
+
+120
+00:08:25,406 --> 00:08:27,550
+some linguistic tools.
+
+121
+00:08:31,220 --> 00:08:34,743
+And, and then abstract those kind of information
+
+122
+00:08:35,243 --> 00:08:38,720
+and find patterns in which people speak
+
+123
+00:08:38,890 --> 00:08:42,211
+or write. Okay, let's take word clouds.
+
+124
+00:08:42,711 --> 00:08:45,960
+That's the most concrete thing you said. So,
+
+125
+00:08:46,270 --> 00:08:49,030
+so what would you need to do to generate a word cloud?
+
+126
+00:08:51,720 --> 00:08:52,680
+You need to,
+
+127
+00:08:54,680 --> 00:08:59,911
+analyze a piece of text to basically
+
+128
+00:09:00,411 --> 00:09:04,420
+count how many, how many times each word is mentioned, and then visualize
+
+129
+00:09:06,140 --> 00:09:10,445
+the size of each word with usually
+
+130
+00:09:10,945 --> 00:09:14,820
+with how many times they were mentioned. How was that data structure called?
+
+131
+00:09:15,530 --> 00:09:18,100
+For each word, we have its frequency count.
+
+132
+00:09:21,370 --> 00:09:25,730
+What do you mean? There was a name for this kind of data structure.
+
+133
+00:09:31,220 --> 00:09:34,510
+Okay, so that was the bag of words structure.
+
+134
+00:09:34,640 --> 00:09:37,670
+Never mind. So are you counting any words,
+
+135
+00:09:37,720 --> 00:09:41,240
+or what's— how do you do that?
+
+136
+00:09:46,080 --> 00:09:49,944
+I think there are ways you can filter out words you
+
+137
+00:09:50,444 --> 00:09:54,818
+don't want to count, that, that people
+
+138
+00:09:55,318 --> 00:09:59,680
+usually use, like, I and
+
+139
+00:10:00,180 --> 00:10:02,490
+you and and.
+
+140
+00:10:03,390 --> 00:10:06,840
+How are these words called? I don't know.
+
+141
+00:10:07,280 --> 00:10:11,165
+Okay, these are stop words. Yes. Yes. So that's— that these are words
+
+142
+00:10:11,665 --> 00:10:14,160
+we would probably not count because they would show up very big and they are
+
+143
+00:10:14,660 --> 00:10:18,631
+rather obvious and not really Like, yeah, let's say identifying for a particular
+
+144
+00:10:19,131 --> 00:10:23,067
+document. Yes. What, what other preprocessing techniques
+
+145
+00:10:23,100 --> 00:10:26,335
+would we need to employ to visualize
+
+146
+00:10:26,835 --> 00:10:29,450
+or to extract meaningful words from a text?
+
+147
+00:10:41,720 --> 00:10:42,450
+I don't know.
+
+148
+00:10:45,480 --> 00:10:47,890
+Okay, which variants of word clouds do you know?
+
+149
+00:10:57,841 --> 00:11:01,176
+A word cloud was the most basic form in
+
+150
+00:11:01,676 --> 00:11:05,318
+which we could visualize this, and there were more advanced and I
+
+151
+00:11:05,818 --> 00:11:09,380
+guess more aesthetic-looking forms out
+
+152
+00:11:20,850 --> 00:11:24,834
+I'm not sure. So take for example the Wordle. Yes. Do you know the difference
+
+153
+00:11:25,334 --> 00:11:26,360
+between a word cloud and a Wordle?
+
+154
+00:11:30,310 --> 00:11:32,390
+A Wordle is a type of word cloud.
+
+155
+00:11:33,750 --> 00:11:36,860
+In a sense, yes, but what makes it special? What's, you know,
+
+156
+00:11:37,590 --> 00:11:40,040
+what does it distinguish from a regular word cloud?
+
+157
+00:11:44,870 --> 00:11:51,080
+That you can reposition the
+
+158
+00:11:51,580 --> 00:11:54,720
+direction and the layout of the words.
+
+159
+00:11:55,730 --> 00:11:59,178
+You use a few more degrees of freedom. That's true.
+
+160
+00:11:59,678 --> 00:12:03,281
+That's true. Because at least the word cloud that was shown
+
+161
+00:12:03,781 --> 00:12:07,330
+in lecture, that had one property that was, how were all the words sorted
+
+162
+00:12:07,540 --> 00:12:11,494
+in it? Yeah, how were they sorted in
+
+163
+00:12:11,994 --> 00:12:15,008
+the lecture? Yeah, or in any,
+
+164
+00:12:15,508 --> 00:12:18,000
+I guess, principal word cloud. Relevance?
+
+165
+00:12:18,760 --> 00:12:22,790
+No, you usually sort them alphabetically, right? Okay, because otherwise you have
+
+166
+00:12:23,290 --> 00:12:25,904
+all the big words in one place, and then, you know, but this way they
+
+167
+00:12:26,404 --> 00:12:29,653
+hopefully nicely dispersed. Somehow, right? Yeah, so you start with the words
+
+168
+00:12:30,153 --> 00:12:32,360
+that start with A at the beginning, and then you have the words with the
+
+169
+00:12:32,440 --> 00:12:35,716
+Z at the end, right? So what was the problem
+
+170
+00:12:36,216 --> 00:12:39,830
+with that? There were multiple problems with that, but,
+
+171
+00:12:41,700 --> 00:12:45,700
+maybe you can remember some. The alphabetic—
+
+172
+00:12:46,770 --> 00:12:49,070
+yeah, for example. Yeah, with the alphabetic order,
+
+173
+00:12:51,070 --> 00:12:54,675
+why might it not be such a good idea? It's still
+
+174
+00:12:55,175 --> 00:12:59,110
+possible that the big words
+
+175
+00:12:59,610 --> 00:13:06,122
+are like start with— I
+
+176
+00:13:06,622 --> 00:13:10,050
+don't know. If you think about expressiveness.
+
+177
+00:13:10,100 --> 00:13:10,250
+Yes.
+
+178
+00:13:18,530 --> 00:13:18,770
+Sorry.
+
+179
+00:13:26,660 --> 00:13:29,744
+It doesn't tell the relationships between different
+
+180
+00:13:30,244 --> 00:13:33,819
+words. No, we don't have that relationship anymore. So through the bag of
+
+181
+00:13:34,319 --> 00:13:38,280
+words approach, that relationship is gone. Yeah, but the problem is actually
+
+182
+00:13:38,670 --> 00:13:43,178
+that it shows a relationship because
+
+183
+00:13:43,290 --> 00:13:46,360
+people tend to interpret
+
+184
+00:13:46,860 --> 00:13:50,330
+something into the distance of 2 words. So if 2 big words
+
+185
+00:13:50,830 --> 00:13:54,280
+are close to each other, they seem to interpret this as these
+
+186
+00:13:54,780 --> 00:13:58,368
+words may have to do something with each other. But that's not the case.
+
+187
+00:13:58,868 --> 00:14:02,145
+They're just in the alphabet really close to each other. It doesn't
+
+188
+00:14:02,645 --> 00:14:06,587
+mean that they appeared in the document very often in
+
+189
+00:14:07,087 --> 00:14:10,297
+each other's context. And that made the— that
+
+190
+00:14:10,797 --> 00:14:13,936
+was one of the main problems with this alphabetic ordering and with the word
+
+191
+00:14:14,436 --> 00:14:17,370
+clouds in general. Okay, thank you very much. Our time is up. Thank you.
+
+192
+00:14:18,990 --> 00:14:22,347
+Good. All right, so this
+
+193
+00:14:22,847 --> 00:14:26,400
+is actually a very famous visualization. It's the so-called map of the
+
+194
+00:14:26,900 --> 00:14:30,280
+market that has been around for over
+
+195
+00:14:30,360 --> 00:14:34,151
+20 years now. I think it's from 1999
+
+196
+00:14:34,651 --> 00:14:38,326
+where this has been crafted, this little tool. I'm not
+
+197
+00:14:38,826 --> 00:14:42,820
+sure whether it's even online anymore. What it shows you is
+
+198
+00:14:42,950 --> 00:14:46,900
+a stock market, and it shows
+
+199
+00:14:47,400 --> 00:14:50,500
+you in each of these little rectangles is one
+
+200
+00:14:50,810 --> 00:14:55,251
+company, if you want, and the size of the rectangles amounts
+
+201
+00:14:55,751 --> 00:14:59,860
+to its market capitalization. So basically how much all their stocks are
+
+202
+00:15:00,360 --> 00:15:03,827
+worth in total. So you should probably
+
+203
+00:15:04,327 --> 00:15:08,059
+see somewhere a huge, maybe not a 99.9999999999999999999999999, But these
+
+204
+00:15:08,559 --> 00:15:11,530
+days there should be like this huge rectangle for Apple somewhere,
+
+205
+00:15:12,030 --> 00:15:15,050
+and then, you know, smaller rectangles for other companies, etc.
+
+206
+00:15:15,510 --> 00:15:18,994
+And then in order to kind of see the development of
+
+207
+00:15:19,494 --> 00:15:23,050
+the market over either
+
+208
+00:15:23,280 --> 00:15:26,953
+since the market has closed, either since over the past 26
+
+209
+00:15:27,453 --> 00:15:31,401
+weeks, 25 weeks, you can see this there on the side. You can switch on
+
+210
+00:15:31,901 --> 00:15:34,350
+changes since or year-to-date,
+
+211
+00:15:35,300 --> 00:15:37,790
+you can see how the,
+
+212
+00:15:38,760 --> 00:15:42,722
+how the stock performed. If it lost in
+
+213
+00:15:43,222 --> 00:15:47,179
+value, then it will be colored in red, and brighter
+
+214
+00:15:47,679 --> 00:15:51,350
+shades of red mean, of course, higher losses. Or if it
+
+215
+00:15:51,850 --> 00:15:55,770
+gained in value, then you get brighter shades
+
+216
+00:15:56,270 --> 00:15:59,750
+of green. And you see that there is also, not in this static
+
+217
+00:16:00,250 --> 00:16:03,841
+screen, screenshot here, but in the software there
+
+218
+00:16:04,341 --> 00:16:08,123
+is an option for you to kind of hover over one of these rectangles,
+
+219
+00:16:08,623 --> 00:16:12,134
+as you can see there, down there over Research in Motion, which was the producer
+
+220
+00:16:12,634 --> 00:16:15,894
+of the BlackBerry phones, and to
+
+221
+00:16:16,394 --> 00:16:19,548
+get the values in detail. So my question
+
+222
+00:16:20,048 --> 00:16:23,211
+again is, what do you think about this visualization? What is good about
+
+223
+00:16:23,711 --> 00:16:26,715
+it? What is bad about it? And how would you improve it? Improve on the
+
+224
+00:16:30,780 --> 00:16:35,760
+Okay, so it's a treemap,
+
+225
+00:16:37,430 --> 00:16:40,993
+and it's— I think the good
+
+226
+00:16:41,010 --> 00:16:45,906
+about it is that it's
+
+227
+00:16:46,406 --> 00:16:49,893
+expressing a lot of information at the same time
+
+228
+00:16:50,393 --> 00:16:53,723
+through different ways. You can see the
+
+229
+00:16:54,223 --> 00:16:58,670
+size of each rectangle is the
+
+230
+00:16:59,170 --> 00:17:02,820
+value of the company, and the color is the
+
+231
+00:17:02,840 --> 00:17:08,084
+change, and then the position is—
+
+232
+00:17:08,584 --> 00:17:11,920
+the position is which sector does it
+
+233
+00:17:12,420 --> 00:17:15,260
+belong to. Yeah,
+
+234
+00:17:16,060 --> 00:17:19,885
+and And then it gives you some
+
+235
+00:17:20,385 --> 00:17:25,690
+options to change what
+
+236
+00:17:26,800 --> 00:17:30,070
+difference or what change or how long
+
+237
+00:17:30,570 --> 00:17:34,290
+does the change does it trace back to and
+
+238
+00:17:34,790 --> 00:17:38,967
+highlight different companies and
+
+239
+00:17:39,070 --> 00:17:43,030
+find different company by the name and use different colors
+
+240
+00:17:43,034 --> 00:17:47,720
+to I think
+
+241
+00:17:47,830 --> 00:17:52,790
+the part I don't like is that there
+
+242
+00:17:53,290 --> 00:17:56,953
+are some dark areas where, where you cannot tell how
+
+243
+00:17:57,453 --> 00:18:01,403
+many companies there are in it anymore because
+
+244
+00:18:01,510 --> 00:18:03,830
+they use black and zero,
+
+245
+00:18:05,520 --> 00:18:09,484
+and the borderline is also black and in
+
+246
+00:18:09,984 --> 00:18:17,060
+the very low level, so it can be hard to tell when
+
+247
+00:18:17,580 --> 00:18:21,060
+the change is small. And also,
+
+248
+00:18:23,230 --> 00:18:27,280
+I don't like it that you can only have
+
+249
+00:18:27,660 --> 00:18:31,640
+these 4 different options to show change since—
+
+250
+00:18:33,080 --> 00:18:36,500
+because the user might have
+
+251
+00:18:36,770 --> 00:18:41,000
+different particular goal
+
+252
+00:18:41,500 --> 00:18:45,080
+in their mind, and it have
+
+253
+00:18:45,580 --> 00:18:48,040
+very limited options for them to choose from.
+
+254
+00:18:53,980 --> 00:18:58,000
+Yeah. Can you maybe say a little bit about,
+
+255
+00:18:58,750 --> 00:19:01,920
+let's say, the color choice, for example?
+
+256
+00:19:03,970 --> 00:19:07,910
+I think the red-green is
+
+257
+00:19:08,230 --> 00:19:11,990
+good, is mostly good, I guess,
+
+258
+00:19:13,380 --> 00:19:18,017
+because in the market usually
+
+259
+00:19:18,517 --> 00:19:21,951
+green is gaining and red
+
+260
+00:19:22,451 --> 00:19:26,202
+is losing money, I think, but it's the opposite in some other
+
+261
+00:19:26,702 --> 00:19:29,081
+cultures, so maybe when they use it,
+
+262
+00:19:29,581 --> 00:19:33,364
+they might not understand it. So they also
+
+263
+00:19:33,864 --> 00:19:38,408
+provide blue and yellow, maybe for people
+
+264
+00:19:38,908 --> 00:19:42,150
+with, with colorblind.
+
+265
+00:19:42,810 --> 00:19:45,840
+I— maybe. Yeah.
+
+266
+00:19:47,600 --> 00:19:50,150
+And yeah.
+
+267
+00:19:52,590 --> 00:19:55,540
+What about the choice of the visualization techniques?
+
+268
+00:19:56,260 --> 00:20:00,413
+So you said this is a treemap. Which— do
+
+269
+00:20:00,913 --> 00:20:04,980
+you know which kind of treemap this is and what other choices
+
+270
+00:20:05,480 --> 00:20:08,520
+would there have been to do this as well?
+
+271
+00:20:12,370 --> 00:20:12,730
+No.
+
+272
+00:20:16,710 --> 00:20:20,074
+Or if you don't know, why might
+
+273
+00:20:20,574 --> 00:20:23,250
+a treemap be actually a good choice for this? For what we're looking at here.
+
+274
+00:20:24,650 --> 00:20:27,170
+What's the tree that we're looking at? What's the hierarchy?
+
+275
+00:20:27,850 --> 00:20:31,275
+The hierarchy
+
+276
+00:20:31,775 --> 00:20:35,667
+is the type of sectors
+
+277
+00:20:36,167 --> 00:20:37,020
+each company is in.
+
+278
+00:20:40,860 --> 00:20:44,997
+And I think it's good because it uses the
+
+279
+00:20:45,497 --> 00:20:50,140
+size to, again, to express the the
+
+280
+00:20:50,640 --> 00:20:53,610
+value of the company. Yeah,
+
+281
+00:20:54,470 --> 00:20:59,360
+and I
+
+282
+00:20:59,900 --> 00:21:03,540
+don't think there's a better alternative
+
+283
+00:21:03,780 --> 00:21:06,710
+to this. I think this is pretty good.
+
+284
+00:21:09,380 --> 00:21:14,910
+Right, so what we currently have is I
+
+285
+00:21:15,410 --> 00:21:18,473
+mean, there is one level that we don't see, right? We have the main sectors
+
+286
+00:21:18,973 --> 00:21:22,928
+there— energy, capital goods, etc. Then there is further subdivision
+
+287
+00:21:23,428 --> 00:21:26,820
+with this, thinner grayish kind of lines.
+
+288
+00:21:27,130 --> 00:21:30,954
+And then within this further subdivision, there are the actual companies.
+
+289
+00:21:31,454 --> 00:21:34,680
+Yeah. So we don't know
+
+290
+00:21:35,180 --> 00:21:37,399
+what this further subdivision is,
+
+291
+00:21:38,430 --> 00:21:43,000
+whether energy further breaks down into atomic energy or
+
+292
+00:21:43,420 --> 00:21:47,410
+alternative energy or fossil fuels or whatever,
+
+293
+00:21:48,380 --> 00:21:51,020
+we wouldn't know which one is which, right? Yeah.
+
+294
+00:21:52,480 --> 00:21:56,134
+How could we circumvent
+
+295
+00:21:56,634 --> 00:21:57,640
+this, or how can we improve on that?
+
+296
+00:22:02,220 --> 00:22:07,926
+I think it can use So
+
+297
+00:22:08,426 --> 00:22:11,680
+there are different ways to do this. I think they can
+
+298
+00:22:12,700 --> 00:22:16,013
+use other font,
+
+299
+00:22:16,513 --> 00:22:22,744
+maybe smaller font, on each subsectors to
+
+300
+00:22:23,244 --> 00:22:26,943
+indicate their names. Or they can
+
+301
+00:22:27,443 --> 00:22:33,335
+show it when you hover over each
+
+302
+00:22:33,835 --> 00:22:38,028
+company or each sector to show you their
+
+303
+00:22:38,528 --> 00:22:43,820
+name on it, on the thing.
+
+304
+00:22:44,250 --> 00:22:46,270
+Okay, thank you very much.
+

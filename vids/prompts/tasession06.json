@@ -1,0 +1,30 @@
+{
+  "prompt": "This is a recorded university exercise class in Data Visualization at Aarhus University. The session reviews group visualization submissions and previous years’ winning entries, discussing intentionally flawed charts, unethical presentation, and poor visual design.",
+  "keyterms": [
+    "Hans-Jörg Schulz",
+    "InfoVis",
+    "Wrongest",
+    "Aarhus University",
+    "data visualization",
+    "DataVis",
+    "Brightspace",
+    "vis critique",
+    "Tamara Munzner",
+    "visual encoding",
+    "mark",
+    "channel",
+    "pre-attentive",
+    "Gestalt",
+    "scatterplot",
+    "colormap"
+  ],
+  "cost_usd": 0.0228,
+  "recording": "tasession06",
+  "decks": [
+    "blackhat.pdf"
+  ],
+  "model": "gpt-6-astra",
+  "transcript_id": "830cf34b-72e1-4a6b-a7fb-e80cff95b16f",
+  "asr_model": "assemblyai-stt-3-7",
+  "audio_duration": 4724
+}

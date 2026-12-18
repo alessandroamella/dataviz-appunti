@@ -1,0 +1,7736 @@
+1
+00:00:00,110 --> 00:00:02,160
+All right, good morning,
+
+2
+00:00:03,140 --> 00:00:07,766
+good morning. Welcome to today's visualization
+
+3
+00:00:07,800 --> 00:00:11,213
+lecture. The plan
+
+4
+00:00:11,713 --> 00:00:15,217
+for this week is as follows. Today will
+
+5
+00:00:15,717 --> 00:00:19,281
+be a rather long lecture. I try to make it as entertaining
+
+6
+00:00:19,781 --> 00:00:24,230
+as possible about visual analytics. The reason being that visual analytics
+
+7
+00:00:24,730 --> 00:00:28,760
+is a rather dense subject. There's a lot to talk about here,
+
+8
+00:00:29,470 --> 00:00:32,935
+and there are colleagues of mine who give entire lecture
+
+9
+00:00:33,435 --> 00:00:37,880
+series like this semester-long lecture series I give you here on data visualization,
+
+10
+00:00:38,180 --> 00:00:42,063
+just on visual analytics, because there is just so much, and there are extra
+
+11
+00:00:42,563 --> 00:00:46,040
+textbooks about visual analytics, etc. So that's why I want to
+
+12
+00:00:46,430 --> 00:00:49,893
+spend a little more time on this subject than on all the
+
+13
+00:00:50,393 --> 00:00:53,730
+others. And on Wednesday,
+
+14
+00:00:53,970 --> 00:00:57,330
+the TA session is canceled. I hope you have seen that,
+
+15
+00:00:58,510 --> 00:01:01,250
+as I have to attend a PhD board meeting.
+
+16
+00:01:02,320 --> 00:01:06,307
+The room is reserved though. So if you
+
+17
+00:01:06,807 --> 00:01:10,837
+have that slot free anyway, you know, and you want to use the time
+
+18
+00:01:10,840 --> 00:01:14,100
+to work with your project team on your project,
+
+19
+00:01:15,130 --> 00:01:18,950
+feel free to just go over to Finland's GS6
+
+20
+00:01:19,410 --> 00:01:22,590
+and work there for the 2 hours or longer. I don't know whether the
+
+21
+00:01:23,040 --> 00:01:26,210
+room is taken up afterwards. Yeah. Good.
+
+22
+00:01:26,770 --> 00:01:29,895
+Before we start, a few public
+
+23
+00:01:30,395 --> 00:01:34,390
+service announcements. I receive now the usual emails.
+
+24
+00:01:34,740 --> 00:01:38,652
+Oh my gosh, we are so confused. The exam planner
+
+25
+00:01:39,152 --> 00:01:42,320
+states one date, but we have signed up for a completely different date.
+
+26
+00:01:42,500 --> 00:01:46,660
+Again, I want just to reiterate whatever the exam plan
+
+27
+00:01:47,160 --> 00:01:49,490
+says is null and void.
+
+28
+00:01:50,420 --> 00:01:53,280
+The only date that matters is the one that you have signed up for.
+
+29
+00:01:54,770 --> 00:01:57,820
+And I have communicated that date to the exam office and
+
+30
+00:01:58,320 --> 00:02:02,329
+I have communicated who is your co-censor to the exam office and
+
+31
+00:02:02,340 --> 00:02:05,900
+that has been entered into WiseFlow and everything is set and done.
+
+32
+00:02:06,370 --> 00:02:09,240
+It's just that the exam planner is not updated in that way.
+
+33
+00:02:11,660 --> 00:02:15,320
+The date you have signed up for is the ultimate
+
+34
+00:02:15,340 --> 00:02:19,022
+date you have to show up. That brings me
+
+35
+00:02:19,522 --> 00:02:23,090
+to the exams that will happen on 8th of January. Unfortunately,
+
+36
+00:02:23,590 --> 00:02:27,160
+we had to switch the co-censor for that date as our
+
+37
+00:02:27,570 --> 00:02:31,571
+co-censor was double booked. So there is a new co-censor
+
+38
+00:02:32,071 --> 00:02:36,166
+now, Simon Christensen, whom I guess the ITPDP students
+
+39
+00:02:36,190 --> 00:02:40,065
+might know. Will be co-sensing on 8th
+
+40
+00:02:40,565 --> 00:02:42,850
+of January. Otherwise, everything stays the same.
+
+41
+00:02:44,560 --> 00:02:47,827
+Also, I'm receiving emails, hackathon. We've heard there
+
+42
+00:02:48,327 --> 00:02:51,790
+is a hackathon, but we cannot for the life of us find the date of
+
+43
+00:02:51,850 --> 00:02:55,919
+that hackathon. Well, if you just click sign up for the group, it says 7th
+
+44
+00:02:56,419 --> 00:02:59,555
+of December, but now I make it official. It is the 7th of December,
+
+45
+00:03:00,055 --> 00:03:03,130
+right? So if you are watching this recording later or you're sitting here,
+
+46
+00:03:03,890 --> 00:03:07,400
+7th of December is the hackathon. So make sure
+
+47
+00:03:07,900 --> 00:03:11,340
+to sign up if you haven't done so, that we have a pizza for you.
+
+48
+00:03:13,510 --> 00:03:16,710
+Finally, the course evaluation is online since today.
+
+49
+00:03:17,970 --> 00:03:21,780
+I'll give you later today a little time to fill it out during
+
+50
+00:03:21,810 --> 00:03:24,670
+the lecture for those of you who are here.
+
+51
+00:03:25,570 --> 00:03:29,186
+Usually that is in the past what I have done with
+
+52
+00:03:29,220 --> 00:03:32,710
+the course evaluation. I have, of course, cleverly put
+
+53
+00:03:32,770 --> 00:03:36,070
+the course evaluation together with the hackathon when I
+
+54
+00:03:36,570 --> 00:03:39,990
+was still doing the hackathon during the semester.
+
+55
+00:03:40,800 --> 00:03:44,278
+Yeah, everyone was in a good mood. We had a pizza and then we started
+
+56
+00:03:44,320 --> 00:03:47,203
+the course evaluation. That was a win-win for everyone.
+
+57
+00:03:47,230 --> 00:03:50,384
+Yeah. So even though, you know, the pizza is still
+
+58
+00:03:50,884 --> 00:03:54,226
+to come, maybe you can put yourself into that mindset when filling it
+
+59
+00:03:54,726 --> 00:03:59,560
+out. It makes it much more enjoyable. Yeah. And again, be advised
+
+60
+00:03:59,570 --> 00:04:02,680
+that the course evaluation, this is the official one,
+
+61
+00:04:03,180 --> 00:04:05,869
+right? This is not just between you and me. If you have something to say
+
+62
+00:04:05,900 --> 00:04:09,080
+to me, just come to me. But this is what the head of department reads.
+
+63
+00:04:09,580 --> 00:04:13,679
+That's what the dean reads, et cetera, right there, the study board. So be
+
+64
+00:04:14,179 --> 00:04:16,450
+civil in your comments, please.
+
+65
+00:04:17,610 --> 00:04:20,688
+Good. Then I
+
+66
+00:04:21,188 --> 00:04:23,090
+think that was everything I had to say.
+
+67
+00:04:24,440 --> 00:04:28,170
+Let's start with our Menti quiz. The code is
+
+68
+00:04:28,790 --> 00:04:32,603
+as always on the bright— on the Blackboard
+
+69
+00:04:33,103 --> 00:04:35,080
+and also the Brightspace has the link.
+
+70
+00:04:35,870 --> 00:04:39,209
+So I give you a few moments
+
+71
+00:04:39,709 --> 00:04:42,040
+to join, then let's get going.
+
+72
+00:04:45,060 --> 00:04:46,210
+Here we go.
+
+73
+00:04:47,870 --> 00:04:49,880
+So start.
+
+74
+00:04:54,680 --> 00:04:57,530
+Which depth cue is illustrated in this image?
+
+75
+00:04:57,890 --> 00:05:01,574
+Motion parallax, aerial perspective, binocular disparity,
+
+76
+00:05:02,074 --> 00:05:02,950
+or linear perspective?
+
+77
+00:05:26,100 --> 00:05:30,070
+Yes. All right. So it can't be motion parallax
+
+78
+00:05:30,570 --> 00:05:34,600
+because there's nothing moving there, right? Motion parallax, if you recall,
+
+79
+00:05:35,100 --> 00:05:38,300
+is that if you kind of drive through the countryside,
+
+80
+00:05:38,450 --> 00:05:42,047
+you see close objects kind of swoosh by at
+
+81
+00:05:42,547 --> 00:05:45,990
+a higher speed than objects that are further away. Yeah. So the
+
+82
+00:05:46,040 --> 00:05:49,290
+clouds and the hills in the distance,
+
+83
+00:05:49,370 --> 00:05:53,030
+they will move slower than the, I guess,
+
+84
+00:05:53,220 --> 00:05:56,570
+road signs and everything else that's kind of close to you.
+
+85
+00:05:57,030 --> 00:06:00,420
+That's motion parallax. It can't be binocular
+
+86
+00:06:00,920 --> 00:06:04,844
+disparity because for binocular disparity, you would have to have 2
+
+87
+00:06:05,344 --> 00:06:07,540
+different images, one for the left eye, one for the right eye.
+
+88
+00:06:08,940 --> 00:06:12,750
+And by the difference between these images,
+
+89
+00:06:13,120 --> 00:06:16,630
+our vision kind of computes this depth
+
+90
+00:06:16,770 --> 00:06:20,360
+cue. Yeah, the 3D vision. So, since there's only one image here,
+
+91
+00:06:20,593 --> 00:06:22,590
+it can't be binocular disparity.
+
+92
+00:06:24,140 --> 00:06:27,416
+Linear perspective, that's also not
+
+93
+00:06:27,916 --> 00:06:31,870
+what this is. Yeah. So, linear perspective is that when you
+
+94
+00:06:32,140 --> 00:06:36,013
+are standing in front of a road that goes
+
+95
+00:06:36,513 --> 00:06:40,340
+all the way to the horizon, you will see the 2 parallel lines of
+
+96
+00:06:40,400 --> 00:06:43,720
+the sides of the road meet each other somewhere
+
+97
+00:06:45,110 --> 00:06:47,820
+close to the horizon. So, they are no longer parallel,
+
+98
+00:06:48,390 --> 00:06:52,484
+but they kind of seem to intersect further
+
+99
+00:06:52,500 --> 00:06:55,290
+down the road, so to speak. That's linear perspective.
+
+100
+00:06:56,150 --> 00:06:59,353
+What you see here is aerial perspective, or sometimes also called
+
+101
+00:06:59,853 --> 00:07:03,409
+atmospheric perspective, which means that objects that
+
+102
+00:07:03,909 --> 00:07:06,300
+are further away, they are more blurry.
+
+103
+00:07:07,430 --> 00:07:11,500
+Objects that are further away appear in terms of their color
+
+104
+00:07:11,540 --> 00:07:14,400
+more desaturated, so they are not as vivid.
+
+105
+00:07:14,850 --> 00:07:19,740
+And sometimes they also have a bluish appearance
+
+106
+00:07:19,750 --> 00:07:23,550
+to them simply because that's what the atmosphere
+
+107
+00:07:23,570 --> 00:07:28,040
+kind of overlays them with. Yeah, there is exceptions
+
+108
+00:07:28,540 --> 00:07:32,203
+during, I guess, sunrise and sunset where that appearance can
+
+109
+00:07:32,703 --> 00:07:37,020
+also be more on the red or orange side. But usually
+
+110
+00:07:37,300 --> 00:07:40,740
+there is a bluish kind of a color to things
+
+111
+00:07:41,240 --> 00:07:44,860
+that are further in the in the background that are in the distance.
+
+112
+00:07:45,570 --> 00:07:49,020
+So, that's aerial perspective here used
+
+113
+00:07:50,020 --> 00:07:54,090
+as a depth cue. It was very famous if you've ever been to Pompeii
+
+114
+00:07:54,290 --> 00:07:57,770
+and seen the frescoes there back in the Roman ages.
+
+115
+00:07:58,270 --> 00:08:01,655
+They used this for their frescoes to create a sense
+
+116
+00:08:02,155 --> 00:08:05,722
+of depth in their 2D paintings they have there on the
+
+117
+00:08:06,222 --> 00:08:08,460
+walls. Questions about this?
+
+118
+00:08:12,710 --> 00:08:16,385
+All right. So, it's a
+
+119
+00:08:16,885 --> 00:08:19,956
+good idea to go again through the list of the depth cues that
+
+120
+00:08:20,456 --> 00:08:24,550
+Stephanie has given you in the last lecture.
+
+121
+00:08:28,410 --> 00:08:29,500
+There we go.
+
+122
+00:08:33,180 --> 00:08:33,540
+Good.
+
+123
+00:08:36,270 --> 00:08:38,400
+Next question.
+
+124
+00:08:43,420 --> 00:08:46,550
+Which one is not an added benefit of 3D?
+
+125
+00:08:47,420 --> 00:08:50,659
+Easy to navigate because it works like the real world, having an
+
+126
+00:08:51,159 --> 00:08:55,097
+extra channel, the Z position, showing spatial relations in 3D data,
+
+127
+00:08:55,597 --> 00:08:57,750
+or facilitating engagement and collaboration?
+
+128
+00:09:13,190 --> 00:09:17,533
+Yes. So actually, 3D is complex
+
+129
+00:09:18,033 --> 00:09:21,280
+to navigate. It is not easy to navigate because you have
+
+130
+00:09:21,780 --> 00:09:25,657
+your own viewpoint, you have the point of the camera, you might
+
+131
+00:09:26,157 --> 00:09:29,230
+have the point of the light source that you are Adjusting.
+
+132
+00:09:30,110 --> 00:09:34,854
+It is much more complex to navigate a 3D
+
+133
+00:09:35,354 --> 00:09:38,130
+scene than to navigate a 2D image.
+
+134
+00:09:40,190 --> 00:09:43,209
+So even though, yes, it works like the
+
+135
+00:09:43,709 --> 00:09:47,760
+real world, but that does not make it easy, at least not easier than 2D.
+
+136
+00:09:48,730 --> 00:09:51,910
+It actually gives us an extra channel, the Z position.
+
+137
+00:09:52,080 --> 00:09:55,980
+Yeah. So, Remember the space-time
+
+138
+00:09:56,480 --> 00:09:59,740
+cube where we made good use of that channel and mapped time
+
+139
+00:10:00,240 --> 00:10:03,650
+onto that z-axis? It is exactly
+
+140
+00:10:03,690 --> 00:10:06,690
+there to show spatial relations in 3D data.
+
+141
+00:10:07,130 --> 00:10:10,420
+Again, think surgery planning for a
+
+142
+00:10:10,440 --> 00:10:14,710
+doctor looking at his CT images or whatever
+
+143
+00:10:14,980 --> 00:10:18,800
+they are using there. That would be almost
+
+144
+00:10:19,300 --> 00:10:22,530
+impossible in 2D to kind of only look at slices of these
+
+145
+00:10:23,030 --> 00:10:26,529
+and have the mental map of how things relate in 3D. And where
+
+146
+00:10:27,029 --> 00:10:30,783
+they make the incision and how they actually do the surgery. So you
+
+147
+00:10:31,283 --> 00:10:34,920
+need 3D in these cases. And yes,
+
+148
+00:10:35,420 --> 00:10:38,880
+it is actually something that facilitates engagement and collaboration.
+
+149
+00:10:39,290 --> 00:10:43,213
+If you again look at Steffi's slides, you will see that the people
+
+150
+00:10:43,713 --> 00:10:47,297
+who were in the room together, each with their own
+
+151
+00:10:47,797 --> 00:10:51,850
+kind of workspace, and they could then discuss things and Yeah,
+
+152
+00:10:52,160 --> 00:10:55,392
+and it does not have to be virtual reality as it was in her case,
+
+153
+00:10:55,892 --> 00:10:59,458
+right? So at the university where I once
+
+154
+00:10:59,520 --> 00:11:03,463
+worked, they actually had a room where in
+
+155
+00:11:03,963 --> 00:11:07,850
+that room they had projectors so that each wall became a projection
+
+156
+00:11:08,080 --> 00:11:11,440
+surface and they were kind of also surrounded. Everyone had
+
+157
+00:11:11,480 --> 00:11:14,795
+basically their own projector and they could then kind
+
+158
+00:11:15,295 --> 00:11:19,172
+of discuss whatever was on the walls. And what was behind
+
+159
+00:11:19,672 --> 00:11:23,619
+them was kind of the private display, right? So there are certain things that
+
+160
+00:11:24,119 --> 00:11:27,140
+maybe are not relevant to them or so, so they were put behind them.
+
+161
+00:11:27,640 --> 00:11:31,087
+So it was kind of a similar setup, but in real
+
+162
+00:11:31,587 --> 00:11:34,540
+world, so to speak, without any glasses or anything like that.
+
+163
+00:11:36,250 --> 00:11:38,320
+Yeah, questions about this?
+
+164
+00:11:44,820 --> 00:11:45,320
+Okay,
+
+165
+00:11:58,580 --> 00:11:59,590
+another image.
+
+166
+00:12:04,020 --> 00:12:08,310
+The image shows an embedded visualization,
+
+167
+00:12:08,540 --> 00:12:12,680
+situated visualization, Embedded physicalization or non-situated
+
+168
+00:12:13,180 --> 00:12:13,410
+visualization?
+
+169
+00:12:31,450 --> 00:12:33,390
+Right, so this is an embedded visualization.
+
+170
+00:12:36,170 --> 00:12:39,033
+It's definitely, as all of you, I guess,
+
+171
+00:12:39,533 --> 00:12:43,872
+managed to know, is it's not non-situated.
+
+172
+00:12:44,372 --> 00:12:48,084
+So it is, I guess, right in place where the data
+
+173
+00:12:48,584 --> 00:12:52,460
+occurs or where the data has been measured, right? So it
+
+174
+00:12:52,470 --> 00:12:56,060
+is tied to the physical world. So it is definitely not
+
+175
+00:12:56,290 --> 00:13:00,220
+non-situated, which would be sitting at your
+
+176
+00:13:00,720 --> 00:13:03,180
+desk in the office and looking at data from somewhere else.
+
+177
+00:13:05,830 --> 00:13:09,680
+It is not a situated visualization. A situated visualization
+
+178
+00:13:10,180 --> 00:13:13,860
+would be where you have, let's say, a phone or a tablet
+
+179
+00:13:14,360 --> 00:13:17,896
+or something like this, and you are walking around with it through that
+
+180
+00:13:18,396 --> 00:13:21,955
+street, and you would then see kind of a visualization pertaining
+
+181
+00:13:22,455 --> 00:13:26,796
+to the particular location you are at. But it would be its
+
+182
+00:13:27,296 --> 00:13:31,299
+own little visualization. It's not embedded in that sense into
+
+183
+00:13:31,799 --> 00:13:35,064
+the physical surroundings. It would just be a bar chart or something like this,
+
+184
+00:13:35,564 --> 00:13:39,150
+and you say, okay, where I'm standing now, the bar chart is
+
+185
+00:13:39,650 --> 00:13:43,662
+relevant. The standard example for a situated visualization is
+
+186
+00:13:44,162 --> 00:13:47,657
+the panel in a Tesla or something like this in
+
+187
+00:13:48,157 --> 00:13:51,968
+a car. So whatever visualization, whatever data is shown there
+
+188
+00:13:52,468 --> 00:13:56,254
+only makes sense in that place, in that car. It doesn't
+
+189
+00:13:56,754 --> 00:14:00,630
+make sense to take that panel and bring it with you to the
+
+190
+00:14:01,130 --> 00:14:04,738
+desktop in your office and analyze stuff there. No, the data you need is
+
+191
+00:14:05,238 --> 00:14:07,640
+right there in the car where you need it and where it makes sense and
+
+192
+00:14:07,690 --> 00:14:10,999
+where it's been, the sensors have delivered it, etc. But it
+
+193
+00:14:11,499 --> 00:14:15,301
+is still its own little panel. It is not a heads-up display
+
+194
+00:14:15,801 --> 00:14:21,110
+or something like this that kind of shows you things,
+
+195
+00:14:21,340 --> 00:14:24,995
+I guess, embedded into the
+
+196
+00:14:25,495 --> 00:14:29,170
+physical world. It's not that you can kind of walk around your car and
+
+197
+00:14:29,670 --> 00:14:33,090
+you see little displays on the tires that show you the tire pressure.
+
+198
+00:14:33,110 --> 00:14:36,910
+No, you have to go into the car, look at the display.
+
+199
+00:14:37,790 --> 00:14:41,660
+That's what embedded visualizations do. They actually show you the data
+
+200
+00:14:42,000 --> 00:14:45,730
+right where it, I guess, belongs in
+
+201
+00:14:46,230 --> 00:14:49,690
+your physical surroundings, either as here in a
+
+202
+00:14:49,870 --> 00:14:52,490
+virtual reality scenario or with little displays.
+
+203
+00:14:53,560 --> 00:14:57,192
+Yeah, you could have like a little— they sometimes have in the supermarkets
+
+204
+00:14:57,692 --> 00:15:01,751
+little e-ink displays to show the price, right? You could have something like
+
+205
+00:15:01,790 --> 00:15:05,255
+little displays sitting on a shelf. That would be embedded
+
+206
+00:15:05,755 --> 00:15:09,361
+visualizations if you have something visual on them to kind of show it right
+
+207
+00:15:09,861 --> 00:15:13,730
+in place. The difference to situated visualization is
+
+208
+00:15:14,220 --> 00:15:17,040
+that here we're talking about individual marks.
+
+209
+00:15:18,340 --> 00:15:21,870
+Yeah, so we are not having like a full visualization on a
+
+210
+00:15:21,890 --> 00:15:25,920
+display that we kind of take around wherever we are, but we
+
+211
+00:15:26,420 --> 00:15:29,720
+have individual marks. We have, as is the case
+
+212
+00:15:30,220 --> 00:15:33,590
+here, a little sphere sitting over there because there is a measurement there,
+
+213
+00:15:34,090 --> 00:15:36,950
+and we have a little sphere sitting over there because there's another measurement there,
+
+214
+00:15:37,450 --> 00:15:40,280
+and there's a little sphere over there which has yet another measurement.
+
+215
+00:15:40,650 --> 00:15:44,630
+So the visualization is in that sense distributed within that
+
+216
+00:15:44,660 --> 00:15:48,870
+space and the marks are sitting right on top of where
+
+217
+00:15:49,370 --> 00:15:52,747
+the sensors are or whatever it is, right? It's not that
+
+218
+00:15:52,770 --> 00:15:56,395
+we just have a ready-made display with a full-fledged
+
+219
+00:15:56,450 --> 00:15:58,370
+visualization that we just take around with us.
+
+220
+00:15:59,680 --> 00:16:03,710
+So that's embedded visualization. And then embedded physicalization.
+
+221
+00:16:04,160 --> 00:16:07,770
+This is then where the visualization,
+
+222
+00:16:08,270 --> 00:16:11,610
+you could say, is tied to the objects.
+
+223
+00:16:11,940 --> 00:16:15,244
+Yeah, so there is some kind of a smart
+
+224
+00:16:15,300 --> 00:16:19,370
+material in your car tires that automatically
+
+225
+00:16:19,870 --> 00:16:23,352
+shows the pressure. You can take a look at them, and depending
+
+226
+00:16:23,852 --> 00:16:27,790
+on the color of the tires, you would kind of be able to read off
+
+227
+00:16:28,060 --> 00:16:32,237
+what kind of pressure they're having and whether you need to fill up air in
+
+228
+00:16:32,737 --> 00:16:37,740
+them or something like that. Yeah, so that would be the embedded physicalization.
+
+229
+00:16:38,820 --> 00:16:42,674
+Yeah, there's nothing physical about this picture
+
+230
+00:16:43,174 --> 00:16:46,775
+here. Yeah. Questions about this? So there's the
+
+231
+00:16:47,275 --> 00:16:51,200
+spectrum that Steffi showed you on this. I think she had the
+
+232
+00:16:51,260 --> 00:16:55,050
+example with the— I guess it was a shelf space with
+
+233
+00:16:55,120 --> 00:16:58,280
+different objects having to be placed in them or whatever it
+
+234
+00:16:58,330 --> 00:17:02,160
+was. So there were kind of these 4, the spectrum of
+
+235
+00:17:02,210 --> 00:17:05,230
+these 4 different types of visualization.
+
+236
+00:17:07,190 --> 00:17:08,540
+Questions about them?
+
+237
+00:17:14,050 --> 00:17:14,420
+Hmm.
+
+238
+00:17:22,920 --> 00:17:23,940
+All right.
+
+239
+00:17:28,640 --> 00:17:29,790
+Question number 4.
+
+240
+00:17:35,620 --> 00:17:39,003
+An exocentric view of a space-time cube places the
+
+241
+00:17:39,503 --> 00:17:42,470
+viewer inside the cube, at the very last time step,
+
+242
+00:17:42,620 --> 00:17:45,770
+in front of the cube, or on the 2D base map.
+
+243
+00:18:09,860 --> 00:18:13,337
+Yes. So there were 2 different
+
+244
+00:18:13,837 --> 00:18:17,966
+perspectives that Steffi introduced. There's the exocentric view and there's the egocentric
+
+245
+00:18:18,466 --> 00:18:21,810
+view. The exocentric view is
+
+246
+00:18:22,060 --> 00:18:26,130
+Still 3D, but you are standing here outside of your data.
+
+247
+00:18:26,630 --> 00:18:30,374
+Your data is kind of represented in front of you. There might be some billboard
+
+248
+00:18:30,400 --> 00:18:34,666
+in 3D, or I don't know, some point cloud that you can adjust.
+
+249
+00:18:35,166 --> 00:18:38,690
+Yeah, that would be an exocentric view. So you are
+
+250
+00:18:38,720 --> 00:18:41,957
+outside of your data. You are here, the data is over
+
+251
+00:18:42,010 --> 00:18:45,690
+there. It's still 3D, and you can manipulate it in 3D and whatnot,
+
+252
+00:18:46,180 --> 00:18:49,530
+but you are not kind of immersed in your data.
+
+253
+00:18:50,160 --> 00:18:53,820
+That's what the egocentric view is. This is where you're standing inside
+
+254
+00:18:54,320 --> 00:18:57,640
+of your data. So your point cloud is all around you
+
+255
+00:18:58,070 --> 00:19:01,451
+and you can kind of take a look at your data in the same
+
+256
+00:19:01,951 --> 00:19:04,750
+way as if you're standing in the middle of a planetarium or something like that.
+
+257
+00:19:05,110 --> 00:19:08,714
+That would be the egocentric view. So the
+
+258
+00:19:09,214 --> 00:19:12,840
+exocentric view does not place inside the cube. That would be the egocentric
+
+259
+00:19:13,000 --> 00:19:15,340
+view. Has nothing to do with the time step.
+
+260
+00:19:16,990 --> 00:19:20,823
+And also has nothing to do with the base
+
+261
+00:19:21,323 --> 00:19:25,370
+map. It is just being placed in front or basically outside
+
+262
+00:19:25,710 --> 00:19:29,825
+of that cube so that you can manipulate
+
+263
+00:19:29,830 --> 00:19:33,520
+it. The issue with the egocentric view, anyone recalling it?
+
+264
+00:19:34,020 --> 00:19:37,176
+What was the challenge of the egocentric view? As nice as it is to be
+
+265
+00:19:37,676 --> 00:19:40,917
+immersed in your data and looking around, like this, as if you're sitting
+
+266
+00:19:41,417 --> 00:19:44,794
+in there or standing in front of a planetarium. What was
+
+267
+00:19:45,294 --> 00:19:49,080
+the issue there, which is not an issue in the axis-centric view?
+
+268
+00:20:10,300 --> 00:20:10,700
+Yeah,
+
+269
+00:20:14,930 --> 00:20:18,616
+that's true, but that's not necessarily an issue. That would be an issue if you
+
+270
+00:20:19,116 --> 00:20:22,520
+want to kind of replicate Schneiderman's pipeline in, or Mantra in
+
+271
+00:20:23,020 --> 00:20:26,710
+3D. You're right, but that's not the problem.
+
+272
+00:20:31,800 --> 00:20:35,390
+The problem is that when you are standing inside of your data,
+
+273
+00:20:36,280 --> 00:20:38,930
+there is data behind you that you don't see.
+
+274
+00:20:42,020 --> 00:20:45,680
+Yeah, so there is data hidden. You have to always kind of be aware.
+
+275
+00:20:46,180 --> 00:20:49,490
+Yeah, what's, what's going on there? Because otherwise you might overlook important
+
+276
+00:20:49,530 --> 00:20:53,019
+data. That's different in an exocentric view. There you
+
+277
+00:20:53,519 --> 00:20:56,673
+have everything sitting in front of you. Yes, data might occlude each other, and you
+
+278
+00:20:57,173 --> 00:21:00,833
+have to kind of twist and turn the data. In front of you, but you
+
+279
+00:21:01,333 --> 00:21:04,520
+don't have to kind of shift around to kind of see what's happening behind you.
+
+280
+00:21:04,663 --> 00:21:08,819
+Yeah. Good. Questions about
+
+281
+00:21:09,319 --> 00:21:09,570
+this?
+
+282
+00:21:21,260 --> 00:21:21,890
+All right.
+
+283
+00:21:24,740 --> 00:21:25,830
+Last question.
+
+284
+00:21:31,830 --> 00:21:35,236
+Perspective distortion is a depth cue
+
+285
+00:21:35,736 --> 00:21:39,551
+in 3D, a problem of 3D, a means to indicate scale,
+
+286
+00:21:40,051 --> 00:21:41,420
+or introduces a lie factor.
+
+287
+00:21:56,230 --> 00:21:57,110
+So,
+
+288
+00:21:59,240 --> 00:22:01,950
+all of them. Yeah.
+
+289
+00:22:04,780 --> 00:22:08,268
+We have been talking about perspective distortion on and
+
+290
+00:22:08,768 --> 00:22:11,200
+off over the course of the semester already.
+
+291
+00:22:12,700 --> 00:22:15,150
+I have mainly talked about it as a problem.
+
+292
+00:22:16,900 --> 00:22:21,067
+Mainly, yeah. So we have had discussed
+
+293
+00:22:21,567 --> 00:22:25,334
+this as an issue in 3D, and you have seen plenty of
+
+294
+00:22:25,834 --> 00:22:29,323
+examples of 3D visualizations where this was used
+
+295
+00:22:29,823 --> 00:22:31,500
+to, I guess,
+
+296
+00:22:33,520 --> 00:22:38,190
+twist a particular message or twist the data into a particular message.
+
+297
+00:22:38,420 --> 00:22:42,017
+But the interesting thing is that yes, it is
+
+298
+00:22:42,517 --> 00:22:46,608
+a problem of 3D. At the same time, it is also an
+
+299
+00:22:47,108 --> 00:22:50,257
+important aspect of 3D in terms of being
+
+300
+00:22:50,270 --> 00:22:51,080
+a depth cue.
+
+301
+00:22:53,500 --> 00:22:56,889
+Perspective distortion is an important aspect for us
+
+302
+00:22:57,389 --> 00:23:01,790
+to actually perceive something as 3D and to gauge distances
+
+303
+00:23:02,140 --> 00:23:03,610
+in 3D.
+
+304
+00:23:05,120 --> 00:23:09,083
+Think again of the medical visualization of the CT scan
+
+305
+00:23:09,583 --> 00:23:13,623
+or the MRI scan or whatever it is. We need perspective distortion
+
+306
+00:23:14,123 --> 00:23:16,420
+to kind of see, ah, yeah, of course, something is further in the back,
+
+307
+00:23:16,500 --> 00:23:18,610
+then it also has to be displayed smaller.
+
+308
+00:23:20,840 --> 00:23:23,040
+It is also a means to indicate scale.
+
+309
+00:23:24,940 --> 00:23:28,790
+Think about the perspective, the stepped perspective
+
+310
+00:23:28,850 --> 00:23:32,590
+bar chart that I showed you, where we had different orders of magnitude,
+
+311
+00:23:32,680 --> 00:23:36,458
+and we were actually using perspective distortion to
+
+312
+00:23:36,958 --> 00:23:40,940
+indicate that we have data shown on different scales.
+
+313
+00:23:43,260 --> 00:23:46,070
+And yes, that introduces a lie factor.
+
+314
+00:23:46,500 --> 00:23:48,270
+Yeah, it's a trade-off.
+
+315
+00:23:51,580 --> 00:23:54,710
+So it's all of the above. And I think that's,
+
+316
+00:23:55,210 --> 00:23:59,185
+that's an important lesson from Steffi's lecture last time, that many of
+
+317
+00:23:59,220 --> 00:24:02,790
+the things, in particular with respect to the depth cues that she showed
+
+318
+00:24:03,290 --> 00:24:06,795
+us, you have heard me talking about it. Usually in a negative
+
+319
+00:24:07,295 --> 00:24:10,515
+light. But of course, for 3D visualization, they are an
+
+320
+00:24:11,015 --> 00:24:15,113
+absolute must. You cannot say, I want 3D visualization, but without perspective distortion.
+
+321
+00:24:15,613 --> 00:24:19,590
+Then it's not 3D anymore. You will have a hard time gauging distances
+
+322
+00:24:20,090 --> 00:24:22,410
+in that 3D visualization. Yeah.
+
+323
+00:24:24,130 --> 00:24:25,160
+Questions about this?
+
+324
+00:24:29,310 --> 00:24:33,070
+Good. And let's see, I guess Stingylicious
+
+325
+00:24:34,580 --> 00:24:36,440
+will win this round.
+
+326
+00:24:36,990 --> 00:24:38,820
+Stingylicious, where are you?
+
+327
+00:24:40,330 --> 00:24:43,860
+In the Zooms then, I guess. So congrats to the Zooms.
+
+328
+00:24:46,860 --> 00:24:49,380
+All right, any other questions?
+
+329
+00:24:51,210 --> 00:24:54,382
+So responses were a bit lukewarm here this morning. I think you
+
+330
+00:24:54,882 --> 00:24:57,770
+should maybe revisit Steffi's lecture.
+
+331
+00:24:59,600 --> 00:25:03,044
+Yeah, in case you get that topic in
+
+332
+00:25:03,544 --> 00:25:07,080
+the exam, it would be good to be a little more on top of
+
+333
+00:25:07,180 --> 00:25:11,260
+things. Good, then let's
+
+334
+00:25:11,760 --> 00:25:15,580
+move on to visual analytics.
+
+335
+00:25:19,260 --> 00:25:23,140
+So we're almost done here. We have our recap lecture next
+
+336
+00:25:23,640 --> 00:25:27,601
+week. Which again will be a Blackboard lecture. So if
+
+337
+00:25:27,610 --> 00:25:30,749
+you have the chance to prioritize coming here or
+
+338
+00:25:31,249 --> 00:25:35,011
+going to whatever other lecture you have in parallel, it might
+
+339
+00:25:35,050 --> 00:25:38,170
+be a good idea to come here.
+
+340
+00:25:40,750 --> 00:25:44,307
+And before I say anything, I'll let the late Jim
+
+341
+00:25:44,340 --> 00:25:47,690
+Thomas, the inventor of visual analytics,
+
+342
+00:25:48,190 --> 00:25:51,446
+explain to you in his terms what visual analytics is. I have
+
+343
+00:25:51,946 --> 00:25:55,260
+a bit of a different take on it, but let's hear
+
+344
+00:25:55,270 --> 00:25:59,133
+from him first. History of where we all started, or a
+
+345
+00:25:59,633 --> 00:26:02,550
+lot of us in this community started in scientific visualization,
+
+346
+00:26:02,950 --> 00:26:07,093
+we're working mostly with these nice science numbers, had a good science foundation.
+
+347
+00:26:07,593 --> 00:26:11,832
+Then we went into information visualization where we were dealing with abstract information
+
+348
+00:26:12,332 --> 00:26:16,146
+spaces. The reason that neither of these are addressing these
+
+349
+00:26:16,646 --> 00:26:20,104
+is now we need to get into the decision sciences, the analytical sciences.
+
+350
+00:26:20,604 --> 00:26:24,180
+How do we actually make decisions when we're posed with all of this information?
+
+351
+00:26:24,620 --> 00:26:28,247
+And that requires different disciplines that are traditionally involved in these 2 core
+
+352
+00:26:28,747 --> 00:26:32,647
+sciences. It involves decision sciences, cognitive and perceptual scientists on
+
+353
+00:26:33,147 --> 00:26:36,600
+a whole different degree, but it also involves the database folks
+
+354
+00:26:37,100 --> 00:26:41,140
+and the knowledge engineering folks. How do you represent information?
+
+355
+00:26:41,250 --> 00:26:44,816
+How do you build knowledge structures that can then be used in order to in
+
+356
+00:26:45,316 --> 00:26:49,349
+order to make decisions based upon these structures. So it's a much broader science
+
+357
+00:26:49,849 --> 00:26:53,399
+agenda, and so you'll see a lot more interdisciplinary teaming,
+
+358
+00:26:53,899 --> 00:26:57,604
+actually interdisciplinary. This is going to be a contact sport, if you will, in terms
+
+359
+00:26:58,104 --> 00:27:00,951
+of being able to do this. And so we don't want to do this separate
+
+360
+00:27:01,451 --> 00:27:04,810
+from these other communities. What we want to do is engage these other communities
+
+361
+00:27:05,160 --> 00:27:08,770
+in order to do this, because this science and technology will have an enormous
+
+362
+00:27:09,270 --> 00:27:11,580
+impact on how all of us deal with masses of information.
+
+363
+00:27:13,510 --> 00:27:16,900
+Its time has come. Now is the right time to do it.
+
+364
+00:27:16,970 --> 00:27:21,134
+And we've used the phrase detecting the expected and discovering
+
+365
+00:27:21,634 --> 00:27:25,740
+the unexpected. That's really what we all want to do with our information spaces.
+
+366
+00:27:25,990 --> 00:27:29,191
+We want to discover what we think is in there. We want to detect what
+
+367
+00:27:29,691 --> 00:27:33,212
+we think is in there. But also we want our information spaces to, you know,
+
+368
+00:27:33,712 --> 00:27:36,846
+to give us the clues that we can discover what may not
+
+369
+00:27:37,346 --> 00:27:40,954
+be in our information spaces and give us that degree of insight. And that's
+
+370
+00:27:41,454 --> 00:27:45,270
+what this is all about. It's all about visual analytics and insight.
+
+371
+00:27:47,580 --> 00:27:51,070
+So if that was a little abstract, think of the
+
+372
+00:27:51,570 --> 00:27:55,210
+following example. There is
+
+373
+00:27:55,710 --> 00:27:59,790
+a natural disaster, I don't know, an earthquake or tsunami or whatever
+
+374
+00:28:00,290 --> 00:28:00,730
+in some country.
+
+375
+00:28:04,680 --> 00:28:07,827
+An organization is tasked with organizing the
+
+376
+00:28:08,327 --> 00:28:10,550
+relief efforts, search and rescue.
+
+377
+00:28:12,550 --> 00:28:16,573
+Now, they have only very limited resources. There's only
+
+378
+00:28:17,073 --> 00:28:20,627
+so many personnel that they have, only so many helicopters, only so many bags
+
+379
+00:28:21,127 --> 00:28:24,909
+of rice that they can distribute, whatever. Now, the question is, how can
+
+380
+00:28:25,409 --> 00:28:28,780
+they make sure that their help is
+
+381
+00:28:28,830 --> 00:28:33,500
+as effective as possible. They have incomplete
+
+382
+00:28:33,530 --> 00:28:37,780
+data. They may have a little bit of satellite feeds. They may have
+
+383
+00:28:38,330 --> 00:28:41,830
+social media feeds that they can tap into.
+
+384
+00:28:42,650 --> 00:28:45,460
+There may be some government systems.
+
+385
+00:28:46,090 --> 00:28:49,620
+So usually when these kind of NGOs
+
+386
+00:28:50,370 --> 00:28:54,220
+go to a country, the first people who hit the country are
+
+387
+00:28:54,720 --> 00:28:58,680
+the IT people who are going to connect whatever
+
+388
+00:28:59,630 --> 00:29:03,160
+IT infrastructure the NGO is using
+
+389
+00:29:03,490 --> 00:29:07,290
+to whatever that country is using, because every country has their own little setup,
+
+390
+00:29:07,790 --> 00:29:10,960
+has their own little databases, and there is
+
+391
+00:29:11,460 --> 00:29:14,571
+no standard connector where you say, okay, we need to move in, we need to
+
+392
+00:29:15,071 --> 00:29:18,120
+know what has happened, how bad it is in different
+
+393
+00:29:18,500 --> 00:29:22,321
+parts of the country, which hospitals are overrun,
+
+394
+00:29:22,821 --> 00:29:26,250
+etc. There is no standard connector that you know, could be used
+
+395
+00:29:26,410 --> 00:29:29,916
+worldwide. But the IT people have to actually move
+
+396
+00:29:30,416 --> 00:29:34,330
+in first and set all of this up so that then the actual
+
+397
+00:29:34,550 --> 00:29:38,426
+personnel who's doing the rescue and the relief efforts can then
+
+398
+00:29:38,926 --> 00:29:42,820
+do their jobs. So you have, or these people have
+
+399
+00:29:42,830 --> 00:29:45,850
+to make decisions based on incomplete data.
+
+400
+00:29:46,240 --> 00:29:50,010
+They cannot wait until the data is clean. They cannot wait until
+
+401
+00:29:50,520 --> 00:29:54,538
+the dataset is there in full. They cannot
+
+402
+00:29:55,038 --> 00:29:58,960
+wait until the data crunching is done.
+
+403
+00:30:00,120 --> 00:30:03,668
+They have to make a decision within the next 10 minutes or
+
+404
+00:30:04,168 --> 00:30:07,476
+so. And that requires
+
+405
+00:30:07,500 --> 00:30:11,000
+a very different approach. It's suddenly no longer—
+
+406
+00:30:11,120 --> 00:30:14,490
+I mean, yes, we still want that race car for the mind, but we don't
+
+407
+00:30:14,990 --> 00:30:17,930
+have ages to build that race car. It needs to be quick and dirty,
+
+408
+00:30:18,430 --> 00:30:21,390
+and we need to make a decision based on it and then move on.
+
+409
+00:30:21,650 --> 00:30:25,051
+So that's what I
+
+410
+00:30:25,551 --> 00:30:28,910
+guess would fall under the umbrella of visual analytics.
+
+411
+00:30:29,900 --> 00:30:31,290
+The— yes, we've heard you.
+
+412
+00:30:34,800 --> 00:30:38,599
+Go away. So the
+
+413
+00:30:39,099 --> 00:30:43,860
+traditional definition is that visual analytics combines automated
+
+414
+00:30:44,050 --> 00:30:48,070
+analysis techniques. So think data mining, think AI,
+
+415
+00:30:48,930 --> 00:30:51,180
+think natural language processing,
+
+416
+00:30:52,280 --> 00:30:54,840
+think statistics, whatever there is,
+
+417
+00:30:57,410 --> 00:31:01,476
+with interactive visualizations for
+
+418
+00:31:01,976 --> 00:31:05,824
+an effective understanding, reasoning, and decision-making on
+
+419
+00:31:06,324 --> 00:31:10,779
+the basis of very large and complex datasets. So the datasets are so
+
+420
+00:31:11,279 --> 00:31:13,950
+large and complex that we cannot just simply visualize them.
+
+421
+00:31:14,860 --> 00:31:18,577
+And also, it's not just a matter of preprocessing them. Either we
+
+422
+00:31:19,077 --> 00:31:21,790
+don't have the time to preprocess all these large data,
+
+423
+00:31:22,020 --> 00:31:25,189
+or as we will see in just a moment,
+
+424
+00:31:25,689 --> 00:31:29,126
+as it's often the case, is whenever we have answered a question
+
+425
+00:31:29,190 --> 00:31:32,910
+in visual analytics, the goal shifts and we have a follow-up
+
+426
+00:31:33,410 --> 00:31:37,320
+question. Okay, now I found out which region is the most affected. But what
+
+427
+00:31:37,360 --> 00:31:40,520
+does that mean in terms of which help do they actually need?
+
+428
+00:31:40,530 --> 00:31:44,264
+So it's not just that you are done once you have answered a question,
+
+429
+00:31:44,764 --> 00:31:48,218
+but the next question pops up. So you need to be agile in terms of
+
+430
+00:31:48,718 --> 00:31:50,890
+how you work with your data.
+
+431
+00:31:51,720 --> 00:31:54,770
+And this is what visual analytics is about.
+
+432
+00:31:55,510 --> 00:31:58,712
+And in that sense, it comes with a
+
+433
+00:31:59,212 --> 00:32:02,840
+series of challenges. One is I
+
+434
+00:32:03,340 --> 00:32:07,053
+already alluded to it, that when we run computational analysis
+
+435
+00:32:07,100 --> 00:32:09,560
+to actually crunch all that data we have,
+
+436
+00:32:10,320 --> 00:32:11,880
+as incomplete as it may be,
+
+437
+00:32:13,870 --> 00:32:16,500
+these analyses are often long-running,
+
+438
+00:32:16,820 --> 00:32:21,310
+very time-consuming. Yeah, I can't afford
+
+439
+00:32:21,350 --> 00:32:24,826
+to run a data mining process to crunch the data over 2 days.
+
+440
+00:32:25,326 --> 00:32:29,059
+I need to make a decision in the next 10 minutes. Yeah. On the other
+
+441
+00:32:29,559 --> 00:32:33,034
+hand, visual data analysis, Schneiderman's mantra,
+
+442
+00:32:33,534 --> 00:32:36,930
+back and forth, zoom, filter, details on demand,
+
+443
+00:32:37,070 --> 00:32:39,600
+this is very fast-paced and interactive.
+
+444
+00:32:41,260 --> 00:32:45,440
+If we want to combine the two into visual analytics,
+
+445
+00:32:45,720 --> 00:32:49,570
+we run into an issue here because one incurs long wait times,
+
+446
+00:32:49,680 --> 00:32:52,890
+the other one is really quick and we want to see
+
+447
+00:32:53,390 --> 00:32:56,028
+the next thing and we want to make a change and see immediately what happens,
+
+448
+00:32:56,528 --> 00:33:00,115
+etc. Also, the visualization
+
+449
+00:33:00,615 --> 00:33:04,330
+now does not only have to be expressive of the underlying data,
+
+450
+00:33:05,380 --> 00:33:08,400
+but also of the computational processes.
+
+451
+00:33:10,540 --> 00:33:13,971
+So I need to know what's going on
+
+452
+00:33:14,471 --> 00:33:17,740
+there. Is the data mining step almost finished?
+
+453
+00:33:18,060 --> 00:33:21,680
+Has it barely begun? Is it at 5%? Is it at 95%?
+
+454
+00:33:22,050 --> 00:33:25,720
+How stable is the output yet? Can I already base a decision
+
+455
+00:33:26,220 --> 00:33:28,603
+on the output I have at this point, or should I let it run a
+
+456
+00:33:28,620 --> 00:33:31,660
+little longer? What would be the, I guess,
+
+457
+00:33:32,270 --> 00:33:35,701
+prognosticated gain of letting it run for another 5
+
+458
+00:33:36,201 --> 00:33:39,111
+or 10 minutes? Is it worth it, or should I just stick with what I
+
+459
+00:33:39,611 --> 00:33:43,660
+have and use that in a quick and dirty manner? I need a visualization
+
+460
+00:33:44,120 --> 00:33:47,482
+that shows this to me. This is no longer just a
+
+461
+00:33:47,982 --> 00:33:51,580
+preprocess in the visualization pipeline that I first run,
+
+462
+00:33:51,740 --> 00:33:55,270
+and then I do the mapping, and then I I do the rendering,
+
+463
+00:33:55,440 --> 00:33:58,100
+and then the user looks at it in an interactive way.
+
+464
+00:33:58,320 --> 00:34:00,770
+No, it is happening all at once.
+
+465
+00:34:01,350 --> 00:34:05,020
+While the data mining is running,
+
+466
+00:34:05,250 --> 00:34:08,320
+I'm already looking at the first outputs to see, okay,
+
+467
+00:34:08,550 --> 00:34:12,190
+hurry up, I need to make a decision here. Yeah, time is critical.
+
+468
+00:34:13,910 --> 00:34:18,593
+The aim of visual analytics is first of all ill-defined
+
+469
+00:34:19,093 --> 00:34:23,490
+in the same way As it was the case for visualization problems.
+
+470
+00:34:24,510 --> 00:34:27,510
+Yeah, so generate insight in the data,
+
+471
+00:34:27,900 --> 00:34:30,954
+give me something I can base a decision on. Yeah,
+
+472
+00:34:31,454 --> 00:34:34,990
+that's not something that you can easily formulate as
+
+473
+00:34:35,490 --> 00:34:38,967
+an SQL query or as an optimization problem. You need
+
+474
+00:34:39,030 --> 00:34:43,120
+the human user in the loop to steer the process,
+
+475
+00:34:43,350 --> 00:34:47,150
+to kind of narrow it down, prune the search space
+
+476
+00:34:47,240 --> 00:34:51,520
+to actually find those solutions that are feasible
+
+477
+00:34:51,940 --> 00:34:55,738
+within the given time frame they have, within the— with the resources
+
+478
+00:34:56,238 --> 00:35:00,261
+they have, or whatever. It is also very subjective.
+
+479
+00:35:00,761 --> 00:35:04,413
+You heard Jim Thomas say confirming the expected and discovering
+
+480
+00:35:04,913 --> 00:35:08,295
+the unexpected. What that is depends
+
+481
+00:35:08,795 --> 00:35:12,110
+very much on the analyst. Whatever they
+
+482
+00:35:12,610 --> 00:35:14,780
+expect, whatever might be unexpected to them.
+
+483
+00:35:15,820 --> 00:35:18,900
+I'm going to talk about this in a moment in a little more detail.
+
+484
+00:35:19,740 --> 00:35:23,820
+So, what is expected and unexpected to one may
+
+485
+00:35:23,844 --> 00:35:25,210
+be different for another.
+
+486
+00:35:27,340 --> 00:35:30,606
+It is rather elusive or iterative. I already mentioned it.
+
+487
+00:35:30,650 --> 00:35:34,125
+The moment you reach an analysis goal, it shifts. You have a follow-up question.
+
+488
+00:35:34,625 --> 00:35:38,213
+You need to clarify. You want more details. You still have 3 minutes until you
+
+489
+00:35:38,713 --> 00:35:41,590
+have to send the folks out to do whatever job they have to do.
+
+490
+00:35:41,670 --> 00:35:44,821
+Why not make the best use of these 3 minutes and look at a
+
+491
+00:35:45,321 --> 00:35:48,150
+few more details and alternative scenarios maybe?
+
+492
+00:35:49,770 --> 00:35:53,700
+And it is very constrained. So a
+
+493
+00:35:54,200 --> 00:35:56,500
+decision needs to be made in a timely fashion.
+
+494
+00:35:57,610 --> 00:36:00,929
+I cannot wait ages to make up my
+
+495
+00:36:01,429 --> 00:36:05,060
+minds. I need something that is ready
+
+496
+00:36:05,560 --> 00:36:07,530
+within a given timeframe.
+
+497
+00:36:09,970 --> 00:36:13,440
+Before I go on, I want to show you 2— no, 3 examples I brought.
+
+498
+00:36:13,616 --> 00:36:16,229
+Let's see if we actually have time for 3 examples.
+
+499
+00:36:16,729 --> 00:36:19,000
+Definitely 2. So here's the first one,
+
+500
+00:36:19,840 --> 00:36:23,359
+and I believe there is sound, so I leave that to explain
+
+501
+00:36:23,859 --> 00:36:27,670
+to the guy here. This video clip is demonstrating the
+
+502
+00:36:28,170 --> 00:36:31,700
+Pollux cluster-first system. Just as a recap,
+
+503
+00:36:32,200 --> 00:36:36,130
+the computational pipeline here to generate this projection is we start with
+
+504
+00:36:36,180 --> 00:36:39,557
+the set of weights, which at the moment are all initialized to 1,
+
+505
+00:36:39,580 --> 00:36:43,290
+as well as the input data— here are all of the dimensions
+
+506
+00:36:43,790 --> 00:36:47,336
+that are a part of this dataset— and we run a
+
+507
+00:36:47,836 --> 00:36:51,292
+k-means clustering on it 1,000 times and take the best
+
+508
+00:36:51,792 --> 00:36:55,090
+clustering result. This is the best clustering result that's generated.
+
+509
+00:36:55,590 --> 00:36:59,530
+And then we take that and project it down into this 2D space using some
+
+510
+00:37:00,030 --> 00:37:03,900
+selected set of edges. In this case, I have the centroids connected
+
+511
+00:37:04,060 --> 00:37:08,284
+to each other, and the centroids connected to the nodes within their cluster,
+
+512
+00:37:08,784 --> 00:37:11,920
+as well as the nodes within the cluster are all connected.
+
+513
+00:37:12,420 --> 00:37:16,024
+And so that means that the distance between clusters currently matters,
+
+514
+00:37:16,524 --> 00:37:20,126
+and the distance internal to clusters matters. So 2 clusters that
+
+515
+00:37:20,626 --> 00:37:24,153
+are closer together are more similar. 2 observations that are closer together
+
+516
+00:37:24,653 --> 00:37:28,480
+are more similar. You can see that there's this details-on-demand interaction that
+
+517
+00:37:28,980 --> 00:37:32,314
+pops up whenever I hover over one of the states to show what the exact
+
+518
+00:37:32,814 --> 00:37:35,410
+data is for each one of these variables.
+
+519
+00:37:36,460 --> 00:37:40,910
+So I want to replicate the usage case that was shown in chapters
+
+520
+00:37:41,410 --> 00:37:45,240
+7 and 8, and that usage case is trying to create a Midwestern
+
+521
+00:37:45,740 --> 00:37:49,110
+states cluster. The goal is that this cluster here in the
+
+522
+00:37:49,610 --> 00:37:53,197
+top left is going to be our Midwestern states cluster, because it already has 7
+
+523
+00:37:53,697 --> 00:37:57,559
+of the 12 necessary states. And so the first interaction
+
+524
+00:37:58,059 --> 00:38:03,830
+is to grab the state Ohio out of this kind of southern and middle-eastern
+
+525
+00:38:04,230 --> 00:38:08,050
+states cluster and pull it over into our Midwestern states.
+
+526
+00:38:09,150 --> 00:38:12,536
+When I do so, you can see that, well, this cluster expanded a little
+
+527
+00:38:13,036 --> 00:38:16,312
+bit because it got something new and unfamiliar introduced to
+
+528
+00:38:16,812 --> 00:38:20,447
+it, and then all of the weights that are listed over here have
+
+529
+00:38:20,947 --> 00:38:24,970
+updated. So because we're using a force-directed graph, the weights that are smaller
+
+530
+00:38:25,090 --> 00:38:28,410
+have a greater impact on the clustering assignments,
+
+531
+00:38:28,910 --> 00:38:32,970
+and the weights that are larger have less of an impact. And so, for example,
+
+532
+00:38:33,470 --> 00:38:37,348
+the high school graduation rate is 0.456. This is something that's very
+
+533
+00:38:37,848 --> 00:38:41,593
+important to this interaction that we just performed. And something
+
+534
+00:38:42,093 --> 00:38:44,970
+that's not going to be so important is some larger value.
+
+535
+00:38:45,200 --> 00:38:47,632
+So for one example, the area of the state,
+
+536
+00:38:48,132 --> 00:38:51,726
+1.324. Is something that is not so important to
+
+537
+00:38:52,226 --> 00:38:55,574
+this clustering assignment. Right now, Ohio is fixed in place.
+
+538
+00:38:56,074 --> 00:38:59,500
+If I release it, it's going to get pushed toward the outside of the cluster
+
+539
+00:39:00,000 --> 00:39:03,247
+because, well, we've only given it one interaction so far, and the system isn't
+
+540
+00:39:03,747 --> 00:39:07,062
+quite sure how Ohio is supposed to fit into this best. So it's kind of
+
+541
+00:39:07,562 --> 00:39:11,311
+pushed to the outside for the moment. But no other observations were
+
+542
+00:39:11,811 --> 00:39:15,572
+reassigned to another cluster at this point. The second interaction
+
+543
+00:39:16,072 --> 00:39:20,110
+is to grab Michigan and also bring Michigan up into this cluster.
+
+544
+00:39:20,610 --> 00:39:23,737
+So when I do that, well, now 2 other things are going to get assigned.
+
+545
+00:39:24,237 --> 00:39:28,220
+West Virginia gets pulled into this cluster of generally rural,
+
+546
+00:39:28,720 --> 00:39:32,339
+low population density states— Maine and Arizona and Nevada
+
+547
+00:39:32,839 --> 00:39:36,440
+and New Mexico— and then also Minnesota got pulled into our Midwestern
+
+548
+00:39:36,940 --> 00:39:39,968
+states cluster, which again is something that we wanted to happen because, well,
+
+549
+00:39:40,468 --> 00:39:43,899
+Minnesota is a Midwestern state, the system is starting to learn some of these
+
+550
+00:39:44,399 --> 00:39:48,290
+commonalities between the Midwestern states and pulling states
+
+551
+00:39:48,790 --> 00:39:52,279
+in that meet those commonalities. So I can release
+
+552
+00:39:52,779 --> 00:39:56,095
+Michigan. Michigan gets pushed toward the outside. Ohio is starting to fit a little bit
+
+553
+00:39:56,595 --> 00:39:59,132
+better in the rest of the cluster. We can move these states around a little
+
+554
+00:39:59,632 --> 00:40:03,400
+bit and try to see just how best they fit inside of the projection.
+
+555
+00:40:03,900 --> 00:40:06,388
+In this case, I tried to move Ohio up to see if it was related
+
+556
+00:40:06,888 --> 00:40:10,274
+to anything Nebraska, Kansas, Oklahoma. It turns out it really isn't.
+
+557
+00:40:10,774 --> 00:40:14,660
+It wants to be closer to Indiana and Michigan, which geographically makes sense.
+
+558
+00:40:15,780 --> 00:40:19,436
+The next interaction is going to be pulling Illinois up into this cluster,
+
+559
+00:40:19,936 --> 00:40:23,591
+and that's going to change a whole set of things. The important ones for
+
+560
+00:40:24,091 --> 00:40:27,507
+this cluster here are it's going to grab Wisconsin and pull it into this
+
+561
+00:40:28,007 --> 00:40:31,660
+cluster, which is something we want because Wisconsin is a Midwestern state.
+
+562
+00:40:32,160 --> 00:40:35,460
+But it's also going to get Arkansas and Kentucky. And pull those 2 states into
+
+563
+00:40:35,960 --> 00:40:39,790
+this cluster. And well, in the census definition, these are not part of the Midwestern
+
+564
+00:40:40,290 --> 00:40:43,854
+states, and so we don't want them into the cluster. We'll have to remove them
+
+565
+00:40:44,354 --> 00:40:48,020
+afterward. So I'll pull Illinois in. There's the big
+
+566
+00:40:48,520 --> 00:40:51,817
+set of things that have changed. Wisconsin, Arkansas, and Kentucky all got pulled into the
+
+567
+00:40:52,317 --> 00:40:55,170
+Midwestern cluster state. I'm gonna release Illinois.
+
+568
+00:40:57,700 --> 00:41:01,308
+Good. You got the idea. Yeah, yeah, I know, I know,
+
+569
+00:41:01,808 --> 00:41:02,890
+I know. Stop it.
+
+570
+00:41:05,240 --> 00:41:09,481
+So here the idea is that instead of twiddling
+
+571
+00:41:09,981 --> 00:41:14,193
+with the algorithm and fine-tuning it until it finally catches
+
+572
+00:41:14,693 --> 00:41:18,467
+on and presents us with clusters that are meaningful, that are plausible,
+
+573
+00:41:18,967 --> 00:41:20,990
+that make sense to what we know about the real world,
+
+574
+00:41:22,120 --> 00:41:25,620
+the user works together with the clustering algorithm
+
+575
+00:41:25,850 --> 00:41:30,500
+in a kind of an active learning scenario to
+
+576
+00:41:30,760 --> 00:41:34,680
+teach it, to do kind of a clustering
+
+577
+00:41:35,180 --> 00:41:38,440
+by example and say, no, no, no, no, no, no, no. Yeah, you got it
+
+578
+00:41:38,940 --> 00:41:42,284
+almost right, but this one actually belongs here. And then as
+
+579
+00:41:42,784 --> 00:41:46,500
+you saw, the weights update and the algorithm
+
+580
+00:41:46,820 --> 00:41:51,276
+learns and potentially even updates then other things
+
+581
+00:41:51,776 --> 00:41:55,682
+that would also fall into different places, et cetera. So that overall
+
+582
+00:41:56,182 --> 00:41:59,635
+the algorithm converges quicker towards a solution that is
+
+583
+00:42:00,135 --> 00:42:03,967
+useful, that is meaningful with a little, I guess, background knowledge
+
+584
+00:42:04,010 --> 00:42:07,839
+that the domain analyst has. So we
+
+585
+00:42:08,339 --> 00:42:09,900
+would put in what we would expect,
+
+586
+00:42:13,200 --> 00:42:16,959
+confirming the expected. So we adjust everything so that
+
+587
+00:42:17,459 --> 00:42:20,730
+our expectations are met. And then we are looking at, okay,
+
+588
+00:42:21,230 --> 00:42:24,741
+what else is there? Is there anything unexpected? Now, with me
+
+589
+00:42:25,241 --> 00:42:28,530
+putting in everything I know about, I don't know, US states,
+
+590
+00:42:29,190 --> 00:42:32,870
+are there now states that are out of place and why is that? Which traits
+
+591
+00:42:32,880 --> 00:42:36,627
+do they share with these other states that actually
+
+592
+00:42:36,640 --> 00:42:40,362
+pulls them over here and makes them more related to them than to the
+
+593
+00:42:40,862 --> 00:42:43,620
+states I would usually maybe consider them to be related with, et cetera?
+
+594
+00:42:44,080 --> 00:42:47,270
+Yeah. So that is a very simple example.
+
+595
+00:42:47,680 --> 00:42:49,470
+Of visual analytics.
+
+596
+00:42:51,070 --> 00:42:55,128
+It does not always have to be data
+
+597
+00:42:55,628 --> 00:42:59,790
+mining, or I mean, this was just the K-means algorithm. It's nothing
+
+598
+00:42:59,830 --> 00:43:03,320
+fancy. But still, it can also be
+
+599
+00:43:03,820 --> 00:43:08,025
+just about retrieving
+
+600
+00:43:08,525 --> 00:43:12,880
+data, getting the right data that you are
+
+601
+00:43:13,200 --> 00:43:16,430
+interested in. There's not much processing. It's just about
+
+602
+00:43:17,070 --> 00:43:20,200
+fetching the data that you want. And this is what the
+
+603
+00:43:20,340 --> 00:43:23,820
+video that I'm going to show you here will,
+
+604
+00:43:24,050 --> 00:43:25,285
+will explain a little bit.
+
+605
+00:43:27,590 --> 00:43:31,317
+So come on. We present PivotSlicer, an interactive
+
+606
+00:43:31,340 --> 00:43:34,320
+visualization system for exploring faceted datasets,
+
+607
+00:43:34,410 --> 00:43:37,590
+which provides not only efficient faceted browsing capabilities for
+
+608
+00:43:37,620 --> 00:43:41,551
+implicit relations, but also flexible analytical functions to reveal
+
+609
+00:43:42,051 --> 00:43:45,466
+explicit data relationships The PivotSlice interface contains
+
+610
+00:43:45,510 --> 00:43:49,223
+the following components: a search and operation panel, a history
+
+611
+00:43:49,230 --> 00:43:52,630
+panel, an information panel, a main canvas,
+
+612
+00:43:53,110 --> 00:43:56,723
+and a cell relation panel. Suppose that the user is a graduate
+
+613
+00:43:57,223 --> 00:44:00,870
+student in the data mining group who is interested in visualization and wants
+
+614
+00:44:01,370 --> 00:44:04,060
+to find new research opportunities. After loading the dataset,
+
+615
+00:44:04,460 --> 00:44:07,990
+PivotSlice presents the entire citation network on the main canvas.
+
+616
+00:44:08,490 --> 00:44:12,175
+Just after the user types data in the search box, a dropdown
+
+617
+00:44:12,675 --> 00:44:16,188
+panel appears containing a list of matched items, where the keyword data mining
+
+618
+00:44:16,688 --> 00:44:20,300
+catches his eyes. So the user creates a filter with this keyword,
+
+619
+00:44:20,750 --> 00:44:24,000
+which divides the data in 2 parts with smooth animation.
+
+620
+00:44:24,570 --> 00:44:28,112
+However, not a lot of papers are filtered. Then he searches
+
+621
+00:44:28,612 --> 00:44:32,164
+visualization and drags a common term, data visualization, onto the
+
+622
+00:44:32,664 --> 00:44:36,650
+existing filter. By hovering over a node, the user can access its attribute
+
+623
+00:44:36,760 --> 00:44:40,061
+details on the information panel. When a group of nodes
+
+624
+00:44:40,561 --> 00:44:44,274
+is selected, a summarization of their metadata is displayed by ranking
+
+625
+00:44:44,774 --> 00:44:48,818
+the categorical attributes with frequency and showing the numerical attribute
+
+626
+00:44:49,318 --> 00:44:53,450
+ranges. The user finds that information visualization, user interface,
+
+627
+00:44:53,760 --> 00:44:57,330
+and visualization technique are the 3 top general keywords
+
+628
+00:44:57,830 --> 00:45:01,574
+in this domain, so he drags them onto another axis and clears the
+
+629
+00:45:01,580 --> 00:45:05,234
+previous filter about data mining. Similarly, he finds
+
+630
+00:45:05,734 --> 00:45:09,170
+that most of the papers are published at 3 conferences, including InfoVis,
+
+631
+00:45:09,380 --> 00:45:13,184
+CHI, and UIST. So the user adds them to a data filter
+
+632
+00:45:13,684 --> 00:45:16,850
+and further divides the canvas into a 2x2 query table.
+
+633
+00:45:17,930 --> 00:45:22,098
+To clearly see the paper distribution over the conferences, the user changes
+
+634
+00:45:22,598 --> 00:45:26,703
+the node layout by aligning them with the conference facet. Now he is curious about
+
+635
+00:45:27,203 --> 00:45:30,513
+the citation patterns between these conferences. As he wants to submit his
+
+636
+00:45:31,013 --> 00:45:34,790
+work to a well-cited venue. So he splits the filter by double-clicking
+
+637
+00:45:35,290 --> 00:45:39,090
+it and modifies the layout to the matrix-style view for more clarity.
+
+638
+00:45:39,840 --> 00:45:43,290
+By observing the crossing links between cells and the color maps
+
+639
+00:45:43,790 --> 00:45:47,307
+on the Cell Relation panel, he finds that papers in InfoVis cite
+
+640
+00:45:47,807 --> 00:45:50,530
+a lot of papers from CHI and UIST, but the reverse is not true,
+
+641
+00:45:50,870 --> 00:45:52,760
+especially between InfoVis and UIST.
+
+642
+00:45:53,560 --> 00:45:56,997
+Next, the user wants to narrow down his exploration with more
+
+643
+00:45:57,497 --> 00:46:00,872
+specific popular topics. So he goes back to the original view using the
+
+644
+00:46:01,372 --> 00:46:05,303
+History panel. He then selects all the publications in the 3 conferences
+
+645
+00:46:05,310 --> 00:46:09,482
+and identifies direct manipulation and dynamic query as the interesting
+
+646
+00:46:09,982 --> 00:46:13,520
+topics to pursue. Thus, the user deletes the original keywords
+
+647
+00:46:13,720 --> 00:46:17,294
+and adds the 2 new specific ones. To study the publication
+
+648
+00:46:17,794 --> 00:46:21,182
+trends for the selected topics along time, the user adds a year
+
+649
+00:46:21,682 --> 00:46:25,263
+facet and aligns the nodes using it. He further aggregates the nodes
+
+650
+00:46:25,763 --> 00:46:29,460
+vertically to see trends more clearly and finds that those topics have
+
+651
+00:46:29,960 --> 00:46:33,321
+not been active since 1994 and 1995, which is
+
+652
+00:46:33,821 --> 00:46:37,000
+a bit disappointing. So, all right, again,
+
+653
+00:46:37,720 --> 00:46:41,940
+you get the, the idea of this.
+
+654
+00:46:42,440 --> 00:46:47,330
+I mean, imagine you could work with, in a literature search like
+
+655
+00:46:47,340 --> 00:46:49,820
+this instead of having to go through Google Scholar.
+
+656
+00:46:52,860 --> 00:46:56,380
+Basically specifying
+
+657
+00:46:56,610 --> 00:46:59,794
+further and further what you're actually interested in.
+
+658
+00:47:00,294 --> 00:47:04,180
+And the moment again, the shifting interest of
+
+659
+00:47:04,680 --> 00:47:08,043
+analysis, the moment you have the answer, you can
+
+660
+00:47:08,543 --> 00:47:11,588
+then just remove these queries and then fine-tune
+
+661
+00:47:12,088 --> 00:47:15,230
+it to then go on to the next follow-up question that you might be having.
+
+662
+00:47:15,660 --> 00:47:19,090
+About a particular subset of literature or whatever it
+
+663
+00:47:19,140 --> 00:47:22,883
+is. So again, the user
+
+664
+00:47:23,383 --> 00:47:27,240
+is very much involved in actually wrangling with the data,
+
+665
+00:47:28,220 --> 00:47:31,620
+laying it out. It's not a lot of automatism there, right?
+
+666
+00:47:32,120 --> 00:47:35,577
+It's not that here is an automated layout, but the user says, I want
+
+667
+00:47:36,077 --> 00:47:39,374
+these aspects on the axes and I want it split in this way and
+
+668
+00:47:39,874 --> 00:47:43,450
+in that way. Exploring a lot, and then based on
+
+669
+00:47:43,950 --> 00:47:48,050
+what they find in their exploration, they adjust the filters further.
+
+670
+00:47:48,180 --> 00:47:52,250
+Yeah, so there is a lot of interactivity, but of course
+
+671
+00:47:52,750 --> 00:47:56,534
+supported by the information retrieval
+
+672
+00:47:57,034 --> 00:48:00,710
+in the backend that gets the user the right papers at the
+
+673
+00:48:01,210 --> 00:48:05,250
+right time. Yeah, having to do this manually
+
+674
+00:48:05,510 --> 00:48:08,840
+through a Google Scholar search or whatever would be
+
+675
+00:48:09,340 --> 00:48:13,727
+really tedious. So again, the, I guess, algorithmic backend
+
+676
+00:48:14,227 --> 00:48:18,023
+doing the, in this case, not so much data crunching, but more data
+
+677
+00:48:18,523 --> 00:48:22,740
+retrieval, and the interactive frontend where the user specifies
+
+678
+00:48:23,240 --> 00:48:27,020
+their interest work in concert towards a particular
+
+679
+00:48:27,100 --> 00:48:30,340
+goal. And I'm going to jump over
+
+680
+00:48:30,840 --> 00:48:33,500
+this video here, which is a little longer.
+
+681
+00:48:34,140 --> 00:48:38,590
+And we're going to talk briefly about the theoretical background
+
+682
+00:48:40,540 --> 00:48:44,084
+after the break and then move right into progressive
+
+683
+00:48:44,584 --> 00:48:48,590
+visual analytics, which in my mind is, I guess,
+
+684
+00:48:48,750 --> 00:48:53,070
+the true form of visual analytics, how visual analytics was
+
+685
+00:48:53,570 --> 00:48:57,862
+originally always meant to be in
+
+686
+00:48:58,362 --> 00:49:02,670
+the way also that I introduced it to you. With that relief effort
+
+687
+00:49:02,710 --> 00:49:06,990
+scenario. So we'll take 15 minutes of break until 10:20,
+
+688
+00:49:07,380 --> 00:49:11,220
+and then we'll meet back here for some more visual analytics.
+
+689
+00:49:12,590 --> 00:49:16,262
+Good. Then let's continue with visual
+
+690
+00:49:16,762 --> 00:49:20,150
+analytics. So theoretical background.
+
+691
+00:49:23,060 --> 00:49:26,043
+I particularly like this matrix,
+
+692
+00:49:26,543 --> 00:49:29,220
+the so-called ability matrix by Daniel Keim.
+
+693
+00:49:30,550 --> 00:49:34,553
+You may or may not recall Daniel Keim. He is the inventor
+
+694
+00:49:35,053 --> 00:49:39,850
+of the pixel-based techniques that I showed you in the multivariate
+
+695
+00:49:40,320 --> 00:49:43,930
+visualization lecture. And he made this diagram,
+
+696
+00:49:44,430 --> 00:49:47,530
+which I find quite appealing because it is
+
+697
+00:49:48,030 --> 00:49:51,290
+so plausible, where he says, well, there are things that the computer is good at,
+
+698
+00:49:52,170 --> 00:49:55,945
+numerical calculations, the number crunching, searching and finding
+
+699
+00:49:56,445 --> 00:49:59,818
+things. Data storage. These are all
+
+700
+00:49:59,850 --> 00:50:02,300
+things that we humans are terrible at.
+
+701
+00:50:03,210 --> 00:50:07,148
+And then there are things that we humans are good at: cognition,
+
+702
+00:50:07,648 --> 00:50:10,860
+common knowledge, background knowledge, expert knowledge,
+
+703
+00:50:11,370 --> 00:50:14,800
+creativity. These are all things that the
+
+704
+00:50:14,821 --> 00:50:16,280
+computer is pretty bad at.
+
+705
+00:50:18,250 --> 00:50:22,829
+So he says, well, since we have this divide
+
+706
+00:50:23,329 --> 00:50:26,500
+between what the computer is good at and what the human is good
+
+707
+00:50:27,000 --> 00:50:30,340
+at, Why not split the work and
+
+708
+00:50:30,840 --> 00:50:34,546
+let the computer do what the computer is good at and let the human
+
+709
+00:50:35,046 --> 00:50:38,980
+do what the human is good at? So we
+
+710
+00:50:39,480 --> 00:50:43,539
+don't want to have a visualization that I guess allows
+
+711
+00:50:44,039 --> 00:50:47,760
+us to retrieve data or whatnot. It's not meant for humans. That's exactly
+
+712
+00:50:47,860 --> 00:50:51,193
+what the computers can do in milliseconds. So let them do
+
+713
+00:50:51,693 --> 00:50:55,506
+that. But it's very hard to teach a computer
+
+714
+00:50:56,006 --> 00:50:59,690
+creativity or background knowledge or gauging
+
+715
+00:51:00,190 --> 00:51:03,162
+whether something is plausible or not. So why not have the human in the loop
+
+716
+00:51:03,662 --> 00:51:07,523
+and let the human do that? So, and from that diagram
+
+717
+00:51:08,023 --> 00:51:12,030
+stems a different definition, which is my favorite definition of visual
+
+718
+00:51:12,530 --> 00:51:16,100
+analytics that embodies these 2 worlds.
+
+719
+00:51:16,860 --> 00:51:20,840
+Where you see here, visual analytics combines the strength
+
+720
+00:51:20,900 --> 00:51:24,143
+of both worlds. On the one hand, they take
+
+721
+00:51:24,643 --> 00:51:27,900
+advantage of intelligent algorithms and vast computational
+
+722
+00:51:27,930 --> 00:51:31,970
+power of modern computers. And on the other hand, they integrate
+
+723
+00:51:32,470 --> 00:51:35,330
+human background knowledge and intuition to find a good solution.
+
+724
+00:51:36,200 --> 00:51:39,970
+Yeah. And that to me is really the
+
+725
+00:51:40,020 --> 00:51:43,810
+power of visual analytics. And this definition captures this
+
+726
+00:51:44,210 --> 00:51:47,632
+quite nicely, much better than
+
+727
+00:51:48,132 --> 00:51:52,081
+the original definition does. So what
+
+728
+00:51:52,581 --> 00:51:55,970
+are the principles behind visual analytics?
+
+729
+00:51:56,500 --> 00:52:00,218
+One is actually a bit of an older principle, and that's the
+
+730
+00:52:00,250 --> 00:52:02,840
+principle of information foraging,
+
+731
+00:52:04,710 --> 00:52:08,430
+where I guess the theory behind that is that we
+
+732
+00:52:08,930 --> 00:52:12,375
+as humans are so-called Informavores, so we live
+
+733
+00:52:12,875 --> 00:52:16,646
+off information and The idea is
+
+734
+00:52:17,146 --> 00:52:19,940
+that we search for information,
+
+735
+00:52:20,090 --> 00:52:24,733
+that we hunt for information in the same way as,
+
+736
+00:52:25,233 --> 00:52:27,460
+I guess, a wild animal would hunt for prey.
+
+737
+00:52:28,750 --> 00:52:32,010
+And if you ever were out on the web to find the
+
+738
+00:52:32,040 --> 00:52:35,660
+best deal on something on Amazon, you know exactly what that
+
+739
+00:52:36,160 --> 00:52:40,674
+hunt is like. So this
+
+740
+00:52:40,680 --> 00:52:43,880
+is an older concept. That has been,
+
+741
+00:52:45,150 --> 00:52:48,191
+I guess, developed by Pirolli
+
+742
+00:52:48,691 --> 00:52:52,263
+and Card. And here is kind of what the
+
+743
+00:52:52,763 --> 00:52:57,220
+idea is. So the animal seeks food, we seek information.
+
+744
+00:52:58,040 --> 00:53:02,040
+The animal goes over a certain food site
+
+745
+00:53:02,540 --> 00:53:06,302
+that has different food sources. We go on a website
+
+746
+00:53:06,802 --> 00:53:09,160
+or on an online database,
+
+747
+00:53:11,590 --> 00:53:15,287
+Google Scholar or something like this. The animal
+
+748
+00:53:15,787 --> 00:53:19,110
+searches for food, we search for information. There is a scent
+
+749
+00:53:19,510 --> 00:53:23,393
+that we follow. So the animal assesses how likely it
+
+750
+00:53:23,893 --> 00:53:27,690
+is to find good food in one direction versus the
+
+751
+00:53:28,190 --> 00:53:32,168
+other, in the same way as we also, I guess,
+
+752
+00:53:32,668 --> 00:53:35,977
+assess roughly of how, I guess,
+
+753
+00:53:36,477 --> 00:53:39,860
+worthwhile it is to go down a particular rabbit hole
+
+754
+00:53:40,190 --> 00:53:42,350
+and search there instead of in another place.
+
+755
+00:53:45,230 --> 00:53:49,904
+And what the diet of the animal is, so basically the composition
+
+756
+00:53:50,404 --> 00:53:53,659
+of the different food types to satisfy the hunger, that is our
+
+757
+00:53:54,159 --> 00:53:57,460
+information diet to satisfy our information needs.
+
+758
+00:53:59,410 --> 00:54:02,730
+So, so much for the, I guess,
+
+759
+00:54:03,420 --> 00:54:07,050
+yeah, it sounds all a little crazy and
+
+760
+00:54:07,550 --> 00:54:10,560
+I was always How shall I say, I liked the concept,
+
+761
+00:54:10,800 --> 00:54:13,560
+but I still was kind of smiling about it a bit.
+
+762
+00:54:14,210 --> 00:54:17,680
+But now with agentic visualization,
+
+763
+00:54:19,500 --> 00:54:23,978
+agentic AI, agentic visual analytics
+
+764
+00:54:24,478 --> 00:54:27,410
+also, this has become quite relevant actually,
+
+765
+00:54:27,790 --> 00:54:31,940
+because how do we steer those agents that we send
+
+766
+00:54:32,440 --> 00:54:36,218
+out on our behalf to find information that might be
+
+767
+00:54:36,718 --> 00:54:40,655
+relevant to us. It's no longer just an information retrieval
+
+768
+00:54:41,155 --> 00:54:44,960
+problem, but it actually becomes an information foraging problem
+
+769
+00:54:46,000 --> 00:54:48,340
+to get the right information at the right time.
+
+770
+00:54:51,320 --> 00:54:55,595
+Another aspect that is very
+
+771
+00:54:56,095 --> 00:55:00,010
+central to the field of visual analytics is the
+
+772
+00:55:00,510 --> 00:55:04,750
+aspect of sensemaking. Gary Klein
+
+773
+00:55:05,540 --> 00:55:09,890
+has researched sensemaking for many years, and he defines sensemaking
+
+774
+00:55:10,350 --> 00:55:14,557
+as an active two-way process of fitting
+
+775
+00:55:14,580 --> 00:55:18,250
+data into a frame. That would be our mental model,
+
+776
+00:55:19,140 --> 00:55:21,200
+and fitting a frame around the data.
+
+777
+00:55:22,900 --> 00:55:26,650
+He says neither data nor frame comes first, data evoke
+
+778
+00:55:26,700 --> 00:55:30,610
+frames. So when we look, At enough data, we get
+
+779
+00:55:30,680 --> 00:55:34,601
+kind of an idea of how the data looks and what
+
+780
+00:55:35,101 --> 00:55:37,630
+its principal, I guess,
+
+781
+00:55:38,130 --> 00:55:41,408
+appearance is, its relations among
+
+782
+00:55:41,908 --> 00:55:45,410
+each other, etc. So data evokes frames
+
+783
+00:55:45,620 --> 00:55:49,191
+and frames select and connect data. Once we have established a
+
+784
+00:55:49,691 --> 00:55:53,095
+frame, we can say, oh yeah, that looks totally plausible.
+
+785
+00:55:53,595 --> 00:55:56,230
+That looks like all the other data I have seen. Hold on a second.
+
+786
+00:55:56,730 --> 00:56:00,430
+What has happened here, right? This looks completely opposite to what I
+
+787
+00:56:00,670 --> 00:56:04,280
+would expect. So this ties exactly into this
+
+788
+00:56:05,090 --> 00:56:08,110
+confirming the expected and discovering the unexpected.
+
+789
+00:56:09,150 --> 00:56:12,950
+If I want to confirm the expected, that means I'm looking for
+
+790
+00:56:13,450 --> 00:56:16,943
+the data that fits my frame. If I want to discover
+
+791
+00:56:17,443 --> 00:56:21,243
+the unexpected, that's the data that does not fit my mental model,
+
+792
+00:56:21,743 --> 00:56:25,344
+that does not fit my thought. And now
+
+793
+00:56:25,844 --> 00:56:28,170
+it becomes interesting. When there is no adequate fit,
+
+794
+00:56:28,960 --> 00:56:32,329
+the data may be reconsidered. So maybe I think,
+
+795
+00:56:32,829 --> 00:56:35,650
+okay, that data is faulty. Yeah, it doesn't fit my frame.
+
+796
+00:56:36,780 --> 00:56:40,549
+Or I may need to revise my
+
+797
+00:56:41,049 --> 00:56:44,550
+frame, saying, okay, what I held true so far
+
+798
+00:56:45,050 --> 00:56:48,609
+about what I expect no longer holds. I have seen data to
+
+799
+00:56:49,109 --> 00:56:51,690
+the contrary. I need a better frame for that.
+
+800
+00:56:54,310 --> 00:56:57,556
+And there is a wonderful example that I,
+
+801
+00:56:58,056 --> 00:57:01,710
+I guess, suggest, you know,
+
+802
+00:57:01,938 --> 00:57:05,280
+if you have some time to read, and that is
+
+803
+00:57:05,580 --> 00:57:09,390
+this— it's called— this article is called The Data That Threatened
+
+804
+00:57:09,430 --> 00:57:13,236
+to Break Physics, where in some particle
+
+805
+00:57:13,736 --> 00:57:16,950
+accelerator in Italy, They found particles that
+
+806
+00:57:17,450 --> 00:57:19,030
+were moving faster than light.
+
+807
+00:57:20,860 --> 00:57:24,130
+So exactly that problem. What do we do now? Is the
+
+808
+00:57:24,140 --> 00:57:27,443
+data faulty? Do we have to discard that data,
+
+809
+00:57:27,943 --> 00:57:31,460
+or do we have to rethink our frame, everything we know about physics?
+
+810
+00:57:33,930 --> 00:57:37,703
+And it is a very— I think it is a masterpiece
+
+811
+00:57:38,203 --> 00:57:42,318
+of how research should work. The guy got fired in the end anyway,
+
+812
+00:57:42,818 --> 00:57:43,640
+even though he did everything right.
+
+813
+00:57:45,640 --> 00:57:48,930
+But the frame holds. They found
+
+814
+00:57:49,430 --> 00:57:52,680
+the mistake, but it took them a while. It's a very,
+
+815
+00:57:52,780 --> 00:57:56,140
+very good piece to read if you like
+
+816
+00:57:56,230 --> 00:57:59,640
+that. So sensemaking,
+
+817
+00:57:59,977 --> 00:58:03,460
+in particular this last piece of, you know,
+
+818
+00:58:03,900 --> 00:58:07,750
+actually looking at, do I have to
+
+819
+00:58:08,250 --> 00:58:11,474
+revise my frame? Is there an insight in the data, something that I
+
+820
+00:58:11,974 --> 00:58:15,356
+have not considered yet? That I should add to my mental model,
+
+821
+00:58:15,856 --> 00:58:19,230
+my mental map. And Gary Klein says there are
+
+822
+00:58:19,730 --> 00:58:23,650
+5 triggers for gaining these insights.
+
+823
+00:58:23,700 --> 00:58:26,230
+The first one is making connections.
+
+824
+00:58:27,100 --> 00:58:30,904
+So a new piece of information combines with other information
+
+825
+00:58:31,404 --> 00:58:34,920
+we already have and presents something in a new
+
+826
+00:58:35,420 --> 00:58:40,110
+light. Finding coincidences,
+
+827
+00:58:40,550 --> 00:58:43,640
+spotting a relation that we don't quite understand,
+
+828
+00:58:44,230 --> 00:58:47,400
+and we don't know whether it just happened by chance
+
+829
+00:58:47,900 --> 00:58:51,149
+or whether there's actually a pattern there. Or we can see there is something there,
+
+830
+00:58:51,649 --> 00:58:54,510
+we just don't know what it is yet, right? So we have to go investigate.
+
+831
+00:58:55,510 --> 00:58:58,787
+Spotting contradictions puts our
+
+832
+00:58:59,287 --> 00:59:02,170
+mental or computational model in question, creates doubt.
+
+833
+00:59:03,830 --> 00:59:06,920
+Emerging curiosities, A single event,
+
+834
+00:59:07,420 --> 00:59:10,870
+data items provoking further investigation, creating wonder.
+
+835
+00:59:11,070 --> 00:59:14,310
+And then there is the 5th one, which is a bit of an odd one,
+
+836
+00:59:14,460 --> 00:59:18,277
+being in a state of creative desperation. You have
+
+837
+00:59:18,777 --> 00:59:22,340
+an extreme need for a breakthrough and start because of that to
+
+838
+00:59:22,350 --> 00:59:24,370
+try unorthodox approaches.
+
+839
+00:59:27,300 --> 00:59:30,420
+That's sometimes what I guess I would attribute
+
+840
+00:59:30,440 --> 00:59:33,600
+to the ventures of Elon Musk. So he's just
+
+841
+00:59:33,640 --> 00:59:37,507
+trying something crazy. He's not, oh, there is a data item that does not
+
+842
+00:59:38,007 --> 00:59:40,982
+fit with this data item. I should maybe rethink. No, he's just, okay, let's go
+
+843
+00:59:41,482 --> 00:59:44,790
+out there and do something crazy. So that's
+
+844
+00:59:44,830 --> 00:59:49,070
+how he gains insight. So the
+
+845
+00:59:49,780 --> 00:59:53,656
+challenge is now to create interactive
+
+846
+00:59:54,156 --> 00:59:57,300
+visual interfaces that facilitate this sensemaking,
+
+847
+00:59:57,940 --> 01:00:01,939
+that provide chances for making
+
+848
+01:00:02,439 --> 01:00:06,610
+connections, for finding coincidences, for spotting contradictions,
+
+849
+01:00:06,760 --> 01:00:09,090
+for having curiosities emerge.
+
+850
+01:00:12,440 --> 01:00:16,250
+And you can already think about it.
+
+851
+01:00:16,480 --> 01:00:19,828
+How would we do that? How would a visualization need to
+
+852
+01:00:20,328 --> 01:00:24,623
+be designed to support this particular task
+
+853
+01:00:24,660 --> 01:00:26,240
+of sensemaking.
+
+854
+01:00:28,570 --> 01:00:32,240
+Norman and Tversky have created a couple of guiding principles.
+
+855
+01:00:32,740 --> 01:00:36,130
+Many of those you already know under a different name for visualization in general.
+
+856
+01:00:36,530 --> 01:00:40,240
+Yeah, they have here something they call the Appropriateness Principle.
+
+857
+01:00:40,466 --> 01:00:44,071
+Visual analytics should provide neither more nor
+
+858
+01:00:44,571 --> 01:00:47,940
+less information than that needed for solving the
+
+859
+01:00:48,030 --> 01:00:52,190
+problem. Think effectiveness.
+
+860
+01:00:52,580 --> 01:00:55,230
+The visualization is geared towards the task.
+
+861
+01:00:56,160 --> 01:00:59,663
+Yeah. Think the design principle
+
+862
+01:01:00,163 --> 01:01:03,401
+of creating intuitive designs where the visualization is
+
+863
+01:01:03,901 --> 01:01:06,764
+not more complicated than the underlying data. Yeah.
+
+864
+01:01:07,264 --> 01:01:10,691
+So we have already talked in other terms about something
+
+865
+01:01:11,191 --> 01:01:14,430
+that they call here the Appropriateness Principle.
+
+866
+01:01:17,350 --> 01:01:21,255
+The Naturalness Principle. Visual cognition is
+
+867
+01:01:21,755 --> 01:01:25,429
+most effective when the representation most closely matches the
+
+868
+01:01:25,929 --> 01:01:27,320
+information being represented.
+
+869
+01:01:29,810 --> 01:01:31,170
+What does that remind you of?
+
+870
+01:01:34,140 --> 01:01:34,480
+Yeah.
+
+871
+01:01:37,790 --> 01:01:41,540
+No. The representation most
+
+872
+01:01:41,550 --> 01:01:45,000
+closely matches the information being represented.
+
+873
+01:01:45,430 --> 01:01:48,980
+So, it's the look backwards from what we have, our visualization,
+
+874
+01:01:49,080 --> 01:01:52,800
+to the data. And that's not effectiveness,
+
+875
+01:01:54,020 --> 01:01:57,280
+it's expressiveness. Exactly. So, we want something that is expressive,
+
+876
+01:01:58,700 --> 01:02:00,050
+or they call it natural.
+
+877
+01:02:04,270 --> 01:02:07,520
+Matching Principle: Visual analytics must
+
+878
+01:02:07,580 --> 01:02:11,370
+match the task to be performed. Yeah,
+
+879
+01:02:12,050 --> 01:02:14,900
+could say it is maybe on a different level,
+
+880
+01:02:15,920 --> 01:02:19,190
+the same as the appropriateness principle that
+
+881
+01:02:19,250 --> 01:02:22,890
+we saw. Yeah, so of course it needs to match the task to be performed,
+
+882
+01:02:22,920 --> 01:02:27,360
+otherwise it becomes cumbersome to work with the visual interface.
+
+883
+01:02:29,170 --> 01:02:32,474
+Apprehension Principle: the content of the representation
+
+884
+01:02:32,974 --> 01:02:35,230
+should be accurately and easily perceived.
+
+885
+01:02:36,210 --> 01:02:39,594
+Yeah, so here it's really
+
+886
+01:02:40,094 --> 01:02:43,700
+about performing a task. The relief worker
+
+887
+01:02:44,200 --> 01:02:46,740
+doesn't need to remember the chart 3 weeks later.
+
+888
+01:02:47,730 --> 01:02:51,060
+It's not about making it flashy. It's not about making it
+
+889
+01:02:51,150 --> 01:02:54,940
+3D. It's not about putting a monster on it. It's really about
+
+890
+01:02:55,370 --> 01:02:59,350
+giving insight into the data in the quickest and
+
+891
+01:02:59,510 --> 01:03:02,991
+best possible way so that a decision
+
+892
+01:03:03,491 --> 01:03:06,430
+can be made and then they can move on.
+
+893
+01:03:09,010 --> 01:03:09,470
+So,
+
+894
+01:03:12,040 --> 01:03:15,807
+with that, I guess, little bit of theoretical
+
+895
+01:03:16,307 --> 01:03:20,310
+background, let's move into a particular flavor of visual
+
+896
+01:03:20,810 --> 01:03:24,413
+analytics that is called progressive visual analytics, which I find
+
+897
+01:03:24,440 --> 01:03:28,090
+the most, I guess, interesting form of visual analytics.
+
+898
+01:03:30,050 --> 01:03:34,050
+I also have, I guess, helped a little bit establishing
+
+899
+01:03:34,550 --> 01:03:37,900
+this. So there is this wonderful book out there
+
+900
+01:03:38,220 --> 01:03:41,590
+that you can freely download on progressive data analysis,
+
+901
+01:03:42,300 --> 01:03:47,008
+to which I have also contributed a chapter. And it's
+
+902
+01:03:47,508 --> 01:03:51,326
+a very recent development in visual analytics,
+
+903
+01:03:51,826 --> 01:03:55,550
+mainly because we now have the computational means to do
+
+904
+01:03:55,940 --> 01:03:58,780
+what we want to do here. Before,
+
+905
+01:03:59,310 --> 01:04:02,350
+computation was clunky, was cumbersome.
+
+906
+01:04:02,980 --> 01:04:07,380
+Now we have, you know, in a, I guess, AMD Ryzen Threadripper
+
+907
+01:04:08,020 --> 01:04:11,483
+or whatever that's called, you have, what is that,
+
+908
+01:04:11,983 --> 01:04:15,990
+64 different threads or even more that you can run things in parallel.
+
+909
+01:04:16,580 --> 01:04:19,727
+You have GPGPU programming where you can
+
+910
+01:04:20,227 --> 01:04:23,671
+have parallel computations. You can outsource
+
+911
+01:04:23,730 --> 01:04:27,500
+computations to the cloud. So suddenly we have
+
+912
+01:04:28,000 --> 01:04:31,140
+a lot of power to actually deliver in quick amount
+
+913
+01:04:31,640 --> 01:04:33,220
+of time a lot of data to the user.
+
+914
+01:04:34,710 --> 01:04:37,979
+So let's go through the fundamentals of
+
+915
+01:04:38,479 --> 01:04:42,340
+what progressive visual analytics is. You already know
+
+916
+01:04:43,500 --> 01:04:47,460
+this chart here in the background, which is our ability matrix, Keim's ability
+
+917
+01:04:47,470 --> 01:04:50,932
+matrix. And you already— I've already
+
+918
+01:04:51,432 --> 01:04:55,310
+talked about this mismatch that when we carry out a step
+
+919
+01:04:55,880 --> 01:04:59,853
+in the computational space, an algorithmic step, it usually
+
+920
+01:05:00,353 --> 01:05:03,422
+takes a long time. We have to wait. So we trigger that step and
+
+921
+01:05:03,922 --> 01:05:06,930
+then we can go and drink a coffee. And then once we come back,
+
+922
+01:05:06,980 --> 01:05:10,040
+maybe the result is ready, maybe it has to be computed
+
+923
+01:05:10,050 --> 01:05:14,000
+overnight and we come back. So that's this big
+
+924
+01:05:14,500 --> 01:05:17,240
+and long arch that you see there on the computational side of things.
+
+925
+01:05:20,280 --> 01:05:23,587
+And then we have this smaller arch there, which is on
+
+926
+01:05:24,087 --> 01:05:27,490
+the human side of things, on the interactive side of things, where I click something
+
+927
+01:05:27,990 --> 01:05:30,316
+and I want to see an effect. I want to see what's going to happen.
+
+928
+01:05:30,816 --> 01:05:34,420
+I don't want to go and get another coffee until the computation is done.
+
+929
+01:05:34,490 --> 01:05:37,030
+I want immediate feedback.
+
+930
+01:05:39,660 --> 01:05:43,460
+What is this red line in this diagram?
+
+931
+01:05:46,680 --> 01:05:47,090
+Yeah.
+
+932
+01:05:50,510 --> 01:05:54,340
+Yes, so it is an iterative process, but the line in itself that
+
+933
+01:05:54,840 --> 01:05:59,020
+kind of divides the computational from the human interactive side,
+
+934
+01:05:59,520 --> 01:06:00,490
+what does that represent?
+
+935
+01:06:05,420 --> 01:06:07,540
+No? Something very concrete?
+
+936
+01:06:17,540 --> 01:06:21,450
+No, interaction is what's happening on the human side. Yeah.
+
+937
+01:06:22,340 --> 01:06:26,350
+No, that's what's happening on the machine side. So what's sitting in the middle?
+
+938
+01:06:27,230 --> 01:06:29,700
+What mediates between the two?
+
+939
+01:06:31,300 --> 01:06:35,254
+The visualization. Exactly. So the red line is the visualization.
+
+940
+01:06:35,754 --> 01:06:39,630
+So The visualization is being used to output the results
+
+941
+01:06:39,830 --> 01:06:43,612
+from the machine and make it visible to the user. And at the
+
+942
+01:06:44,112 --> 01:06:48,270
+same time, it also serves as an interaction canvas.
+
+943
+01:06:48,460 --> 01:06:52,380
+You saw that in the examples I showed you where they just
+
+944
+01:06:52,820 --> 01:06:56,175
+dragged some data items into other clusters,
+
+945
+01:06:56,675 --> 01:07:00,283
+where they were just adjusting the filtering of this document
+
+946
+01:07:00,783 --> 01:07:04,917
+visualization there. Which in turn triggered then new computations
+
+947
+01:07:05,417 --> 01:07:08,230
+on the back end and updated the visualization on the front end.
+
+948
+01:07:09,070 --> 01:07:12,580
+Yeah, so the visualization is really our communication
+
+949
+01:07:13,080 --> 01:07:15,320
+channel, our mediator between these 2 worlds.
+
+950
+01:07:18,890 --> 01:07:22,150
+So to put a number to this issue that I've just
+
+951
+01:07:22,280 --> 01:07:26,370
+shown you here is that we have roughly
+
+952
+01:07:26,820 --> 01:07:30,600
+3 human time constraints. And I believe those of you who have
+
+953
+01:07:31,100 --> 01:07:34,430
+had the human-computer interaction lecture here and all
+
+954
+01:07:34,930 --> 01:07:39,637
+who should already know these. So we have something
+
+955
+01:07:40,137 --> 01:07:43,261
+that is called the task completion time, and that
+
+956
+01:07:43,761 --> 01:07:45,100
+is around about 10 seconds.
+
+957
+01:07:47,230 --> 01:07:51,190
+That's the kind of, I guess, wait time
+
+958
+01:07:51,750 --> 01:07:55,200
+that is acceptable for command line interaction.
+
+959
+01:07:56,440 --> 01:08:00,338
+Yeah, and I use command line interaction here in
+
+960
+01:08:00,838 --> 01:08:03,872
+the, I guess, most generic sense.
+
+961
+01:08:04,372 --> 01:08:07,748
+That could also be chatting with a chatbot. That could
+
+962
+01:08:08,248 --> 01:08:11,698
+also be interacting with
+
+963
+01:08:12,198 --> 01:08:15,410
+a Jupyter Notebook, basically where you type something and then you expect
+
+964
+01:08:15,480 --> 01:08:18,790
+something to happen, and that something should happen
+
+965
+01:08:19,290 --> 01:08:20,570
+in roundabout 10 seconds.
+
+966
+01:08:22,510 --> 01:08:26,400
+Otherwise, you start wondering, is it still running?
+
+967
+01:08:26,820 --> 01:08:29,730
+What's going on there? Did I do something wrong?
+
+968
+01:08:30,440 --> 01:08:34,419
+Should I kill this or not? What's going on? So 10 seconds
+
+969
+01:08:34,919 --> 01:08:37,942
+is kind of— also, you might lose your train of thought if there's nothing out
+
+970
+01:08:38,442 --> 01:08:41,668
+there in 10 seconds. Your brain jumps to another problem that you have been
+
+971
+01:08:42,168 --> 01:08:45,490
+working on, and you are kind of out of your flow of analysis.
+
+972
+01:08:46,600 --> 01:08:50,014
+So initiating a computational task Usually
+
+973
+01:08:50,514 --> 01:08:54,029
+this is a query, SQL query or complex filter operation.
+
+974
+01:08:55,099 --> 01:08:59,629
+Then we have immediate responses and immediate responses give
+
+975
+01:09:00,129 --> 01:09:03,821
+an answer in roundabout 1 second and this is
+
+976
+01:09:03,899 --> 01:09:08,185
+indirect interaction. So this is where you have a visualization
+
+977
+01:09:08,685 --> 01:09:11,480
+maybe in the center of your view and then you have a little interaction panel
+
+978
+01:09:11,980 --> 01:09:15,627
+on the side and you can adjust sliders there on this interaction panel This
+
+979
+01:09:16,127 --> 01:09:19,975
+is indirect interaction. So you're interacting with the visualization, but not by actually
+
+980
+01:09:20,475 --> 01:09:23,810
+interacting with the visualization, but by interacting with the little panel on the side.
+
+981
+01:09:25,210 --> 01:09:28,990
+And for that, 1 second is kind of acceptable.
+
+982
+01:09:29,310 --> 01:09:32,475
+So when I move the slider there, I want to see an update of that
+
+983
+01:09:32,975 --> 01:09:37,047
+visualization in roundabout 1 second. So tuning computational
+
+984
+01:09:37,547 --> 01:09:41,631
+parameters in a graphical user interface, for example, clustering parameters
+
+985
+01:09:42,131 --> 01:09:43,190
+for the k-means or whatever it is.
+
+986
+01:09:46,090 --> 01:09:48,640
+And then there are perceptual updates,
+
+987
+01:09:49,070 --> 01:09:53,320
+and these should happen in roundabout 100 milliseconds.
+
+988
+01:09:54,590 --> 01:09:59,520
+And they are for direct interactions, right? So the moment I
+
+989
+01:09:59,950 --> 01:10:03,995
+interact directly with the visualization, use the visualization,
+
+990
+01:10:04,495 --> 01:10:08,833
+as I said before, as an interaction canvas to move items around,
+
+991
+01:10:09,333 --> 01:10:12,070
+I want to see immediate changes.
+
+992
+01:10:12,620 --> 01:10:15,510
+Computations initiated through direct interactions.
+
+993
+01:10:16,340 --> 01:10:19,950
+For example, a smart lens. We've seen the smart lens that brings
+
+994
+01:10:19,970 --> 01:10:23,253
+the neighbors in. That needs to be immediate. I cannot wait for a
+
+995
+01:10:23,753 --> 01:10:25,670
+second until the neighbors are finally there.
+
+996
+01:10:27,260 --> 01:10:30,520
+So these are the 3 time constraints. And yes,
+
+997
+01:10:31,010 --> 01:10:34,681
+they are roundabout values. They give
+
+998
+01:10:35,181 --> 01:10:38,763
+you an order of magnitude in which you should If
+
+999
+01:10:39,263 --> 01:10:43,130
+the perceptual update comes in 150 milliseconds, it probably
+
+1000
+01:10:43,630 --> 01:10:47,146
+won't break. Yeah, it gets crucial if
+
+1001
+01:10:47,646 --> 01:10:51,970
+you go up to 500 milliseconds. Then I think it's already
+
+1002
+01:10:53,450 --> 01:10:56,680
+too much lagging to be enjoyable to work with.
+
+1003
+01:10:58,670 --> 01:11:02,070
+So what does progressive visual analytics do? Well, first of all,
+
+1004
+01:11:02,760 --> 01:11:07,000
+there has been studies that actually show that when you violate these constraints,
+
+1005
+01:11:07,930 --> 01:11:10,170
+you disrupt the user's analytic flow,
+
+1006
+01:11:11,790 --> 01:11:15,350
+and that leads to reduced discovery rates. So the
+
+1007
+01:11:15,850 --> 01:11:19,253
+users have fewer insights, yeah, and also
+
+1008
+01:11:19,753 --> 01:11:23,052
+in fewer data coverage. Just imagine a lens that
+
+1009
+01:11:23,552 --> 01:11:25,829
+you have and you're trying to push that with the mouse, and every time you
+
+1010
+01:11:25,830 --> 01:11:28,910
+push it, you have to wait for 2 seconds until it updates.
+
+1011
+01:11:29,460 --> 01:11:32,935
+Wait 2 seconds, push, wait 2 seconds. It becomes
+
+1012
+01:11:33,435 --> 01:11:36,450
+tiring. I say, okay, I've seen enough. I don't want to deal with this clunky
+
+1013
+01:11:36,500 --> 01:11:39,190
+interface anymore. Right? It's no joy to work with.
+
+1014
+01:11:39,370 --> 01:11:42,920
+And of course, you are then not looking at as much data as you would
+
+1015
+01:11:43,310 --> 01:11:46,060
+if it was just working fluently.
+
+1016
+01:11:48,210 --> 01:11:51,390
+Now, how can we achieve these time constraints?
+
+1017
+01:11:51,890 --> 01:11:55,595
+That's the big issue. And we achieve this by
+
+1018
+01:11:56,095 --> 01:11:59,410
+interacting. So we trigger something, we trigger a computation,
+
+1019
+01:11:59,650 --> 01:12:03,653
+and then what we do is instead of computing the
+
+1020
+01:12:04,153 --> 01:12:07,481
+full computation monolithically as the visualization pipeline shows it.
+
+1021
+01:12:07,981 --> 01:12:11,342
+Here's the preprocessing step. We first have to do the preprocessing and only then we
+
+1022
+01:12:11,842 --> 01:12:15,944
+can move to the mapping. No, that's not what we're doing. We are just
+
+1023
+01:12:15,990 --> 01:12:18,450
+computing a tiny fraction of it,
+
+1024
+01:12:20,240 --> 01:12:23,969
+maybe on a sample of, I don't know, 1% of the data, and we already
+
+1025
+01:12:24,469 --> 01:12:27,110
+spit out the result, show the user here.
+
+1026
+01:12:27,760 --> 01:12:31,010
+It's not done yet, but Here's what 1% of the data looks like.
+
+1027
+01:12:32,310 --> 01:12:35,230
+And then we do the same thing for, I don't know,
+
+1028
+01:12:35,600 --> 01:12:39,440
+2%, 5% of the data. And then we do it until we
+
+1029
+01:12:39,940 --> 01:12:43,200
+have computed all the data possibly. But usually in our—
+
+1030
+01:12:43,220 --> 01:12:47,039
+think back— our decision-making scenario, we don't even have time
+
+1031
+01:12:47,040 --> 01:12:51,980
+to compute the full dataset. We probably must
+
+1032
+01:12:53,210 --> 01:12:57,117
+make do with a I don't know, 5% of the data
+
+1033
+01:12:57,617 --> 01:13:00,825
+and make a decision based on that simply because we are time
+
+1034
+01:13:01,325 --> 01:13:04,760
+constrained and need to make that decision. So there
+
+1035
+01:13:05,260 --> 01:13:08,990
+are 2 principal ways in which we can do this.
+
+1036
+01:13:09,670 --> 01:13:13,580
+Progressive visual analytics, you can think of it as a refinement
+
+1037
+01:13:14,400 --> 01:13:18,260
+of processing results to be shown. So we process
+
+1038
+01:13:18,760 --> 01:13:21,900
+results and they become better and better and better and better over time.
+
+1039
+01:13:23,190 --> 01:13:26,505
+And there are 2 principal ways of doing this. And the first one
+
+1040
+01:13:27,005 --> 01:13:30,568
+is what we call incremental progressive visual
+
+1041
+01:13:31,068 --> 01:13:34,450
+analytics or data chunking. That's the one that you will mostly encounter.
+
+1042
+01:13:36,790 --> 01:13:40,583
+And data chunking, what does data chunking do? Exactly what I
+
+1043
+01:13:41,083 --> 01:13:45,121
+just said. You take a small part of the data and
+
+1044
+01:13:45,621 --> 01:13:49,320
+you process it and you push it through the visualization pipeline and
+
+1045
+01:13:49,820 --> 01:13:53,360
+you get a Nice, fully polished visualization,
+
+1046
+01:13:53,670 --> 01:13:56,350
+but only of this smaller subset of the data.
+
+1047
+01:13:57,030 --> 01:14:01,110
+And then you do the same with a larger subset
+
+1048
+01:14:01,280 --> 01:14:04,440
+of the data. Again, fully polished,
+
+1049
+01:14:04,510 --> 01:14:08,749
+still not finished yet, all the way until you potentially
+
+1050
+01:14:09,249 --> 01:14:12,900
+have processed all the data. It will always look beautiful.
+
+1051
+01:14:12,930 --> 01:14:16,317
+It's just not complete at each stage. Yeah,
+
+1052
+01:14:16,817 --> 01:14:20,116
+so over time, the quantity
+
+1053
+01:14:20,180 --> 01:14:21,690
+of the data is increasing.
+
+1054
+01:14:26,120 --> 01:14:29,690
+And then on the other end, we have the iterative
+
+1055
+01:14:30,120 --> 01:14:33,690
+progressive visual analytics, the process chunking.
+
+1056
+01:14:35,520 --> 01:14:38,874
+The process chunking does the following: it takes the
+
+1057
+01:14:39,374 --> 01:14:43,123
+full dataset but it does not carry out the
+
+1058
+01:14:43,623 --> 01:14:47,180
+full preprocessing on it. It just does some quick and dirty,
+
+1059
+01:14:47,450 --> 01:14:50,979
+a few iterations of a clustering algorithm, and then spits
+
+1060
+01:14:51,479 --> 01:14:55,430
+out whatever it has after that, like a first sketchy draft result.
+
+1061
+01:14:56,010 --> 01:14:59,350
+And then if the user doesn't intervene, it runs a few more
+
+1062
+01:14:59,780 --> 01:15:02,845
+refining iterations of the
+
+1063
+01:15:03,345 --> 01:15:07,600
+clustering algorithm, and then already gets a kind of a better result.
+
+1064
+01:15:08,100 --> 01:15:12,110
+Still not the final clustering result. It's not— there's still maybe some
+
+1065
+01:15:13,170 --> 01:15:16,390
+data items that are wrongly assigned, but the big picture
+
+1066
+01:15:16,890 --> 01:15:20,826
+already looks good. And then at the end, once I have kind of gone
+
+1067
+01:15:20,880 --> 01:15:24,722
+through enough iterations of the algorithm, we have
+
+1068
+01:15:25,222 --> 01:15:28,844
+the finished result. You kind
+
+1069
+01:15:29,344 --> 01:15:32,300
+of know iterative progressive visual analytics already.
+
+1070
+01:15:34,180 --> 01:15:38,120
+From the force-directed graph
+
+1071
+01:15:38,180 --> 01:15:41,577
+layout. Yeah, where we also were going
+
+1072
+01:15:42,077 --> 01:15:45,720
+through iterations. In the beginning, we had like a shitty result. We were just putting
+
+1073
+01:15:45,950 --> 01:15:48,570
+the nodes randomly on our drawing area.
+
+1074
+01:15:48,580 --> 01:15:52,000
+Yeah, I mean, the kind of the worst possible visualization you can think of,
+
+1075
+01:15:52,124 --> 01:15:55,883
+but it was already there. You could actually watch. Yeah,
+
+1076
+01:15:56,383 --> 01:15:59,960
+could already see your data there. And then we let the forces
+
+1077
+01:16:00,460 --> 01:16:04,480
+run. And then maybe every, I don't know, 1,000 steps,
+
+1078
+01:16:04,770 --> 01:16:08,218
+we updated the visualization. And then we ran another 1,000
+
+1079
+01:16:08,718 --> 01:16:12,160
+steps and updated the visualization. And we ran another 1,000 steps and updated the
+
+1080
+01:16:12,230 --> 01:16:16,700
+visualization. So you could almost see an animation of
+
+1081
+01:16:17,000 --> 01:16:20,640
+the layout appearing all the way from the random
+
+1082
+01:16:21,060 --> 01:16:24,677
+initial state to the final polished layout
+
+1083
+01:16:24,770 --> 01:16:28,250
+that it created. Yeah. Now that was
+
+1084
+01:16:28,280 --> 01:16:31,390
+still, I guess, rather, I guess,
+
+1085
+01:16:31,516 --> 01:16:34,950
+doable. Yeah. I don't know how long that animation
+
+1086
+01:16:35,000 --> 01:16:38,440
+took. 10 seconds, 20 seconds maybe. Right. But think
+
+1087
+01:16:38,940 --> 01:16:42,490
+about larger amounts of data, more complex computations
+
+1088
+01:16:42,840 --> 01:16:46,960
+where the full animation would maybe take a day and
+
+1089
+01:16:47,460 --> 01:16:51,560
+you still want to kind of stay on top of it and make early decisions
+
+1090
+01:16:51,870 --> 01:16:54,568
+once you see, okay, I can see where this is going. I don't need to
+
+1091
+01:16:55,068 --> 01:16:58,900
+see the rest of the data. From that small sample alone, I can already
+
+1092
+01:16:59,170 --> 01:17:00,930
+make my decision here.
+
+1093
+01:17:04,610 --> 01:17:07,330
+So here we improve not the quantity,
+
+1094
+01:17:07,480 --> 01:17:11,086
+but the quality of the result. From the beginning, we have the full
+
+1095
+01:17:11,586 --> 01:17:15,879
+dataset that we show. Yeah, it's not just a subset. We have the full dataset.
+
+1096
+01:17:16,379 --> 01:17:20,166
+Only we are not doing too heavy lifting on it, too much computation
+
+1097
+01:17:20,666 --> 01:17:21,090
+on it.
+
+1098
+01:17:23,510 --> 01:17:26,860
+Here is how the progressive visual analytics
+
+1099
+01:17:27,410 --> 01:17:30,910
+process looks in comparison to, I guess,
+
+1100
+01:17:30,960 --> 01:17:34,260
+the, the old monolithic visual
+
+1101
+01:17:34,760 --> 01:17:38,436
+analytics process, you could say. In the monolithic visual
+
+1102
+01:17:38,936 --> 01:17:42,480
+analytics process, you started the computation and then it
+
+1103
+01:17:42,540 --> 01:17:46,603
+took a time, you had to wait, and at some point the computation
+
+1104
+01:17:47,103 --> 01:17:50,712
+was complete and then it could move to the mapping step and to the rendering
+
+1105
+01:17:51,212 --> 01:17:55,149
+step, and then you could actually see something. Here in
+
+1106
+01:17:55,649 --> 01:17:59,400
+progressive visual analytics, we already get a very early—
+
+1107
+01:17:59,890 --> 01:18:03,460
+yeah, so this is time here on the x-axis, so to speak. We get a
+
+1108
+01:18:03,960 --> 01:18:07,796
+very early result, which we call the first meaningful
+
+1109
+01:18:08,296 --> 01:18:12,104
+partial result. It doesn't matter whether you use incremental or
+
+1110
+01:18:12,604 --> 01:18:14,350
+iterative progressive. Visual analytics.
+
+1111
+01:18:16,480 --> 01:18:20,598
+And on these partial results, you can already
+
+1112
+01:18:21,098 --> 01:18:25,110
+interact with those. You can zoom in, you can zoom out, you can pan,
+
+1113
+01:18:25,610 --> 01:18:29,125
+you can orient yourself to kind of get the big picture.
+
+1114
+01:18:29,625 --> 01:18:33,255
+Okay, this is where all the data items of this cluster
+
+1115
+01:18:33,755 --> 01:18:37,190
+land, and this is kind of— and then they start
+
+1116
+01:18:37,790 --> 01:18:39,730
+becoming better and better and better.
+
+1117
+01:18:41,030 --> 01:18:44,330
+Until at some point you get to this
+
+1118
+01:18:44,400 --> 01:18:48,120
+time point T reliable, where you get not just
+
+1119
+01:18:48,150 --> 01:18:52,010
+the first meaningful partial result, but the first trustworthy
+
+1120
+01:18:52,450 --> 01:18:55,910
+partial result. And that means
+
+1121
+01:18:56,730 --> 01:19:00,866
+the result is now stable enough that I can already use
+
+1122
+01:19:01,366 --> 01:19:05,520
+it for analysis. I can already use it in place of the final result.
+
+1123
+01:19:05,600 --> 01:19:08,770
+Good enough. It shows me everything I need to know. Yes, I can of
+
+1124
+01:19:08,800 --> 01:19:12,200
+course compute the remaining 95% of the data,
+
+1125
+01:19:12,223 --> 01:19:16,130
+but they will not really establish any more
+
+1126
+01:19:16,630 --> 01:19:17,350
+or new information.
+
+1127
+01:19:20,400 --> 01:19:24,225
+What I see from this 5% sample is already
+
+1128
+01:19:24,240 --> 01:19:28,218
+good enough. There is nothing new coming in the remainder
+
+1129
+01:19:28,718 --> 01:19:32,200
+of the data. So we can already use that
+
+1130
+01:19:32,520 --> 01:19:36,111
+to do our analysis. We call
+
+1131
+01:19:36,611 --> 01:19:40,500
+these the mature partial results. And then at some point we get to a
+
+1132
+01:19:40,850 --> 01:19:44,307
+time point called T stable. And this is what
+
+1133
+01:19:44,807 --> 01:19:47,440
+we call the last significant partial results.
+
+1134
+01:19:50,080 --> 01:19:54,058
+So yes, we can still compute more data
+
+1135
+01:19:54,558 --> 01:19:58,394
+after that, but it will not change anything. Yeah. So there
+
+1136
+01:19:58,894 --> 01:20:01,949
+is only so many digits after the comma that I need to be kind of
+
+1137
+01:20:01,960 --> 01:20:05,360
+fixed to make my decision. The 12th
+
+1138
+01:20:05,440 --> 01:20:08,473
+digit after the comma to make my decision. Yeah,
+
+1139
+01:20:08,490 --> 01:20:11,100
+it is the last significant partial result.
+
+1140
+01:20:11,890 --> 01:20:15,720
+And after that, it's basically just a waste of computation time.
+
+1141
+01:20:16,160 --> 01:20:19,740
+Because yes, I can of course wait all the way until T-complete,
+
+1142
+01:20:19,810 --> 01:20:22,520
+the final result, but it will not change anything anymore.
+
+1143
+01:20:24,600 --> 01:20:28,740
+And you can also see that T-complete for progressive visual analytics
+
+1144
+01:20:29,170 --> 01:20:32,290
+usually comes after T-complete for monolithic
+
+1145
+01:20:32,790 --> 01:20:36,400
+visual analytics. Because of course we have to do some extra bookkeeping.
+
+1146
+01:20:36,900 --> 01:20:40,670
+There is a lot of extra computations we need to do to do these incremental
+
+1147
+01:20:41,170 --> 01:20:44,810
+updates, and that takes some additional time. But then on the other hand,
+
+1148
+01:20:44,940 --> 01:20:47,790
+we are usually not really interested in the final result.
+
+1149
+01:20:49,850 --> 01:20:53,812
+At the latest, at T stable, we stop the whole thing because
+
+1150
+01:20:53,920 --> 01:20:57,010
+we have seen everything we need to see or we can see from the data.
+
+1151
+01:20:59,450 --> 01:21:03,349
+So now comes a definition for
+
+1152
+01:21:03,849 --> 01:21:07,238
+progressive visual analytics. This is my definition, as I
+
+1153
+01:21:07,738 --> 01:21:10,842
+had troubles finding a good definition of progressive
+
+1154
+01:21:10,940 --> 01:21:14,288
+visual analytics. PVA is a type of visual
+
+1155
+01:21:14,788 --> 01:21:18,096
+analytics where the computational analysis procedures produces
+
+1156
+01:21:18,596 --> 01:21:22,179
+intermediate results as approximations
+
+1157
+01:21:22,180 --> 01:21:25,675
+of the final result. So as to fulfill
+
+1158
+01:21:26,175 --> 01:21:29,930
+the human time constraints imposed by the visual interactive analysis,
+
+1159
+01:21:30,420 --> 01:21:34,426
+thus maintain the user's analytic flow. Yeah, so in
+
+1160
+01:21:34,926 --> 01:21:38,160
+one long sentence, everything that I have
+
+1161
+01:21:38,730 --> 01:21:41,010
+just talked to— told you.
+
+1162
+01:21:44,140 --> 01:21:47,595
+PVA can be either an incremental process
+
+1163
+01:21:48,095 --> 01:21:51,753
+that subdivides the data and processes chunk by chunk and
+
+1164
+01:21:52,253 --> 01:21:55,840
+thus yields intermediate results of increasing quantity or completeness.
+
+1165
+01:21:57,110 --> 01:22:00,980
+Or it can be an iterative process that subdivides the computation,
+
+1166
+01:22:01,520 --> 01:22:05,401
+runs it step by step, and thus yields intermediate results
+
+1167
+01:22:05,901 --> 01:22:08,200
+of increasing quality or correctness.
+
+1168
+01:22:10,780 --> 01:22:14,678
+And the either is in parentheses because we have experimented with
+
+1169
+01:22:14,740 --> 01:22:18,654
+combining incremental and iterative chunking
+
+1170
+01:22:19,154 --> 01:22:23,300
+with each other. I'd say it's theoretically
+
+1171
+01:22:23,360 --> 01:22:26,892
+possible. It's not something that is
+
+1172
+01:22:27,392 --> 01:22:31,180
+practically useful, mainly because
+
+1173
+01:22:31,640 --> 01:22:35,350
+the human user needs at least one thing that
+
+1174
+01:22:35,390 --> 01:22:39,040
+they can be sure of. If it's iterative,
+
+1175
+01:22:39,330 --> 01:22:43,141
+they know, yes, I may not see all the data, but what I'm seeing is
+
+1176
+01:22:43,641 --> 01:22:45,810
+already polished. It's finished. It's done.
+
+1177
+01:22:48,310 --> 01:22:51,883
+Or they, in the iterative process,
+
+1178
+01:22:52,383 --> 01:22:55,486
+they know what I'm seeing is kind of crude
+
+1179
+01:22:55,986 --> 01:23:00,030
+and is a coarse approximation, but no data is
+
+1180
+01:23:00,530 --> 01:23:04,370
+hidden. I'm already seeing all the data there is. The moment you combine them,
+
+1181
+01:23:04,870 --> 01:23:07,860
+so the human viewer is neither sure anymore,
+
+1182
+01:23:07,980 --> 01:23:12,290
+am I seeing all the data? And how well processed
+
+1183
+01:23:12,790 --> 01:23:16,820
+is the data already, the uncertainties become too hard
+
+1184
+01:23:16,950 --> 01:23:20,800
+to judge. It's impossible to
+
+1185
+01:23:21,300 --> 01:23:25,278
+use, at least in our experiments that we ran. So I would very much
+
+1186
+01:23:25,778 --> 01:23:29,340
+shy away in practice from this combination, even though
+
+1187
+01:23:29,840 --> 01:23:32,444
+you will find papers of me saying that it's a good idea to make this
+
+1188
+01:23:32,944 --> 01:23:36,770
+combination when I was still thinking it's a good idea. But we
+
+1189
+01:23:36,900 --> 01:23:39,840
+couldn't make it work. Yeah, that's how science sometimes is.
+
+1190
+01:23:42,930 --> 01:23:46,170
+So how can we use progression? Well, first of all,
+
+1191
+01:23:46,350 --> 01:23:49,120
+we can use progression to overcome bottlenecks.
+
+1192
+01:23:50,040 --> 01:23:52,190
+Yeah, algorithmic complexity.
+
+1193
+01:23:53,210 --> 01:23:56,790
+So if we have computational complexity that
+
+1194
+01:23:56,820 --> 01:23:59,610
+simply just makes our algorithm slow,
+
+1195
+01:24:00,490 --> 01:24:04,030
+that's a way to to deal with those big data. We can
+
+1196
+01:24:04,060 --> 01:24:07,617
+funnel in data in smaller chunks. Slow network
+
+1197
+01:24:07,690 --> 01:24:11,510
+connections, same idea. Combinatorial explosions
+
+1198
+01:24:12,010 --> 01:24:15,591
+of search space. It's also a
+
+1199
+01:24:16,091 --> 01:24:19,362
+way to create visual analytics
+
+1200
+01:24:19,410 --> 01:24:22,100
+that is resource-conscious.
+
+1201
+01:24:23,410 --> 01:24:27,350
+So we can find good enough
+
+1202
+01:24:27,356 --> 01:24:30,350
+solutions. Not the perfect solution.
+
+1203
+01:24:31,020 --> 01:24:34,426
+Yeah. Where it's not about a
+
+1204
+01:24:34,926 --> 01:24:38,367
+solution that needs to hold up and that 100 years from now people have to
+
+1205
+01:24:38,390 --> 01:24:41,820
+go back and say, oh, he computed that number and it still holds.
+
+1206
+01:24:41,944 --> 01:24:45,490
+Yeah. No, it is just to make a quick
+
+1207
+01:24:45,500 --> 01:24:49,610
+and dirty, get some quick and dirty results to base some
+
+1208
+01:24:49,920 --> 01:24:53,483
+decisions on it that are time critical and that have to be made right
+
+1209
+01:24:53,510 --> 01:24:57,632
+here, right now. So, to create these good enough
+
+1210
+01:24:58,132 --> 01:25:01,880
+solutions, we can just cut
+
+1211
+01:25:02,590 --> 01:25:05,920
+the computation early and say, okay, we've seen enough.
+
+1212
+01:25:05,960 --> 01:25:09,479
+It's stable. It's good. I can make my decision based on
+
+1213
+01:25:09,979 --> 01:25:13,747
+it. That reduces the time to decision, but it also reduces,
+
+1214
+01:25:14,247 --> 01:25:17,620
+for example, the power consumption because we have to not
+
+1215
+01:25:17,730 --> 01:25:21,206
+to run a lot of computational cycles on something
+
+1216
+01:25:21,706 --> 01:25:25,554
+that does not give us any added value. Over what we have seen already
+
+1217
+01:25:26,054 --> 01:25:27,380
+as one of the intermediate results.
+
+1218
+01:25:29,770 --> 01:25:34,800
+It's also possible to adjust our visualizations
+
+1219
+01:25:34,810 --> 01:25:36,390
+to the available screen space,
+
+1220
+01:25:38,500 --> 01:25:41,770
+which in turn reduces the network load,
+
+1221
+01:25:41,814 --> 01:25:47,207
+the cognitive load. So imagine you
+
+1222
+01:25:47,707 --> 01:25:51,560
+have different displays, you don't know what kind of displays your visualization
+
+1223
+01:25:52,060 --> 01:25:55,370
+will be shown on. Will it be a smartwatch? Will it be a cell phone?
+
+1224
+01:25:55,390 --> 01:25:59,060
+Will it be a desktop display? You don't know,
+
+1225
+01:25:59,990 --> 01:26:03,170
+but you can fetch the properties of the displays.
+
+1226
+01:26:03,970 --> 01:26:07,660
+And then you can do something that's sometimes called a visual entity budget.
+
+1227
+01:26:08,520 --> 01:26:11,769
+So, you know, based on how many pixels you have, you say,
+
+1228
+01:26:12,269 --> 01:26:15,570
+okay, if I have this and that many pixels, I might be able to show,
+
+1229
+01:26:15,610 --> 01:26:18,791
+I don't know, 50 data items. 100 data items, 200,
+
+1230
+01:26:19,291 --> 01:26:22,450
+1,000. Yeah, and then what you
+
+1231
+01:26:22,950 --> 01:26:27,070
+do is you do your processing and you just cut it off whenever that visual
+
+1232
+01:26:27,570 --> 01:26:31,230
+entity budget is reached. The moment the user zooms in,
+
+1233
+01:26:32,300 --> 01:26:35,410
+hey, there's not so many items on my
+
+1234
+01:26:35,910 --> 01:26:39,563
+screen anymore. I can actually add a few more items. Yeah, so you can— the
+
+1235
+01:26:40,063 --> 01:26:43,540
+moment the user zooms out, oh, I have to remove data items again because otherwise
+
+1236
+01:26:43,630 --> 01:26:47,396
+Things get cluttered. Yeah, so you can use
+
+1237
+01:26:47,896 --> 01:26:51,390
+it to make your visualizations adaptive to the available screen
+
+1238
+01:26:51,890 --> 01:26:56,540
+space. So let's
+
+1239
+01:26:57,040 --> 01:27:00,713
+take our break here until— what
+
+1240
+01:27:04,040 --> 01:27:08,230
+12 past 11, and then we look at
+
+1241
+01:27:08,250 --> 01:27:12,090
+more concrete examples of how to use progressive visual analytics.
+
+1242
+01:27:13,820 --> 01:27:17,381
+And I will put up the QR code again for the break.
+
+1243
+01:27:17,881 --> 01:27:21,010
+So feel free to fill out the course evaluation.
+
+1244
+01:27:21,800 --> 01:27:25,044
+For those of you doing it for the first time, there is this first
+
+1245
+01:27:25,544 --> 01:27:29,010
+question that says, how do you rate the overall outcome of the course?
+
+1246
+01:27:29,560 --> 01:27:33,010
+That is sometimes misread as how do you— did you like the course?
+
+1247
+01:27:33,550 --> 01:27:37,010
+Has nothing to do with whether you like the course, whether you liked me.
+
+1248
+01:27:37,660 --> 01:27:41,017
+It has only to do with if you see what you knew
+
+1249
+01:27:41,517 --> 01:27:44,967
+about data visualization before starting the course and take what
+
+1250
+01:27:45,467 --> 01:27:48,550
+you know about data visualization now and you take that delta.
+
+1251
+01:27:48,960 --> 01:27:52,870
+Does that delta match up with what you were expecting?
+
+1252
+01:27:53,240 --> 01:27:56,248
+Is that a reasonable outcome of the course,
+
+1253
+01:27:56,748 --> 01:28:00,070
+right? So make sure to read the questions carefully
+
+1254
+01:28:00,780 --> 01:28:04,640
+because that's really what matters. It's not a popularity
+
+1255
+01:28:05,140 --> 01:28:08,190
+contest. It's a contest for how well I actually taught you stuff.
+
+1256
+01:28:08,790 --> 01:28:11,780
+Yeah. Good. See you back here,
+
+1257
+01:28:12,290 --> 01:28:14,730
+12 past 11. Okay,
+
+1258
+01:28:15,350 --> 01:28:18,716
+then let's take a little more practical look at
+
+1259
+01:28:19,216 --> 01:28:22,780
+how to use progressive visual analytics. Now that you have
+
+1260
+01:28:22,870 --> 01:28:26,340
+gotten, I guess, the idea of the underlying principle,
+
+1261
+01:28:26,840 --> 01:28:30,310
+incremental versus iterative processing. So how do
+
+1262
+01:28:30,810 --> 01:28:35,030
+we deal with this? And from the user side, there are these
+
+1263
+01:28:35,530 --> 01:28:38,230
+3 roles that we distinguish.
+
+1264
+01:28:39,560 --> 01:28:43,450
+We have the observer, we have the searcher, and we have the explorer.
+
+1265
+01:28:45,300 --> 01:28:49,319
+And you don't have to dive into this particular
+
+1266
+01:28:49,819 --> 01:28:53,103
+diagram because we're going through these roles one by one, and I'm going
+
+1267
+01:28:53,603 --> 01:28:57,271
+to show you examples of how these I guess, different personas or
+
+1268
+01:28:57,771 --> 01:29:01,889
+roles are using progressive visual analytics in
+
+1269
+01:29:01,940 --> 01:29:03,540
+their, I guess,
+
+1270
+01:29:05,190 --> 01:29:08,844
+for their particular tasks. So the observer is
+
+1271
+01:29:09,344 --> 01:29:13,140
+the first one. It's kind of the, how shall I say, it sounds
+
+1272
+01:29:13,880 --> 01:29:17,580
+like it's not like the smallest role or anything, but it's like
+
+1273
+01:29:17,800 --> 01:29:21,574
+the simplest role. Let's maybe put it like that. And the interest of
+
+1274
+01:29:21,620 --> 01:29:25,320
+the observer is in the final result.
+
+1275
+01:29:25,700 --> 01:29:29,120
+So they want the actual final result of the analysis process,
+
+1276
+01:29:29,780 --> 01:29:33,040
+but they also want to kind of see how that final result
+
+1277
+01:29:33,080 --> 01:29:33,690
+came about.
+
+1278
+01:29:36,750 --> 01:29:40,679
+Yeah, so they want, in particular, if that final result takes
+
+1279
+01:29:41,179 --> 01:29:44,854
+a while to compute, then they benefit from
+
+1280
+01:29:45,354 --> 01:29:49,380
+progressive visual analytics by actually staying informed about the state of computation.
+
+1281
+01:29:50,830 --> 01:29:54,150
+So think again of our force-directed layout.
+
+1282
+01:29:54,440 --> 01:29:57,720
+If that force-directed layout takes 5 minutes to
+
+1283
+01:29:57,750 --> 01:30:01,480
+kind of settle and to compute, if I don't
+
+1284
+01:30:01,980 --> 01:30:05,234
+have any intermediate output, I wouldn't really know,
+
+1285
+01:30:05,734 --> 01:30:09,050
+you know, is it still running and how far
+
+1286
+01:30:09,550 --> 01:30:12,693
+along is it? Is it already mostly stable or is it still
+
+1287
+01:30:13,193 --> 01:30:16,950
+jumping around or what is actually going on? So by
+
+1288
+01:30:18,260 --> 01:30:21,120
+putting out the intermediate results,
+
+1289
+01:30:21,760 --> 01:30:24,646
+the observer can observe the process,
+
+1290
+01:30:25,146 --> 01:30:28,060
+the algorithm actually laying out the network,
+
+1291
+01:30:28,680 --> 01:30:32,040
+and knows that, well, the process is still alive,
+
+1292
+01:30:33,760 --> 01:30:37,751
+can also gauge the progress, can say, okay, this looks almost stable. There's only
+
+1293
+01:30:38,251 --> 01:30:41,350
+tiny things that are kind of moving here and there. So they also
+
+1294
+01:30:41,850 --> 01:30:45,499
+have a way to estimate roughly how long it will take until it
+
+1295
+01:30:45,999 --> 01:30:47,560
+fully stabilizes, until it is done.
+
+1296
+01:30:49,010 --> 01:30:51,740
+And they can watch the algorithm work.
+
+1297
+01:30:52,720 --> 01:30:55,580
+They can see how the final result came about.
+
+1298
+01:30:56,080 --> 01:30:59,270
+That gives them trust in the result. This is not some,
+
+1299
+01:30:59,596 --> 01:31:03,050
+I guess, result that automagically has been created
+
+1300
+01:31:03,070 --> 01:31:06,850
+and maybe data has been
+
+1301
+01:31:07,350 --> 01:31:11,090
+cherry-picked or things have— no, it is— they can actually convince themselves
+
+1302
+01:31:11,410 --> 01:31:14,670
+that from start to finish, this is how the algorithm
+
+1303
+01:31:15,060 --> 01:31:18,941
+has come about. They expect progressive
+
+1304
+01:31:19,010 --> 01:31:22,409
+visual analytics to be a steadily
+
+1305
+01:31:22,909 --> 01:31:26,210
+improving output that arrives at a predictable end.
+
+1306
+01:31:27,200 --> 01:31:30,784
+So the final result that the
+
+1307
+01:31:31,284 --> 01:31:35,020
+progressive visualization arrives at should
+
+1308
+01:31:35,060 --> 01:31:38,750
+be the same as also the monolithic visualization would arrive
+
+1309
+01:31:38,790 --> 01:31:41,730
+at, only without then the intermediate steps.
+
+1310
+01:31:43,710 --> 01:31:46,840
+You can think of it, or also the observer can think of it,
+
+1311
+01:31:47,070 --> 01:31:50,520
+as the progression being a loading
+
+1312
+01:31:51,020 --> 01:31:55,040
+process where you have a fancy progress bar. Instead of showing just percentages,
+
+1313
+01:31:55,144 --> 01:31:58,090
+you actually show the intermediate results.
+
+1314
+01:32:01,050 --> 01:32:03,720
+If we want to support the observer,
+
+1315
+01:32:05,031 --> 01:32:08,871
+The requirement is that we need to make the progression
+
+1316
+01:32:09,371 --> 01:32:12,571
+as stable as possible and also to have
+
+1317
+01:32:13,071 --> 01:32:16,560
+mechanisms for, for example, pausing and playing. Yeah,
+
+1318
+01:32:17,060 --> 01:32:21,388
+like almost like a movie that you watch. And maybe there is an intermediate
+
+1319
+01:32:21,888 --> 01:32:24,942
+stage of that algorithm. You say, oh, that's actually interesting. Hold on a second.
+
+1320
+01:32:25,442 --> 01:32:28,500
+Hold on. I want to investigate further, right? So you can pause
+
+1321
+01:32:29,460 --> 01:32:33,317
+the progression and zoom and filter and look
+
+1322
+01:32:33,817 --> 01:32:37,306
+at whatever is happening there. And then you hit play again when you're ready to
+
+1323
+01:32:37,806 --> 01:32:42,149
+see the rest. So here's
+
+1324
+01:32:42,649 --> 01:32:44,450
+an example, progressive treemaps.
+
+1325
+01:32:47,450 --> 01:32:50,582
+So again, they are deterministic. We have here,
+
+1326
+01:32:51,082 --> 01:32:54,250
+you see a squareified treemap layout that
+
+1327
+01:32:54,260 --> 01:32:58,230
+loads a hierarchical structure kind of top to
+
+1328
+01:32:58,730 --> 01:33:01,360
+bottom from the root node to the leaves.
+
+1329
+01:33:02,520 --> 01:33:06,240
+You can see how it fills in the different
+
+1330
+01:33:06,280 --> 01:33:10,039
+parts of the treemap in these different
+
+1331
+01:33:10,040 --> 01:33:10,930
+iterations.
+
+1332
+01:33:13,680 --> 01:33:17,278
+One can watch the evolution over time to better understand
+
+1333
+01:33:17,778 --> 01:33:21,621
+how the final result comes about, which is— I'm not
+
+1334
+01:33:22,121 --> 01:33:25,900
+sure whether this is— let's unveil this. Yes, it is coming. So, and we
+
+1335
+01:33:26,400 --> 01:33:30,240
+have this aliveness indicator. In particular for treemaps,
+
+1336
+01:33:30,520 --> 01:33:34,970
+if you recall, is that when we plot
+
+1337
+01:33:35,350 --> 01:33:38,120
+the children inside their parent,
+
+1338
+01:33:39,330 --> 01:33:42,876
+we overdraw the parent. The parent is no longer visible because we
+
+1339
+01:33:43,376 --> 01:33:46,552
+use the drawing space that was allocated for the parent to
+
+1340
+01:33:47,052 --> 01:33:49,990
+show its children. And then recursively we do the same.
+
+1341
+01:33:50,080 --> 01:33:53,270
+So, the children's children will be plotted inside the children. So,
+
+1342
+01:33:53,340 --> 01:33:56,887
+what a treemap actually shows you usually is only
+
+1343
+01:33:57,387 --> 01:34:01,350
+the leaf nodes. You have a very hard time seeing the internal nodes
+
+1344
+01:34:01,770 --> 01:34:05,783
+of the tree. But with the progression and by being
+
+1345
+01:34:06,283 --> 01:34:10,076
+able to pausing and going back and forth, we actually can get access to
+
+1346
+01:34:10,576 --> 01:34:13,836
+these internal nodes at the different stages in
+
+1347
+01:34:14,336 --> 01:34:15,420
+which they have been drawn.
+
+1348
+01:34:19,980 --> 01:34:23,040
+So that's the observer. Yeah,
+
+1349
+01:34:23,290 --> 01:34:24,920
+just sitting there observing.
+
+1350
+01:34:26,910 --> 01:34:30,312
+And we have the searcher. The searcher
+
+1351
+01:34:30,812 --> 01:34:35,142
+is not so much interested in, in a final result. The searcher
+
+1352
+01:34:35,642 --> 01:34:39,160
+looks for a trustworthy intermediate result that
+
+1353
+01:34:39,660 --> 01:34:42,863
+is good enough to solve a particular problem within
+
+1354
+01:34:43,363 --> 01:34:46,833
+a large information space. That information space can
+
+1355
+01:34:46,850 --> 01:34:50,216
+be a large data space, it can be a large parameter space, it can be
+
+1356
+01:34:50,716 --> 01:34:54,670
+a large model space, whatever that is. And what
+
+1357
+01:34:54,730 --> 01:34:58,582
+they gain from progressive visual analytics is that they have
+
+1358
+01:34:59,082 --> 01:35:03,251
+these intermediate results that are already fully interactive.
+
+1359
+01:35:03,751 --> 01:35:07,566
+They can use them in place of the final result. They can do visual exploration
+
+1360
+01:35:08,066 --> 01:35:10,713
+on them. They can zoom, they can They can select things in there,
+
+1361
+01:35:10,760 --> 01:35:14,850
+etc. They can also cancel the running process.
+
+1362
+01:35:16,240 --> 01:35:19,554
+So it's what we call early termination, saying,
+
+1363
+01:35:20,054 --> 01:35:23,130
+okay, I get the picture. You don't have to compute for another half
+
+1364
+01:35:23,630 --> 01:35:26,338
+hour all the rest. I see what's going on here. I want to move on
+
+1365
+01:35:26,838 --> 01:35:30,783
+with my analysis. Yeah, I've already selected the data subset I'm interested
+
+1366
+01:35:31,283 --> 01:35:36,080
+in. So to save this exhaustive
+
+1367
+01:35:36,580 --> 01:35:39,600
+search or exhaustive computation of everything that's not needed.
+
+1368
+01:35:40,900 --> 01:35:44,471
+They expect progressive visual analytics to be a
+
+1369
+01:35:44,971 --> 01:35:48,356
+stepwise process that produces constantly
+
+1370
+01:35:48,856 --> 01:35:52,480
+updated results, which can be used in place of the final result
+
+1371
+01:35:52,690 --> 01:35:56,120
+for subsequent analytic operations. So they can already trigger
+
+1372
+01:35:56,620 --> 01:35:59,660
+the next analytic step, even though the computation hasn't finished.
+
+1373
+01:36:02,200 --> 01:36:05,703
+Because maybe the result of the computation
+
+1374
+01:36:06,203 --> 01:36:09,060
+is not what's really important, but maybe it is just a matter of,
+
+1375
+01:36:09,560 --> 01:36:15,260
+as I said before, selecting a data subset that is interesting
+
+1376
+01:36:15,380 --> 01:36:18,889
+to then dive in deeper. And for
+
+1377
+01:36:19,389 --> 01:36:22,010
+this selection, they may not need all the data to see.
+
+1378
+01:36:22,850 --> 01:36:26,971
+So think of it as an internet search engine or
+
+1379
+01:36:27,050 --> 01:36:29,880
+product search, again, coming back to the Amazon analogy.
+
+1380
+01:36:30,880 --> 01:36:34,793
+If you are looking for a particular product, you will,
+
+1381
+01:36:35,293 --> 01:36:38,810
+or you're looking for a particular website, you will enter a search term
+
+1382
+01:36:38,879 --> 01:36:41,430
+and then you might go through the first, I don't know,
+
+1383
+01:36:41,770 --> 01:36:45,110
+10, 20, maybe 50 results you're getting.
+
+1384
+01:36:45,970 --> 01:36:49,567
+You are not going through all the 10,787
+
+1385
+01:36:50,067 --> 01:36:53,570
+results or whatever it is that you're having. You are not interested in an exhaustive
+
+1386
+01:36:53,610 --> 01:36:56,957
+exploration of the results space. You look
+
+1387
+01:36:57,457 --> 01:37:01,060
+at the first, whatever it is, 1%, 2% of
+
+1388
+01:37:01,090 --> 01:37:04,620
+the results, and based on that, you make a decision,
+
+1389
+01:37:06,400 --> 01:37:09,892
+either a buying decision or a decision to refine
+
+1390
+01:37:10,392 --> 01:37:10,830
+your query.
+
+1391
+01:37:14,610 --> 01:37:18,208
+The requirements is here, as I like to
+
+1392
+01:37:18,230 --> 01:37:22,017
+put it, to make the progression as useful
+
+1393
+01:37:22,517 --> 01:37:26,000
+as possible as early as possible. What does that
+
+1394
+01:37:26,040 --> 01:37:30,370
+mean? That means that we, of course, want to prioritize
+
+1395
+01:37:30,610 --> 01:37:34,130
+those results that the user is actually looking for.
+
+1396
+01:37:36,450 --> 01:37:40,298
+If the user is looking for something particular, but it's only
+
+1397
+01:37:40,798 --> 01:37:44,000
+coming at the very end of the progression, then nothing has been gained here.
+
+1398
+01:37:44,490 --> 01:37:47,817
+So, but we can, of course, reorder the data. We can make decisions and,
+
+1399
+01:37:48,317 --> 01:37:50,829
+okay, we want to chunk it up in a way that this is being processed
+
+1400
+01:37:50,840 --> 01:37:52,640
+first and this is being processed last.
+
+1401
+01:37:54,420 --> 01:37:57,593
+So that the data subspaces the user
+
+1402
+01:37:58,093 --> 01:38:02,011
+is interested in most will be processed first so
+
+1403
+01:38:02,511 --> 01:38:06,010
+that they can make an early decision in a timely fashion.
+
+1404
+01:38:06,390 --> 01:38:09,848
+You don't have to wait and look at a lot
+
+1405
+01:38:10,348 --> 01:38:13,734
+of stuff they are not interested in only to wait until the stuff that they
+
+1406
+01:38:14,234 --> 01:38:18,490
+are actually interested in comes. Here's an example of this.
+
+1407
+01:38:19,030 --> 01:38:23,106
+So, huge database, the FAA database
+
+1408
+01:38:23,110 --> 01:38:26,580
+of flight delays and flight accidents in the US
+
+1409
+01:38:27,280 --> 01:38:31,426
+had at the time when this paper came out 17.5
+
+1410
+01:38:31,926 --> 01:38:35,547
+million entries. And the question was simple, on which day should
+
+1411
+01:38:36,047 --> 01:38:38,550
+I fly to avoid flight delays?
+
+1412
+01:38:44,100 --> 01:38:47,540
+And you can see the picture here on the left.
+
+1413
+01:38:48,470 --> 01:38:52,670
+It comes about only after processing
+
+1414
+01:38:53,170 --> 01:38:55,250
+0.32% of the data.
+
+1415
+01:38:56,970 --> 01:39:00,844
+And we can already see a pattern emerging here. We can see that on
+
+1416
+01:39:01,344 --> 01:39:05,300
+weekdays, we usually have much more flight delays than on weekends.
+
+1417
+01:39:12,070 --> 01:39:16,160
+So either we now say, okay, this is good enough to make a decision.
+
+1418
+01:39:16,200 --> 01:39:20,440
+I just book a flight on a weekend day because that minimizes
+
+1419
+01:39:20,500 --> 01:39:23,990
+the probability of my flight being delayed from
+
+1420
+01:39:24,490 --> 01:39:28,470
+what I see here, right? I don't expect to— if the processing
+
+1421
+01:39:28,970 --> 01:39:32,681
+of the remaining 99.7% of data will probably
+
+1422
+01:39:33,181 --> 01:39:34,340
+not yield a different pattern than that.
+
+1423
+01:39:37,090 --> 01:39:40,180
+Or you can also say, okay,
+
+1424
+01:39:40,640 --> 01:39:43,350
+this is useful information.
+
+1425
+01:39:43,930 --> 01:39:47,354
+I don't trust it fully yet, but I trust it enough to prune my search
+
+1426
+01:39:47,854 --> 01:39:50,650
+space. So I refine my query and say, okay,
+
+1427
+01:39:51,290 --> 01:39:54,770
+you know, do the same search again,
+
+1428
+01:39:55,020 --> 01:39:58,788
+but this time only for Saturdays, Sundays, and Mondays because
+
+1429
+01:39:58,820 --> 01:40:01,980
+the others are out of the question anyway. They are— I can see already that
+
+1430
+01:40:02,040 --> 01:40:05,610
+they are way way out of bounds, right? So these would be the 3 days,
+
+1431
+01:40:05,870 --> 01:40:09,330
+I guess, that are still maybe in a tie, and I could see them
+
+1432
+01:40:09,630 --> 01:40:12,960
+as possible days for my flight. That's what we
+
+1433
+01:40:12,970 --> 01:40:16,480
+call incremental querying. So where we refine our query based
+
+1434
+01:40:16,770 --> 01:40:19,960
+on this intermediate output, on this incomplete output that
+
+1435
+01:40:20,040 --> 01:40:23,270
+we have. Yeah, we are not waiting for the
+
+1436
+01:40:23,770 --> 01:40:27,774
+remaining data, but in order to speed up, we are now pruning
+
+1437
+01:40:28,274 --> 01:40:28,700
+our search space.
+
+1438
+01:40:36,030 --> 01:40:39,909
+And then we have the third role,
+
+1439
+01:40:40,409 --> 01:40:44,450
+and that's the explorer. Now, the explorer
+
+1440
+01:40:44,950 --> 01:40:48,200
+is the most complex role of them all. The explorer
+
+1441
+01:40:48,350 --> 01:40:52,182
+wants to gain a comprehensive understanding of the data
+
+1442
+01:40:52,682 --> 01:40:56,506
+and the process itself As observed by the sequence
+
+1443
+01:40:57,006 --> 01:41:00,340
+of intermediate results. So the explorer is really interested also in that
+
+1444
+01:41:00,420 --> 01:41:04,130
+computation. How stable is that computation?
+
+1445
+01:41:04,820 --> 01:41:08,790
+If I had chosen a different parameter in the beginning, would I get
+
+1446
+01:41:08,830 --> 01:41:10,420
+a completely different result?
+
+1447
+01:41:11,650 --> 01:41:15,148
+So you can think of the explorer as doing something
+
+1448
+01:41:15,648 --> 01:41:19,770
+like a sensitivity analysis or a perturbation analysis
+
+1449
+01:41:19,790 --> 01:41:22,850
+of the underlying computation. Yeah.
+
+1450
+01:41:23,780 --> 01:41:28,008
+How much would I have to change it to
+
+1451
+01:41:28,508 --> 01:41:31,840
+yield a different result? Or is the result rather stable?
+
+1452
+01:41:32,340 --> 01:41:36,200
+No matter how I choose my parameters, I get something that almost
+
+1453
+01:41:36,250 --> 01:41:38,430
+always looks roundabout the same way.
+
+1454
+01:41:41,360 --> 01:41:45,380
+They gain from progressive visual analytics that they can
+
+1455
+01:41:45,920 --> 01:41:49,990
+orient themselves. And they can decide
+
+1456
+01:41:50,490 --> 01:41:54,003
+in which direction to steer this analysis
+
+1457
+01:41:54,503 --> 01:41:57,934
+that they are doing, this tour through the data or parameter space that they are
+
+1458
+01:41:58,434 --> 01:42:02,520
+on. They can swiftly adjust the process settings at runtime.
+
+1459
+01:42:02,820 --> 01:42:05,980
+So the process is still running and they make
+
+1460
+01:42:06,030 --> 01:42:07,770
+changes to the running process.
+
+1461
+01:42:09,900 --> 01:42:13,430
+They can also branch off alternatives.
+
+1462
+01:42:15,110 --> 01:42:18,312
+And compare their trajectories. Say, okay, I'm not really sure where
+
+1463
+01:42:18,812 --> 01:42:22,353
+to go from here. I could parameterize it this way, I could parameterize
+
+1464
+01:42:22,853 --> 01:42:26,383
+it that way. I could run a, I don't know, DB scan
+
+1465
+01:42:26,883 --> 01:42:30,210
+clustering, I could run a hierarchical clustering.
+
+1466
+01:42:31,330 --> 01:42:34,520
+Both seem plausible options. I honestly don't
+
+1467
+01:42:35,020 --> 01:42:39,030
+know what to choose, so I choose both of them. I branch off 2 computational
+
+1468
+01:42:39,050 --> 01:42:43,157
+paths. And I let them then progressively do the computation
+
+1469
+01:42:43,657 --> 01:42:47,400
+and I compare them while they emerge. Yeah. Think back
+
+1470
+01:42:47,440 --> 01:42:51,111
+of the observer. We have now a means to actually look the algorithm over
+
+1471
+01:42:51,611 --> 01:42:54,924
+the shoulder and see how it performs and what it does to then say,
+
+1472
+01:42:55,424 --> 01:42:58,701
+oh, this one actually behaves much better. This is actually what I was looking for,
+
+1473
+01:42:59,201 --> 01:43:02,152
+not the other one. Early termination, kill this branch. Yeah. I want to go with
+
+1474
+01:43:02,652 --> 01:43:05,490
+that one. This is what we call multiverse analysis.
+
+1475
+01:43:07,470 --> 01:43:10,702
+It's very powerful, in particular in this day and age where
+
+1476
+01:43:11,202 --> 01:43:15,087
+we have a lot of different algorithms at our disposal.
+
+1477
+01:43:15,587 --> 01:43:19,600
+And each of these algorithms again has then hundreds of different
+
+1478
+01:43:19,700 --> 01:43:23,607
+parameter combinations that we could choose. So it's very hard
+
+1479
+01:43:23,690 --> 01:43:26,865
+to kind of say upfront which one is the
+
+1480
+01:43:27,365 --> 01:43:31,588
+best. So we just run all of them and then we just prune
+
+1481
+01:43:32,088 --> 01:43:32,740
+them along the way.
+
+1482
+01:43:36,080 --> 01:43:40,123
+The expectation of the explorer is that progressive visual analytics
+
+1483
+01:43:40,623 --> 01:43:44,240
+is a— I wrote here a malleable process that you
+
+1484
+01:43:44,740 --> 01:43:48,733
+can steer, that you can redirect to different data
+
+1485
+01:43:49,233 --> 01:43:52,730
+subspaces that can be re-parametrized on the fly. That way
+
+1486
+01:43:53,230 --> 01:43:57,080
+you can re-prioritize data, that you can refocus
+
+1487
+01:43:57,710 --> 01:44:01,160
+on other parts of the data that you can interactively
+
+1488
+01:44:01,180 --> 01:44:04,620
+perturb to kind of see how stable
+
+1489
+01:44:04,750 --> 01:44:05,380
+it is.
+
+1490
+01:44:08,760 --> 01:44:12,360
+The analogy here is physics simulation,
+
+1491
+01:44:12,590 --> 01:44:15,700
+or also what's called sometimes a what-if analysis.
+
+1492
+01:44:16,090 --> 01:44:19,704
+Yeah, so what if I had chosen a
+
+1493
+01:44:20,204 --> 01:44:23,862
+different processing step up front? What if the data was
+
+1494
+01:44:24,362 --> 01:44:27,839
+a little more noisy? What if I would aggregate the data up
+
+1495
+01:44:28,339 --> 01:44:31,516
+front, etc.? The requirement here
+
+1496
+01:44:32,016 --> 01:44:35,658
+is to— well, of course, in order to support the explorer,
+
+1497
+01:44:36,158 --> 01:44:39,980
+to make this running progression as flexible and as interactive
+
+1498
+01:44:40,010 --> 01:44:43,522
+as possible. And the
+
+1499
+01:44:44,022 --> 01:44:46,560
+example I'm going to show you is actually a physics simulation.
+
+1500
+01:44:48,630 --> 01:44:52,660
+So here we have a river
+
+1501
+01:44:54,550 --> 01:44:58,390
+and that river here, there is some water coming through
+
+1502
+01:44:58,740 --> 01:45:02,447
+and there are levees on both sides of the river and this
+
+1503
+01:45:02,947 --> 01:45:05,980
+levee has a breach. So the water is actually running into the city.
+
+1504
+01:45:06,830 --> 01:45:11,620
+And now they want to compare different setups of sandbags and
+
+1505
+01:45:12,120 --> 01:45:15,758
+how well they hold up against this breach of the levees,
+
+1506
+01:45:15,780 --> 01:45:19,320
+where to place the sandbags, They only have a limited number
+
+1507
+01:45:19,820 --> 01:45:22,860
+of these sendbacks. So how to best do this?
+
+1508
+01:45:25,250 --> 01:45:29,080
+And this is exactly done in this,
+
+1509
+01:45:29,580 --> 01:45:33,787
+I guess, explorer role in
+
+1510
+01:45:34,287 --> 01:45:37,770
+a progressive visual analytics setting. So it is not that
+
+1511
+01:45:37,909 --> 01:45:41,795
+they put a particular configuration here and
+
+1512
+01:45:42,295 --> 01:45:45,070
+then they let it run and they get an output at the end? No,
+
+1513
+01:45:45,570 --> 01:45:49,401
+they actually see how this physics simulation is doing it, how the water
+
+1514
+01:45:49,901 --> 01:45:53,476
+is spilling, and they can adjust the sandbags
+
+1515
+01:45:53,976 --> 01:45:57,778
+along the way to improve this. They can also adjust how
+
+1516
+01:45:58,278 --> 01:46:01,732
+much water comes down the river. So maybe it's twice as much as they initially
+
+1517
+01:46:01,840 --> 01:46:05,550
+thought to kind of see, okay, now I have a better configuration. When does
+
+1518
+01:46:06,050 --> 01:46:09,910
+that break down, et cetera? So they have this 3-dimensional
+
+1519
+01:46:10,350 --> 01:46:13,516
+version of it as well, where you can see in red the buildings that will
+
+1520
+01:46:14,016 --> 01:46:17,821
+be flooded and in green the buildings that are, I guess,
+
+1521
+01:46:18,321 --> 01:46:21,837
+preserved. So here
+
+1522
+01:46:22,337 --> 01:46:26,080
+we have these scenario-based analyses. So we have different scenarios.
+
+1523
+01:46:26,140 --> 01:46:29,451
+One scenario where I place the sandbags here, another scenario where I
+
+1524
+01:46:29,540 --> 01:46:32,821
+place the sandbags there, and maybe third scenario where I place the
+
+1525
+01:46:33,321 --> 01:46:35,450
+sandbags in a completely different fashion.
+
+1526
+01:46:37,200 --> 01:46:41,009
+And then you can adjust this at runtime. Yeah, the parameters
+
+1527
+01:46:41,509 --> 01:46:44,500
+like the water speed, the volume of water coming through,
+
+1528
+01:46:44,890 --> 01:46:47,860
+but also these configurations. Yeah.
+
+1529
+01:46:49,650 --> 01:46:53,528
+And you can branch off. You can say, okay, I don't know yet which configuration
+
+1530
+01:46:54,028 --> 01:46:57,809
+will be better. I want to explore these 2 configurations in parallel to do
+
+1531
+01:46:58,309 --> 01:47:01,460
+these what-if analyses or multiverse analyses.
+
+1532
+01:47:01,960 --> 01:47:05,380
+And this is how their interface looks like. Where you can see that
+
+1533
+01:47:05,430 --> 01:47:08,700
+they start with a particular, I guess, configuration,
+
+1534
+01:47:09,200 --> 01:47:12,660
+and then they branched off 2 of them. And from these, they branch
+
+1535
+01:47:13,160 --> 01:47:16,249
+off others. They have these little thumbnails that they can kind of hover over or
+
+1536
+01:47:16,310 --> 01:47:20,700
+click on that give you a bit of an insight of how well a particular
+
+1537
+01:47:22,610 --> 01:47:26,536
+configuration of sandbag does. They have here the playhead
+
+1538
+01:47:27,036 --> 01:47:29,962
+and can move it back and forth in time. And they also, you can see
+
+1539
+01:47:30,462 --> 01:47:34,530
+here, have early termination. So they killed this computation here. Here because there
+
+1540
+01:47:35,030 --> 01:47:39,214
+was nothing to be gained from it. But they kept this branch alive and
+
+1541
+01:47:39,714 --> 01:47:43,880
+so forth. This already looks almost like
+
+1542
+01:47:44,130 --> 01:47:47,630
+a software branching, only that there is no merge,
+
+1543
+01:47:48,130 --> 01:47:51,497
+right? Just killing off computations that don't make
+
+1544
+01:47:51,997 --> 01:47:56,070
+sense, and you keep those alive that are still plausible and still look
+
+1545
+01:47:56,570 --> 01:47:58,860
+like they could be good candidates.
+
+1546
+01:48:02,340 --> 01:48:06,670
+So how do we actually realize
+
+1547
+01:48:06,820 --> 01:48:10,240
+or build visual analytics systems to be progressive?
+
+1548
+01:48:11,140 --> 01:48:14,210
+Well, let's take a look at it from the interaction side first.
+
+1549
+01:48:15,060 --> 01:48:18,550
+And I already told you that it's very important to
+
+1550
+01:48:19,050 --> 01:48:21,900
+have like a pause or play mechanism.
+
+1551
+01:48:23,650 --> 01:48:27,210
+And that can work as a video player. Right? The moment you hit pause,
+
+1552
+01:48:27,250 --> 01:48:29,850
+the progression stops. The moment you hit play,
+
+1553
+01:48:31,360 --> 01:48:34,690
+it starts again, and you have the playhead that you
+
+1554
+01:48:35,190 --> 01:48:38,543
+can actually move to go back to previous time points in case you're interested
+
+1555
+01:48:38,590 --> 01:48:42,183
+in them. But you could
+
+1556
+01:48:42,683 --> 01:48:44,680
+also, of course, because this wastes time,
+
+1557
+01:48:45,690 --> 01:48:49,170
+just because I hit pause doesn't necessarily mean I
+
+1558
+01:48:49,670 --> 01:48:53,950
+need to stop the computation. So pause could also just freeze the visualization.
+
+1559
+01:48:54,510 --> 01:48:58,481
+That's what most progressive visual analytics systems do. So the
+
+1560
+01:48:58,540 --> 01:49:01,620
+computation runs further in the background,
+
+1561
+01:49:01,810 --> 01:49:05,637
+only it does no longer output its result because I have paused, I have
+
+1562
+01:49:06,137 --> 01:49:10,590
+freezed the current result, and now I'm exploring that and
+
+1563
+01:49:10,620 --> 01:49:13,880
+the progression continues. Then when you hit
+
+1564
+01:49:13,960 --> 01:49:17,683
+play, instead of just taking it from there, it just updates to the
+
+1565
+01:49:18,183 --> 01:49:21,130
+latest version that is currently being computed in the background.
+
+1566
+01:49:25,080 --> 01:49:28,970
+And then the interesting part here is the alert.
+
+1567
+01:49:29,670 --> 01:49:32,949
+So I'm exploring, I hit pause, I'm exploring whatever I'm
+
+1568
+01:49:32,990 --> 01:49:36,220
+currently looking at. The computation is doing something in the background.
+
+1569
+01:49:36,790 --> 01:49:41,120
+And then at some point it does continuously a
+
+1570
+01:49:41,450 --> 01:49:45,340
+kind of a diff between what is currently being shown
+
+1571
+01:49:45,390 --> 01:49:48,749
+versus what is the latest status in terms of
+
+1572
+01:49:48,860 --> 01:49:51,920
+being computed. And if that delta is too
+
+1573
+01:49:52,420 --> 01:49:55,670
+large, they alert the user and say, hold on a second,
+
+1574
+01:49:55,720 --> 01:49:59,439
+you are working on stale data. You know, the current version
+
+1575
+01:49:59,939 --> 01:50:03,448
+of the intermediate data looks much
+
+1576
+01:50:03,510 --> 01:50:06,873
+different from what you are currently looking at. It's probably a good idea
+
+1577
+01:50:06,880 --> 01:50:10,580
+to update now so that, you know, you are on top of things.
+
+1578
+01:50:11,300 --> 01:50:14,430
+So that's actually a nice feature. So you don't
+
+1579
+01:50:14,930 --> 01:50:18,480
+have to I guess, be fearful of missing out,
+
+1580
+01:50:18,690 --> 01:50:22,070
+but the system in the background
+
+1581
+01:50:22,157 --> 01:50:26,117
+keeps track of your state that you are currently visualizing
+
+1582
+01:50:26,617 --> 01:50:29,910
+and exploring and the state that it has as the newest state
+
+1583
+01:50:30,180 --> 01:50:33,540
+and alerting you in case there is a larger mismatch.
+
+1584
+01:50:37,520 --> 01:50:41,200
+That's the pause, unpause that was mainly for the observer.
+
+1585
+01:50:41,930 --> 01:50:46,140
+For the searcher, we were talking about early termination.
+
+1586
+01:50:46,830 --> 01:50:50,820
+And that's another thing that's quite interesting. There has been
+
+1587
+01:50:52,450 --> 01:50:56,494
+this work called ProReveal where they have been talking about so-called progressive
+
+1588
+01:50:56,610 --> 01:50:59,880
+guards. So if I do
+
+1589
+01:51:00,380 --> 01:51:03,020
+early termination, I say, okay, good enough.
+
+1590
+01:51:03,470 --> 01:51:06,773
+I've seen what I need to see. I want to move on with my analysis.
+
+1591
+01:51:06,780 --> 01:51:09,770
+Next analysis step, go further down the analysis pipeline.
+
+1592
+01:51:11,280 --> 01:51:15,390
+What progressive guards do is, well, maybe in some
+
+1593
+01:51:15,890 --> 01:51:19,634
+cases you may not be so sure. Maybe the data is skewed in
+
+1594
+01:51:19,660 --> 01:51:23,170
+the database and you are not getting like a true random
+
+1595
+01:51:23,670 --> 01:51:27,250
+sample of the data, and you
+
+1596
+01:51:27,750 --> 01:51:31,130
+are not really sure whether you should be— should move on already or just
+
+1597
+01:51:31,630 --> 01:51:35,490
+wait a little longer. So what you do with progressive guards is
+
+1598
+01:51:35,990 --> 01:51:40,001
+is you take whatever you took away from that visualization,
+
+1599
+01:51:40,501 --> 01:51:45,010
+that intermediate visualization, and you formalize that into,
+
+1600
+01:51:45,240 --> 01:51:48,420
+you could say, almost like little unit tests, so to speak.
+
+1601
+01:51:48,920 --> 01:51:52,850
+You say, okay, I took away that these are
+
+1602
+01:51:53,350 --> 01:51:57,090
+the top 5 airlines to take if I want to reduce
+
+1603
+01:51:57,560 --> 01:52:00,050
+the chance of being delayed or whatever it is.
+
+1604
+01:52:01,560 --> 01:52:04,777
+You put— leave that there, and then you move
+
+1605
+01:52:05,277 --> 01:52:08,720
+on, you do your next analysis step. Only the guy did
+
+1606
+01:52:08,740 --> 01:52:11,670
+not terminate. That progression is still running.
+
+1607
+01:52:13,100 --> 01:52:16,305
+You are no longer considering it. You're working on whatever you took
+
+1608
+01:52:16,805 --> 01:52:20,426
+away from the intermediate results, and you're already there. That is
+
+1609
+01:52:20,926 --> 01:52:24,580
+still running. The moment the result of that running
+
+1610
+01:52:24,620 --> 01:52:27,860
+process violates one of these guards that you have left
+
+1611
+01:52:27,980 --> 01:52:30,540
+behind, violates one of these unit tests,
+
+1612
+01:52:31,540 --> 01:52:35,470
+alert, alert, alert. You are working
+
+1613
+01:52:35,980 --> 01:52:39,570
+based on an assumption that no longer holds. Please revert
+
+1614
+01:52:39,640 --> 01:52:43,673
+back to the process that you have already left so
+
+1615
+01:52:44,173 --> 01:52:47,940
+that you can actually go back in the analysis pipeline and then see,
+
+1616
+01:52:48,050 --> 01:52:51,670
+ah, it's actually not so bad. I can actually further do, or maybe I have
+
+1617
+01:52:51,750 --> 01:52:55,410
+to revise things, but you can in good conscience Move on.
+
+1618
+01:52:55,910 --> 01:52:59,690
+You don't have this fear of missing out anymore that maybe
+
+1619
+01:53:00,190 --> 01:53:02,729
+there is something more in the data that I haven't seen yet and that will
+
+1620
+01:53:03,229 --> 01:53:06,985
+only come up if I wait for 20 more minutes by leaving
+
+1621
+01:53:07,485 --> 01:53:08,820
+behind these progressive guards.
+
+1622
+01:53:11,040 --> 01:53:13,190
+A very powerful concept.
+
+1623
+01:53:15,320 --> 01:53:17,650
+And then finally, for the explorer,
+
+1624
+01:53:20,610 --> 01:53:21,303
+This is,
+
+1625
+01:53:24,570 --> 01:53:29,433
+this is how we tie together the interaction,
+
+1626
+01:53:29,933 --> 01:53:34,620
+in this case of zooming and panning, with prioritizing
+
+1627
+01:53:34,640 --> 01:53:37,950
+the data. So here we have a,
+
+1628
+01:53:38,910 --> 01:53:41,450
+what they call here, a data space view.
+
+1629
+01:53:43,040 --> 01:53:46,585
+And in the beginning we have overview, right? Think Schneiderman.
+
+1630
+01:53:47,085 --> 01:53:51,148
+We see all of the data space and data is prioritized equally
+
+1631
+01:53:51,648 --> 01:53:54,945
+across that data space. The moment I zoom into
+
+1632
+01:53:55,445 --> 01:53:58,470
+a particular subspace of that data space,
+
+1633
+01:54:00,280 --> 01:54:04,202
+it will also prioritize that subspace. And that makes a lot of sense because
+
+1634
+01:54:04,210 --> 01:54:06,560
+the rest is not being— is not visible anymore.
+
+1635
+01:54:07,460 --> 01:54:10,960
+Why should I fetch data from
+
+1636
+01:54:10,996 --> 01:54:14,650
+stuff that's outside of my view area anyway? Why should I waste
+
+1637
+01:54:14,700 --> 01:54:18,283
+compute cycles on those? I want the compute cycles to
+
+1638
+01:54:18,783 --> 01:54:21,030
+prioritize everything that I can actually see.
+
+1639
+01:54:22,570 --> 01:54:26,189
+So what this system SHERPA does is
+
+1640
+01:54:26,689 --> 01:54:29,710
+it ties the view space navigation to the data prioritization.
+
+1641
+01:54:29,750 --> 01:54:33,460
+Says, okay, everything that's in that view gets a higher priority
+
+1642
+01:54:33,562 --> 01:54:37,150
+and then it kind of peters off. So the moment I pan,
+
+1643
+01:54:37,820 --> 01:54:40,950
+it's not like a sharp drop-off, but I have just, you know,
+
+1644
+01:54:41,900 --> 01:54:46,378
+I have the data not being prioritized
+
+1645
+01:54:46,878 --> 01:54:50,653
+as much the further away from that data subspace
+
+1646
+01:54:50,710 --> 01:54:54,120
+I get that I chose. The moment I adjust that
+
+1647
+01:54:54,170 --> 01:54:57,760
+data subspace, it will also then, as you can see here down
+
+1648
+01:54:58,260 --> 01:55:02,640
+here, adjust the probability for something to be sampled
+
+1649
+01:55:04,010 --> 01:55:05,280
+from this region.
+
+1650
+01:55:08,050 --> 01:55:11,123
+So this is the interaction side, just to give you 3 concepts,
+
+1651
+01:55:11,623 --> 01:55:15,670
+right? The freezing, The progressive guards and
+
+1652
+01:55:16,170 --> 01:55:19,460
+the coupling of view space navigation and data prioritization.
+
+1653
+01:55:19,940 --> 01:55:23,050
+There is more to it. Yeah, so I've not—
+
+1654
+01:55:23,120 --> 01:55:26,805
+these are— none of these are my works. For example,
+
+1655
+01:55:27,305 --> 01:55:31,180
+what we have looked into our research was selection. How do I make a selection
+
+1656
+01:55:31,580 --> 01:55:35,110
+in an intermediate result? If I select
+
+1657
+01:55:35,610 --> 01:55:39,313
+an area, does that only select the data points that
+
+1658
+01:55:39,813 --> 01:55:43,190
+are currently there? Or should it also select the data points
+
+1659
+01:55:43,304 --> 01:55:46,830
+that will be there in the future but are just
+
+1660
+01:55:46,860 --> 01:55:50,602
+not processed yet? So you have to rethink
+
+1661
+01:55:51,102 --> 01:55:54,733
+also these basic interaction paradigms. What does a selection
+
+1662
+01:55:55,233 --> 01:55:58,730
+mean in a progressively emerging visualization?
+
+1663
+01:55:59,200 --> 01:56:03,307
+In the same way as they rethought here, what does a zoom
+
+1664
+01:56:03,807 --> 01:56:06,580
+and pan mean in a progressive visualization?
+
+1665
+01:56:10,710 --> 01:56:14,049
+Now, how do we actually do this on the visual side? So we have looked
+
+1666
+01:56:14,549 --> 01:56:18,150
+at interaction first. Now, visual— on the visual
+
+1667
+01:56:18,650 --> 01:56:23,186
+side. Well, the easiest way to make progressive visualizations
+
+1668
+01:56:23,686 --> 01:56:26,150
+is to basically say, okay, one data item, one mark.
+
+1669
+01:56:28,100 --> 01:56:31,693
+In progressive treemaps, we had that. So for
+
+1670
+01:56:32,193 --> 01:56:35,710
+each node within our tree, we had one rectangle in the treemap.
+
+1671
+01:56:38,290 --> 01:56:41,699
+There's also progressive parallel coordinates. Yeah, so for
+
+1672
+01:56:42,199 --> 01:56:45,790
+each line in, or for each data item, multivariate data
+
+1673
+01:56:46,290 --> 01:56:49,710
+item, I just add another polyline on top of it. And you can already see
+
+1674
+01:56:50,210 --> 01:56:52,550
+the issues that start appearing here. Yeah.
+
+1675
+01:56:55,010 --> 01:56:58,110
+So, but that's of course the easiest because then you can do this fire and
+
+1676
+01:56:58,610 --> 01:57:02,450
+forget kind of manner because you just draw that
+
+1677
+01:57:02,500 --> 01:57:05,800
+mark and then out of the memory and next data chunk
+
+1678
+01:57:05,820 --> 01:57:08,736
+comes in and you draw them on top of it and next data chunk come
+
+1679
+01:57:09,236 --> 01:57:10,230
+in, drawn on top of it, etc.
+
+1680
+01:57:12,890 --> 01:57:15,570
+The other option that you will see is the aggregation.
+
+1681
+01:57:16,760 --> 01:57:20,566
+So you have seen this example already where we are not keeping
+
+1682
+01:57:21,066 --> 01:57:25,250
+the individual data items, but we are keeping tally of these accounts
+
+1683
+01:57:25,420 --> 01:57:27,740
+and then we show them as bars.
+
+1684
+01:57:28,640 --> 01:57:31,747
+And then as the new data chunk comes in,
+
+1685
+01:57:32,247 --> 01:57:36,111
+we just adjust the bar height depending on the new counts that we will
+
+1686
+01:57:36,611 --> 01:57:40,063
+then get. Here is something of a binned
+
+1687
+01:57:40,563 --> 01:57:44,441
+scatterplot version of that that you could also do, right?
+
+1688
+01:57:44,941 --> 01:57:47,790
+So here again, you don't have to keep track of all the individual points,
+
+1689
+01:57:48,110 --> 01:57:51,080
+but you just have to keep track of each of the individual bins.
+
+1690
+01:57:51,420 --> 01:57:55,448
+And if the count goes up, It just gets a darker
+
+1691
+01:57:55,460 --> 01:57:56,630
+color then.
+
+1692
+01:58:01,660 --> 01:58:06,360
+There are also combinations. Here is one that's called visual sedimentation,
+
+1693
+01:58:08,520 --> 01:58:12,270
+where the individual data items— you recall, one data
+
+1694
+01:58:12,770 --> 01:58:16,269
+item, one mark— kind of comes in either from the top or
+
+1695
+01:58:16,769 --> 01:58:20,840
+from the side. And then as there are more and more, it kind of compacts
+
+1696
+01:58:21,210 --> 01:58:24,180
+into an aggregate visualization.
+
+1697
+01:58:24,970 --> 01:58:28,630
+And you see this here for bar graphs, you see this here for
+
+1698
+01:58:30,320 --> 01:58:34,000
+this sunbursty or pie charty kind of diagram,
+
+1699
+01:58:34,380 --> 01:58:37,601
+and also for these strange snakeskin diagrams,
+
+1700
+01:58:38,101 --> 01:58:41,780
+whether you want to use them or not. So here is a video.
+
+1701
+01:58:42,920 --> 01:58:44,890
+There is a sound. I don't want sound.
+
+1702
+01:58:46,050 --> 01:58:49,700
+And you can see kind of here how it works. Then transform
+
+1703
+01:58:49,970 --> 01:58:53,460
+into an aggregated area which is constrained by walls and the ground.
+
+1704
+01:58:54,540 --> 01:58:58,160
+Yeah, so it gives you an aliveness indicator. You see the individual
+
+1705
+01:58:58,530 --> 01:59:02,340
+items coming in even if the bars themselves don't move that much anymore
+
+1706
+01:59:02,360 --> 01:59:06,156
+because they have already stabilized. But have they stabilized or
+
+1707
+01:59:06,656 --> 01:59:09,815
+did just the progression halt and crash for some reason? You wouldn't
+
+1708
+01:59:10,315 --> 01:59:13,870
+know. With visual sedimentation, you do know because you still see
+
+1709
+01:59:14,020 --> 01:59:18,350
+the data items pouring in, even though the bars themselves
+
+1710
+01:59:18,410 --> 01:59:21,710
+just, you know, don't change that much anymore.
+
+1711
+01:59:26,440 --> 01:59:29,790
+And then we get to the software architecture side of things.
+
+1712
+01:59:31,240 --> 01:59:35,072
+I want to keep this brief. The usual way of how to realize
+
+1713
+01:59:35,572 --> 01:59:38,911
+progressive visual analytics systems is to use a
+
+1714
+01:59:39,411 --> 01:59:43,013
+multi-threading architecture. And in
+
+1715
+01:59:43,513 --> 01:59:47,280
+that multi-threading architecture, we have the most important
+
+1716
+01:59:47,780 --> 01:59:51,200
+aspect is that we have 2 separate threads, one for the application
+
+1717
+01:59:51,550 --> 01:59:55,140
+and one for the visualization. So one that
+
+1718
+01:59:55,440 --> 01:59:59,002
+the user interact with, interacts with the application
+
+1719
+01:59:59,502 --> 02:00:02,975
+thread that does all the event handling. And then we have threads
+
+1720
+02:00:03,030 --> 02:00:06,520
+that actually carry out the visualizations and computations and whatnot.
+
+1721
+02:00:06,630 --> 02:00:07,440
+On.
+
+1722
+02:00:10,210 --> 02:00:13,890
+And each view, if you have multiple coordinated
+
+1723
+02:00:14,390 --> 02:00:18,173
+views set up, gets its own thread. So here
+
+1724
+02:00:18,673 --> 02:00:21,170
+is how that looks like.
+
+1725
+02:00:24,770 --> 02:00:28,440
+Usually we start with a visualization that is layered in
+
+1726
+02:00:28,940 --> 02:00:32,960
+some form. So maybe there are different ways of layering. We will
+
+1727
+02:00:33,460 --> 02:00:37,166
+look at that on the next slide. One way of layering
+
+1728
+02:00:37,666 --> 02:00:41,170
+would be, well, the first and quick and dirty thing to draw is first the
+
+1729
+02:00:41,360 --> 02:00:45,470
+coordinate system and maybe the grid lines in the back end, in the background.
+
+1730
+02:00:46,040 --> 02:00:49,466
+And then once you have done this, you might want to
+
+1731
+02:00:49,966 --> 02:00:52,640
+put the, I don't know, points of the scatter plot on there.
+
+1732
+02:00:53,160 --> 02:00:56,930
+That would be your second layer. Once you have your points
+
+1733
+02:00:57,430 --> 02:01:00,697
+on a scatter plot, well, maybe the next point would be to
+
+1734
+02:01:01,197 --> 02:01:03,700
+actually put labels on the points,
+
+1735
+02:01:04,190 --> 02:01:07,493
+which would be your third layer. Now, once you have the
+
+1736
+02:01:07,993 --> 02:01:11,348
+labels on the points, I don't know, what else could we do to show some
+
+1737
+02:01:11,848 --> 02:01:15,467
+additional statistics or whatnot in the background?
+
+1738
+02:01:15,530 --> 02:01:19,406
+Maybe some heatmap or whatever to show the density distribution of
+
+1739
+02:01:19,906 --> 02:01:23,070
+these points or whatever you want to do. So you have different layers.
+
+1740
+02:01:23,520 --> 02:01:27,080
+Ideally, you order these layers from simple to hard.
+
+1741
+02:01:28,080 --> 02:01:31,738
+Yeah, so you don't want the process to be stalled by a
+
+1742
+02:01:32,238 --> 02:01:35,332
+hard computation only then to do the simpler later on, but you
+
+1743
+02:01:35,832 --> 02:01:39,621
+want something that is quick and dirty and already gives a quick preview up
+
+1744
+02:01:40,121 --> 02:01:44,130
+front. And as it so happens, labeling is an NP-complete
+
+1745
+02:01:44,200 --> 02:01:47,770
+problem, so that's usually a good layer to do at
+
+1746
+02:01:47,810 --> 02:01:51,080
+the very end. So what do we do?
+
+1747
+02:01:51,280 --> 02:01:54,980
+We start our visualization. And what
+
+1748
+02:01:55,040 --> 02:01:57,580
+then, there is nothing the user just watches,
+
+1749
+02:01:57,890 --> 02:02:01,780
+observes, and we have our first thread
+
+1750
+02:02:02,230 --> 02:02:06,868
+processing layer 1. Maybe that is our drawing
+
+1751
+02:02:06,870 --> 02:02:10,980
+our coordinate system. And once
+
+1752
+02:02:11,480 --> 02:02:14,620
+we have drawn our coordinate system, wonderful, this becomes green.
+
+1753
+02:02:15,120 --> 02:02:18,160
+And then the next layer, which might already have started before,
+
+1754
+02:02:18,530 --> 02:02:22,000
+is then adding the points on top of that. That, et cetera. So it's done
+
+1755
+02:02:22,134 --> 02:02:25,990
+and now it goes all the way to the labeling and you
+
+1756
+02:02:26,490 --> 02:02:29,570
+see while the labeling thread is doing its thing,
+
+1757
+02:02:30,600 --> 02:02:33,540
+the user has interacted. Stop.
+
+1758
+02:02:34,470 --> 02:02:39,123
+So we hold our horses, we stop processing
+
+1759
+02:02:39,623 --> 02:02:43,190
+layer 3 and we handle whatever the user has done
+
+1760
+02:02:43,426 --> 02:02:47,280
+and then it's for the system to find out
+
+1761
+02:02:47,510 --> 02:02:51,310
+which layers need to be invalidated and recomputed
+
+1762
+02:02:51,380 --> 02:02:53,800
+based on the interaction that the user has performed.
+
+1763
+02:02:55,340 --> 02:02:58,830
+If the user has performed a zoom or pan,
+
+1764
+02:02:59,330 --> 02:03:03,060
+that would require us to redraw everything. We would
+
+1765
+02:03:03,120 --> 02:03:06,847
+need new axes with new tick marks
+
+1766
+02:03:07,347 --> 02:03:10,869
+because we are now looking at a completely different subset of the
+
+1767
+02:03:11,369 --> 02:03:15,042
+previous coordinate system
+
+1768
+02:03:15,542 --> 02:03:19,450
+that we had, we would have to, of course, then redraw
+
+1769
+02:03:19,680 --> 02:03:22,889
+the points within that. Yeah, because we are no
+
+1770
+02:03:23,389 --> 02:03:27,040
+longer seeing maybe the full picture, but maybe we have only zoomed into a particular
+
+1771
+02:03:27,540 --> 02:03:31,500
+region of the original
+
+1772
+02:03:32,080 --> 02:03:36,128
+scatterplot. So that would then need to be redrawn.
+
+1773
+02:03:36,628 --> 02:03:40,050
+So in this case here, we can leave layer 1B,
+
+1774
+02:03:40,550 --> 02:03:45,680
+but we have to redraw layer 2. So we do that. And then we
+
+1775
+02:03:46,180 --> 02:03:50,040
+redraw layer 3. We also do that. And then again, the user interacts,
+
+1776
+02:03:50,330 --> 02:03:54,720
+stop. And then we make
+
+1777
+02:03:54,770 --> 02:03:58,920
+adjustments and then all the way until the visualization is finished.
+
+1778
+02:03:59,970 --> 02:04:03,330
+The beauty of having this multi-threaded is that it never stalls.
+
+1779
+02:04:03,490 --> 02:04:07,162
+So whenever the user, even though there is computation going on, but whenever the user
+
+1780
+02:04:07,662 --> 02:04:11,390
+wants to interact, they can do so. And then this will terminate
+
+1781
+02:04:11,890 --> 02:04:15,783
+the other thread if needed. So that
+
+1782
+02:04:16,283 --> 02:04:19,785
+is, I guess, in very broad strokes how
+
+1783
+02:04:20,285 --> 02:04:22,820
+you implement progressive visual analytics.
+
+1784
+02:04:24,110 --> 02:04:27,438
+And for it to work, you need these layering mechanisms which
+
+1785
+02:04:27,938 --> 02:04:31,110
+you can equate with, I guess,
+
+1786
+02:04:31,450 --> 02:04:35,592
+different, in this case, different chunkings.
+
+1787
+02:04:36,092 --> 02:04:39,740
+So whether it's different increments of data or whether it's
+
+1788
+02:04:40,250 --> 02:04:44,014
+different, I guess, refinements of
+
+1789
+02:04:44,514 --> 02:04:48,000
+the visualization. So the one that I already talked about are
+
+1790
+02:04:48,500 --> 02:04:51,363
+these semantic layers where you first draw the background,
+
+1791
+02:04:51,863 --> 02:04:54,590
+maybe it's a map, maybe it's a grid, then you draw the coordinate axis,
+
+1792
+02:04:55,090 --> 02:04:58,012
+then you draw the actual data items, then you draw the labels for the data
+
+1793
+02:04:58,512 --> 02:05:02,207
+items. And you usually draw them by decreasing
+
+1794
+02:05:02,707 --> 02:05:05,320
+relevance and/or increasing effort.
+
+1795
+02:05:05,940 --> 02:05:09,830
+So that the most relevant layers are drawn
+
+1796
+02:05:10,330 --> 02:05:13,950
+first so that you don't have to wait for them ages.
+
+1797
+02:05:16,060 --> 02:05:20,198
+Incremental layers, that's what we usually use in progressive visual
+
+1798
+02:05:20,698 --> 02:05:23,970
+analytics where you sample data items. You first take every 100th data item,
+
+1799
+02:05:24,090 --> 02:05:27,765
+then you show every 10th data item all the way until you finally
+
+1800
+02:05:28,265 --> 02:05:31,390
+show every data item. You can also have levels of detail.
+
+1801
+02:05:32,070 --> 02:05:36,110
+Yeah, so you first show the clusters, and then as the clustering
+
+1802
+02:05:36,610 --> 02:05:39,974
+progresses, maybe it's a hierarchical clustering, you then also
+
+1803
+02:05:40,474 --> 02:05:44,508
+start showing subclusters, etc. Or on image level, you first
+
+1804
+02:05:45,008 --> 02:05:47,890
+show the visualization at a low resolution,
+
+1805
+02:05:48,260 --> 02:05:52,828
+then at a higher resolution, and then maybe
+
+1806
+02:05:53,328 --> 02:05:56,576
+with anti-aliasing, etc. The importance
+
+1807
+02:05:57,076 --> 02:06:00,549
+for these level-of-detail layers is that that unlike all the other
+
+1808
+02:06:01,049 --> 02:06:04,980
+layers here, you actually have to replace one layer. So it's not that as
+
+1809
+02:06:05,050 --> 02:06:08,303
+before, the background on top of the background, we draw the coordinate
+
+1810
+02:06:08,803 --> 02:06:12,647
+axis on top of this, we draw the data items. Once we have drawn the
+
+1811
+02:06:13,147 --> 02:06:16,626
+data items, we add the labels to it. Yeah. So here we were always kind
+
+1812
+02:06:17,126 --> 02:06:20,307
+of adding things. Here now we replace things. So if we
+
+1813
+02:06:20,807 --> 02:06:24,449
+have a low-resolution image, we are not going to keep that around once we have
+
+1814
+02:06:24,949 --> 02:06:27,842
+the high-resolution image. Image. We're just going to throw this out of the window and
+
+1815
+02:06:28,342 --> 02:06:31,942
+instead show the high-resolution image. So different
+
+1816
+02:06:32,442 --> 02:06:35,020
+ways of actually updating the visualization.
+
+1817
+02:06:38,770 --> 02:06:42,020
+So this is visual analytics, and I want to
+
+1818
+02:06:42,520 --> 02:06:46,473
+give you just a brief outlook on transient visual analytics,
+
+1819
+02:06:46,973 --> 02:06:51,618
+which is— if progressive visual analytics is a flavor of visual
+
+1820
+02:06:52,118 --> 02:06:56,330
+analytics in general, then transient visual analytics is like a sub-flavor
+
+1821
+02:06:56,360 --> 02:06:58,680
+of progressive visual analytics, you could say.
+
+1822
+02:07:00,140 --> 02:07:04,370
+And the idea is the following. Let's step—
+
+1823
+02:07:04,400 --> 02:07:08,092
+take a step back and see what is it that progressive
+
+1824
+02:07:08,180 --> 02:07:10,060
+visual analytics actually does.
+
+1825
+02:07:12,270 --> 02:07:15,627
+Over time, progressive visual analytics simply adds more and more
+
+1826
+02:07:16,127 --> 02:07:17,860
+and more and more and more and more more data.
+
+1827
+02:07:23,470 --> 02:07:27,145
+And at some point before we have actually
+
+1828
+02:07:27,645 --> 02:07:31,678
+added all the data, we run either out of memory or
+
+1829
+02:07:32,178 --> 02:07:35,400
+we run out of screen space. You've seen this already in the progressive
+
+1830
+02:07:36,030 --> 02:07:39,730
+parallel coordinates where it was just a big mess in the end,
+
+1831
+02:07:40,230 --> 02:07:43,979
+right? Because it was just more and more and more and more data. Where should
+
+1832
+02:07:44,479 --> 02:07:48,320
+all this data go? So what do people
+
+1833
+02:07:48,820 --> 02:07:52,261
+do usually when they run into this problem? Well, progressive visual analytics
+
+1834
+02:07:52,761 --> 02:07:55,970
+then says, well, then you need to aggregate.
+
+1835
+02:07:57,570 --> 02:08:01,991
+You need to aggregate bar charts, you need to aggregate into these 2-dimensional
+
+1836
+02:08:02,491 --> 02:08:06,517
+or this binned scatterplot or 2-dimensional histograms. So then
+
+1837
+02:08:07,017 --> 02:08:11,586
+you can never run out of space, you can never run out of Yeah,
+
+1838
+02:08:12,086 --> 02:08:15,760
+neither screen space nor memory because you just don't have to
+
+1839
+02:08:16,260 --> 02:08:20,160
+keep track of the individual data items. You just aggregate. The only issue with
+
+1840
+02:08:20,180 --> 02:08:24,271
+that is that you have certain tasks that
+
+1841
+02:08:24,771 --> 02:08:29,518
+then can no longer be performed. Let's say you want to
+
+1842
+02:08:30,018 --> 02:08:33,678
+identify outliers. You cannot identify outliers
+
+1843
+02:08:34,178 --> 02:08:37,040
+in an aggregated visualization. You need the individual data point.
+
+1844
+02:08:37,360 --> 02:08:38,800
+Because that's what an outlier is.
+
+1845
+02:08:40,520 --> 02:08:44,180
+So, in order to perform these tasks, you need a different solution.
+
+1846
+02:08:45,540 --> 02:08:48,830
+And what transient visual analytics does is it says,
+
+1847
+02:08:49,330 --> 02:08:52,830
+well, we are not just having a progression that adds
+
+1848
+02:08:52,840 --> 02:08:56,020
+more data and more data and more data and more data to the
+
+1849
+02:08:56,060 --> 02:09:00,110
+visualization over time, but we at the same time also have a regression
+
+1850
+02:09:00,820 --> 02:09:04,440
+that removes data, removes data, removes data
+
+1851
+02:09:04,940 --> 02:09:08,960
+from the visualization again, as it is no longer needed or
+
+1852
+02:09:09,460 --> 02:09:11,690
+of interest for the visualization at hand.
+
+1853
+02:09:15,880 --> 02:09:19,791
+So what does that mean? In progressive
+
+1854
+02:09:20,291 --> 02:09:24,160
+visual analytics, we usually think that we have these
+
+1855
+02:09:24,660 --> 02:09:28,623
+gradually maturing results that converge towards the
+
+1856
+02:09:29,123 --> 02:09:32,560
+full view. In transient visual analytics,
+
+1857
+02:09:34,450 --> 02:09:37,490
+there is no full view. The transient visual analytics,
+
+1858
+02:09:37,540 --> 02:09:40,776
+the output of transient visual analytics stays forever
+
+1859
+02:09:41,276 --> 02:09:45,743
+intermediate. You will never see the full picture because there's simply not enough pixels to
+
+1860
+02:09:46,243 --> 02:09:50,158
+show the full picture. It never completes. It's not
+
+1861
+02:09:50,220 --> 02:09:53,120
+that at some point say, okay, now I see all the data. No, you don't,
+
+1862
+02:09:53,300 --> 02:09:56,170
+never, because simply there is not No space for all the data.
+
+1863
+02:09:57,110 --> 02:10:00,703
+But at each time point, it provides you
+
+1864
+02:10:01,203 --> 02:10:05,400
+with the right portion of the data at the right time, the analysis.
+
+1865
+02:10:05,900 --> 02:10:09,200
+So whatever you need to perform a particular analytical operation,
+
+1866
+02:10:09,610 --> 02:10:12,340
+visual interactive or computationally,
+
+1867
+02:10:12,710 --> 02:10:16,434
+you have there or is being streamed in the progression.
+
+1868
+02:10:16,934 --> 02:10:20,274
+And everything you don't need for that task is using the
+
+1869
+02:10:20,774 --> 02:10:21,920
+regression removed.
+
+1870
+02:10:24,720 --> 02:10:28,664
+The idea behind this is that progressive visual analytics
+
+1871
+02:10:29,164 --> 02:10:32,460
+is kind of tailored to support a single analysis task
+
+1872
+02:10:32,960 --> 02:10:35,900
+or interest. So the moment you set up your progression,
+
+1873
+02:10:36,330 --> 02:10:39,453
+say, okay, I want to prioritize these kind of data and I
+
+1874
+02:10:39,953 --> 02:10:43,123
+want to stream it in this particular way and I want it to be incremental
+
+1875
+02:10:43,623 --> 02:10:47,070
+and not iterative or whatever. And that's what it is.
+
+1876
+02:10:47,190 --> 02:10:50,487
+And that's what you have to live with. And that's usually also all
+
+1877
+02:10:50,987 --> 02:10:54,201
+the systems you see out there. They are tailored towards one task. So you see
+
+1878
+02:10:54,701 --> 02:10:57,350
+the— for the flight delays, that system, right?
+
+1879
+02:10:57,850 --> 02:11:01,044
+That is one particular progression they designed to
+
+1880
+02:11:01,544 --> 02:11:03,170
+support exactly that task.
+
+1881
+02:11:04,570 --> 02:11:08,230
+With transient visual analytics,
+
+1882
+02:11:08,950 --> 02:11:10,400
+you don't have this.
+
+1883
+02:11:13,030 --> 02:11:16,620
+Data, the focus of the data goes where your analysis
+
+1884
+02:11:16,670 --> 02:11:21,569
+goes. So it kind of changes and adapts to
+
+1885
+02:11:22,069 --> 02:11:26,228
+follow the often unplanned flow of the analysis.
+
+1886
+02:11:26,728 --> 02:11:29,732
+I see something and say, oh, that's actually interesting. I want to zoom in.
+
+1887
+02:11:30,232 --> 02:11:34,540
+I want to know more. Now I can because it wouldn't overload
+
+1888
+02:11:34,860 --> 02:11:38,090
+my visualization. It just throws out other things that are no
+
+1889
+02:11:38,590 --> 02:11:41,900
+longer of interest while I go down that particular rabbit hole. And look at
+
+1890
+02:11:42,400 --> 02:11:45,710
+a particular insight or hunch or whatever it is that I
+
+1891
+02:11:46,210 --> 02:11:48,440
+want to investigate in detail.
+
+1892
+02:11:52,520 --> 02:11:56,240
+And just to show you how this could look like,
+
+1893
+02:11:56,340 --> 02:11:59,797
+here is an example. So, you will
+
+1894
+02:12:00,297 --> 02:12:04,430
+see a binned scatterplot here, and that binned scatterplot
+
+1895
+02:12:04,730 --> 02:12:08,510
+becomes finer and finer and finer in its resolution.
+
+1896
+02:12:08,880 --> 02:12:12,210
+As the progression stays on
+
+1897
+02:12:12,710 --> 02:12:16,050
+it. The moment we actually interact with it, so the moment
+
+1898
+02:12:16,550 --> 02:12:20,153
+we move, we pan, for example, or we zoom, then you
+
+1899
+02:12:20,653 --> 02:12:25,210
+will see how data is being discarded. And data
+
+1900
+02:12:25,710 --> 02:12:29,230
+that we already saw before and that has now been discarded needs to
+
+1901
+02:12:29,240 --> 02:12:33,130
+be reloaded again. And you also see that we have this,
+
+1902
+02:12:33,600 --> 02:12:36,870
+I guess, little frame around it, meaning We are not just
+
+1903
+02:12:36,950 --> 02:12:40,984
+throwing away data gratuitously. So small,
+
+1904
+02:12:41,484 --> 02:12:44,380
+just if I just pan a little bit,
+
+1905
+02:12:45,080 --> 02:12:48,460
+yeah, there is still kind of a cache or a buffer around
+
+1906
+02:12:48,480 --> 02:12:52,560
+my view space. I'm not throwing everything away that is just one pixel of screen
+
+1907
+02:12:52,702 --> 02:12:56,003
+because maybe, you know, I need it right away,
+
+1908
+02:12:56,010 --> 02:12:59,890
+but everything that's further away gets then thrown out.
+
+1909
+02:13:00,040 --> 02:13:03,320
+So here is the video. Without further ado,
+
+1910
+02:13:04,240 --> 02:13:07,573
+there the visualization comes in. You see how it
+
+1911
+02:13:08,073 --> 02:13:09,310
+refines over time.
+
+1912
+02:13:11,780 --> 02:13:15,950
+And now we zoom in and you see our entity budget is
+
+1913
+02:13:19,220 --> 02:13:22,726
+actually— so we can see more details now as we zoom in
+
+1914
+02:13:23,226 --> 02:13:26,910
+and you see how the rest on the side is being thrown out to make
+
+1915
+02:13:27,410 --> 02:13:31,090
+room in the memory or the screen for these details.
+
+1916
+02:13:31,220 --> 02:13:35,071
+And you see how it is being streamed in again. So here regression
+
+1917
+02:13:35,571 --> 02:13:40,600
+and progression working in concert to maintain this,
+
+1918
+02:13:43,240 --> 02:13:47,474
+the right visualization at the right amount, at the right point
+
+1919
+02:13:47,974 --> 02:13:51,540
+in time during the analysis workflow. Good.
+
+1920
+02:13:52,560 --> 02:13:56,170
+So this was a tour de force through
+
+1921
+02:13:56,720 --> 02:14:00,439
+visual analytics, progressive visual analytics, and at the
+
+1922
+02:14:00,939 --> 02:14:04,670
+very end, transient visual analytics. We have
+
+1923
+02:14:05,160 --> 02:14:09,100
+2 more minutes for questions, plenty of time. So if there's anything
+
+1924
+02:14:10,160 --> 02:14:11,980
+now, it's a good idea.
+
+1925
+02:14:16,600 --> 02:14:18,790
+No? Good.
+
+1926
+02:14:19,830 --> 02:14:23,589
+Then, thank you for today. Thanks for staying
+
+1927
+02:14:24,089 --> 02:14:27,610
+on. And again, Wednesday is off,
+
+1928
+02:14:27,660 --> 02:14:31,485
+so feel free to use the room for your project
+
+1929
+02:14:31,510 --> 02:14:35,180
+work. Also, if you haven't filled out the course evaluation, please do
+
+1930
+02:14:35,680 --> 02:14:39,500
+so. It's important for the course to get
+
+1931
+02:14:40,000 --> 02:14:44,150
+as many people respond to that as possible. And we'll see each other
+
+1932
+02:14:44,890 --> 02:14:48,475
+next Monday. Back here for our recap lecture
+
+1933
+02:14:48,975 --> 02:14:52,030
+over the second half of the semester.
+
+1934
+02:14:52,980 --> 02:14:53,810
+Have a nice week.
+

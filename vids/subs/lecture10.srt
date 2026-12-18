@@ -1,0 +1,5152 @@
+1
+00:00:00,070 --> 00:00:03,790
+Good morning. Welcome to Data Visualization.
+
+2
+00:00:04,630 --> 00:00:07,970
+The plan for this week is that we are going to
+
+3
+00:00:08,000 --> 00:00:11,550
+talk about geospatial visualization for about 2 hours
+
+4
+00:00:12,340 --> 00:00:15,710
+and then have 2 more visualization critiques.
+
+5
+00:00:16,440 --> 00:00:20,150
+And on Wednesday for the TA session, we will have
+
+6
+00:00:20,650 --> 00:00:22,830
+our industry guest coming in,
+
+7
+00:00:23,950 --> 00:00:27,435
+so you can practice your requirements engineering
+
+8
+00:00:27,935 --> 00:00:31,426
+and your visualization design skills on an actual
+
+9
+00:00:31,490 --> 00:00:35,580
+customer, someone who's not a computer scientist.
+
+10
+00:00:35,910 --> 00:00:38,380
+Yeah, so all of this, of course,
+
+11
+00:00:39,330 --> 00:00:43,260
+to hone your skills of not just having seen your own
+
+12
+00:00:43,730 --> 00:00:47,673
+project and thought through your own course project, but actually kind
+
+13
+00:00:48,173 --> 00:00:51,260
+of a breadth of different projects, not only Jimmy,
+
+14
+00:00:51,410 --> 00:00:54,840
+but also this project. You had to design the Black Hat
+
+15
+00:00:55,570 --> 00:00:59,590
+exercise, etc., so that We had the color and
+
+16
+00:00:59,600 --> 00:01:03,370
+design exercises so that when I ask you at the
+
+17
+00:01:03,940 --> 00:01:07,870
+visualization critique in the exam, how would you improve this visualization,
+
+18
+00:01:08,340 --> 00:01:11,450
+you have a pretty good idea and can shake something, you know,
+
+19
+00:01:12,020 --> 00:01:15,465
+out of your sleeve, some good idea of how to
+
+20
+00:01:15,965 --> 00:01:18,360
+actually do better because you have trained this a bit.
+
+21
+00:01:21,540 --> 00:01:25,988
+Public service announcement, we will start with the project
+
+22
+00:01:26,488 --> 00:01:28,500
+presentations next week.
+
+23
+00:01:29,450 --> 00:01:32,597
+So you can go onto Brightspace
+
+24
+00:01:33,097 --> 00:01:36,757
+and grab one of the presentation slots. I forgot how many
+
+25
+00:01:37,257 --> 00:01:40,849
+I made for each. I think we have 90 minutes. I may
+
+26
+00:01:41,349 --> 00:01:45,527
+have made— I think I made 8 presentation slots per TA session.
+
+27
+00:01:46,027 --> 00:01:49,456
+So usually that's more than plenty. Not every group wants
+
+28
+00:01:49,460 --> 00:01:53,050
+to present their project, but those who actually want to get
+
+29
+00:01:53,110 --> 00:01:57,479
+feedback have there a good chance of doing
+
+30
+00:01:57,979 --> 00:02:01,050
+so. And of course also seeing other projects and
+
+31
+00:02:01,620 --> 00:02:05,230
+thinking along and seeing what others are doing and what could
+
+32
+00:02:05,280 --> 00:02:08,508
+be improved there. So if you
+
+33
+00:02:09,008 --> 00:02:12,557
+want one of these presentation spots, then one of your group
+
+34
+00:02:12,590 --> 00:02:16,746
+just sign up for them, right? Not everyone, because then you are basically occupying
+
+35
+00:02:17,246 --> 00:02:20,400
+multiple spots for your same group. Just one of you needs to sign up and
+
+36
+00:02:20,460 --> 00:02:24,550
+then you're good to go. All right,
+
+37
+00:02:25,320 --> 00:02:28,570
+then let's get started. And as always,
+
+38
+00:02:29,070 --> 00:02:32,270
+we'll start with our quiz about last
+
+39
+00:02:32,300 --> 00:02:36,630
+week. So let's get
+
+40
+00:02:36,720 --> 00:02:41,340
+this going here. The Menti
+
+41
+00:02:41,840 --> 00:02:44,837
+code is on the Blackboard as well as on the— you can click the link
+
+42
+00:02:45,337 --> 00:02:48,502
+on Brightspace. I give you a
+
+43
+00:02:49,002 --> 00:02:52,130
+few moments to join, then let's get started.
+
+44
+00:02:53,730 --> 00:02:57,260
+First question about last week's lecture contents.
+
+45
+00:02:57,720 --> 00:03:00,050
+Question number 1. Yes,
+
+46
+00:03:01,330 --> 00:03:02,230
+go ahead.
+
+47
+00:03:04,700 --> 00:03:09,003
+Horizon graphs are used to show what? Multiple events,
+
+48
+00:03:09,503 --> 00:03:13,540
+multiple time intervals, multiple time granularities, or multiple time series?
+
+49
+00:03:28,620 --> 00:03:32,118
+All right, interesting. Yes, so horizon
+
+50
+00:03:32,618 --> 00:03:35,260
+graphs, if you recall, were these,
+
+51
+00:03:37,290 --> 00:03:40,690
+yeah, graphs that where we used this trick of
+
+52
+00:03:40,870 --> 00:03:44,509
+coloring the area underneath the line and
+
+53
+00:03:44,520 --> 00:03:48,320
+then inverting the negative ones to the positive and squishing them
+
+54
+00:03:48,820 --> 00:03:53,702
+into to get a height-reduced display
+
+55
+00:03:54,202 --> 00:03:57,849
+of that particular line chart. And that allows us to actually show
+
+56
+00:03:58,349 --> 00:04:01,880
+a lot of them on one screen. So this is for multiple
+
+57
+00:04:01,890 --> 00:04:05,600
+time series, multiple time granularities. This is
+
+58
+00:04:06,020 --> 00:04:09,613
+what we call a calendar. So that would be a calendar view that is
+
+59
+00:04:10,113 --> 00:04:13,950
+usually used for that. Multiple time intervals, think Gantt
+
+60
+00:04:14,450 --> 00:04:17,920
+chart, for example. And for multiple events, I showed you,
+
+61
+00:04:17,930 --> 00:04:21,740
+for example, the outflow technique or this
+
+62
+00:04:22,140 --> 00:04:26,084
+time map, this scatter plot where we measured the distance to
+
+63
+00:04:26,090 --> 00:04:29,564
+the previous event and to the next event and then
+
+64
+00:04:30,064 --> 00:04:34,140
+map that onto the scatter plot. So horizon graphs for multiple
+
+65
+00:04:34,170 --> 00:04:36,950
+time series. Questions about this?
+
+66
+00:04:46,460 --> 00:04:50,060
+Okay, next one.
+
+67
+00:04:56,720 --> 00:04:59,461
+Which one is not a time arrangement?
+
+68
+00:04:59,961 --> 00:05:03,963
+Logarithmic time, cyclic time, linear time
+
+69
+00:05:04,463 --> 00:05:05,790
+or branching time?
+
+70
+00:05:20,650 --> 00:05:22,430
+Yes, very good.
+
+71
+00:05:23,700 --> 00:05:27,420
+So, cyclic time
+
+72
+00:05:27,800 --> 00:05:31,229
+was one of the I guess, time topologies
+
+73
+00:05:31,729 --> 00:05:35,340
+or arrangements, right? When we wanted to look at recurring
+
+74
+00:05:36,830 --> 00:05:40,530
+occurrences, periodicities, then we used
+
+75
+00:05:40,550 --> 00:05:43,887
+cyclic time, seasonal patterns. Yeah, that's what
+
+76
+00:05:43,920 --> 00:05:48,260
+we used, cyclic time. Linear time is our regular, I guess,
+
+77
+00:05:48,690 --> 00:05:52,553
+mental map of time as being on
+
+78
+00:05:53,053 --> 00:05:56,872
+a time in a linear
+
+79
+00:05:57,372 --> 00:06:01,118
+fashion from past to present to future, and branching
+
+80
+00:06:01,130 --> 00:06:05,323
+time was this version history
+
+81
+00:06:05,823 --> 00:06:10,050
+graph, right, where you had branches and merge actions.
+
+82
+00:06:10,680 --> 00:06:14,437
+So logarithmic time does not fall into this
+
+83
+00:06:14,937 --> 00:06:15,700
+category. Yes.
+
+84
+00:06:23,250 --> 00:06:26,784
+I'm not saying it doesn't exist. It's just not a time arrangement. It has nothing
+
+85
+00:06:27,284 --> 00:06:30,548
+to do with the topology. It's just how you scale your cyclic or your linear
+
+86
+00:06:31,048 --> 00:06:34,210
+axes, right? So,
+
+87
+00:06:35,810 --> 00:06:39,153
+no, no, they, well, logarithmic time, not real,
+
+88
+00:06:39,653 --> 00:06:42,900
+but there are scale breaks where they,
+
+89
+00:06:42,970 --> 00:06:46,280
+in particular for showing history, they use
+
+90
+00:06:46,780 --> 00:06:50,280
+different time resolutions for different epochs,
+
+91
+00:06:50,510 --> 00:06:54,574
+and then they make a cut and then show a different resolution
+
+92
+00:06:55,074 --> 00:06:58,040
+or a different scale there. Yeah, good.
+
+93
+00:07:05,790 --> 00:07:07,840
+And next one.
+
+94
+00:07:14,030 --> 00:07:17,640
+So what chart is this, the one that you're seeing there? Is this a
+
+95
+00:07:18,140 --> 00:07:21,610
+ternary plot, triangular model, population pyramid,
+
+96
+00:07:22,110 --> 00:07:23,730
+or a trilinear plot?
+
+97
+00:07:38,950 --> 00:07:42,148
+Yes, very good. So that's the triangular model that we use to
+
+98
+00:07:42,648 --> 00:07:46,260
+map events. Yeah, so we have the
+
+99
+00:07:46,340 --> 00:07:49,936
+timeline on the x-axis, we have time intervals—
+
+100
+00:07:50,070 --> 00:07:54,020
+excuse me, not events, time intervals. Yeah, so we have the timeline at
+
+101
+00:07:54,170 --> 00:07:58,220
+the x— on the x-axis, the duration of the time interval on the y-axis,
+
+102
+00:07:58,690 --> 00:08:02,900
+and then we place the point representing
+
+103
+00:08:03,400 --> 00:08:07,183
+that time interval centered over the time
+
+104
+00:08:07,683 --> 00:08:11,901
+interval on the x-axis and then with the height of the duration.
+
+105
+00:08:12,401 --> 00:08:16,379
+And it allowed us to do these really nifty visual
+
+106
+00:08:16,879 --> 00:08:19,240
+queries in the visualization, if you recall.
+
+107
+00:08:20,270 --> 00:08:24,730
+A ternary plot is this
+
+108
+00:08:25,720 --> 00:08:29,162
+scatter plot, this triangular scatter plot with
+
+109
+00:08:29,662 --> 00:08:33,211
+3 axes where they have to add up to 100% or to
+
+110
+00:08:33,711 --> 00:08:36,850
+1 in order to place them, right? So if you recall, silt,
+
+111
+00:08:36,880 --> 00:08:40,043
+sand, and clay, yeah, had to
+
+112
+00:08:40,543 --> 00:08:44,830
+kind of— if you take a probe of soil,
+
+113
+00:08:45,250 --> 00:08:48,403
+then they have to add up to 100%, and then
+
+114
+00:08:48,903 --> 00:08:53,030
+you can kind of position them in this space. The trilinear
+
+115
+00:08:53,530 --> 00:08:57,547
+plot is just an advanced version of the ternary plot. It's basically a different
+
+116
+00:08:58,047 --> 00:09:01,790
+name for that Piper diagram that I showed you where they have added even
+
+117
+00:09:02,290 --> 00:09:05,770
+more more dimensions to the ternary plot.
+
+118
+00:09:06,060 --> 00:09:09,360
+And the population pyramid is something completely different altogether.
+
+119
+00:09:09,880 --> 00:09:14,375
+This is basically a population pyramid is nothing but a bidirectional
+
+120
+00:09:14,875 --> 00:09:18,643
+histogram, right? So you have different age brackets
+
+121
+00:09:19,143 --> 00:09:22,933
+here, right, from, I don't know, 0 to 10 and
+
+122
+00:09:22,950 --> 00:09:26,690
+from 10 to 20 and from 20 to 30 and from
+
+123
+00:09:26,790 --> 00:09:29,950
+30 to 40 and so forth. And then you have
+
+124
+00:09:31,260 --> 00:09:32,840
+male and female.
+
+125
+00:09:34,450 --> 00:09:38,687
+And then you have just how many are
+
+126
+00:09:39,187 --> 00:09:42,830
+within these brackets, right? And they are called population pyramids because
+
+127
+00:09:42,999 --> 00:09:45,160
+they tend, I mean, people tend to die off,
+
+128
+00:09:45,940 --> 00:09:49,660
+right? So you have fewer and fewer people
+
+129
+00:09:51,320 --> 00:09:56,605
+in these upper bars. So that's why it goes down. Creates this pyramid-like
+
+130
+00:09:57,105 --> 00:10:00,180
+shape, population pyramid.
+
+131
+00:10:03,950 --> 00:10:05,460
+Questions about this?
+
+132
+00:10:11,260 --> 00:10:11,860
+Okay.
+
+133
+00:10:22,330 --> 00:10:25,070
+And next one,
+
+134
+00:10:27,140 --> 00:10:32,801
+question number 4: Which
+
+135
+00:10:33,301 --> 00:10:36,826
+of these is not a principal way of mapping time? Time to space,
+
+136
+00:10:37,326 --> 00:10:39,950
+time to pixel, time to time, or small multiples?
+
+137
+00:10:57,150 --> 00:11:01,240
+All right, so there are only 2 principal ways of
+
+138
+00:11:01,390 --> 00:11:05,110
+mapping time. One is to map time to space,
+
+139
+00:11:06,510 --> 00:11:10,050
+to display space, and that is also called small multiples.
+
+140
+00:11:11,380 --> 00:11:14,160
+Yeah, so they are identical.
+
+141
+00:11:14,920 --> 00:11:18,555
+And then we have mapping time to time, to display
+
+142
+00:11:19,055 --> 00:11:23,170
+time. That's what we called an animation. Yeah, I've shown you examples last
+
+143
+00:11:23,190 --> 00:11:26,640
+time where we saw the bubble plot where
+
+144
+00:11:27,140 --> 00:11:31,170
+the bubbles of the countries were moving in an animation-like way.
+
+145
+00:11:31,320 --> 00:11:34,400
+So that's animation. And time to pixel, there is no such thing.
+
+146
+00:11:34,860 --> 00:11:38,090
+Yeah, it's not one of the principal ways of mapping time.
+
+147
+00:11:39,060 --> 00:11:40,350
+Just something I made up.
+
+148
+00:11:42,060 --> 00:11:42,950
+Questions?
+
+149
+00:11:46,820 --> 00:11:47,380
+Right.
+
+150
+00:11:56,910 --> 00:11:59,270
+Good. And then the last one,
+
+151
+00:12:00,890 --> 00:12:02,470
+question number 5.
+
+152
+00:12:06,070 --> 00:12:10,000
+We use spiral plots to identify what sequences,
+
+153
+00:12:10,230 --> 00:12:13,040
+trends, periodicities, or intervals?
+
+154
+00:12:28,870 --> 00:12:31,950
+Yes. Clearly, for periodicities,
+
+155
+00:12:32,620 --> 00:12:36,300
+showed you that when you align the spiral with
+
+156
+00:12:36,370 --> 00:12:40,219
+the period, then you can actually see these patterns
+
+157
+00:12:40,719 --> 00:12:44,448
+emerge because they line up every time it goes around. You will see
+
+158
+00:12:44,948 --> 00:12:49,190
+a certain pattern emerge. So that's
+
+159
+00:12:49,690 --> 00:12:51,814
+what it's for. It's not for trends,
+
+160
+00:12:52,314 --> 00:12:55,669
+sequences, or intervals. You cannot spot, or you would have a hard time
+
+161
+00:12:56,169 --> 00:12:59,547
+spotting those. Let's put it like that. I'm not saying that you cannot see them
+
+162
+00:13:00,047 --> 00:13:03,182
+at all, but that's not what this chart is made for.
+
+163
+00:13:03,682 --> 00:13:08,130
+So spiral plots are
+
+164
+00:13:09,090 --> 00:13:11,850
+first and foremost meant for finding periodicities.
+
+165
+00:13:12,720 --> 00:13:13,750
+Questions about this?
+
+166
+00:13:18,290 --> 00:13:22,332
+Good. Then let's see whether
+
+167
+00:13:22,832 --> 00:13:25,330
+Thinky Won the thing?
+
+168
+00:13:27,290 --> 00:13:29,800
+Looks like it. Perfect. Who's Thinky?
+
+169
+00:13:30,540 --> 00:13:32,630
+Thinky in the room? Yes, congratulations.
+
+170
+00:13:35,620 --> 00:13:39,190
+Good. Any other questions left
+
+171
+00:13:39,690 --> 00:13:40,530
+over from last week?
+
+172
+00:13:44,900 --> 00:13:49,169
+Good. Then let's move
+
+173
+00:13:49,669 --> 00:13:53,562
+on to geospatial visualization. Let me get
+
+174
+00:13:54,062 --> 00:13:57,290
+my thing on here. Yeah, good.
+
+175
+00:13:58,600 --> 00:14:01,540
+So we are here.
+
+176
+00:14:03,630 --> 00:14:06,910
+Next week we're gonna talk about graph visualization, and then there are
+
+177
+00:14:07,410 --> 00:14:11,525
+2, I guess, more advanced lectures on 3D data
+
+178
+00:14:12,025 --> 00:14:15,738
+visualization and visual analytics. And then our semester
+
+179
+00:14:16,238 --> 00:14:19,631
+is already over. Why talk
+
+180
+00:14:20,131 --> 00:14:20,860
+about geovisualization?
+
+181
+00:14:23,770 --> 00:14:28,110
+You hopefully recall from our 2nd lecture our
+
+182
+00:14:28,630 --> 00:14:33,100
+marks that I was talking to you about. So we had points,
+
+183
+00:14:33,130 --> 00:14:36,184
+we had lines, and— where's my
+
+184
+00:14:36,290 --> 00:14:39,190
+cursor here— points, lines, and areas.
+
+185
+00:14:39,990 --> 00:14:45,110
+It just turns out that visualization has
+
+186
+00:14:45,180 --> 00:14:49,320
+stolen these marks, you could say, from cartography.
+
+187
+00:14:49,480 --> 00:14:52,828
+The cartographers were first. And if you think
+
+188
+00:14:53,328 --> 00:14:56,250
+about it, it makes perfect sense, right? On a map you have points,
+
+189
+00:14:56,610 --> 00:14:59,130
+points of interest, or maybe cities or whatever.
+
+190
+00:14:59,840 --> 00:15:02,124
+You have lines, roads,
+
+191
+00:15:02,624 --> 00:15:05,787
+railroads, rivers,
+
+192
+00:15:06,287 --> 00:15:08,550
+etc. And you have areas,
+
+193
+00:15:08,880 --> 00:15:11,860
+countries, bodies of water, And so forth.
+
+194
+00:15:12,530 --> 00:15:16,403
+Yeah, so these have— in geospatial
+
+195
+00:15:16,903 --> 00:15:21,550
+visualization, our marks have actual real correspondences
+
+196
+00:15:21,610 --> 00:15:24,930
+there. Yeah, and the cartographers were the ones who came up with this
+
+197
+00:15:24,990 --> 00:15:28,140
+first, and they have codified it for cartography.
+
+198
+00:15:28,580 --> 00:15:31,966
+And then visualization came along and thought, oh, that's actually a
+
+199
+00:15:32,466 --> 00:15:36,640
+nice framework, let's just take that. Yeah, and we've
+
+200
+00:15:36,710 --> 00:15:37,860
+been using it ever since.
+
+201
+00:15:40,170 --> 00:15:43,240
+So here's another reason why we
+
+202
+00:15:43,740 --> 00:15:46,270
+need to talk about geospatial visualization,
+
+203
+00:15:47,570 --> 00:15:51,770
+because in geovisualization
+
+204
+00:15:51,840 --> 00:15:55,470
+you will have a hard time of creating
+
+205
+00:15:55,620 --> 00:15:59,110
+an expressive visualization. You cannot
+
+206
+00:15:59,610 --> 00:16:03,360
+unless you are in 3D and you are actually putting it
+
+207
+00:16:03,860 --> 00:16:07,260
+on the globe by But the moment you are doing a map
+
+208
+00:16:07,270 --> 00:16:11,090
+projection, you will incur some
+
+209
+00:16:11,590 --> 00:16:15,154
+form of distortion. That's just the way it is when you try
+
+210
+00:16:15,654 --> 00:16:20,010
+to map the surface of the world onto a
+
+211
+00:16:20,100 --> 00:16:24,170
+plane, a 2D plane. Yeah, so here,
+
+212
+00:16:25,140 --> 00:16:29,830
+a common issue that you will find, you see that this,
+
+213
+00:16:30,170 --> 00:16:32,530
+diameter, if I would call it that,
+
+214
+00:16:34,210 --> 00:16:37,360
+of Africa is much larger than the diameter of Russia,
+
+215
+00:16:38,600 --> 00:16:41,460
+even though the map suggests otherwise.
+
+216
+00:16:43,880 --> 00:16:45,130
+And then, of course,
+
+217
+00:16:47,540 --> 00:16:50,640
+geospatial visualization is very political.
+
+218
+00:16:51,960 --> 00:16:56,645
+So here are a couple of different
+
+219
+00:16:57,145 --> 00:17:01,211
+options showing election results
+
+220
+00:17:01,711 --> 00:17:05,134
+in the US. And the question is, which of
+
+221
+00:17:05,180 --> 00:17:07,100
+these maps is the right one?
+
+222
+00:17:08,520 --> 00:17:12,120
+And I guess depending on what message you want to peddle
+
+223
+00:17:12,620 --> 00:17:17,300
+or which, I guess, yeah, party you
+
+224
+00:17:17,800 --> 00:17:22,217
+are affiliated with, you may have more
+
+225
+00:17:22,717 --> 00:17:25,670
+of a tendency of choosing one of these over the other.
+
+226
+00:17:28,060 --> 00:17:31,710
+At the core of geovisualization lies an issue
+
+227
+00:17:32,210 --> 00:17:35,337
+that's known as the modifiable areal
+
+228
+00:17:35,837 --> 00:17:39,110
+unit problem. There's a nice Wikipedia
+
+229
+00:17:39,610 --> 00:17:42,280
+article on it. I'm not going to go into too much depth about it,
+
+230
+00:17:42,510 --> 00:17:45,320
+but just so that you know what it's about.
+
+231
+00:17:46,690 --> 00:17:52,584
+The problem is what you sometimes read as land
+
+232
+00:17:53,084 --> 00:17:56,800
+doesn't elect people, people elect people.
+
+233
+00:17:57,730 --> 00:18:00,897
+What does that mean? That means that if you look at this map
+
+234
+00:18:01,397 --> 00:18:05,840
+here, who would you say has won this—
+
+235
+00:18:06,340 --> 00:18:10,000
+what was that— the 2012 presidential election in the US?
+
+236
+00:18:12,160 --> 00:18:15,342
+Which party? Is obviously the winner if
+
+237
+00:18:15,842 --> 00:18:17,430
+you follow this visualization.
+
+238
+00:18:18,910 --> 00:18:19,670
+Yeah.
+
+239
+00:18:22,920 --> 00:18:26,617
+Yes, so it's overwhelmingly red. So just looking
+
+240
+00:18:27,117 --> 00:18:30,650
+at the map with a quick glance, you would say, okay, it was the Republicans.
+
+241
+00:18:31,150 --> 00:18:35,454
+Yeah. But if
+
+242
+00:18:35,954 --> 00:18:39,373
+you actually adjust the map so
+
+243
+00:18:39,873 --> 00:18:43,576
+that the areas of
+
+244
+00:18:43,670 --> 00:18:46,290
+the states, or actually counties that's used here,
+
+245
+00:18:46,643 --> 00:18:50,050
+is proportional to the people living there,
+
+246
+00:18:50,190 --> 00:18:53,400
+and by that, to the actual voting power,
+
+247
+00:18:53,683 --> 00:18:57,260
+then you arrive at this representation.
+
+248
+00:19:01,010 --> 00:19:06,640
+And here you can clearly see Obama won It's
+
+249
+00:19:06,660 --> 00:19:10,130
+more blue than red, or at least they are close to being on par.
+
+250
+00:19:10,630 --> 00:19:14,104
+It's not as overwhelmingly red as here, simply because
+
+251
+00:19:14,604 --> 00:19:17,740
+here we have a bunch of very large counties
+
+252
+00:19:19,060 --> 00:19:22,604
+where almost no one is living. So if the 5
+
+253
+00:19:23,104 --> 00:19:26,690
+people living there all vote red, this big chunk of land is colored
+
+254
+00:19:27,190 --> 00:19:30,750
+red, even though it does not have a lot of power in the overall I
+
+255
+00:19:30,810 --> 00:19:32,990
+guess, vote count. Yeah.
+
+256
+00:19:34,340 --> 00:19:39,010
+And here you again see our fundamental problem between
+
+257
+00:19:39,300 --> 00:19:43,003
+expressiveness and effectiveness. Or actually,
+
+258
+00:19:43,503 --> 00:19:46,110
+here it's about expressiveness and expressiveness.
+
+259
+00:19:46,820 --> 00:19:50,750
+So you have to choose whether you want to be expressive
+
+260
+00:19:51,100 --> 00:19:54,280
+of the data context. So do you want
+
+261
+00:19:54,300 --> 00:19:58,383
+to show the underlying map as truthfully
+
+262
+00:19:58,883 --> 00:20:02,135
+as possible, and then you just put data
+
+263
+00:20:02,180 --> 00:20:06,520
+content in it, so the, in this case, the winner
+
+264
+00:20:07,020 --> 00:20:11,430
+of the vote, or do you want to be expressive
+
+265
+00:20:11,960 --> 00:20:15,919
+of the data content showing as truthfully
+
+266
+00:20:16,419 --> 00:20:19,240
+as possible the different amounts of votes,
+
+267
+00:20:20,150 --> 00:20:23,729
+but in order to do so, you're losing the expressiveness
+
+268
+00:20:24,229 --> 00:20:27,440
+of the data context of the underlying map, you're completely deforming it.
+
+269
+00:20:28,090 --> 00:20:31,473
+Yeah, you cannot have both, at least not with these
+
+270
+00:20:31,973 --> 00:20:36,769
+kind of choropleth maps. So another
+
+271
+00:20:36,770 --> 00:20:40,344
+trade-off you may need to make, in particular when
+
+272
+00:20:40,844 --> 00:20:44,299
+dealing with geospatial data, because the map is simply fixed. You don't have
+
+273
+00:20:44,799 --> 00:20:48,080
+as many degrees of freedom as you used to have in other visualizations.
+
+274
+00:20:51,630 --> 00:20:55,980
+So what are we going to talk about? We will talk
+
+275
+00:20:56,480 --> 00:20:58,220
+very briefly about spatial statistics,
+
+276
+00:20:59,360 --> 00:21:02,581
+then about map projections, how to
+
+277
+00:21:03,081 --> 00:21:06,670
+put data on maps, how to adjust the map to mimic
+
+278
+00:21:06,850 --> 00:21:11,005
+the data, and briefly about spatio-temporal
+
+279
+00:21:11,505 --> 00:21:15,870
+visualization, a little bit about interaction and
+
+280
+00:21:16,050 --> 00:21:20,100
+spatial visualization beyond the geospace. So it's a large
+
+281
+00:21:21,140 --> 00:21:24,590
+Yeah, mix of different things that I brought
+
+282
+00:21:24,650 --> 00:21:28,430
+to the table today. Let's start with spatial statistics because
+
+283
+00:21:28,930 --> 00:21:32,960
+descriptive statistics over geospatial variables
+
+284
+00:21:33,320 --> 00:21:37,224
+work slightly different than they work for other kinds
+
+285
+00:21:37,724 --> 00:21:41,167
+of variables. For the spatial mean,
+
+286
+00:21:41,667 --> 00:21:45,135
+it's easy enough. So you have an x, you have a latitude and a
+
+287
+00:21:45,635 --> 00:21:49,533
+longitude coordinate. You can just use them as
+
+288
+00:21:50,033 --> 00:21:53,660
+they are, so you can compute the spatial mean. You have to make sure though
+
+289
+00:21:54,160 --> 00:21:57,240
+to use circular or spherical statistics,
+
+290
+00:21:57,430 --> 00:22:01,263
+right? Because if someone— something is lying
+
+291
+00:22:01,763 --> 00:22:05,000
+at 355 degrees and
+
+292
+00:22:05,030 --> 00:22:08,550
+the next point is lying at 5 degrees, it's actually only a
+
+293
+00:22:08,580 --> 00:22:13,060
+10-degree difference between them and not a 350-degree difference
+
+294
+00:22:13,120 --> 00:22:16,160
+if you go the other way around. The globe. Yeah,
+
+295
+00:22:16,500 --> 00:22:20,500
+so you have to pay attention that you're using
+
+296
+00:22:20,920 --> 00:22:24,820
+statistics that actually takes that into account, that you have
+
+297
+00:22:25,320 --> 00:22:28,230
+this turnover. But otherwise,
+
+298
+00:22:29,050 --> 00:22:32,220
+you can just compute the spatial mean as you used to.
+
+299
+00:22:33,050 --> 00:22:35,820
+You can also compute something like a weighted spatial mean.
+
+300
+00:22:36,090 --> 00:22:40,774
+So if all of these points that you have there have
+
+301
+00:22:41,274 --> 00:22:44,945
+different weights, different importances, maybe different accuracies
+
+302
+00:22:45,445 --> 00:22:48,540
+that you want to weigh in to all of these, yeah,
+
+303
+00:22:49,730 --> 00:22:53,117
+then you can also use weights again in the very same
+
+304
+00:22:53,617 --> 00:22:56,920
+way as you would use for a spatial mean, only you do it here now
+
+305
+00:22:57,020 --> 00:23:00,745
+for both of the coordinates. It gets more
+
+306
+00:23:01,245 --> 00:23:04,196
+interesting for— or that's the spatial median,
+
+307
+00:23:04,320 --> 00:23:08,340
+yeah, that's of course more interesting. And there you have these,
+
+308
+00:23:08,840 --> 00:23:12,330
+you may know this from a your data mining class that you have different
+
+309
+00:23:12,680 --> 00:23:16,068
+norms or distance functions, Euclidean distance,
+
+310
+00:23:16,568 --> 00:23:21,145
+Manhattan distance, to actually measure the
+
+311
+00:23:21,645 --> 00:23:25,390
+pairwise distance between these points so that you can then determine
+
+312
+00:23:25,510 --> 00:23:29,160
+the median, the one that I guess minimizes
+
+313
+00:23:29,230 --> 00:23:33,440
+its pairwise distance to all of the other points in the point cloud.
+
+314
+00:23:37,840 --> 00:23:41,869
+It gets interesting for standard— it's
+
+315
+00:23:42,369 --> 00:23:45,050
+not standard deviation, but standard distance now.
+
+316
+00:23:45,520 --> 00:23:48,820
+And the standard distance is a,
+
+317
+00:23:49,410 --> 00:23:51,450
+yeah, it's something like a circular,
+
+318
+00:23:53,120 --> 00:23:57,182
+I guess, circumference around the mean that
+
+319
+00:23:57,682 --> 00:24:01,330
+you can compute of the spread of the points in
+
+320
+00:24:01,830 --> 00:24:05,556
+that geospatial point cloud. And here you have
+
+321
+00:24:06,056 --> 00:24:09,092
+the formulas. You don't need to know these formulas by heart for the exam,
+
+322
+00:24:09,210 --> 00:24:12,850
+right? It's good enough to know if I'm dealing with geospatial
+
+323
+00:24:13,070 --> 00:24:16,630
+data, I have to pay attention to use the right kind of statistics.
+
+324
+00:24:16,840 --> 00:24:20,497
+Yeah, and even more
+
+325
+00:24:20,997 --> 00:24:24,630
+interesting, the weighted standard distance, if you have weights.
+
+326
+00:24:25,260 --> 00:24:29,008
+And this is the one that I like a lot, the standard deviational
+
+327
+00:24:29,508 --> 00:24:33,510
+ellipse. Ellipse. So that is no
+
+328
+00:24:34,010 --> 00:24:37,990
+longer just a circle that spreads in the same way in all directions,
+
+329
+00:24:38,220 --> 00:24:41,240
+but it gives you an ellipse. And the, I guess,
+
+330
+00:24:41,740 --> 00:24:45,220
+how this ellipse is oriented in space gives
+
+331
+00:24:45,720 --> 00:24:50,368
+you a bit of an idea in which direction the points are spreading
+
+332
+00:24:50,868 --> 00:24:53,924
+more than in the other direction. Yeah, so you get kind
+
+333
+00:24:54,424 --> 00:24:58,120
+of a Yeah, I mean, if it's very pronounced, it could even
+
+334
+00:24:58,140 --> 00:25:01,720
+be something like a geospatial trend, right? So you see that the points
+
+335
+00:25:02,220 --> 00:25:05,200
+are all kind of going in this direction, but not so much in this.
+
+336
+00:25:05,700 --> 00:25:08,150
+Yeah. So again,
+
+337
+00:25:08,279 --> 00:25:11,030
+this is complicated stuff.
+
+338
+00:25:12,840 --> 00:25:16,274
+Don't— yeah, you don't need to know all of this.
+
+339
+00:25:16,774 --> 00:25:20,050
+You just need to know that it exists and how it in principle works,
+
+340
+00:25:20,870 --> 00:25:23,290
+that it gives you this orientation. Yeah,
+
+341
+00:25:25,220 --> 00:25:29,290
+good. So that's, for the descriptive statistics. I have
+
+342
+00:25:29,790 --> 00:25:33,899
+a reference on the last slide if
+
+343
+00:25:34,399 --> 00:25:37,236
+you want to read up on this or ever need more information on this.
+
+344
+00:25:37,736 --> 00:25:41,040
+There are of course textbooks that deal with this
+
+345
+00:25:41,090 --> 00:25:42,210
+kind of stuff.
+
+346
+00:25:44,050 --> 00:25:47,658
+Now let's leave that behind and let's go to
+
+347
+00:25:48,158 --> 00:25:52,182
+the visual side of things, how to actually create a map. So the
+
+348
+00:25:52,682 --> 00:25:57,646
+easiest way is, of course, to not create a map at all, but to
+
+349
+00:25:58,146 --> 00:26:01,590
+map the data onto the actual 3D
+
+350
+00:26:02,090 --> 00:26:04,690
+sphere, our globe. Yeah, now,
+
+351
+00:26:05,210 --> 00:26:09,230
+of course, anyone who ever, I guess, read up on this will know
+
+352
+00:26:09,730 --> 00:26:13,430
+that also the globe is an abstraction, that our Earth is actually more like
+
+353
+00:26:13,470 --> 00:26:16,793
+a potato-shaped kind of thing. It's not like a
+
+354
+00:26:17,293 --> 00:26:20,570
+perfect sphere or anything, but the globe is good enough,
+
+355
+00:26:20,660 --> 00:26:24,616
+right? I mean, the error we get on the globe is
+
+356
+00:26:25,116 --> 00:26:28,589
+small enough to, I guess, allow looking
+
+357
+00:26:29,089 --> 00:26:32,700
+at distances, etc., with reasonable accuracy.
+
+358
+00:26:34,640 --> 00:26:38,372
+Often, of course, you don't have the luxury of a 3D
+
+359
+00:26:38,872 --> 00:26:42,290
+visualization because we know 3D visualization has all kinds of drawbacks.
+
+360
+00:26:43,170 --> 00:26:47,157
+We have perspective distortion, And we
+
+361
+00:26:47,657 --> 00:26:51,250
+have, of course, occlusion. In this case, the occlusion is apparent.
+
+362
+00:26:51,720 --> 00:26:55,120
+We only see one half of the globe. The other half is in the back.
+
+363
+00:26:55,510 --> 00:26:58,661
+Yeah, often what you will find is that
+
+364
+00:26:59,161 --> 00:27:02,682
+you have actually 2 globes sitting side by side, one showing
+
+365
+00:27:03,182 --> 00:27:06,210
+you the front side and one showing you the back side, and both of these
+
+366
+00:27:06,220 --> 00:27:09,397
+are linked with each other. So the moment you turn this
+
+367
+00:27:09,430 --> 00:27:12,945
+globe, the other one will also turn. So that it always shows you exactly
+
+368
+00:27:13,445 --> 00:27:15,850
+what the other one does not show you, so that you have at least the
+
+369
+00:27:15,870 --> 00:27:19,753
+full picture. But you run
+
+370
+00:27:20,253 --> 00:27:23,865
+into this issue, so you also need interaction to work with these kind
+
+371
+00:27:24,365 --> 00:27:28,090
+of globes. It's not something that you can print
+
+372
+00:27:28,210 --> 00:27:31,517
+and then expect people to see things because,
+
+373
+00:27:32,017 --> 00:27:36,300
+of course, they, well, suffer from all the issues 3D
+
+374
+00:27:37,040 --> 00:27:41,830
+visualizations suffer from. So more
+
+375
+00:27:42,330 --> 00:27:45,989
+commonly, we have these 2D projections which
+
+376
+00:27:46,489 --> 00:27:49,761
+are called maps. Now, how do we
+
+377
+00:27:50,261 --> 00:27:52,450
+create a map from the globe?
+
+378
+00:27:53,450 --> 00:27:55,830
+And to give you a bit of an intuition,
+
+379
+00:27:57,660 --> 00:28:01,068
+here is how it goes. So the map projection basically takes the
+
+380
+00:28:01,568 --> 00:28:04,954
+latitude-longitude coordinates on the globe and
+
+381
+00:28:04,990 --> 00:28:08,731
+transforms them into coordinates in our Cartesian
+
+382
+00:28:09,231 --> 00:28:12,690
+coordinate system, x and y, to map this onto our screen
+
+383
+00:28:13,190 --> 00:28:16,530
+or our display area. How is that done?
+
+384
+00:28:17,320 --> 00:28:20,500
+So the idea is that here's our globe.
+
+385
+00:28:21,150 --> 00:28:24,440
+Yeah, so you see this dotted sphere here,
+
+386
+00:28:25,590 --> 00:28:28,020
+and inside that globe is a light source,
+
+387
+00:28:29,860 --> 00:28:33,638
+and outside of the globe is this what
+
+388
+00:28:34,138 --> 00:28:37,440
+I call a toilet paper roll. So you have this toilet
+
+389
+00:28:37,520 --> 00:28:40,737
+paper roll sitting on the outside, you have the sphere,
+
+390
+00:28:41,237 --> 00:28:44,250
+the globe sitting inside, and in the middle of that sphere is a light source
+
+391
+00:28:44,396 --> 00:28:47,750
+that kind of shines outwards in all directions.
+
+392
+00:28:48,570 --> 00:28:52,810
+And what we then do is we trace the
+
+393
+00:28:53,550 --> 00:28:57,030
+light rays as they start here,
+
+394
+00:28:57,380 --> 00:29:01,584
+pass through the surface of the globe, and then end up on
+
+395
+00:29:02,084 --> 00:29:05,674
+the inside of that toilet paper roll. And it picks up the color,
+
+396
+00:29:06,174 --> 00:29:09,497
+whatever is the color of the globe here, and puts that color onto
+
+397
+00:29:09,997 --> 00:29:10,840
+the pixel here.
+
+398
+00:29:13,600 --> 00:29:16,490
+And then, once we have done this for all pixels,
+
+399
+00:29:17,790 --> 00:29:22,040
+we unroll our toilet paper roll into a beautiful map.
+
+400
+00:29:22,510 --> 00:29:26,500
+Now, this all sounds very sketchy. Let me show you a video of this.
+
+401
+00:29:28,010 --> 00:29:30,180
+So let's see.
+
+402
+00:29:32,010 --> 00:29:35,793
+So you see there is our globe, and the toilet paper
+
+403
+00:29:36,293 --> 00:29:40,070
+roll is not a toilet paper roll yet. Let me fix that. There's our
+
+404
+00:29:40,570 --> 00:29:43,150
+light source there. You see the yellow point going up and down,
+
+405
+00:29:44,650 --> 00:29:47,980
+and we want to position it right in the center. And then
+
+406
+00:29:48,480 --> 00:29:53,627
+we take this little sheet of paper there and we wrap
+
+407
+00:29:54,127 --> 00:29:57,920
+it around in the toilet paper style that
+
+408
+00:29:57,940 --> 00:30:01,520
+I showed you or explained to you before.
+
+409
+00:30:02,020 --> 00:30:05,210
+So we, yeah, you can see how the surface of the
+
+410
+00:30:05,250 --> 00:30:09,830
+globe is then mapped onto this outer surface.
+
+411
+00:30:10,270 --> 00:30:13,760
+And then when we are happy, okay, here's our toilet paper roll, there it is.
+
+412
+00:30:14,260 --> 00:30:17,338
+This is, we can then, there is our globe inside,
+
+413
+00:30:17,838 --> 00:30:20,987
+right, with the light source in the middle. And then we can unroll, unfold our
+
+414
+00:30:21,487 --> 00:30:25,520
+toilet paper roll, and there is our map. There it is. Look at that.
+
+415
+00:30:26,020 --> 00:30:29,880
+Isn't it a beauty? And then we can do funny things.
+
+416
+00:30:30,380 --> 00:30:32,450
+We can— I mean, that can stay the same, or we can just move the
+
+417
+00:30:32,950 --> 00:30:36,644
+light source a little, and then you see how the map distorts in
+
+418
+00:30:36,710 --> 00:30:40,640
+different ways. Yeah, so you can try that out yourself. There is the link there
+
+419
+00:30:40,790 --> 00:30:44,670
+to the GitHub Map Projector. You can play around with this.
+
+420
+00:30:44,720 --> 00:30:47,722
+It's a lot of fun. That is,
+
+421
+00:30:48,222 --> 00:30:52,043
+I guess, the intuition of how map projections work.
+
+422
+00:30:52,543 --> 00:30:56,123
+Of course, more sophisticated map projections can no longer be
+
+423
+00:30:56,623 --> 00:30:59,580
+modeled in this, how should I say, naive way,
+
+424
+00:31:00,660 --> 00:31:04,097
+but at least for the Mercator projections and some of the classics,
+
+425
+00:31:04,120 --> 00:31:07,521
+they can easily be modeled in this
+
+426
+00:31:07,540 --> 00:31:09,000
+particular way. Yeah,
+
+427
+00:31:12,740 --> 00:31:16,200
+so here you can also see maybe
+
+428
+00:31:16,700 --> 00:31:19,852
+under this one here, why you have here,
+
+429
+00:31:20,352 --> 00:31:24,440
+for example, for the Mercator projection, this incredible distortion towards
+
+430
+00:31:24,940 --> 00:31:29,030
+the poles. Because you can see that this
+
+431
+00:31:29,310 --> 00:31:33,000
+little, I guess, area here close to the pole
+
+432
+00:31:33,810 --> 00:31:37,695
+is projected onto quite a bit of surface
+
+433
+00:31:38,195 --> 00:31:42,960
+here on the toilet paper roll. Yeah, it covers quite a bit. So the distortion
+
+434
+00:31:43,300 --> 00:31:47,047
+is kind of built into this form
+
+435
+00:31:47,547 --> 00:31:51,196
+of projection. And this is also what
+
+436
+00:31:51,696 --> 00:31:55,660
+brings me to the next part of what makes a good map projection.
+
+437
+00:31:56,160 --> 00:31:58,110
+What do we ideally want from a map projection?
+
+438
+00:31:59,730 --> 00:32:02,720
+And there are 3 things that we can want from a map projection. The first
+
+439
+00:32:02,770 --> 00:32:06,910
+one, and that's what the Mercator projection does well, is preserving
+
+440
+00:32:07,410 --> 00:32:07,710
+angles.
+
+441
+00:32:10,890 --> 00:32:14,693
+So, a 30-degree angle
+
+442
+00:32:15,193 --> 00:32:19,294
+on the globe will also be a 30-degree angle on
+
+443
+00:32:19,794 --> 00:32:23,559
+the map. Why would
+
+444
+00:32:24,059 --> 00:32:28,100
+that be important, or for which kind of tasks would that be important?
+
+445
+00:32:35,320 --> 00:32:35,750
+Yeah,
+
+446
+00:32:39,190 --> 00:32:42,324
+for trajectories. So in general, for navigation tasks.
+
+447
+00:32:42,824 --> 00:32:46,340
+Yeah, so that's why the Mercator projection is so
+
+448
+00:32:46,840 --> 00:32:50,648
+famous, because back in the olden days, right, you could use that to
+
+449
+00:32:51,148 --> 00:32:55,180
+navigate across the oceans because a straight line
+
+450
+00:32:56,150 --> 00:33:00,092
+on the map was a straight line on
+
+451
+00:33:00,592 --> 00:33:04,562
+the globe. That's of course important, right? You put the ruler there, you— and
+
+452
+00:33:05,062 --> 00:33:07,870
+then you end up in North America or wherever you want to go.
+
+453
+00:33:08,590 --> 00:33:12,473
+So that's an important aspect. If you
+
+454
+00:33:12,973 --> 00:33:16,600
+want to navigate, you use the Mercator projection,
+
+455
+00:33:17,740 --> 00:33:21,603
+and we still do. So if you look
+
+456
+00:33:22,103 --> 00:33:25,540
+at Google Maps, Apple Maps, yeah,
+
+457
+00:33:25,920 --> 00:33:29,119
+they all use the Web Mercator projection because if
+
+458
+00:33:29,619 --> 00:33:33,410
+they didn't, then the straight highways in the US would suddenly
+
+459
+00:33:33,910 --> 00:33:37,560
+be curved and that would be kind of an awkward thing, right?
+
+460
+00:33:38,060 --> 00:33:40,650
+You drive straight, but on the map it looks like you are taking this curve,
+
+461
+00:33:40,780 --> 00:33:44,970
+which you don't. Yeah, so for navigating, you want a
+
+462
+00:33:45,670 --> 00:33:50,620
+Mercator projection or another angle-preserving projection.
+
+463
+00:33:52,880 --> 00:33:55,590
+Then we have area preserving.
+
+464
+00:33:57,130 --> 00:34:01,150
+The Mollweide projection is preserving areas,
+
+465
+00:34:01,160 --> 00:34:04,960
+so the area that is covered
+
+466
+00:34:05,810 --> 00:34:08,980
+by Denmark on the globe will
+
+467
+00:34:09,170 --> 00:34:12,896
+be exactly the area that is covered by Denmark
+
+468
+00:34:13,396 --> 00:34:17,020
+on the map. That's of course also
+
+469
+00:34:17,520 --> 00:34:20,980
+useful if you have to deal with tasks that involve
+
+470
+00:34:20,990 --> 00:34:24,727
+areas. You have to judge how
+
+471
+00:34:25,227 --> 00:34:28,721
+much of the area of a country is being used for
+
+472
+00:34:29,221 --> 00:34:34,390
+agriculture, how much of that area is actually
+
+473
+00:34:35,140 --> 00:34:38,942
+covered in buildings and roads and whatnot.
+
+474
+00:34:39,442 --> 00:34:43,030
+And so you can kind of, yeah, do this. So for areas,
+
+475
+00:34:43,470 --> 00:34:47,090
+this is important. And then we have the
+
+476
+00:34:47,150 --> 00:34:54,110
+third one, preserving distances. And that's a strange one because
+
+477
+00:34:54,290 --> 00:34:58,280
+in principle, it is not— you cannot preserve distance
+
+478
+00:34:58,710 --> 00:35:01,650
+between all pairs of points on a globe.
+
+479
+00:35:04,220 --> 00:35:08,000
+All you can do is you can create a projection like this
+
+480
+00:35:08,500 --> 00:35:12,727
+funny-looking Werner projection here. Where you preserve
+
+481
+00:35:12,800 --> 00:35:16,250
+the distance to one reference point
+
+482
+00:35:16,750 --> 00:35:20,412
+on the globe. Here they chose the North Pole, North Pole. So the
+
+483
+00:35:20,912 --> 00:35:24,340
+North Pole lies here at the center
+
+484
+00:35:24,840 --> 00:35:28,620
+of the heart, if you want. And then all the other points on the globe,
+
+485
+00:35:29,050 --> 00:35:32,816
+if you measure them to the North Pole, this is exactly
+
+486
+00:35:33,316 --> 00:35:37,120
+the distance they will also have on the globe. But if you measure here
+
+487
+00:35:37,170 --> 00:35:40,360
+from South America over to Africa, the distance is distorted,
+
+488
+00:35:40,490 --> 00:35:43,530
+right? So you can only preserve distance to one particular point,
+
+489
+00:35:45,220 --> 00:35:48,660
+which may be an interesting option, right? So you are, I don't know, the,
+
+490
+00:35:50,890 --> 00:35:54,340
+tourist bureau of Paris, and you want to create this wonderful map
+
+491
+00:35:54,410 --> 00:35:57,989
+that shows how far away all the other places in the world are
+
+492
+00:35:58,489 --> 00:36:01,830
+from Paris. Then you put Paris as the reference point in the middle, and then
+
+493
+00:36:01,944 --> 00:36:05,560
+you can measure the distances from all these other points
+
+494
+00:36:06,060 --> 00:36:09,832
+to Paris. What do
+
+495
+00:36:10,332 --> 00:36:14,428
+you think? Is it possible to have all 3 of
+
+496
+00:36:14,928 --> 00:36:15,280
+these,
+
+497
+00:36:18,030 --> 00:36:20,970
+yeah, of these qualities in one map?
+
+498
+00:36:24,970 --> 00:36:28,851
+Well, no, a map is a map. So it, yes, of course, the globe,
+
+499
+00:36:29,351 --> 00:36:31,949
+of course, has all of these built in,
+
+500
+00:36:32,449 --> 00:36:35,480
+right? It's about how can we preserve these aspects
+
+501
+00:36:35,500 --> 00:36:39,940
+of the globe in 2D as well? And spoiler
+
+502
+00:36:40,440 --> 00:36:44,010
+alert, it is not possible. So you have
+
+503
+00:36:44,040 --> 00:36:47,404
+to either make a choice— I
+
+504
+00:36:47,904 --> 00:36:51,082
+want angle preserving, like they did in Google Maps,
+
+505
+00:36:51,582 --> 00:36:54,860
+Apple Maps— saying, okay, angle preserving above all. We don't care about
+
+506
+00:36:55,360 --> 00:36:58,240
+areas, we don't care about distances too much,
+
+507
+00:36:58,970 --> 00:37:02,307
+but it's really important that what's straight is straight
+
+508
+00:37:02,390 --> 00:37:06,403
+and and so forth. And you can find
+
+509
+00:37:06,903 --> 00:37:09,070
+out what a map projection does,
+
+510
+00:37:10,660 --> 00:37:14,589
+and the way you do this is you use something that's called Tissot's
+
+511
+00:37:15,089 --> 00:37:18,660
+indicatrices. Tissot's indicatrices
+
+512
+00:37:19,190 --> 00:37:23,950
+are a very awkward
+
+513
+00:37:23,990 --> 00:37:28,302
+term for a very simple principle. What Tissot's indicatrices
+
+514
+00:37:28,802 --> 00:37:32,470
+do is They place little circles on the globe,
+
+515
+00:37:33,430 --> 00:37:37,080
+as you can see here, and then
+
+516
+00:37:39,840 --> 00:37:42,870
+they look at the same circles on the map.
+
+517
+00:37:43,150 --> 00:37:45,970
+What happens to these circles after the projection?
+
+518
+00:37:47,320 --> 00:37:50,640
+And you can easily see here that for the Mercator projection,
+
+519
+00:37:53,380 --> 00:37:56,610
+all these circles that have the same size
+
+520
+00:37:58,050 --> 00:38:01,890
+no longer have the same size anymore. Yeah, so you
+
+521
+00:38:01,930 --> 00:38:05,700
+can see that they are heavily enlarged towards the
+
+522
+00:38:05,790 --> 00:38:09,267
+poles, which is one of the characteristics
+
+523
+00:38:09,767 --> 00:38:13,280
+of the Mercator projection, but they are still all circles.
+
+524
+00:38:14,350 --> 00:38:17,090
+None of them has been squished or something into an ellipse.
+
+525
+00:38:17,350 --> 00:38:21,080
+So the projection is angle-preserving.
+
+526
+00:38:21,100 --> 00:38:24,747
+A circle still stays a circle. But it is not
+
+527
+00:38:24,770 --> 00:38:25,740
+area preserving.
+
+528
+00:38:29,480 --> 00:38:33,106
+And here are other options. So, for example,
+
+529
+00:38:33,606 --> 00:38:36,970
+you have here the Mollweide projection in the middle,
+
+530
+00:38:37,520 --> 00:38:41,430
+where you see, okay, the circles don't stay circles anymore.
+
+531
+00:38:41,720 --> 00:38:45,193
+They become elongated. They become elliptical. But they
+
+532
+00:38:45,693 --> 00:38:49,290
+all have still the same size. These ellipses have the same cover, the same
+
+533
+00:38:49,790 --> 00:38:53,480
+area as the original circle did. Yeah, so they are
+
+534
+00:38:53,980 --> 00:38:57,540
+angle— they are area preserving but not angle preserving. And you
+
+535
+00:38:58,040 --> 00:39:00,620
+can read that off from these,
+
+536
+00:39:01,810 --> 00:39:02,800
+from these circles.
+
+537
+00:39:07,590 --> 00:39:11,092
+Now, what you will usually find is that people
+
+538
+00:39:11,592 --> 00:39:15,312
+don't go all in and say, okay, it's angle preserving
+
+539
+00:39:15,812 --> 00:39:19,473
+all the way, or it's area preserving all the way. But what you will usually
+
+540
+00:39:19,973 --> 00:39:24,517
+find also hanging around in the classrooms these days are
+
+541
+00:39:25,017 --> 00:39:29,310
+so-called compromise projections. The Robinson projection
+
+542
+00:39:29,810 --> 00:39:33,830
+being one of the most famous compromise projections that
+
+543
+00:39:33,940 --> 00:39:37,760
+try to find, well, kind of a mix of these
+
+544
+00:39:38,360 --> 00:39:41,986
+3 properties that, you know, does not go overboard
+
+545
+00:39:42,486 --> 00:39:45,826
+on any of these, but it's not— so this is not angle preserving, this is
+
+546
+00:39:46,326 --> 00:39:50,207
+not area preserving, this is not distance preserving. But only
+
+547
+00:39:50,240 --> 00:39:54,470
+to a certain degree. Yeah, but it also does not violate
+
+548
+00:39:54,970 --> 00:39:56,650
+any of these too much.
+
+549
+00:39:58,980 --> 00:40:03,090
+And that is a bit of a— I guess how you strike this
+
+550
+00:40:03,100 --> 00:40:06,250
+compromise is a bit of a political choice.
+
+551
+00:40:07,730 --> 00:40:11,370
+These days, it is, I guess,
+
+552
+00:40:12,290 --> 00:40:15,721
+the political notion is very much about Area
+
+553
+00:40:16,221 --> 00:40:20,350
+preserving, yeah, so we need to show how large Africa actually
+
+554
+00:40:20,850 --> 00:40:25,621
+is and get rid of these Eurocentric
+
+555
+00:40:25,780 --> 00:40:29,401
+maps that, yeah, so you will find projections
+
+556
+00:40:29,901 --> 00:40:32,940
+like the equal earth projections, etc., which,
+
+557
+00:40:34,050 --> 00:40:37,410
+yeah, are much more heavy on the area preserving
+
+558
+00:40:37,550 --> 00:40:41,350
+and trade in some of the angle preserving and distance preserving.
+
+559
+00:40:42,650 --> 00:40:46,440
+For that. So that's
+
+560
+00:40:46,510 --> 00:40:51,020
+a choice that you need to— when you use maps,
+
+561
+00:40:51,620 --> 00:40:54,400
+yeah, also in your visualization project,
+
+562
+00:40:54,731 --> 00:40:58,741
+when you show data on the— for the world, you need to
+
+563
+00:40:59,241 --> 00:41:02,794
+make a conscious choice of which projection to
+
+564
+00:41:03,294 --> 00:41:06,920
+use. Most of the visualization frameworks offer you
+
+565
+00:41:07,420 --> 00:41:11,770
+a large variety of different projections.
+
+566
+00:41:12,400 --> 00:41:14,820
+D3 has, I don't know,
+
+567
+00:41:16,400 --> 00:41:19,610
+a dozen, 2 dozen, or something like that built in.
+
+568
+00:41:19,840 --> 00:41:23,570
+So it's quite a, quite a number you can choose from, and you
+
+569
+00:41:24,070 --> 00:41:28,462
+can then choose the one that suits your visualization
+
+570
+00:41:28,962 --> 00:41:32,717
+problem best. And if you have a map, then you
+
+571
+00:41:33,217 --> 00:41:37,349
+should expect a question about which projection
+
+572
+00:41:37,849 --> 00:41:40,620
+you chose and why at the exam.
+
+573
+00:41:45,190 --> 00:41:48,930
+So now that we have a map, let's put data onto that
+
+574
+00:41:48,990 --> 00:41:53,052
+map. And the easiest way— and I've
+
+575
+00:41:53,552 --> 00:41:57,150
+already talked briefly in lecture number 3 about dot
+
+576
+00:41:57,230 --> 00:42:00,799
+maps— is to just wherever you have an
+
+577
+00:42:01,299 --> 00:42:03,760
+observation, you just put a dot on the map.
+
+578
+00:42:05,340 --> 00:42:09,344
+So you put little point features there for each
+
+579
+00:42:09,844 --> 00:42:13,530
+occurrence or event or instance or whatever that is. And if you have
+
+580
+00:42:13,550 --> 00:42:18,170
+too many of those, just think back of the different
+
+581
+00:42:18,230 --> 00:42:22,012
+things that you could do if you had an overplotted or
+
+582
+00:42:22,512 --> 00:42:25,896
+overcrowded scatterplot. You can do the very same
+
+583
+00:42:25,980 --> 00:42:30,012
+things here. So you can create heat maps, you can create binned maps,
+
+584
+00:42:30,512 --> 00:42:30,610
+etc.
+
+585
+00:42:34,550 --> 00:42:38,360
+Sometimes you don't have individual instances or
+
+586
+00:42:38,390 --> 00:42:42,817
+points, but you
+
+587
+00:42:43,317 --> 00:42:46,909
+have something like this. So you have a flow
+
+588
+00:42:47,409 --> 00:42:50,992
+map where you want to show connections, in this case all the air
+
+589
+00:42:51,010 --> 00:42:53,120
+traffic connections in the US.
+
+590
+00:42:55,350 --> 00:42:59,143
+And well, it of course makes sense to then
+
+591
+00:42:59,643 --> 00:43:02,853
+use line features instead, right? So we had point features before,
+
+592
+00:43:03,353 --> 00:43:06,971
+now line features. The only issue here, of course, you run
+
+593
+00:43:07,471 --> 00:43:11,253
+into overplotting really, really fast. And this
+
+594
+00:43:11,753 --> 00:43:15,147
+is where you need to do something clever.
+
+595
+00:43:15,647 --> 00:43:20,070
+You can either use one of these flow maps that only
+
+596
+00:43:20,380 --> 00:43:24,433
+I guess, that tries to summarize the
+
+597
+00:43:24,933 --> 00:43:28,820
+most important flight directions in these arrows.
+
+598
+00:43:30,350 --> 00:43:34,555
+Or you can bundle the map, so all of these different flight
+
+599
+00:43:34,640 --> 00:43:37,851
+paths can be bundled together to
+
+600
+00:43:37,900 --> 00:43:41,310
+kind of clean up this visualization. I've already shown
+
+601
+00:43:41,810 --> 00:43:43,740
+you bundling for parallel coordinates,
+
+602
+00:43:44,840 --> 00:43:48,843
+here now for maps, and It then kind of shows you,
+
+603
+00:43:49,343 --> 00:43:52,607
+okay, there is this highway of basically East Coast,
+
+604
+00:43:53,107 --> 00:43:56,870
+West Coast, and there are some flight paths
+
+605
+00:43:56,940 --> 00:44:00,852
+that are more northward bound here than others
+
+606
+00:44:01,352 --> 00:44:04,980
+that fly more on the southern side. Here is another corridor that
+
+607
+00:44:05,070 --> 00:44:09,093
+people are using, so you can kind of see. Now, of course, the reality
+
+608
+00:44:09,593 --> 00:44:12,450
+is more messy than that, but you get the gist of,
+
+609
+00:44:12,890 --> 00:44:16,700
+you know, where people are flying a lot, yeah, also up and down the
+
+610
+00:44:17,050 --> 00:44:20,240
+East Coast here, quite the,
+
+611
+00:44:20,680 --> 00:44:24,940
+quite the pattern. You can also easily see the hubs of
+
+612
+00:44:25,430 --> 00:44:26,700
+larger airports.
+
+613
+00:44:29,770 --> 00:44:33,120
+So point features, line features,
+
+614
+00:44:34,070 --> 00:44:37,560
+and then of course, remember our marks, we of
+
+615
+00:44:37,590 --> 00:44:41,140
+course also have area features. And this is one
+
+616
+00:44:41,490 --> 00:44:44,864
+that you will see very often in
+
+617
+00:44:45,364 --> 00:44:49,028
+the so-called choropleth map. The choropleth
+
+618
+00:44:49,528 --> 00:44:53,160
+map takes areas that are defined by the data context,
+
+619
+00:44:53,510 --> 00:44:56,210
+so in this case, the states of the US,
+
+620
+00:44:57,230 --> 00:45:01,097
+and color codes them in according to some value that
+
+621
+00:45:01,597 --> 00:45:04,520
+has been measured for that particular frame of reference.
+
+622
+00:45:05,580 --> 00:45:09,393
+So here we have temperatures And for
+
+623
+00:45:09,893 --> 00:45:13,210
+each state, they color code the temperature then.
+
+624
+00:45:15,970 --> 00:45:22,010
+Now, that is of course not
+
+625
+00:45:22,510 --> 00:45:25,820
+really accurate because temperatures don't tend to obey state
+
+626
+00:45:25,890 --> 00:45:29,760
+borders, right? It's not that the moment you cross the border, the temperature
+
+627
+00:45:29,770 --> 00:45:33,724
+drops or increases. So for this particular
+
+628
+00:45:34,224 --> 00:45:37,930
+data, you actually might want to use an isopleth map.
+
+629
+00:45:39,010 --> 00:45:42,610
+And an isopleth map doesn't really care about the
+
+630
+00:45:43,020 --> 00:45:46,660
+areas that are defined in the data context,
+
+631
+00:45:47,560 --> 00:45:51,668
+but it extracts areas of similar values
+
+632
+00:45:51,790 --> 00:45:54,690
+from the data content and colors them in.
+
+633
+00:45:56,270 --> 00:45:59,890
+Yeah, so that's what you sometimes see as these contour lines
+
+634
+00:46:01,610 --> 00:46:05,861
+different values that are being shown. So that's
+
+635
+00:46:06,361 --> 00:46:10,630
+an isopleth map. You can see that the
+
+636
+00:46:11,000 --> 00:46:14,463
+states are still shown kind of in the background. I would
+
+637
+00:46:14,963 --> 00:46:18,410
+have liked if they were a little more de-accentuated because they— but
+
+638
+00:46:18,530 --> 00:46:21,813
+the actual areas that are filled in are now extracted
+
+639
+00:46:21,850 --> 00:46:26,426
+here from the data. So you see this isoline kind
+
+640
+00:46:26,926 --> 00:46:30,996
+of circumnavigating the area in which we observe
+
+641
+00:46:31,496 --> 00:46:35,427
+this particular temperature range. And then we have another isoline that
+
+642
+00:46:35,927 --> 00:46:39,850
+circumnavigates here this area of another temperature
+
+643
+00:46:40,350 --> 00:46:43,546
+range, etc. And by the way, this is not the same data. It's very hard
+
+644
+00:46:44,046 --> 00:46:47,440
+to find examples that actually show the exact same data,
+
+645
+00:46:48,190 --> 00:46:52,566
+but it gives you an idea. So choropleth
+
+646
+00:46:53,066 --> 00:46:56,447
+map versus isopleth map. Choropleth map uses
+
+647
+00:46:56,947 --> 00:47:00,020
+the data context, isopleth map uses the data content.
+
+648
+00:47:03,150 --> 00:47:07,491
+Just to recap, so here different
+
+649
+00:47:07,991 --> 00:47:11,590
+variants of Australia. We had the
+
+650
+00:47:11,620 --> 00:47:14,773
+dot map, yeah, if we have instances,
+
+651
+00:47:15,273 --> 00:47:18,728
+individual instances. If we have a lot of instances, we might
+
+652
+00:47:19,228 --> 00:47:22,180
+want to aggregate into a heat map. That you see here as well.
+
+653
+00:47:23,630 --> 00:47:27,660
+Then we have the flow map down
+
+654
+00:47:28,160 --> 00:47:30,020
+here, yeah, with line features.
+
+655
+00:47:31,520 --> 00:47:35,140
+And we have the choropleth map where we color code different
+
+656
+00:47:35,190 --> 00:47:38,500
+political regions in this case, but it could be other regions, right?
+
+657
+00:47:39,110 --> 00:47:42,319
+We color code them according to some value. And then we
+
+658
+00:47:42,819 --> 00:47:46,373
+have the isopleth map where we color code according
+
+659
+00:47:46,873 --> 00:47:50,727
+to these values. So we extract the regions of similar values and
+
+660
+00:47:50,750 --> 00:47:54,133
+then show those. And then a map that
+
+661
+00:47:54,633 --> 00:47:56,640
+we have not talked about is the chorochromatic map.
+
+662
+00:47:57,820 --> 00:48:01,040
+The chorochromatic map is in essence
+
+663
+00:48:01,111 --> 00:48:05,360
+just an isopleth map, but for categorical variables.
+
+664
+00:48:06,540 --> 00:48:10,150
+So where we have here numerical— a numerical
+
+665
+00:48:10,650 --> 00:48:14,327
+attribute that we show as colors, here we have categorical
+
+666
+00:48:14,827 --> 00:48:17,650
+attributes. I think in this case it's something about the soil.
+
+667
+00:48:18,570 --> 00:48:23,060
+Which type of soil we have in which area of
+
+668
+00:48:23,090 --> 00:48:27,300
+Australia. And again, we outline
+
+669
+00:48:27,950 --> 00:48:31,420
+the area of similar soil types and then color
+
+670
+00:48:31,480 --> 00:48:34,883
+code it according to, in this case, this color legend here on the
+
+671
+00:48:35,383 --> 00:48:37,950
+side. So chorochromatic map, just the,
+
+672
+00:48:38,410 --> 00:48:42,453
+you could say, the qualitative variant of an isopleth
+
+673
+00:48:42,953 --> 00:48:46,150
+map. And I'm sorry for
+
+674
+00:48:46,650 --> 00:48:50,043
+the names, but for some reason they chose to
+
+675
+00:48:50,543 --> 00:48:54,500
+name these different maps in a Greek way.
+
+676
+00:48:55,000 --> 00:48:58,140
+So this is all Greek, and I don't know,
+
+677
+00:48:58,630 --> 00:49:02,110
+I don't speak Greek. I have no idea. I just use
+
+678
+00:49:02,610 --> 00:49:06,113
+these names, right? But if you look them up, so, and there are of course
+
+679
+00:49:06,613 --> 00:49:09,869
+more, right? I'm just giving you like the easiest or simplest one,
+
+680
+00:49:10,369 --> 00:49:11,930
+but There are others.
+
+681
+00:49:13,460 --> 00:49:16,516
+Good, then the question
+
+682
+00:49:17,016 --> 00:49:20,350
+of course arises, and we have talked about this already before,
+
+683
+00:49:20,850 --> 00:49:24,210
+if we have multiple attributes that we want to put on the map, how do
+
+684
+00:49:24,710 --> 00:49:27,890
+we do that? And you've already seen that.
+
+685
+00:49:29,260 --> 00:49:32,661
+So we can use glyphs to embed into
+
+686
+00:49:33,161 --> 00:49:36,410
+the map. Yeah, here is our glyph that they
+
+687
+00:49:36,910 --> 00:49:40,810
+used for 6 different attributes, I guess,
+
+688
+00:49:41,310 --> 00:49:45,410
+for different regions in France to kind of show.
+
+689
+00:49:45,800 --> 00:49:49,702
+Yeah, here it actually works because the regions are all large
+
+690
+00:49:50,202 --> 00:49:53,960
+enough to embed this kind of glyph in there.
+
+691
+00:49:54,430 --> 00:49:57,970
+I think other countries may not—
+
+692
+00:49:59,070 --> 00:50:02,190
+for this, it may not be such a good fit.
+
+693
+00:50:02,210 --> 00:50:05,759
+Yeah, you may need to do like the educational
+
+694
+00:50:06,259 --> 00:50:10,297
+investment map where they actually slightly distorted the map to put the
+
+695
+00:50:10,797 --> 00:50:13,150
+glyphs into each area there.
+
+696
+00:50:16,260 --> 00:50:21,187
+And then you can, of course, do something
+
+697
+00:50:21,687 --> 00:50:24,280
+like a trellis plot.
+
+698
+00:50:25,920 --> 00:50:29,350
+Yeah, where you— here they actually have different
+
+699
+00:50:29,850 --> 00:50:33,843
+variables, so they have See this, they have
+
+700
+00:50:34,343 --> 00:50:37,980
+the income levels here, then they have, I was already mentioning it
+
+701
+00:50:38,480 --> 00:50:42,732
+last time, again this strange mix
+
+702
+00:50:43,232 --> 00:50:47,750
+of ethnicity and religion here,
+
+703
+00:50:48,650 --> 00:50:51,290
+but also in all voters kind of row,
+
+704
+00:50:52,030 --> 00:50:55,363
+and then they have this map and in each map
+
+705
+00:50:55,450 --> 00:50:59,261
+they have a little choropleth map where they indicate some
+
+706
+00:50:59,761 --> 00:51:03,278
+numerical value, right? And then you can see how this
+
+707
+00:51:03,320 --> 00:51:06,750
+breaks down on this particular issue of school vouchers,
+
+708
+00:51:07,250 --> 00:51:11,820
+whatever that is, and you can see how certain,
+
+709
+00:51:11,900 --> 00:51:16,407
+I guess, groups of the society are for
+
+710
+00:51:16,907 --> 00:51:19,580
+this or against this or whatnot. Yeah,
+
+711
+00:51:20,710 --> 00:51:24,470
+so that's also an option to just use
+
+712
+00:51:24,970 --> 00:51:28,519
+small multiples in this kind of way. And break it down
+
+713
+00:51:29,019 --> 00:51:31,070
+in, in this trellis plot manner.
+
+714
+00:51:33,220 --> 00:51:36,810
+Finally, just to show you
+
+715
+00:51:37,620 --> 00:51:40,660
+something crazy, you can also put
+
+716
+00:51:40,710 --> 00:51:43,918
+the map inside the chart. So instead of putting
+
+717
+00:51:43,930 --> 00:51:47,270
+the chart inside the map or the data inside the map, what they have chosen
+
+718
+00:51:47,770 --> 00:51:51,440
+here is to plot something like a scatter plot,
+
+719
+00:51:51,489 --> 00:51:54,810
+but instead of putting points the scatter plot.
+
+720
+00:51:54,940 --> 00:51:58,610
+What they have done is they have put the shapes
+
+721
+00:51:59,110 --> 00:52:00,670
+of the states into the scatter plot.
+
+722
+00:52:02,350 --> 00:52:06,177
+Now that of course only works, A, if the shapes
+
+723
+00:52:06,677 --> 00:52:10,592
+are discernible enough from each other and are well known so
+
+724
+00:52:11,092 --> 00:52:13,940
+that you can actually make out which state is what, right? I mean,
+
+725
+00:52:14,140 --> 00:52:17,870
+here for the US, I guess, I mean, we can see California,
+
+726
+00:52:18,370 --> 00:52:21,682
+we can see Texas, We can see Florida. So some of
+
+727
+00:52:21,690 --> 00:52:23,870
+them are more pronounced than others.
+
+728
+00:52:25,100 --> 00:52:28,281
+And of course, they need to be separated well. If they
+
+729
+00:52:28,781 --> 00:52:32,563
+are all overlapping each other, then it becomes a mess and you cannot do
+
+730
+00:52:32,580 --> 00:52:36,070
+this anymore. So I have only
+
+731
+00:52:36,570 --> 00:52:39,910
+seen this as a screenshot. Someone did this. I've never seen
+
+732
+00:52:40,410 --> 00:52:43,310
+this in the wild, anyone doing this. It's a bit of a crazy idea.
+
+733
+00:52:46,970 --> 00:52:50,884
+Good. And now we take our break until—
+
+734
+00:52:51,384 --> 00:52:54,810
+what is that? 10:22.
+
+735
+00:52:56,220 --> 00:52:59,800
+Yeah, 10:22. And then we'll
+
+736
+00:52:59,830 --> 00:53:03,840
+talk about how to actually deform the map to exhibit
+
+737
+00:53:03,930 --> 00:53:07,391
+the data back here at 10:22. All right,
+
+738
+00:53:07,891 --> 00:53:11,613
+welcome back. So In the first
+
+739
+00:53:12,113 --> 00:53:17,020
+half, we have talked about how to create a map and how to put data
+
+740
+00:53:17,130 --> 00:53:20,787
+on a map. Now the question is, can we also adjust
+
+741
+00:53:20,850 --> 00:53:25,128
+the data to— or adjust the map to reflect
+
+742
+00:53:25,180 --> 00:53:29,160
+the data? And I've already shown this
+
+743
+00:53:29,500 --> 00:53:32,840
+in the introduction. We can,
+
+744
+00:53:33,589 --> 00:53:37,842
+I guess, resize the areas the regions in
+
+745
+00:53:38,342 --> 00:53:42,663
+the map to be proportional to some underlying
+
+746
+00:53:43,163 --> 00:53:46,520
+value. And these are called area cartograms.
+
+747
+00:53:47,120 --> 00:53:51,284
+So they distort the areas on the map to be
+
+748
+00:53:51,784 --> 00:53:54,200
+proportional to a certain numerical data attribute,
+
+749
+00:53:55,640 --> 00:53:58,320
+usually population, but it doesn't have to be.
+
+750
+00:53:59,680 --> 00:54:03,570
+So here you see 2 maps. Of Germany.
+
+751
+00:54:04,520 --> 00:54:08,310
+On the left, you have the regular undistorted
+
+752
+00:54:08,340 --> 00:54:12,080
+map, a choropleth map. On the right,
+
+753
+00:54:12,340 --> 00:54:16,010
+you have an area cartogram that
+
+754
+00:54:16,070 --> 00:54:19,371
+distorts the map according to the population, right?
+
+755
+00:54:19,871 --> 00:54:24,216
+So you see that Berlin and Hamburg and Munich are much
+
+756
+00:54:24,716 --> 00:54:28,966
+enlarged in this map, whereas for
+
+757
+00:54:29,466 --> 00:54:33,401
+example, the state of Mecklenburg-Vorpommern, where I come from, right? No one
+
+758
+00:54:33,901 --> 00:54:37,310
+is living there. So you see it's kind of squished
+
+759
+00:54:37,370 --> 00:54:40,732
+into this tiny band here almost,
+
+760
+00:54:41,232 --> 00:54:44,510
+right? So giving importance
+
+761
+00:54:44,660 --> 00:54:48,118
+to different areas here also, of course, the Ruhr
+
+762
+00:54:48,618 --> 00:54:51,760
+region with a lot of people living there.
+
+763
+00:54:52,470 --> 00:54:56,291
+So that gives a unique I guess,
+
+764
+00:54:56,791 --> 00:55:00,930
+visualization of this data,
+
+765
+00:55:01,740 --> 00:55:03,630
+but it of course distorts the map.
+
+766
+00:55:05,660 --> 00:55:08,992
+How is this done? That's not something that
+
+767
+00:55:09,492 --> 00:55:13,040
+you want to do by yourself. There's a lot of computational geometry
+
+768
+00:55:13,240 --> 00:55:16,755
+being involved in this. You should either find a library
+
+769
+00:55:17,255 --> 00:55:21,260
+that does that for you, or even better, find shapefiles
+
+770
+00:55:21,710 --> 00:55:25,539
+that already come pre-distorted, so to speak, so that instead
+
+771
+00:55:26,039 --> 00:55:29,787
+of filling out the areas of the regular map, you just then fill out the
+
+772
+00:55:30,287 --> 00:55:34,250
+areas in this distorted map. To give you an intuition
+
+773
+00:55:34,750 --> 00:55:38,790
+how to create area cartograms, so assume we have 2 regions,
+
+774
+00:55:39,290 --> 00:55:42,494
+which are these square regions
+
+775
+00:55:42,994 --> 00:55:46,726
+here on the left. And what we do is then in these regions,
+
+776
+00:55:47,226 --> 00:55:51,409
+we embed in this case, a circle that is proportional
+
+777
+00:55:51,909 --> 00:55:55,603
+to the value we want to show. And you see that
+
+778
+00:55:56,103 --> 00:55:58,680
+one value is small and the other value is large that we want to show.
+
+779
+00:55:59,940 --> 00:56:04,800
+And we then attract the
+
+780
+00:56:05,160 --> 00:56:09,232
+boundaries of these square regions so
+
+781
+00:56:09,732 --> 00:56:12,830
+that they have roundabout similar, I guess,
+
+782
+00:56:12,900 --> 00:56:17,050
+distance around this around these objects
+
+783
+00:56:17,070 --> 00:56:20,895
+you put inside. So you see how the boundaries bend
+
+784
+00:56:21,395 --> 00:56:25,390
+inwards towards this smaller region
+
+785
+00:56:25,950 --> 00:56:29,460
+to get close to it. Here the
+
+786
+00:56:29,840 --> 00:56:34,293
+boundaries are too close, so they are actually being pushed outside by
+
+787
+00:56:34,793 --> 00:56:38,622
+this, yeah, by this force that
+
+788
+00:56:39,122 --> 00:56:42,820
+tries to have enough space between
+
+789
+00:56:43,320 --> 00:56:45,930
+the object inside and the boundary outside.
+
+790
+00:56:46,620 --> 00:56:50,214
+Yeah, again, just an intuition. The reality
+
+791
+00:56:50,714 --> 00:56:54,006
+is more complex, and there are of course more than one algorithm to do
+
+792
+00:56:54,506 --> 00:56:58,426
+this. Another one that you will find quite often is
+
+793
+00:56:58,926 --> 00:57:02,690
+where the underlying drawing space is
+
+794
+00:57:03,050 --> 00:57:06,980
+imagined to be like a rubber sheet, and you
+
+795
+00:57:07,000 --> 00:57:10,035
+can then locally stretch that rubber
+
+796
+00:57:10,535 --> 00:57:14,776
+sheet or push that rubber sheet together to squeeze
+
+797
+00:57:15,276 --> 00:57:17,540
+or stretch certain areas. Yeah,
+
+798
+00:57:18,370 --> 00:57:21,070
+that's another, I guess,
+
+799
+00:57:21,210 --> 00:57:24,931
+way of doing this, more of a continuous
+
+800
+00:57:25,431 --> 00:57:29,070
+way than this area-by-area discrete way of doing things.
+
+801
+00:57:30,390 --> 00:57:33,687
+Again, this is algorithmically quite involved. I don't want to bore you
+
+802
+00:57:34,187 --> 00:57:36,860
+with it. It's not the main,
+
+803
+00:57:37,400 --> 00:57:40,926
+I guess, aspect of this lecture to go into
+
+804
+00:57:41,426 --> 00:57:44,830
+all these algorithms, but it's not uninteresting, right? So if you're
+
+805
+00:57:45,330 --> 00:57:48,450
+a computer scientist and you feel compelled to look
+
+806
+00:57:48,530 --> 00:57:52,190
+this up, please do so, right? It's actually quite
+
+807
+00:57:52,690 --> 00:57:56,456
+interesting. What you will see
+
+808
+00:57:56,956 --> 00:58:01,080
+more often even though is that they use
+
+809
+00:58:01,400 --> 00:58:05,520
+not distort— do not distort the area of the underlying map,
+
+810
+00:58:05,700 --> 00:58:09,050
+but that they try to rebuild the map from
+
+811
+00:58:10,520 --> 00:58:13,966
+rather homogeneous areas, whether it's circles
+
+812
+00:58:13,980 --> 00:58:17,959
+that we call it a Dorling cartogram, or whether it's squares
+
+813
+00:58:18,459 --> 00:58:21,360
+as you see here on the right, it's a Demers cartogram,
+
+814
+00:58:23,570 --> 00:58:28,170
+where the area of these of
+
+815
+00:58:28,250 --> 00:58:31,958
+these objects is again proportional to some underlying value
+
+816
+00:58:32,458 --> 00:58:35,410
+like a vote count or whatever. So,
+
+817
+00:58:35,498 --> 00:58:38,902
+and then they try to position these objects so that
+
+818
+00:58:39,402 --> 00:58:42,250
+they are, I guess, close to where they used to be on the map,
+
+819
+00:58:44,070 --> 00:58:47,878
+but also adhere to some other properties. For example,
+
+820
+00:58:48,378 --> 00:58:52,450
+having the same borders to neighboring states if possible.
+
+821
+00:58:55,510 --> 00:58:59,118
+How is this created? Again, just to give
+
+822
+00:58:59,618 --> 00:59:02,970
+you an intuition of an underlying algorithm,
+
+823
+00:59:03,200 --> 00:59:07,410
+the idea is to turn this into an optimization problem.
+
+824
+00:59:08,570 --> 00:59:12,100
+And this optimization problem tries
+
+825
+00:59:12,120 --> 00:59:15,887
+to find a positioning of all
+
+826
+00:59:16,387 --> 00:59:20,300
+these different objects to minimize a particular cost function.
+
+827
+00:59:22,060 --> 00:59:25,820
+And that cost function has multiple terms.
+
+828
+00:59:26,300 --> 00:59:29,670
+So the first one is maybe the most important one,
+
+829
+00:59:30,140 --> 00:59:33,750
+is the discrepancy in area.
+
+830
+00:59:34,860 --> 00:59:39,820
+So we want the area of that shape
+
+831
+00:59:40,340 --> 00:59:43,739
+to be as close as to, well, either the original
+
+832
+00:59:44,239 --> 00:59:48,151
+area or maybe the area that would be proportional
+
+833
+00:59:48,651 --> 00:59:51,520
+to a particular value or whatever that desired area is.
+
+834
+00:59:53,210 --> 00:59:58,190
+The second cost function or the second term in the cost function is
+
+835
+00:59:58,570 --> 01:00:02,870
+the unused drawing space. So do we want to penalize
+
+836
+01:00:04,010 --> 01:00:07,640
+unused drawing space? Do we want a space-filling visualization that
+
+837
+01:00:08,140 --> 01:00:11,580
+fills out the entire drawing space and makes use as best
+
+838
+01:00:12,080 --> 01:00:15,190
+as possible of all the pixels we have? Or not?
+
+839
+01:00:15,480 --> 01:00:19,370
+Is it okay to actually leave some of the drawing space
+
+840
+01:00:19,420 --> 01:00:19,720
+blank?
+
+841
+01:00:22,400 --> 01:00:25,930
+The next one is quantification
+
+842
+01:00:27,160 --> 01:00:29,130
+in the discrepancy of form.
+
+843
+01:00:30,720 --> 01:00:33,920
+Imagine you have California
+
+844
+01:00:34,450 --> 01:00:37,597
+as a state. California, we all know, as a
+
+845
+01:00:38,097 --> 01:00:42,010
+state that is, you know, kind of like this, has an aspect ratio Like
+
+846
+01:00:42,090 --> 01:00:45,418
+this. If you suddenly have a shape that goes more like
+
+847
+01:00:45,918 --> 01:00:48,730
+this, you will have a hard time wrapping your head around, oh, this is of
+
+848
+01:00:48,800 --> 01:00:52,574
+course California, right? So you want to
+
+849
+01:00:52,610 --> 01:00:56,900
+find a shape that, you know, at least mimics the aspect ratio
+
+850
+01:00:58,490 --> 01:01:02,707
+of the original state or region to
+
+851
+01:01:03,207 --> 01:01:03,510
+a certain degree.
+
+852
+01:01:05,670 --> 01:01:09,150
+Topology violations. Yeah, this is about
+
+853
+01:01:09,610 --> 01:01:13,500
+neighboring or adjacent regions.
+
+854
+01:01:14,220 --> 01:01:16,660
+So if you have,
+
+855
+01:01:18,010 --> 01:01:22,487
+let's say, the state of Oregon, you know that it borders on
+
+856
+01:01:22,987 --> 01:01:26,492
+Washington in the north and
+
+857
+01:01:26,992 --> 01:01:30,254
+on California in the south. So you don't
+
+858
+01:01:30,754 --> 01:01:34,790
+want, I guess, states that don't border in
+
+859
+01:01:35,290 --> 01:01:38,940
+real life to border on the shape in the cartogram.
+
+860
+01:01:41,730 --> 01:01:45,896
+Again, how important is that to you? You can then adjust the weight
+
+861
+01:01:45,920 --> 01:01:49,150
+of that term in the cost function.
+
+862
+01:01:49,300 --> 01:01:51,290
+And finally, we have the displacement.
+
+863
+01:01:52,420 --> 01:01:55,960
+How far away from its original position can we move
+
+864
+01:01:56,188 --> 01:01:59,982
+a particular shape? We would usually
+
+865
+01:02:00,482 --> 01:02:03,990
+expect California to be somewhere in the bottom left of
+
+866
+01:02:04,020 --> 01:02:08,011
+our picture. If suddenly California was moved to the top right
+
+867
+01:02:08,511 --> 01:02:12,160
+of the picture, we would have a hard time identifying it as California, even if
+
+868
+01:02:12,190 --> 01:02:16,667
+it has the same aspect ratio and whatnot. So we
+
+869
+01:02:17,167 --> 01:02:20,860
+want to penalize displacement of
+
+870
+01:02:21,360 --> 01:02:24,280
+states. And you see that we have these 5 terms,
+
+871
+01:02:24,780 --> 01:02:28,120
+and we can then adjust the weights depending on what is important to us.
+
+872
+01:02:28,860 --> 01:02:33,065
+And then the solver for the optimization
+
+873
+01:02:33,565 --> 01:02:37,113
+problem finds different solutions for this. So here
+
+874
+01:02:37,613 --> 01:02:41,770
+you see, for example, one solution on the left that penalizes
+
+875
+01:02:42,270 --> 01:02:46,233
+white space. It says, okay, it should fill
+
+876
+01:02:46,733 --> 01:02:50,530
+out the entire drawing space, even if that means that there are topology
+
+877
+01:02:51,030 --> 01:02:54,199
+violations, that there are violations in
+
+878
+01:02:54,220 --> 01:02:58,130
+terms of displacement, that there,
+
+879
+01:02:58,600 --> 01:03:02,380
+I guess, the proportionality of the region is not
+
+880
+01:03:02,490 --> 01:03:05,640
+100% to the underlying value that I want to show,
+
+881
+01:03:06,000 --> 01:03:08,690
+but I'm using the space as best as possible.
+
+882
+01:03:10,040 --> 01:03:13,750
+And then you have here another option says, okay, white space,
+
+883
+01:03:14,280 --> 01:03:17,110
+that's fine, you know, waste away. Yeah,
+
+884
+01:03:17,960 --> 01:03:21,620
+I don't care if there's white space, and that of course gives
+
+885
+01:03:22,120 --> 01:03:25,730
+the algorithm, the optimizer, more freedom to actually
+
+886
+01:03:26,230 --> 01:03:30,115
+move the states where you would expect them. So you see Florida
+
+887
+01:03:30,615 --> 01:03:34,183
+down here, which is easy to find. Try finding Florida here. Now you see New
+
+888
+01:03:34,683 --> 01:03:38,350
+Jersey down here where you would actually expect Florida, right? Because Florida has been moved
+
+889
+01:03:38,440 --> 01:03:41,850
+somewhere here. So it's a little strange.
+
+890
+01:03:42,350 --> 01:03:45,350
+You have here California bordering directly on Washington.
+
+891
+01:03:45,790 --> 01:03:49,332
+Yeah, again, something that does not happen here
+
+892
+01:03:49,832 --> 01:03:52,825
+where you have clearly Oregon wedged in between. Yeah,
+
+893
+01:03:53,325 --> 01:03:57,630
+so depending on how you adjust these weights, you get different outcomes
+
+894
+01:03:59,060 --> 01:04:00,990
+from this algorithm here.
+
+895
+01:04:06,010 --> 01:04:09,739
+Then there are gridded or mosaic cartograms.
+
+896
+01:04:10,239 --> 01:04:14,390
+They are my favorite for US election results.
+
+897
+01:04:16,290 --> 01:04:19,990
+For the very reason because they actually visualize
+
+898
+01:04:20,240 --> 01:04:24,150
+election results in the unit that matters, and that
+
+899
+01:04:24,650 --> 01:04:28,494
+unit is the number of members in
+
+900
+01:04:28,994 --> 01:04:32,210
+the Electoral College. Because in the end, the US president is not
+
+901
+01:04:32,500 --> 01:04:36,102
+elected by the people but is elected by the
+
+902
+01:04:36,602 --> 01:04:40,680
+members of the Electoral College in the US. So each state
+
+903
+01:04:41,180 --> 01:04:44,376
+has proportional to their population, a number
+
+904
+01:04:44,876 --> 01:04:47,100
+of members in the Electoral College.
+
+905
+01:04:47,450 --> 01:04:51,360
+And this is nicely represented here
+
+906
+01:04:51,860 --> 01:04:55,657
+in these mosaic cartograms where you see
+
+907
+01:04:56,157 --> 01:04:59,520
+here California has a certain number of votes in the
+
+908
+01:05:00,020 --> 01:05:03,640
+Electoral College, and so does Florida and
+
+909
+01:05:03,840 --> 01:05:05,840
+Texas and so forth. Yeah,
+
+910
+01:05:07,050 --> 01:05:10,773
+so this again is algorithmically extremely complex
+
+911
+01:05:10,790 --> 01:05:15,623
+to generate these these gridded cartograms.
+
+912
+01:05:16,123 --> 01:05:20,216
+So that's something that you either want to leave
+
+913
+01:05:20,716 --> 01:05:24,480
+to some library doing this for you, or you find a shapefile
+
+914
+01:05:24,510 --> 01:05:27,582
+that already has these regions predefined for you so
+
+915
+01:05:28,082 --> 01:05:29,290
+that you can just color them in.
+
+916
+01:05:34,410 --> 01:05:38,130
+Now we have so far looked at how to adjust
+
+917
+01:05:38,460 --> 01:05:41,920
+the map so that it best fits the data.
+
+918
+01:05:43,210 --> 01:05:46,962
+Sometimes it's not so much about the data, but it's actually to adjust the map
+
+919
+01:05:47,462 --> 01:05:49,250
+so that best fits the task.
+
+920
+01:05:50,630 --> 01:05:54,595
+And that is the idea behind the
+
+921
+01:05:55,095 --> 01:05:58,730
+metromap layout that you are probably aware of.
+
+922
+01:05:58,870 --> 01:06:03,170
+So here we have 2 maps. We have the public
+
+923
+01:06:03,220 --> 01:06:07,160
+transport map of Mexico City as one would
+
+924
+01:06:07,430 --> 01:06:10,931
+see it if it was displayed in actual
+
+925
+01:06:11,431 --> 01:06:15,803
+geospace. The metromap layout abstracts
+
+926
+01:06:16,303 --> 01:06:20,067
+away from the actual geospace and lays it out in
+
+927
+01:06:20,567 --> 01:06:24,114
+a way that increases its usefulness
+
+928
+01:06:24,614 --> 01:06:27,830
+for quick reading and tracing the path
+
+929
+01:06:27,860 --> 01:06:31,950
+of the different lines and navigating this public transport
+
+930
+01:06:31,980 --> 01:06:35,650
+system. And in doing so,
+
+931
+01:06:35,730 --> 01:06:40,090
+it violates the
+
+932
+01:06:41,710 --> 01:06:45,540
+underlying geospace, right? So this is no longer representative
+
+933
+01:06:45,570 --> 01:06:49,010
+of the underlying geospace. But honestly, usually that
+
+934
+01:06:49,030 --> 01:06:52,601
+doesn't really matter. You are in the underground anyway. You don't care. You know,
+
+935
+01:06:53,101 --> 01:06:55,230
+you're just counting in stops. Okay, I have to go up,
+
+936
+01:06:56,720 --> 01:07:00,015
+get off because Well, there's nothing to see there.
+
+937
+01:07:00,515 --> 01:07:03,240
+There's no actual, I guess,
+
+938
+01:07:03,820 --> 01:07:07,598
+notion of distance or anything. It's just, you know, I have to get off
+
+939
+01:07:08,098 --> 01:07:11,610
+in 2 stops or 3 stops from now. So it makes
+
+940
+01:07:12,110 --> 01:07:16,170
+a lot of sense. How are these metromaps created?
+
+941
+01:07:17,660 --> 01:07:21,188
+There are a number of considerations to go through. The first one is the angular
+
+942
+01:07:21,688 --> 01:07:25,240
+resolution. So if you have 2 lines that
+
+943
+01:07:25,310 --> 01:07:29,225
+cross each other, You want to increase
+
+944
+01:07:29,725 --> 01:07:33,340
+the angular resolution so that they can be told apart and
+
+945
+01:07:33,840 --> 01:07:37,258
+traced easily, and that it's not hard to kind of see, okay,
+
+946
+01:07:37,758 --> 01:07:39,410
+which line is going where, etc.
+
+947
+01:07:40,630 --> 01:07:44,560
+So they increase the angular resolution.
+
+948
+01:07:46,050 --> 01:07:50,370
+They also balance the edge length. So if you have 2 stops
+
+949
+01:07:50,439 --> 01:07:54,430
+that are close by here, and then there is a longer distance
+
+950
+01:07:54,460 --> 01:07:59,630
+to the next stop, they will actually put this
+
+951
+01:08:00,100 --> 01:08:03,643
+stop here also into the middle so
+
+952
+01:08:04,143 --> 01:08:07,360
+that it's easier to kind of look at it in an equidistant
+
+953
+01:08:07,860 --> 01:08:11,078
+way, okay, of 3 stops or 4 stops or 5 stops or
+
+954
+01:08:11,578 --> 01:08:15,034
+whatever it is, even though there is maybe a little more time that elapses in
+
+955
+01:08:15,160 --> 01:08:15,450
+between.
+
+956
+01:08:18,990 --> 01:08:22,800
+And that of course also helps for labeling the stations or stops,
+
+957
+01:08:23,300 --> 01:08:26,450
+right? If they are too close, you will have a hard time placing the labels.
+
+958
+01:08:26,730 --> 01:08:30,920
+If you space them out nicely, that surely helps.
+
+959
+01:08:33,100 --> 01:08:36,853
+Then octilinearity. So instead
+
+960
+01:08:37,353 --> 01:08:40,910
+of allowing all possible angles in which the
+
+961
+01:08:41,410 --> 01:08:46,144
+lines can go, you say, okay, we are only allowing 8
+
+962
+01:08:46,644 --> 01:08:48,880
+possible directions, right? North,
+
+963
+01:08:49,490 --> 01:08:53,040
+northeast, east, southeast, south,
+
+964
+01:08:53,110 --> 01:08:53,720
+and so forth.
+
+965
+01:08:56,860 --> 01:09:00,549
+There are different ideas about this. So you can see
+
+966
+01:09:01,049 --> 01:09:04,666
+octilinear is not necessarily— so this would be the octilinear
+
+967
+01:09:05,166 --> 01:09:07,820
+map down here. This one is,
+
+968
+01:09:08,930 --> 01:09:12,299
+I guess, the the actual map,
+
+969
+01:09:12,739 --> 01:09:15,938
+but the lines are not the actual lines here, right?
+
+970
+01:09:16,438 --> 01:09:19,169
+So they have been curved to allow for easier reading,
+
+971
+01:09:20,459 --> 01:09:23,869
+but this is still the original geospace here. But you
+
+972
+01:09:24,369 --> 01:09:28,189
+can also have— here they actually adjusted the geospace so that
+
+973
+01:09:28,689 --> 01:09:31,509
+they spread out the stations a little better.
+
+974
+01:09:32,039 --> 01:09:35,688
+Here is a variant where they use concentric
+
+975
+01:09:36,188 --> 01:09:39,289
+circles. I don't think it makes a lot of sense for this particular layout,
+
+976
+01:09:39,329 --> 01:09:42,700
+but there are public transport systems
+
+977
+01:09:42,880 --> 01:09:46,749
+that are designed in a circular fashion, and of course for them it
+
+978
+01:09:47,249 --> 01:09:51,280
+would make sense to also use this circular
+
+979
+01:09:53,980 --> 01:09:58,022
+drawing style. Multilinear, this is basically any angle
+
+980
+01:09:58,522 --> 01:10:02,218
+goes. Here's the octilinear, here's a hexilinear, so here we only
+
+981
+01:10:02,718 --> 01:10:05,840
+allow 6 different directions to go.
+
+982
+01:10:06,670 --> 01:10:11,215
+So again, the better libraries for
+
+983
+01:10:11,715 --> 01:10:14,710
+them is just the parameter you set and then you get this out.
+
+984
+01:10:16,780 --> 01:10:17,380
+Yeah?
+
+985
+01:10:23,610 --> 01:10:27,600
+For the concentric circles, well, that is when you have a public
+
+986
+01:10:28,100 --> 01:10:31,480
+transport system that is inherently circular.
+
+987
+01:10:32,930 --> 01:10:36,890
+So I would, for example, be interested in
+
+988
+01:10:37,390 --> 01:10:41,023
+seeing this for the public transport system in Berlin, which has this circular
+
+989
+01:10:41,523 --> 01:10:44,959
+line that just goes around and around. Yeah, and I think it
+
+990
+01:10:45,459 --> 01:10:49,328
+could make sense to actually use this style for
+
+991
+01:10:49,828 --> 01:10:53,647
+the Berlin public transport system, but I would need to see it whether it actually
+
+992
+01:10:54,147 --> 01:10:57,743
+makes sense. But it's a hunch, right, that if you have this designed in
+
+993
+01:10:58,243 --> 01:11:01,490
+circles, some public transport systems are, then I
+
+994
+01:11:01,990 --> 01:11:06,070
+would also use a representational style that reflects that
+
+995
+01:11:06,570 --> 01:11:09,695
+instead of imposing, I guess,
+
+996
+01:11:10,195 --> 01:11:13,823
+straight lines and hard corners where
+
+997
+01:11:14,323 --> 01:11:14,700
+there are none.
+
+998
+01:11:27,850 --> 01:11:31,808
+Yes, exactly how readable it is. And I
+
+999
+01:11:32,308 --> 01:11:36,846
+mean, but I mean, it really helps as kind of a mental
+
+1000
+01:11:37,346 --> 01:11:41,108
+landmark to have this circle in mind and then kind of relate everything
+
+1001
+01:11:41,608 --> 01:11:44,896
+else to this circle, right? So I think it could actually
+
+1002
+01:11:45,396 --> 01:11:49,135
+provide useful of doing to do that. But again,
+
+1003
+01:11:49,635 --> 01:11:53,660
+I I don't know. I have not— I don't have a picture of that.
+
+1004
+01:11:56,760 --> 01:11:57,090
+Yeah,
+
+1005
+01:11:59,910 --> 01:12:03,027
+yeah, that's true. In Copenhagen, we also have a
+
+1006
+01:12:03,527 --> 01:12:05,040
+circular line. Yeah, true.
+
+1007
+01:12:08,730 --> 01:12:09,760
+Good point.
+
+1008
+01:12:13,350 --> 01:12:15,520
+And we have line straightness.
+
+1009
+01:12:18,390 --> 01:12:21,960
+So that is, you see this here?
+
+1010
+01:12:22,860 --> 01:12:26,383
+So we have actually 2 lines, one that is going up to
+
+1011
+01:12:26,883 --> 01:12:29,860
+station B and then going in a different direction, and we have another one that's
+
+1012
+01:12:29,870 --> 01:12:32,690
+coming up in station B and then going further on here.
+
+1013
+01:12:33,017 --> 01:12:36,890
+And if you draw it this way, it's extremely hard to tell these lines
+
+1014
+01:12:37,390 --> 01:12:40,730
+apart, yeah, because you could also say, okay,
+
+1015
+01:12:40,933 --> 01:12:44,300
+if you are not careful, yeah, you kind of just
+
+1016
+01:12:44,380 --> 01:12:48,970
+trace the line in this manner. So what
+
+1017
+01:12:49,470 --> 01:12:52,776
+a metromap does is it kind of peels them apart
+
+1018
+01:12:53,276 --> 01:12:56,863
+in this way so that you cannot just kind
+
+1019
+01:12:57,363 --> 01:13:01,127
+of trace it along as if it's a straight line, but you see immediately
+
+1020
+01:13:01,627 --> 01:13:05,793
+that there is this, I guess, merging of the 2 lines
+
+1021
+01:13:05,830 --> 01:13:08,780
+in point B, and it's not hidden in any way.
+
+1022
+01:13:11,090 --> 01:13:14,420
+And finally, label consistency. Yeah, so this here
+
+1023
+01:13:14,920 --> 01:13:18,580
+is inconsistently labeled. Usually you want the labels all on one side
+
+1024
+01:13:19,080 --> 01:13:21,940
+so that you can just go and find the right station you need to go
+
+1025
+01:13:22,060 --> 01:13:25,638
+to. That does not always work. Again,
+
+1026
+01:13:26,138 --> 01:13:29,865
+this is again usually criteria for an optimization
+
+1027
+01:13:30,365 --> 01:13:33,748
+problem. You say, but I want this, you know, to be fulfilled as best as
+
+1028
+01:13:33,790 --> 01:13:37,059
+possible. And if there are a few violations here or
+
+1029
+01:13:37,559 --> 01:13:40,361
+there, then so be it.
+
+1030
+01:13:40,861 --> 01:13:44,442
+Maybe it also requires a little bit of manual tweaking afterwards.
+
+1031
+01:13:44,500 --> 01:13:48,320
+But to have like a first draft layout with which to start,
+
+1032
+01:13:48,820 --> 01:13:50,630
+you use these algorithms.
+
+1033
+01:13:55,430 --> 01:13:58,768
+Then there is map schematization. So here
+
+1034
+01:13:59,268 --> 01:14:02,373
+using arcs. What you need to know about
+
+1035
+01:14:02,873 --> 01:14:06,567
+maps is we have these, again, these shapefiles. So basically this is just a polygon,
+
+1036
+01:14:07,067 --> 01:14:10,200
+right? It's for each region we have this polygon that says, okay,
+
+1037
+01:14:10,700 --> 01:14:14,072
+draw a line from coordinate this to coordinate that, and then another
+
+1038
+01:14:14,572 --> 01:14:17,852
+line here and another line here and another line here, etc., all the way until
+
+1039
+01:14:18,352 --> 01:14:21,850
+it reaches the original starting point again.
+
+1040
+01:14:23,010 --> 01:14:26,479
+And that's fine, but of course
+
+1041
+01:14:26,979 --> 01:14:30,440
+most geographic regions have all these nooks
+
+1042
+01:14:30,940 --> 01:14:34,275
+and crannies, and it's very detailed
+
+1043
+01:14:34,775 --> 01:14:37,290
+and ragged, this outline,
+
+1044
+01:14:38,050 --> 01:14:42,100
+and maybe unnecessarily so. Maybe for
+
+1045
+01:14:42,154 --> 01:14:46,037
+what we want to show, we don't need this,
+
+1046
+01:14:46,537 --> 01:14:50,530
+I guess, as close as possible to the original underlying
+
+1047
+01:14:51,030 --> 01:14:54,449
+region drawing as Yeah,
+
+1048
+01:14:54,949 --> 01:14:58,774
+it's something more schematized would also work. So there are
+
+1049
+01:14:59,274 --> 01:15:02,860
+algorithms that reduce the number of these arcs or lines,
+
+1050
+01:15:03,360 --> 01:15:07,854
+right? So here's the input. This is 238
+
+1051
+01:15:08,354 --> 01:15:11,750
+arcs. And then you see a reduction to 100 arcs is
+
+1052
+01:15:12,020 --> 01:15:15,971
+barely noticeable. But then once
+
+1053
+01:15:16,471 --> 01:15:20,430
+you're down to 35 arcs, you can clearly see that
+
+1054
+01:15:20,500 --> 01:15:22,610
+the details are gone.
+
+1055
+01:15:23,710 --> 01:15:27,347
+And you can actually represent the territory with only— or
+
+1056
+01:15:27,847 --> 01:15:31,270
+this particular— these regions with only 6 arcs if you wanted to.
+
+1057
+01:15:31,580 --> 01:15:35,468
+But then, of course, it's barely noticeable anymore, barely recognizable— that's the
+
+1058
+01:15:35,968 --> 01:15:38,080
+right term— as the original map.
+
+1059
+01:15:39,530 --> 01:15:42,810
+So here is an example for the Netherlands
+
+1060
+01:15:44,050 --> 01:15:47,430
+where you see the original geographic map Then you
+
+1061
+01:15:47,930 --> 01:15:51,617
+see the abstracted geographic maps with this only
+
+1062
+01:15:52,117 --> 01:15:55,773
+54 circular arcs, and then you see
+
+1063
+01:15:56,273 --> 01:15:59,110
+this map being used in a choropleth kind of way.
+
+1064
+01:16:00,000 --> 01:16:03,390
+Yeah, I like it a lot.
+
+1065
+01:16:03,600 --> 01:16:07,230
+I've had students sitting in here from the Netherlands who were
+
+1066
+01:16:07,310 --> 01:16:10,763
+very much opposed to this map. I still
+
+1067
+01:16:11,263 --> 01:16:14,787
+don't quite understand why, but They felt
+
+1068
+01:16:15,287 --> 01:16:18,509
+violated seeing this map. I don't know. I mean, it's from TU Eindhoven,
+
+1069
+01:16:19,009 --> 01:16:21,640
+right? It's the Dutch people who made this. I didn't come up with that,
+
+1070
+01:16:22,190 --> 01:16:26,232
+but I still like the idea. I think it's possible to create
+
+1071
+01:16:26,732 --> 01:16:30,223
+very unique maps using this if you
+
+1072
+01:16:30,723 --> 01:16:33,887
+like. It's not a cartogram, right? So we have not adjusted
+
+1073
+01:16:33,990 --> 01:16:37,770
+the area in any way. We have just made a
+
+1074
+01:16:38,270 --> 01:16:42,330
+more schematized version of the map that is easier to read and absolutely
+
+1075
+01:16:42,350 --> 01:16:46,420
+fine for the purpose here, right? We don't need the geographic fidelity
+
+1076
+01:16:46,950 --> 01:16:50,883
+of the borders in this particular case. So if
+
+1077
+01:16:51,383 --> 01:16:54,268
+you're from the Netherlands, now is a good time to speak up and set me
+
+1078
+01:16:54,768 --> 01:16:58,737
+straight. Good, and feel
+
+1079
+01:16:59,237 --> 01:17:00,050
+free to do so during the exam.
+
+1080
+01:17:03,280 --> 01:17:05,960
+Good, spatio-temporal visualization.
+
+1081
+01:17:06,820 --> 01:17:10,760
+So sometimes you don't just have geospace, but you
+
+1082
+01:17:11,260 --> 01:17:13,110
+also have time that you need to somehow show.
+
+1083
+01:17:14,270 --> 01:17:18,450
+And the classic way of doing this is the so-called
+
+1084
+01:17:18,950 --> 01:17:22,790
+space-time cube. So you have the geospace
+
+1085
+01:17:23,160 --> 01:17:26,790
+as your base representation at the bottom, and then time
+
+1086
+01:17:27,290 --> 01:17:30,500
+goes in the 3rd dimension from the
+
+1087
+01:17:30,520 --> 01:17:34,630
+bottom to the top. And you have already seen a space-time cube when you think
+
+1088
+01:17:34,700 --> 01:17:38,271
+back to the 2.5D visualization that I showed you with
+
+1089
+01:17:38,771 --> 01:17:42,050
+the trajectories of the car going to work every day.
+
+1090
+01:17:42,530 --> 01:17:46,390
+So we had time going there into the third dimension and we had the space
+
+1091
+01:17:46,750 --> 01:17:49,769
+at the bottom. And you can see
+
+1092
+01:17:50,269 --> 01:17:54,380
+this here. So we have, I guess, a trajectory over time. So different
+
+1093
+01:17:54,660 --> 01:17:58,700
+positions and different time
+
+1094
+01:17:59,330 --> 01:18:02,871
+intervals have elapsed. So you can see, okay, next position,
+
+1095
+01:18:03,371 --> 01:18:07,003
+the next position, next position, etc., all the way to the end. And you can
+
+1096
+01:18:07,503 --> 01:18:10,400
+also project that downwards, you see here,
+
+1097
+01:18:10,770 --> 01:18:13,420
+into a 2D trajectory,
+
+1098
+01:18:13,970 --> 01:18:17,630
+which of course then lacks the duration,
+
+1099
+01:18:18,210 --> 01:18:20,540
+which you can only see from the different heights.
+
+1100
+01:18:21,630 --> 01:18:24,741
+So that's the, I guess,
+
+1101
+01:18:24,800 --> 01:18:28,750
+a very common way of adding time to
+
+1102
+01:18:28,900 --> 01:18:33,022
+a map that you will see. Yeah, I'll show you another
+
+1103
+01:18:33,522 --> 01:18:38,206
+one in just a moment. And then we have these travel
+
+1104
+01:18:38,210 --> 01:18:41,230
+time maps or so-called isochrones, right?
+
+1105
+01:18:41,400 --> 01:18:44,952
+Again, thinking about the— I
+
+1106
+01:18:45,452 --> 01:18:49,260
+guess that cartographers like their Greek
+
+1107
+01:18:49,760 --> 01:18:53,434
+terms, right? So isochrones. So we have regions of
+
+1108
+01:18:53,934 --> 01:18:57,927
+similar time. And in this case, it is a map that
+
+1109
+01:18:58,427 --> 01:19:01,568
+shows you in London how long it takes you to
+
+1110
+01:19:02,068 --> 01:19:05,880
+reach a certain destination from the London city center.
+
+1111
+01:19:06,590 --> 01:19:10,243
+So if you are starting here, you can see,
+
+1112
+01:19:10,743 --> 01:19:14,090
+okay, it's actually depending on the public transport,
+
+1113
+01:19:14,560 --> 01:19:18,513
+you can reach this place far out here quite
+
+1114
+01:19:18,570 --> 01:19:21,953
+quickly, as quickly as you can reach any of the neighboring
+
+1115
+01:19:22,453 --> 01:19:25,910
+regions here. But there are others that are harder
+
+1116
+01:19:26,410 --> 01:19:30,363
+to reach, right, where there is maybe no train
+
+1117
+01:19:30,863 --> 01:19:33,545
+station around and you have to hop on the bus as well, etc.
+
+1118
+01:19:33,560 --> 01:19:38,270
+So again, it uses this
+
+1119
+01:19:40,020 --> 01:19:43,310
+duration it needs you to reach a particular point
+
+1120
+01:19:43,990 --> 01:19:48,220
+to then find regions of similar
+
+1121
+01:19:48,530 --> 01:19:52,409
+duration. Yeah, so it is a particular
+
+1122
+01:19:52,909 --> 01:19:56,624
+variant of an isopleth map, in this case
+
+1123
+01:19:57,124 --> 01:20:00,460
+called an isochrone map, because we are not just showing any
+
+1124
+01:20:01,190 --> 01:20:05,980
+attribute, but we are showing time, right? That's why isochrone
+
+1125
+01:20:06,480 --> 01:20:10,460
+map. So you will see
+
+1126
+01:20:10,960 --> 01:20:14,793
+those, quite— I don't know how useful they actually
+
+1127
+01:20:15,293 --> 01:20:19,263
+are for doing something with them, but I've
+
+1128
+01:20:19,763 --> 01:20:22,760
+seen them on the social medias and they crop up once in a while,
+
+1129
+01:20:23,190 --> 01:20:25,100
+these isochrone maps. They're quite pretty actually,
+
+1130
+01:20:26,630 --> 01:20:29,840
+even if you don't use the rainbow color scale, still pretty.
+
+1131
+01:20:32,160 --> 01:20:32,930
+Interaction.
+
+1132
+01:20:35,710 --> 01:20:38,893
+Here is one that's called fade on zoom.
+
+1133
+01:20:39,393 --> 01:20:43,213
+So you see a binned map And what you will
+
+1134
+01:20:43,713 --> 01:20:47,870
+see is that usually when you have maps, you have discrete
+
+1135
+01:20:48,980 --> 01:20:52,150
+levels of granularity. And what they do
+
+1136
+01:20:52,650 --> 01:20:56,347
+here in this video is that they fade out one level of
+
+1137
+01:20:56,390 --> 01:21:00,190
+granularity to fade in the next one, all the way to the bottom
+
+1138
+01:21:00,550 --> 01:21:03,900
+where you actually do no longer see the binned version but
+
+1139
+01:21:03,960 --> 01:21:07,550
+the actual data points. Yeah, so it also has
+
+1140
+01:21:07,580 --> 01:21:10,922
+a semantic zoom in there that depending on the zoom
+
+1141
+01:21:11,422 --> 01:21:15,136
+level adjusts the representation. So when
+
+1142
+01:21:15,636 --> 01:21:19,380
+you're zoomed out, you see one representation,
+
+1143
+01:21:19,810 --> 01:21:23,252
+and then as you zoom in, it switches to a different representation.
+
+1144
+01:21:23,752 --> 01:21:26,980
+That's called a semantic zoom. So it's not just enlarging
+
+1145
+01:21:27,610 --> 01:21:31,610
+and making things shrinking, but it actually switches the representation
+
+1146
+01:21:32,110 --> 01:21:35,815
+along the way. So Here, let me just play this
+
+1147
+01:21:36,315 --> 01:21:38,720
+for you. There we go.
+
+1148
+01:21:41,390 --> 01:21:45,169
+So you see how one layer of granularity
+
+1149
+01:21:45,669 --> 01:21:48,280
+is faded out and the next one fades in.
+
+1150
+01:21:50,240 --> 01:21:53,680
+And then all the way until we have
+
+1151
+01:21:54,180 --> 01:21:57,050
+here the actual data points at the bottom. Yeah.
+
+1152
+01:21:59,250 --> 01:22:03,992
+So that's something that you will see in
+
+1153
+01:22:04,492 --> 01:22:05,480
+geovisualization.
+
+1154
+01:22:07,250 --> 01:22:10,050
+Another one, it's called spatial probes.
+
+1155
+01:22:10,660 --> 01:22:15,226
+So here we have a geovisualization.
+
+1156
+01:22:15,726 --> 01:22:18,820
+You see there is something color-coded here, whatever that is.
+
+1157
+01:22:20,360 --> 01:22:23,663
+And now they want to do analysis over these data points.
+
+1158
+01:22:24,163 --> 01:22:27,890
+And what they do is you will see that they are kind of putting probes
+
+1159
+01:22:28,130 --> 01:22:31,740
+into this map representation.
+
+1160
+01:22:32,720 --> 01:22:36,987
+Probes in the sense of they are putting something
+
+1161
+01:22:37,487 --> 01:22:41,095
+in there at a particular point and saying, okay, I'm interested not only
+
+1162
+01:22:41,595 --> 01:22:46,120
+in this point but in a certain radius around it. Please summarize
+
+1163
+01:22:46,620 --> 01:22:50,362
+the data you can find at that point with the radius around it in a
+
+1164
+01:22:50,400 --> 01:22:55,500
+particular panel. So Let me just play
+
+1165
+01:22:56,000 --> 01:22:59,550
+this off so you have the map here, and then they have this probe that
+
+1166
+01:22:59,590 --> 01:23:02,957
+they can move freely in the map, and then they
+
+1167
+01:23:03,457 --> 01:23:07,487
+can adjust what is shown in this detail panel that
+
+1168
+01:23:07,500 --> 01:23:11,300
+is associated to that probe. And they can, of course, have multiple probes
+
+1169
+01:23:11,730 --> 01:23:15,329
+that they put in there, and you can see that, of course, also lends
+
+1170
+01:23:15,829 --> 01:23:19,100
+itself to multivariate visualization, also temporal visualization.
+
+1171
+01:23:20,590 --> 01:23:24,120
+And they can also adjust— I think it's coming in just a moment—
+
+1172
+01:23:24,830 --> 01:23:28,743
+the radius of the probe, right? So yeah,
+
+1173
+01:23:29,243 --> 01:23:31,632
+now the radius grows and grows and grows. I hope you see that there in
+
+1174
+01:23:32,132 --> 01:23:35,866
+the back. Yeah, so depending on how much data around the probe they want
+
+1175
+01:23:35,870 --> 01:23:39,520
+to include in that panel that is shown there.
+
+1176
+01:23:40,030 --> 01:23:43,863
+Yeah, so a very nice and interactive
+
+1177
+01:23:44,363 --> 01:23:48,453
+way of probing this geospatial
+
+1178
+01:23:48,953 --> 01:23:53,162
+data if it has a lot of different attributes
+
+1179
+01:23:53,662 --> 01:23:55,330
+and facets that you want to display.
+
+1180
+01:23:59,560 --> 01:24:04,368
+And then here is another one about time,
+
+1181
+01:24:04,868 --> 01:24:08,590
+which I, which I like. So you will see that
+
+1182
+01:24:09,850 --> 01:24:13,594
+here it's called, or I have called this, The person who put this
+
+1183
+01:24:14,094 --> 01:24:18,360
+out has not really given this a name, but I called it interactive eccentric
+
+1184
+01:24:18,470 --> 01:24:21,800
+display. So here they are investigating
+
+1185
+01:24:22,020 --> 01:24:25,873
+a line feature. So this is a road in
+
+1186
+01:24:26,373 --> 01:24:30,171
+the UK, and they are investigating traffic accidents
+
+1187
+01:24:30,671 --> 01:24:34,103
+along that road. And these traffic accidents are then shown
+
+1188
+01:24:34,603 --> 01:24:37,880
+as this kind of— yeah, you could call this a histogram, I guess.
+
+1189
+01:24:39,230 --> 01:24:42,618
+On the side, right? So you have not directly on
+
+1190
+01:24:43,118 --> 01:24:46,170
+the road but slightly to the side,
+
+1191
+01:24:46,670 --> 01:24:50,555
+they have this extra display that shows you, okay, there is a large
+
+1192
+01:24:51,055 --> 01:24:54,218
+number of accidents here and here, and there's another peak here,
+
+1193
+01:24:54,718 --> 01:24:57,730
+and there's no accidents whatsoever at this particular point.
+
+1194
+01:24:58,120 --> 01:25:01,730
+And then they can also filter the time of the
+
+1195
+01:25:02,230 --> 01:25:05,457
+day as well as which years to include. So you'll see
+
+1196
+01:25:05,957 --> 01:25:09,509
+that in a moment. So they zoom in and you see how that
+
+1197
+01:25:10,009 --> 01:25:15,830
+adjusts. And when they— yeah,
+
+1198
+01:25:15,863 --> 01:25:18,589
+so it kind of snakes around there. And then you can, of course,
+
+1199
+01:25:19,089 --> 01:25:22,530
+look exactly at the position that belongs to a particular bar.
+
+1200
+01:25:25,170 --> 01:25:29,489
+It's done quite well, I have to say. It's very nifty how
+
+1201
+01:25:29,989 --> 01:25:33,620
+they did that. So you can investigate where do these
+
+1202
+01:25:34,120 --> 01:25:37,710
+accidents occur, see how
+
+1203
+01:25:38,210 --> 01:25:42,329
+the binning adjusts also on the zoom level. Then we can adjust the time
+
+1204
+01:25:42,829 --> 01:25:46,310
+of the day we are interested in with
+
+1205
+01:25:46,360 --> 01:25:47,410
+this widget there,
+
+1206
+01:25:50,140 --> 01:25:53,620
+and we can also adjust start
+
+1207
+01:25:54,120 --> 01:25:57,655
+and end year to see, okay, what out
+
+1208
+01:25:57,700 --> 01:25:59,660
+of all the data, which is then shown in blue,
+
+1209
+01:26:00,970 --> 01:26:04,260
+what is— yeah,
+
+1210
+01:26:04,510 --> 01:26:07,895
+so that's actually quite interesting to see. Did it improve
+
+1211
+01:26:08,395 --> 01:26:12,020
+over time or not? Yeah, so very nifty display.
+
+1212
+01:26:12,021 --> 01:26:15,453
+I like it a lot. In a
+
+1213
+01:26:15,953 --> 01:26:19,975
+similar way, I call it again
+
+1214
+01:26:20,475 --> 01:26:22,240
+interactive excentric by the same guy.
+
+1215
+01:26:24,020 --> 01:26:27,187
+Here now, he doesn't want to investigate line
+
+1216
+01:26:27,687 --> 01:26:30,560
+features, but area features, in this case, countries.
+
+1217
+01:26:31,200 --> 01:26:34,623
+So he has this lens, you could say,
+
+1218
+01:26:35,123 --> 01:26:38,520
+that he's moving over the world map, and then you
+
+1219
+01:26:39,020 --> 01:26:42,320
+see that the country in the center of the lens gets highlighted, and then you
+
+1220
+01:26:42,820 --> 01:26:46,790
+see on the side population pyramids showing you certain
+
+1221
+01:26:46,830 --> 01:26:50,633
+demographic aspects of that country, and you can
+
+1222
+01:26:51,133 --> 01:26:54,313
+then explore them, change the year as you see
+
+1223
+01:26:54,320 --> 01:26:57,918
+down there. Yeah, so what's
+
+1224
+01:26:58,418 --> 01:27:02,082
+really interesting about this, and to a certain degree
+
+1225
+01:27:02,582 --> 01:27:05,970
+also about the one that I showed you before, is that here,
+
+1226
+01:27:06,470 --> 01:27:09,536
+so you have kind of a lens effect. So you use a lens that you
+
+1227
+01:27:10,036 --> 01:27:13,370
+move over the base visualization you have.
+
+1228
+01:27:13,650 --> 01:27:17,500
+But within the lens, nothing really happens so
+
+1229
+01:27:18,000 --> 01:27:21,809
+much, but it's really that the outside of the lens,
+
+1230
+01:27:21,870 --> 01:27:25,860
+the context area, which is not as important
+
+1231
+01:27:26,360 --> 01:27:30,180
+and is kind of only semi-transparently shown then here,
+
+1232
+01:27:30,650 --> 01:27:34,487
+that's then being used to show the actual bulk of the visualization
+
+1233
+01:27:34,987 --> 01:27:38,310
+or information. In the same way as for the road before, you were
+
+1234
+01:27:38,540 --> 01:27:42,987
+looking at the road, but the actual more That was just the geospatial
+
+1235
+01:27:43,487 --> 01:27:47,258
+frame of reference. The actual interesting data was then shown as this histogram
+
+1236
+01:27:47,758 --> 01:27:51,170
+on the side, or in this case, as these population pyramids on the side.
+
+1237
+01:27:51,190 --> 01:27:54,272
+So very, very interesting
+
+1238
+01:27:54,772 --> 01:27:56,700
+ways of interacting with space here.
+
+1239
+01:27:59,310 --> 01:28:02,630
+Finally, before concluding this lecture, let's take
+
+1240
+01:28:03,130 --> 01:28:06,880
+a look at spaces that are not
+
+1241
+01:28:07,380 --> 01:28:11,171
+geospaces. Because it turns out everything that
+
+1242
+01:28:11,671 --> 01:28:14,720
+I have told you, or most of it, maybe not so much about the map
+
+1243
+01:28:14,810 --> 01:28:18,667
+projections, but everything except for the map projections
+
+1244
+01:28:19,167 --> 01:28:23,670
+also works for just spatial visualizations.
+
+1245
+01:28:24,900 --> 01:28:28,360
+So here is a heat map that's been
+
+1246
+01:28:28,860 --> 01:28:34,187
+done for basketball visualization. So you can see here
+
+1247
+01:28:34,687 --> 01:28:38,669
+is the basket, And this is a particular player, and you can then see how
+
+1248
+01:28:39,169 --> 01:28:43,760
+successful the player is at shooting from certain positions
+
+1249
+01:28:44,260 --> 01:28:47,780
+and how often the player shoots from which positions, etc.
+
+1250
+01:28:48,730 --> 01:28:52,230
+And usually, I've had a student team once doing these
+
+1251
+01:28:52,270 --> 01:28:55,580
+for their course project, you should
+
+1252
+01:28:56,080 --> 01:28:59,697
+be able to see something like handedness. So is the player left-handed or
+
+1253
+01:29:00,197 --> 01:29:04,231
+right-handed because they favor a particular side from
+
+1254
+01:29:04,731 --> 01:29:08,030
+which to shoot at the, at the basket, etc.
+
+1255
+01:29:08,830 --> 01:29:12,560
+So this, the playing field of
+
+1256
+01:29:13,060 --> 01:29:16,230
+the basketball field, is of course a spatial frame of reference.
+
+1257
+01:29:17,350 --> 01:29:21,482
+Yeah, and you can use that to do
+
+1258
+01:29:21,982 --> 01:29:25,287
+all the visualizations that I showed you only with
+
+1259
+01:29:25,787 --> 01:29:29,359
+respect to the basketball field then. Yeah, so if you want
+
+1260
+01:29:29,859 --> 01:29:33,765
+to have a flow visualization that shows certain paths that players
+
+1261
+01:29:33,780 --> 01:29:37,318
+take, right, you can use edge bundling. You could use all these things that
+
+1262
+01:29:37,818 --> 01:29:39,790
+I showed you, you can use here as well.
+
+1263
+01:29:41,770 --> 01:29:45,813
+Here for indoors, yeah, this is a flow map, an evacuation
+
+1264
+01:29:46,313 --> 01:29:48,733
+map that's being, I guess,
+
+1265
+01:29:49,233 --> 01:29:52,290
+generated from an evacuation exercise
+
+1266
+01:29:53,080 --> 01:29:56,660
+and Again, this is a spatial
+
+1267
+01:29:57,160 --> 01:30:00,380
+frame of reference, and you can put data into that.
+
+1268
+01:30:01,130 --> 01:30:04,673
+It does not have to be the map of a country or
+
+1269
+01:30:05,173 --> 01:30:07,360
+some, some geospace in that sense.
+
+1270
+01:30:10,110 --> 01:30:14,300
+Yeah, games here— chess. The chessboard is
+
+1271
+01:30:14,800 --> 01:30:18,300
+a spatial frame of reference, and you can do
+
+1272
+01:30:18,800 --> 01:30:22,460
+flow visualization on top of a chessboard to visualize
+
+1273
+01:30:22,960 --> 01:30:25,240
+how the different pieces are being moved.
+
+1274
+01:30:26,810 --> 01:30:28,560
+Here we have a Counter-Strike map,
+
+1275
+01:30:30,190 --> 01:30:34,640
+Counter-Strike: GO or something like that. So you can see within that
+
+1276
+01:30:34,870 --> 01:30:38,060
+map of the computer game level, that gives
+
+1277
+01:30:38,560 --> 01:30:41,926
+you a spatial frame of reference and you can show things in
+
+1278
+01:30:42,426 --> 01:30:46,236
+there. So here they use the dot map to do this.
+
+1279
+01:30:46,736 --> 01:30:50,830
+Whether this is the right way is a different question, but You can see that
+
+1280
+01:30:50,890 --> 01:30:54,735
+everything I've told you for regular
+
+1281
+01:30:55,235 --> 01:30:59,050
+maps usually also works on these more abstract or
+
+1282
+01:30:59,550 --> 01:31:02,290
+non-geo spaces, if you want. Yeah.
+
+1283
+01:31:04,560 --> 01:31:08,390
+Good. Here are resources.
+
+1284
+01:31:09,400 --> 01:31:13,961
+And any questions from
+
+1285
+01:31:14,461 --> 01:31:15,680
+everything I've thrown at you today?
+
+1286
+01:31:20,040 --> 01:31:23,460
+Good. If that's not the case, then let's take our
+
+1287
+01:31:23,960 --> 01:31:27,850
+break until quarter past 11, and then we do 2 more
+
+1288
+01:31:28,250 --> 01:31:32,151
+visualization critiques. Quarter past 11, back here.
+

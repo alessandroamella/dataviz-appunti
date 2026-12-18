@@ -1,0 +1,5824 @@
+1
+00:00:00,100 --> 00:00:00,570
+Right.
+
+2
+00:00:02,910 --> 00:00:06,030
+Yes, good. Welcome.
+
+3
+00:00:07,660 --> 00:00:10,270
+Another week, another data visualization lecture.
+
+4
+00:00:12,900 --> 00:00:17,230
+The plan for this week is that we are going to talk about
+
+5
+00:00:17,440 --> 00:00:20,923
+graph visualization. And then
+
+6
+00:00:21,423 --> 00:00:25,328
+in the 3rd hour, we have another 2 more visualization
+
+7
+00:00:25,828 --> 00:00:29,670
+critiques. Second to last. So I think next week we have yet
+
+8
+00:00:29,680 --> 00:00:33,036
+another visualization, 2 more
+
+9
+00:00:33,536 --> 00:00:35,380
+visualization critiques, and then we are through with all of them.
+
+10
+00:00:37,580 --> 00:00:40,650
+And then on Wednesday we have the project presentations,
+
+11
+00:00:41,170 --> 00:00:44,464
+the first batch of them. There are still slots available,
+
+12
+00:00:44,964 --> 00:00:49,320
+so make sure to sign up if you want to present your project
+
+13
+00:00:49,470 --> 00:00:52,870
+this Wednesday. Good.
+
+14
+00:00:53,120 --> 00:00:56,479
+So the plan as always is that we start
+
+15
+00:00:56,979 --> 00:01:00,654
+with a little quiz about last week's lecture
+
+16
+00:01:01,154 --> 00:01:04,926
+contents. And you can find the code on
+
+17
+00:01:05,426 --> 00:01:09,150
+the Blackboard, the link on Brightspace, or also down here
+
+18
+00:01:09,650 --> 00:01:13,830
+is the code. I just, I guess I can't, no, I can't
+
+19
+00:01:16,300 --> 00:01:19,996
+either way. Good. So I give
+
+20
+00:01:20,496 --> 00:01:24,280
+you a few moments to join, then let's get started with the
+
+21
+00:01:24,780 --> 00:01:25,230
+first question.
+
+22
+00:01:28,000 --> 00:01:30,150
+So question number 1,
+
+23
+00:01:31,980 --> 00:01:33,270
+here we go.
+
+24
+00:01:36,140 --> 00:01:39,114
+The Mercator projection preserves what?
+
+25
+00:01:39,614 --> 00:01:42,380
+Areas, angles, positions, or distances?
+
+26
+00:01:55,120 --> 00:01:58,415
+Okay, yes. So the Mercator projection was the
+
+27
+00:01:58,915 --> 00:02:02,166
+projection that preserved angles, meaning that a
+
+28
+00:02:02,666 --> 00:02:06,387
+straight line on the map equates a
+
+29
+00:02:06,887 --> 00:02:10,380
+straight line on the globe. Yeah, that's why it's so important
+
+30
+00:02:10,880 --> 00:02:12,310
+for the navigation.
+
+31
+00:02:14,790 --> 00:02:17,572
+An area-preserving projection,
+
+32
+00:02:18,072 --> 00:02:22,510
+who can recall one? I showed you the Mollweide
+
+33
+00:02:22,527 --> 00:02:25,600
+projection. Yeah, that would be one.
+
+34
+00:02:25,890 --> 00:02:27,540
+Distance-preserving projection,
+
+35
+00:02:28,970 --> 00:02:32,680
+anyone? Was the Werner projection,
+
+36
+00:02:33,180 --> 00:02:36,590
+right? This heart-shaped projection where you can the distance
+
+37
+00:02:36,600 --> 00:02:40,454
+to one point on the globe, but not pairwise
+
+38
+00:02:40,954 --> 00:02:44,858
+distances. And there is no such thing as position-preserving
+
+39
+00:02:44,960 --> 00:02:48,540
+projections, right? So it's either areas, angles, or distances.
+
+40
+00:02:50,600 --> 00:02:51,730
+Questions about this?
+
+41
+00:02:53,580 --> 00:02:57,401
+So the Mercator projection is one of the most important projections,
+
+42
+00:02:57,901 --> 00:03:01,480
+most common projection. Yeah, I told you that Google Maps,
+
+43
+00:03:01,510 --> 00:03:03,670
+Apple Maps, they all use the Web Mercator.
+
+44
+00:03:04,610 --> 00:03:08,127
+Because of the US highways so that straight lines stay
+
+45
+00:03:08,627 --> 00:03:12,460
+straight lines and don't suddenly become curved on the map. Yeah,
+
+46
+00:03:14,030 --> 00:03:15,810
+good. And let's see.
+
+47
+00:03:22,140 --> 00:03:26,873
+All right, then next
+
+48
+00:03:27,373 --> 00:03:27,820
+question.
+
+49
+00:03:32,250 --> 00:03:35,966
+Isopleth maps encode regions defined by the data content,
+
+50
+00:03:36,466 --> 00:03:39,140
+the data type, the data context, or the data scale.
+
+51
+00:03:50,570 --> 00:03:54,654
+Okay, so if
+
+52
+00:03:55,154 --> 00:03:58,350
+you recall, there was this slide where I contrasted isopleth maps
+
+53
+00:03:58,850 --> 00:04:02,700
+with Choropleth maps. Choropleth maps
+
+54
+00:04:03,200 --> 00:04:07,700
+is where we used the predefined
+
+55
+00:04:07,890 --> 00:04:11,140
+geographic regions. Yeah, the example
+
+56
+00:04:11,640 --> 00:04:16,238
+I gave you, these were the US states, and then we color-coded into
+
+57
+00:04:16,738 --> 00:04:20,956
+these US states a particular value. Yeah, so the
+
+58
+00:04:21,456 --> 00:04:25,220
+regions— so choropleth maps encode regions defined by
+
+59
+00:04:25,500 --> 00:04:28,904
+the data context, the frame of reference, the geospatial frame
+
+60
+00:04:29,404 --> 00:04:32,670
+of reference. Yeah, so that would be choropleth maps.
+
+61
+00:04:33,240 --> 00:04:36,750
+Isopleth maps were the opposite because I said,
+
+62
+00:04:37,250 --> 00:04:40,897
+well, many particular natural phenomena, they don't stop
+
+63
+00:04:40,920 --> 00:04:44,590
+at a political boundary, right? Just because there is a border
+
+64
+00:04:45,090 --> 00:04:48,379
+doesn't mean that the temperature drops or anything like that. So this is
+
+65
+00:04:48,879 --> 00:04:53,150
+where you use isopleth maps, and isopleth maps take the data content,
+
+66
+00:04:53,380 --> 00:04:56,360
+so the measured values, temperatures,
+
+67
+00:04:57,040 --> 00:05:01,490
+and then extract from these measured values
+
+68
+00:05:02,480 --> 00:05:06,439
+the regions of
+
+69
+00:05:06,939 --> 00:05:10,860
+similar, I guess, values of similar, in this case, temperatures.
+
+70
+00:05:13,240 --> 00:05:17,000
+So the regions that you see on isopleth maps are
+
+71
+00:05:17,500 --> 00:05:20,520
+not defined by the data context. They have nothing to do with the geospace.
+
+72
+00:05:20,590 --> 00:05:24,476
+They are defined by what is being observed in that data
+
+73
+00:05:24,500 --> 00:05:26,520
+context. Yeah, so the data content.
+
+74
+00:05:29,240 --> 00:05:33,760
+And of course, in order to do this, we need
+
+75
+00:05:34,740 --> 00:05:39,192
+a particular technique that we spoke about, right? Because when
+
+76
+00:05:39,692 --> 00:05:43,050
+I have— when I want to do an isopleth
+
+77
+00:05:43,140 --> 00:05:44,930
+map, For temperature,
+
+78
+00:05:46,590 --> 00:05:51,127
+I don't have temperature readings at each individual point and
+
+79
+00:05:51,210 --> 00:05:54,640
+possible geolocation. There is not so many,
+
+80
+00:05:55,040 --> 00:05:57,350
+I guess, weather stations around.
+
+81
+00:05:59,600 --> 00:06:03,080
+I only have a few weather stations sprinkled across
+
+82
+00:06:03,470 --> 00:06:07,510
+the state in this case. So how do I create
+
+83
+00:06:07,750 --> 00:06:11,798
+a continuous field of data
+
+84
+00:06:12,298 --> 00:06:15,670
+values of temperature readings. Which technique would you use
+
+85
+00:06:16,170 --> 00:06:18,480
+for that to do that?
+
+86
+00:06:26,730 --> 00:06:30,435
+Because from the sparse number of points, you cannot extract
+
+87
+00:06:30,935 --> 00:06:35,680
+an isocontour to kind of outline
+
+88
+00:06:35,780 --> 00:06:39,653
+that region, that area. Yeah, you need to somehow fill
+
+89
+00:06:40,153 --> 00:06:43,240
+in the points that you are missing. How are we doing this?
+
+90
+00:06:46,600 --> 00:06:49,873
+Yeah. Yeah, and which form of
+
+91
+00:06:50,373 --> 00:06:51,200
+interpolation are we using?
+
+92
+00:06:54,780 --> 00:06:58,696
+That's a good question, right? That would be the
+
+93
+00:06:59,196 --> 00:07:01,750
+exam question. No,
+
+94
+00:07:01,824 --> 00:07:03,180
+it's not a linear.
+
+95
+00:07:05,760 --> 00:07:09,195
+We use inverse distance weighting. Yeah, so you
+
+96
+00:07:09,695 --> 00:07:12,908
+remember that for each point where we don't have a data
+
+97
+00:07:12,940 --> 00:07:17,260
+point, we look at its k nearest neighbors and at
+
+98
+00:07:17,310 --> 00:07:20,972
+the distance to these k nearest neighbors, and then we take the
+
+99
+00:07:21,472 --> 00:07:25,297
+values of these k nearest neighbors and we weigh them inversely
+
+100
+00:07:25,797 --> 00:07:29,550
+to their distance. So those neighbors that are further away have
+
+101
+00:07:30,050 --> 00:07:33,761
+less of an influence on that average that we compute, that weighted
+
+102
+00:07:34,261 --> 00:07:38,130
+average, than those neighbors that are closer by. Inverse distance weighting.
+
+103
+00:07:40,390 --> 00:07:44,320
+Questions about this? So, and data type and data scale have nothing to
+
+104
+00:07:44,340 --> 00:07:47,390
+do here, right? So, but it's data content. Isopleth maps,
+
+105
+00:07:47,591 --> 00:07:50,790
+the regions in an isopleth map are defined by the data
+
+106
+00:07:50,800 --> 00:07:53,530
+content, by the actual measured values,
+
+107
+00:07:54,620 --> 00:07:58,600
+not by the frame of reference. Yeah, that's the choropleth map.
+
+108
+00:08:01,210 --> 00:08:04,635
+And the same is of course true for the chorochromatic
+
+109
+00:08:05,135 --> 00:08:08,660
+map that I showed you, where we were basically
+
+110
+00:08:08,676 --> 00:08:12,920
+plotting an isopleth map only for qualitative—
+
+111
+00:08:13,790 --> 00:08:16,970
+a qualitative attribute, not a quantitative
+
+112
+00:08:17,110 --> 00:08:20,703
+one. So you need to brush up
+
+113
+00:08:21,203 --> 00:08:24,810
+your Greek and get the hang of this. What is this?
+
+114
+00:08:25,310 --> 00:08:28,930
+4 or 5 different map types. Yeah, isochrones, isopleths,
+
+115
+00:08:29,170 --> 00:08:33,080
+chorochromatic, choropleths. Yeah, I think that was already it.
+
+116
+00:08:35,790 --> 00:08:39,228
+Good. Then let's see who the 4 lucky
+
+117
+00:08:39,728 --> 00:08:39,930
+ones were.
+
+118
+00:08:47,120 --> 00:08:47,520
+Good.
+
+119
+00:08:50,570 --> 00:08:59,780
+Then question number 3: Cartograms
+
+120
+00:09:00,280 --> 00:09:04,180
+prioritize the expressiveness of the data content, the data type,
+
+121
+00:09:04,680 --> 00:09:06,570
+the data context, or the data scale?
+
+122
+00:09:17,480 --> 00:09:20,550
+Ooh. Okay,
+
+123
+00:09:21,250 --> 00:09:24,755
+so the data content is
+
+124
+00:09:25,255 --> 00:09:28,950
+the right answer because cartograms do not care about the data context
+
+125
+00:09:29,450 --> 00:09:32,294
+anymore. They actually distort the data context,
+
+126
+00:09:32,794 --> 00:09:36,500
+the geospatial frame of reference. And turn
+
+127
+00:09:36,980 --> 00:09:40,173
+what has been a map into just a collection
+
+128
+00:09:40,673 --> 00:09:44,980
+of bubbles or a collection of squares or rectangles in
+
+129
+00:09:45,020 --> 00:09:49,240
+order to truthfully and faithfully encode
+
+130
+00:09:49,750 --> 00:09:53,150
+the values that we associate with these regions.
+
+131
+00:09:53,790 --> 00:09:57,720
+So in the examples I've shown you, these were mostly election maps
+
+132
+00:09:58,140 --> 00:10:01,553
+and there the values that were encoded were
+
+133
+00:10:02,053 --> 00:10:06,047
+mostly population or the number of the I
+
+134
+00:10:06,547 --> 00:10:10,157
+guess, representatives in the Electoral College so that
+
+135
+00:10:10,240 --> 00:10:14,073
+you get a truthful representation of the importance of a particular
+
+136
+00:10:14,573 --> 00:10:18,567
+state, not of its area, which has nothing to do with its political
+
+137
+00:10:19,067 --> 00:10:23,250
+importance. So the data content is king
+
+138
+00:10:23,610 --> 00:10:28,130
+in a cartogram. That's exactly what we do. We take a
+
+139
+00:10:28,630 --> 00:10:32,470
+numeric value and we adjust freely, very freely often,
+
+140
+00:10:33,690 --> 00:10:37,310
+the geospatial frame of reference to match first
+
+141
+00:10:37,330 --> 00:10:40,291
+and foremost this value. And yes,
+
+142
+00:10:40,791 --> 00:10:44,370
+if we can in the turn— in the process preserve some
+
+143
+00:10:44,870 --> 00:10:48,451
+of the properties of the map, so that I told you we
+
+144
+00:10:48,951 --> 00:10:52,971
+don't want California to move all the way to the top right, for example,
+
+145
+00:10:53,471 --> 00:10:57,180
+or we don't want California to suddenly be
+
+146
+00:10:57,330 --> 00:11:01,204
+a rectangle, that is just very horizontal
+
+147
+00:11:01,260 --> 00:11:04,800
+and flat because we would not really associate the state with
+
+148
+00:11:04,840 --> 00:11:08,520
+that. We have a certain idea of the aspect ratio of that
+
+149
+00:11:08,540 --> 00:11:11,851
+state, etc. So then,
+
+150
+00:11:12,351 --> 00:11:17,344
+of course, we take that, but this
+
+151
+00:11:17,844 --> 00:11:21,146
+is kind of a secondary concern because if it was our
+
+152
+00:11:21,180 --> 00:11:24,640
+primary concern to create something that is faithful
+
+153
+00:11:24,960 --> 00:11:28,059
+to the data context, to the spatial, geospatial frame of
+
+154
+00:11:28,130 --> 00:11:31,230
+reference, then we would use a map in the first place. Place and
+
+155
+00:11:31,730 --> 00:11:33,330
+not distorted into a cartogram.
+
+156
+00:11:35,220 --> 00:11:36,330
+Questions about this?
+
+157
+00:11:43,300 --> 00:11:44,270
+All right.
+
+158
+00:11:49,700 --> 00:11:52,870
+So that was, I guess, someone else.
+
+159
+00:11:55,800 --> 00:11:56,840
+Question number 4.
+
+160
+00:12:03,380 --> 00:12:06,813
+Which of these is a visualization approach for spatio-temporal
+
+161
+00:12:07,313 --> 00:12:11,147
+data? Isochrone maps, space-scale diagrams, time maps,
+
+162
+00:12:11,647 --> 00:12:12,760
+or space-time cube?
+
+163
+00:12:22,420 --> 00:12:26,444
+Yes. So when we have time
+
+164
+00:12:26,450 --> 00:12:29,940
+and space together, this is
+
+165
+00:12:30,580 --> 00:12:33,948
+where we often see the space-time cube, where we have
+
+166
+00:12:34,448 --> 00:12:38,130
+space as the base visualization, the 2D visualization,
+
+167
+00:12:38,630 --> 00:12:41,696
+and then time goes into the 3rd dimension,
+
+168
+00:12:42,196 --> 00:12:45,970
+which is usually from bottom to top. The treemap
+
+169
+00:12:46,080 --> 00:12:49,609
+was something entirely different, even though it carries the term map in
+
+170
+00:12:50,109 --> 00:12:53,790
+it. That was something I showed you for events,
+
+171
+00:12:54,180 --> 00:12:57,743
+showing events in the time-oriented lecture
+
+172
+00:12:58,243 --> 00:13:02,110
+there. And there was this scatterplot where we take an event and we measure
+
+173
+00:13:02,610 --> 00:13:05,790
+how long did it take from the last event to this particular event and
+
+174
+00:13:06,290 --> 00:13:10,190
+how long of a time will it take from this event
+
+175
+00:13:10,310 --> 00:13:13,710
+to the next event. And then we use these 2 durations to plot
+
+176
+00:13:14,050 --> 00:13:17,240
+the event in a scatterplot. And I showed you
+
+177
+00:13:17,470 --> 00:13:21,644
+2 examples, one from Obama's Twitter account where
+
+178
+00:13:22,144 --> 00:13:26,340
+you had these patterns appear, and also from this Twitter
+
+179
+00:13:26,840 --> 00:13:30,830
+bot where you had suddenly these strange lines showing up that
+
+180
+00:13:31,330 --> 00:13:35,200
+were completely outside of how a human would usually tweet. Yeah, so these were
+
+181
+00:13:35,210 --> 00:13:38,730
+treemaps. Yes, it has the term map in it, but it has nothing
+
+182
+00:13:39,060 --> 00:13:43,310
+to do with anything geospatial. Space-scale diagrams.
+
+183
+00:13:43,800 --> 00:13:47,270
+What were space-scale diagrams? Who recalls that?
+
+184
+00:13:49,650 --> 00:13:53,030
+First half of the semester.
+
+185
+00:13:58,100 --> 00:14:01,850
+These were the diagrams that we used to reason about zooming and panning.
+
+186
+00:14:02,100 --> 00:14:06,198
+Yeah, so in the interaction lecture, I showed you space-scale diagrams where
+
+187
+00:14:06,698 --> 00:14:10,670
+we had the space and then we had the scale, so the zoom level.
+
+188
+00:14:11,200 --> 00:14:15,360
+As kind of an additional axis. And then we could use this diagram
+
+189
+00:14:15,710 --> 00:14:19,910
+to not only kind of plot zooming
+
+190
+00:14:20,410 --> 00:14:24,330
+and panning in it, but we could also then plot more advanced
+
+191
+00:14:24,840 --> 00:14:28,680
+navigational techniques like this smooth
+
+192
+00:14:28,720 --> 00:14:32,557
+navigation from Nui and van Wyk in it, where they
+
+193
+00:14:32,580 --> 00:14:36,490
+combined zooming and panning into this parabola-shaped
+
+194
+00:14:36,990 --> 00:14:40,213
+trajectory in the space-scale diagram. Yeah,
+
+195
+00:14:40,713 --> 00:14:44,520
+so again, has nothing to do with geospace. And isochrone maps
+
+196
+00:14:44,721 --> 00:14:48,810
+are, of course, these travel time maps that basically show me
+
+197
+00:14:48,920 --> 00:14:52,278
+from one particular point to all the
+
+198
+00:14:52,778 --> 00:14:55,479
+other points in the map. It color codes how long it does— it takes me
+
+199
+00:14:55,480 --> 00:14:59,030
+to get there. Yeah. Questions about this?
+
+200
+00:15:03,930 --> 00:15:04,500
+Okay,
+
+201
+00:15:12,480 --> 00:15:19,986
+good. And the last question, question number 5: The
+
+202
+00:15:20,486 --> 00:15:24,160
+simplification of maps is called map equalization,
+
+203
+00:15:24,190 --> 00:15:27,610
+grid mapping, map schematization, or thematic mapping.
+
+204
+00:15:38,130 --> 00:15:41,722
+Yes, so that was map schematization. Yeah, so if you recall,
+
+205
+00:15:42,222 --> 00:15:45,420
+I had this example of, I believe, the Netherlands,
+
+206
+00:15:46,130 --> 00:15:49,844
+and it consisted of this and that many arcs if
+
+207
+00:15:50,344 --> 00:15:53,699
+you would actually plot every little nook and cranny of its coastlines and
+
+208
+00:15:54,199 --> 00:15:57,960
+its borders. And for many visualizations, that's not necessary.
+
+209
+00:15:58,110 --> 00:16:01,493
+You don't need that level of detail for the geospatial
+
+210
+00:16:01,993 --> 00:16:04,660
+frame of reference, right? So this is where they then,
+
+211
+00:16:06,750 --> 00:16:11,098
+I guess, simplified this map using
+
+212
+00:16:11,598 --> 00:16:14,860
+this map schematization by reducing the number of arcs.
+
+213
+00:16:15,510 --> 00:16:18,430
+And then it gave this really unique look and feel,
+
+214
+00:16:19,980 --> 00:16:23,150
+maps with a unique look and feel. For, I guess,
+
+215
+00:16:23,170 --> 00:16:24,380
+public communication.
+
+216
+00:16:26,380 --> 00:16:27,530
+Questions about this?
+
+217
+00:16:31,530 --> 00:16:35,680
+Okay, let's see if anyone
+
+218
+00:16:37,130 --> 00:16:40,644
+still beats Saint Elmo. No. Good. So who's
+
+219
+00:16:41,144 --> 00:16:42,600
+Saint Elmo? Congratulations.
+
+220
+00:16:45,550 --> 00:16:48,310
+Good. Any other questions about last week's lecture?
+
+221
+00:16:50,220 --> 00:16:52,750
+Yeah. Do we have anything?
+
+222
+00:16:52,960 --> 00:16:56,400
+No. All right.
+
+223
+00:16:57,360 --> 00:17:01,245
+Then let's move on to graph visualization
+
+224
+00:17:01,745 --> 00:17:08,369
+today. So graph
+
+225
+00:17:08,869 --> 00:17:12,560
+visualization, another important, I guess,
+
+226
+00:17:12,710 --> 00:17:15,800
+family or subfield of visualization.
+
+227
+00:17:17,900 --> 00:17:21,930
+And the
+
+228
+00:17:23,700 --> 00:17:26,310
+question is, why talk about graph visualization?
+
+229
+00:17:26,750 --> 00:17:30,667
+Mainly because, well, it does not really
+
+230
+00:17:31,167 --> 00:17:34,820
+fit our regular data
+
+231
+00:17:34,850 --> 00:17:38,440
+type taxonomy that we had there, right?
+
+232
+00:17:39,090 --> 00:17:43,290
+It's neither ordinal nor categorical nor
+
+233
+00:17:43,740 --> 00:17:48,360
+quantitative or anything if you have suddenly relations
+
+234
+00:17:48,860 --> 00:17:52,619
+between data points. So in
+
+235
+00:17:53,119 --> 00:17:56,860
+order to accommodate these relations between
+
+236
+00:17:56,880 --> 00:17:59,110
+data items and to show them,
+
+237
+00:18:00,210 --> 00:18:03,999
+we need a special form of visualization, and that is graph
+
+238
+00:18:04,499 --> 00:18:07,845
+visualization. Or if that relation between
+
+239
+00:18:08,345 --> 00:18:11,726
+data points is hierarchical, meaning that we don't have
+
+240
+00:18:12,226 --> 00:18:15,990
+cycles in there, then it's also tree visualization.
+
+241
+00:18:16,700 --> 00:18:20,830
+And this, we have this a lot, social networks
+
+242
+00:18:21,330 --> 00:18:25,170
+when we want to show them computer networks in a software where we have
+
+243
+00:18:25,180 --> 00:18:28,600
+call graphs, right? So which method is calling which other method
+
+244
+00:18:28,990 --> 00:18:32,430
+to kind of debug large software systems,
+
+245
+00:18:32,780 --> 00:18:36,590
+traffic networks, et cetera. You can
+
+246
+00:18:36,600 --> 00:18:40,488
+think of graph visualization as being on
+
+247
+00:18:40,988 --> 00:18:44,850
+the, on the other
+
+248
+00:18:45,350 --> 00:18:48,783
+end of the spectrum from, you could here
+
+249
+00:18:49,283 --> 00:18:51,760
+say, value visualization, right? So we have here,
+
+250
+00:18:54,550 --> 00:18:57,987
+we have here for each author in
+
+251
+00:18:58,487 --> 00:19:02,150
+a co-authorship network. So these are people who have written
+
+252
+00:19:02,650 --> 00:19:06,470
+stuff together. And each of these authors,
+
+253
+00:19:06,800 --> 00:19:09,670
+they have a certain number of papers that they have written,
+
+254
+00:19:10,320 --> 00:19:14,280
+and they have a certain number
+
+255
+00:19:14,300 --> 00:19:17,110
+of co-authors with which they have,
+
+256
+00:19:18,620 --> 00:19:22,350
+I guess, collaborated in the past. And you can plot this
+
+257
+00:19:22,380 --> 00:19:25,737
+in a scatterplot like this to get an overview. You would probably
+
+258
+00:19:26,237 --> 00:19:29,427
+want to add a bit of jittering because there's a lot of authors being
+
+259
+00:19:29,510 --> 00:19:32,920
+plotted on top of each other who have the same characteristics here.
+
+260
+00:19:34,230 --> 00:19:38,170
+Now, in order to actually show which of these authors have
+
+261
+00:19:38,390 --> 00:19:41,840
+collaborated with which other author, you could take
+
+262
+00:19:41,940 --> 00:19:47,760
+this scatter plot and just add the edges
+
+263
+00:19:48,340 --> 00:19:52,200
+that signify these relations between the authors on
+
+264
+00:19:52,210 --> 00:19:56,200
+top of them. But that would
+
+265
+00:19:56,700 --> 00:20:01,060
+still kind of prioritize showing these
+
+266
+00:20:01,450 --> 00:20:05,350
+numerical features. So there is a meaning of this
+
+267
+00:20:05,390 --> 00:20:08,880
+point being— this node being drawn all the way down here and
+
+268
+00:20:08,900 --> 00:20:12,630
+this point being drawn all the way up here. Or you
+
+269
+00:20:13,130 --> 00:20:17,380
+could say, okay, screw those numerical values altogether.
+
+270
+00:20:17,690 --> 00:20:21,702
+I'm just interested in the topology of this co-authorship
+
+271
+00:20:22,202 --> 00:20:25,690
+network. Who is working with whom? That's what I'm interested in.
+
+272
+00:20:26,130 --> 00:20:29,924
+And Whether these authors
+
+273
+00:20:30,424 --> 00:20:34,577
+have a lot of papers or whether, yeah, these are all secondary idea
+
+274
+00:20:35,077 --> 00:20:38,737
+or notions that I might maybe on demand by hovering
+
+275
+00:20:38,760 --> 00:20:41,670
+over a node or clicking on a node, I might kind of bring up.
+
+276
+00:20:42,080 --> 00:20:45,870
+Yeah. And then you get into the realm of this network visualization
+
+277
+00:20:45,910 --> 00:20:49,695
+where you lay out data purely based on their
+
+278
+00:20:50,195 --> 00:20:51,340
+interrelations with each other.
+
+279
+00:20:54,340 --> 00:20:57,900
+And this is what
+
+280
+00:20:58,001 --> 00:21:00,990
+our lecture today concerns itself with,
+
+281
+00:21:01,163 --> 00:21:04,650
+right? Because everything else you can already do. Yeah, you can already
+
+282
+00:21:04,720 --> 00:21:08,091
+do a scatterplot and just put a few extra lines
+
+283
+00:21:08,591 --> 00:21:12,400
+on top of it. Maybe if you need to bundle these lines, if they become,
+
+284
+00:21:13,070 --> 00:21:16,491
+I guess, too cluttered. Yeah, so that's not a challenge. But this
+
+285
+00:21:16,991 --> 00:21:21,008
+one here we have not talked about. How do we deal with data that
+
+286
+00:21:21,508 --> 00:21:23,590
+is just pure relation and nothing else.
+
+287
+00:21:26,160 --> 00:21:29,911
+And in order to do that, we need to look at a few
+
+288
+00:21:30,411 --> 00:21:33,300
+fundamental terms just to get on the same page here.
+
+289
+00:21:33,770 --> 00:21:37,638
+So in network visualization, we often
+
+290
+00:21:38,138 --> 00:21:41,894
+don't call data items data items, we call them nodes. And these
+
+291
+00:21:42,394 --> 00:21:44,630
+relations between data items, we call them edges.
+
+292
+00:21:46,220 --> 00:21:49,892
+And the number of data
+
+293
+00:21:50,392 --> 00:21:53,892
+items that are related to a particular node, so basically how many
+
+294
+00:21:54,392 --> 00:21:57,990
+edges a data item has, a node has, that's called the
+
+295
+00:21:58,490 --> 00:22:02,830
+degree of that node. In case we have given
+
+296
+00:22:03,330 --> 00:22:06,717
+numerical attributes for these nodes and edges, yeah, so a relation
+
+297
+00:22:07,217 --> 00:22:10,490
+may have different strength, for example.
+
+298
+00:22:11,810 --> 00:22:15,204
+And that is of course encoded as a numerical
+
+299
+00:22:15,704 --> 00:22:19,140
+weight on top of that edge that connects
+
+300
+00:22:20,390 --> 00:22:23,820
+whatever it connects. So let's say this is
+
+301
+00:22:25,280 --> 00:22:28,447
+a computer network, then we have maybe a
+
+302
+00:22:28,947 --> 00:22:32,422
+wireless network, then we have different signal strength for the
+
+303
+00:22:32,460 --> 00:22:36,220
+different connections, and these can be associated
+
+304
+00:22:36,240 --> 00:22:39,690
+as weights. Or if I take
+
+305
+00:22:39,730 --> 00:22:43,900
+my email inbox and I visualize
+
+306
+00:22:44,770 --> 00:22:47,980
+everyone I am in
+
+307
+00:22:48,480 --> 00:22:51,330
+an email conversation with as a big network,
+
+308
+00:22:51,700 --> 00:22:55,087
+then I could use the number of emails I sent these persons in
+
+309
+00:22:55,587 --> 00:22:58,620
+a certain amount of time as the weight of the connection between us.
+
+310
+00:22:59,170 --> 00:23:02,540
+So with some people, I exchange more emails than with others.
+
+311
+00:23:04,180 --> 00:23:07,600
+If we have a graph or network without cycles, we call it a tree.
+
+312
+00:23:08,220 --> 00:23:12,550
+And if there is a dedicated central
+
+313
+00:23:12,660 --> 00:23:15,780
+node in that tree, that's what we call the root.
+
+314
+00:23:18,350 --> 00:23:22,080
+Yeah, there's a bunch of other things that
+
+315
+00:23:22,710 --> 00:23:26,345
+I guess the data item A being
+
+316
+00:23:26,350 --> 00:23:30,082
+closer to the root has an edge to data item B, which is further
+
+317
+00:23:30,582 --> 00:23:33,010
+from the root, then we call A the parent and B the child.
+
+318
+00:23:34,530 --> 00:23:38,718
+If 2 nodes have the same parent, then they are siblings. If nodes
+
+319
+00:23:39,218 --> 00:23:42,398
+have no children, they are leaves of the tree. And the average
+
+320
+00:23:42,898 --> 00:23:46,210
+number of children in a tree is the branching factor. Yeah, just a
+
+321
+00:23:46,710 --> 00:23:50,620
+few terms to get us started with. If you
+
+322
+00:23:51,120 --> 00:23:54,220
+are a computer scientist, this should not scare you.
+
+323
+00:23:55,050 --> 00:23:58,270
+But if you come from a different domain, this might
+
+324
+00:23:58,350 --> 00:24:01,610
+be important to understand. What I'll be talking about
+
+325
+00:24:02,160 --> 00:24:04,980
+in the coming lecture.
+
+326
+00:24:06,570 --> 00:24:10,290
+So what will we be talking about? 4 things.
+
+327
+00:24:10,790 --> 00:24:14,110
+We'll be talking about node-link diagrams. So how to actually
+
+328
+00:24:15,300 --> 00:24:18,761
+visualize these topologies that I
+
+329
+00:24:19,261 --> 00:24:22,355
+just showed you. We talk about matrix visualizations,
+
+330
+00:24:22,855 --> 00:24:26,545
+implicit tree visualizations, and the visualization of partially ordered
+
+331
+00:24:27,045 --> 00:24:30,677
+sets. Yeah, or another term for partially ordered sets
+
+332
+00:24:30,720 --> 00:24:32,510
+would be a directed acyclic graph.
+
+333
+00:24:34,080 --> 00:24:37,310
+So let's get started. Node-link diagrams.
+
+334
+00:24:37,560 --> 00:24:41,494
+What makes a good node-link diagram? And what you see here is actually not so
+
+335
+00:24:41,994 --> 00:24:45,890
+different from what we looked at for visualizing
+
+336
+00:24:46,520 --> 00:24:49,799
+these metro layouts
+
+337
+00:24:50,299 --> 00:24:54,640
+that we had for the geospace
+
+338
+00:24:55,110 --> 00:24:59,180
+last time, these metro maps. So we
+
+339
+00:24:59,400 --> 00:25:02,484
+would like our edges to be
+
+340
+00:25:02,984 --> 00:25:07,220
+straight if possible, or polyline
+
+341
+00:25:07,720 --> 00:25:12,340
+if that's not possible. So that
+
+342
+00:25:12,390 --> 00:25:15,929
+they are, if I cannot draw them straight, that they
+
+343
+00:25:16,429 --> 00:25:20,061
+use only particular angles So you can see this here,
+
+344
+00:25:20,561 --> 00:25:23,810
+for example. So here only 90-degree angles are allowed and then
+
+345
+00:25:23,812 --> 00:25:27,543
+you get this kind of graph. We want to minimize
+
+346
+00:25:27,580 --> 00:25:31,060
+edge crossings. So whenever we have the chance
+
+347
+00:25:34,590 --> 00:25:38,077
+to route an edge so that it does not cross
+
+348
+00:25:38,577 --> 00:25:42,180
+another edge, then we would like that. Because edge crossings
+
+349
+00:25:42,200 --> 00:25:46,279
+tend to create visual clutter. Tend to make it harder to
+
+350
+00:25:46,779 --> 00:25:50,486
+actually follow the edge from one node to another, kind of seeing,
+
+351
+00:25:50,986 --> 00:25:54,648
+okay, where does this edge end up? So minimizing edge
+
+352
+00:25:54,670 --> 00:25:57,290
+crossings is an important factor.
+
+353
+00:25:58,390 --> 00:26:02,582
+We want to maximize crossing angles. So when
+
+354
+00:26:03,082 --> 00:26:07,756
+2 edges cross, we want ideally that they cross 90-degree
+
+355
+00:26:08,256 --> 00:26:11,624
+angle, that they stand orthogonally on top of each other because that makes
+
+356
+00:26:12,124 --> 00:26:15,780
+it If they have to cross, that makes it at least easy to follow
+
+357
+00:26:16,050 --> 00:26:19,320
+this one in this direction and this one this direction. If the angle is too
+
+358
+00:26:19,820 --> 00:26:23,620
+acute, then it might become harder to actually
+
+359
+00:26:23,900 --> 00:26:27,378
+follow which edge goes where. So we want to
+
+360
+00:26:27,878 --> 00:26:31,657
+maximize crossing angles in case we cannot— we
+
+361
+00:26:32,157 --> 00:26:35,350
+don't have a planar graph and cannot draw it without any edge crossings.
+
+362
+00:26:37,220 --> 00:26:40,957
+We want to minimize edge bends. Again,
+
+363
+00:26:41,457 --> 00:26:46,681
+a straight line is better as a line that has some curves or corners
+
+364
+00:26:47,181 --> 00:26:50,140
+in it. We want to minimize the aspect ratio.
+
+365
+00:26:50,480 --> 00:26:54,210
+Ideally, we don't want a drawing that is
+
+366
+00:26:54,710 --> 00:26:58,018
+like very elongated and requires a lot of effort of going back
+
+367
+00:26:58,518 --> 00:27:02,470
+and forth, but something that is more square.
+
+368
+00:27:03,360 --> 00:27:05,270
+And that makes a lot of sense.
+
+369
+00:27:07,050 --> 00:27:11,188
+Because that would also mean that our edges become
+
+370
+00:27:11,688 --> 00:27:15,730
+shorter because everything is closer by everything else. So I don't
+
+371
+00:27:16,230 --> 00:27:19,785
+have a node here and a node there, but if I put it in a
+
+372
+00:27:20,285 --> 00:27:22,900
+square, it's kind of all close by each other,
+
+373
+00:27:23,400 --> 00:27:26,658
+which also means that ideally there is less
+
+374
+00:27:27,158 --> 00:27:31,200
+chance for edges to cross each other because
+
+375
+00:27:31,280 --> 00:27:35,210
+the longer the edges, the more chance that they actually cross another edge.
+
+376
+00:27:38,470 --> 00:27:42,409
+I want to minimize the drawing area, goes in the same direction,
+
+377
+00:27:42,909 --> 00:27:46,250
+maximize symmetry. So if there are symmetries in the network, I want
+
+378
+00:27:46,280 --> 00:27:49,950
+to bring them out. Ideally, maybe maintain a
+
+379
+00:27:50,450 --> 00:27:53,963
+uniform edge length. So if I can, I would like all edges to
+
+380
+00:27:54,463 --> 00:27:57,744
+have a similar length. Yeah, very reminiscent
+
+381
+00:27:58,244 --> 00:28:01,160
+of the metromaps what we discussed and so forth. There's a bunch of other things.
+
+382
+00:28:02,770 --> 00:28:06,576
+The issue now with all of these criteria
+
+383
+00:28:07,076 --> 00:28:11,025
+is that, as so often, we cannot fulfill
+
+384
+00:28:11,525 --> 00:28:14,791
+them all. We have to find a compromise
+
+385
+00:28:15,291 --> 00:28:18,520
+between them. And you see an example down here.
+
+386
+00:28:19,080 --> 00:28:22,848
+This is the same graph. And here I
+
+387
+00:28:23,348 --> 00:28:26,926
+have prioritized the minimization
+
+388
+00:28:27,426 --> 00:28:30,900
+of the number of edge crossings. So this is actually a planar graph. I can
+
+389
+00:28:31,430 --> 00:28:34,966
+draw this graph without any edge crossings, but at the
+
+390
+00:28:35,466 --> 00:28:39,388
+expense of having this one very long edge going
+
+391
+00:28:39,888 --> 00:28:43,473
+from one direction to the other. If that's something I do not
+
+392
+00:28:43,973 --> 00:28:47,050
+want to have, I want to have something more of a uniform edge length,
+
+393
+00:28:47,360 --> 00:28:50,915
+then I get this drawing, but of course at the
+
+394
+00:28:51,415 --> 00:28:55,090
+expense of now introducing an edge crossing to do so. Yeah.
+
+395
+00:28:56,120 --> 00:29:00,650
+So That's the big issue with
+
+396
+00:29:00,670 --> 00:29:04,020
+these criteria. Now, how do we still
+
+397
+00:29:04,660 --> 00:29:08,640
+generate a good or a reasonably good
+
+398
+00:29:09,270 --> 00:29:13,990
+graph layout? And I'm going to show you one technique
+
+399
+00:29:14,040 --> 00:29:18,760
+to do that. Here you see a
+
+400
+00:29:19,260 --> 00:29:22,630
+random graph layout. If I just threw the nodes randomly
+
+401
+00:29:23,130 --> 00:29:26,570
+onto the drawing space, this is what it looked like. And here you see a
+
+402
+00:29:27,050 --> 00:29:30,709
+rather tidied up version of that layout where the clusters
+
+403
+00:29:31,209 --> 00:29:34,520
+are being pulled together, etc. So how do we
+
+404
+00:29:35,020 --> 00:29:38,400
+do this? And the trick behind this is,
+
+405
+00:29:38,900 --> 00:29:42,080
+as so often in data visualization, we have stolen something,
+
+406
+00:29:42,390 --> 00:29:44,080
+in this case from physics.
+
+407
+00:29:45,570 --> 00:29:48,960
+And what we do is we take our graph,
+
+408
+00:29:49,230 --> 00:29:52,467
+we throw it randomly onto the drawing
+
+409
+00:29:52,967 --> 00:29:56,850
+space, the nodes, and then we imagine that each edge
+
+410
+00:29:57,410 --> 00:30:01,578
+is a spring, a spring coil that
+
+411
+00:30:02,078 --> 00:30:06,070
+attracts, pulls together the
+
+412
+00:30:06,570 --> 00:30:08,590
+nodes that it connects with each other.
+
+413
+00:30:11,010 --> 00:30:14,800
+And what we do is then we run a physics simulation until this
+
+414
+00:30:14,970 --> 00:30:18,268
+system stabilizes and the different
+
+415
+00:30:18,768 --> 00:30:21,997
+forces that pull in different directions kind
+
+416
+00:30:22,497 --> 00:30:25,981
+of come to an equilibrium, and then we use
+
+417
+00:30:26,481 --> 00:30:29,720
+this output as our graph layout.
+
+418
+00:30:31,090 --> 00:30:34,738
+This is not optimal, but this is much
+
+419
+00:30:34,810 --> 00:30:36,870
+better than what we had before.
+
+420
+00:30:41,500 --> 00:30:45,037
+And in order to do that, we need 2
+
+421
+00:30:45,537 --> 00:30:48,610
+ingredients. The first one is,
+
+422
+00:30:49,110 --> 00:30:52,503
+well, of course, this attractive force, this pulling
+
+423
+00:30:53,003 --> 00:30:56,170
+of the spring. And for that, we use Hooke's law,
+
+424
+00:30:56,710 --> 00:31:00,340
+as you can find it on Wikipedia. This is the classic
+
+425
+00:31:00,400 --> 00:31:03,986
+physical law for springs and how
+
+426
+00:31:04,486 --> 00:31:05,550
+springs pull things together.
+
+427
+00:31:08,020 --> 00:31:12,690
+And then we use another force,
+
+428
+00:31:13,450 --> 00:31:17,244
+And that force has nothing to do with springs at all. This is
+
+429
+00:31:17,744 --> 00:31:21,300
+Coulomb's law. So this is about electrostatic repulsion.
+
+430
+00:31:22,730 --> 00:31:26,800
+And we use this repulsive force as an expander
+
+431
+00:31:27,290 --> 00:31:29,780
+between all pairs of nodes.
+
+432
+00:31:31,870 --> 00:31:35,534
+These are the 2 ingredients. So why do we need this Coulomb's
+
+433
+00:31:36,034 --> 00:31:39,094
+law? Why do we need this repulsive force on
+
+434
+00:31:39,594 --> 00:31:42,440
+top of the spring, the attractive force.
+
+435
+00:31:43,240 --> 00:31:46,537
+Who has a good idea why that might be the
+
+436
+00:31:47,037 --> 00:31:47,280
+case? Yeah,
+
+437
+00:31:52,660 --> 00:31:56,870
+exactly, because otherwise the layout would collapse into a single point.
+
+438
+00:31:57,370 --> 00:32:00,820
+Then this is satisfied. All the springs have pulled
+
+439
+00:32:00,840 --> 00:32:04,430
+as much as possible together all the nodes
+
+440
+00:32:04,680 --> 00:32:09,085
+And this will then be a solution to that optimization
+
+441
+00:32:09,585 --> 00:32:13,110
+problem. But that's of course none that we like. So we
+
+442
+00:32:13,610 --> 00:32:17,520
+need a repulsive force that at the same time, not just pulls
+
+443
+00:32:18,020 --> 00:32:21,440
+the nodes that are connected together, but pushes all nodes
+
+444
+00:32:22,140 --> 00:32:25,179
+apart from each other so that the layout is
+
+445
+00:32:25,679 --> 00:32:28,999
+still spread out and does not collapse into
+
+446
+00:32:29,499 --> 00:32:33,370
+a single point. And of course, we need to do that
+
+447
+00:32:33,570 --> 00:32:37,268
+not just for the nodes that are connected with
+
+448
+00:32:37,768 --> 00:32:41,822
+each other, but between all pairs of nodes. Also, the unconnected nodes
+
+449
+00:32:42,322 --> 00:32:45,010
+need to be pushed away from each other. Yeah.
+
+450
+00:32:47,910 --> 00:32:51,367
+And again, physically speaking, these 2 laws have
+
+451
+00:32:51,867 --> 00:32:55,560
+nothing to do with each other. They just come in handy to kind of model
+
+452
+00:32:55,930 --> 00:33:01,120
+this behavior that we want. We just use these formulas
+
+453
+00:33:01,250 --> 00:33:04,773
+to do our bidding, even though this makes, physically speaking,
+
+454
+00:33:05,273 --> 00:33:08,736
+this makes absolutely no sense, right? To have springs
+
+455
+00:33:09,236 --> 00:33:13,440
+and combine spring forces with electrostatic
+
+456
+00:33:13,500 --> 00:33:17,280
+repulsion. So let's
+
+457
+00:33:17,790 --> 00:33:19,220
+take a look how that works.
+
+458
+00:33:22,880 --> 00:33:26,837
+First, we need to initialize our layout. This is very
+
+459
+00:33:27,337 --> 00:33:31,110
+often done randomly, so the nodes are just thrown somehow
+
+460
+00:33:31,280 --> 00:33:33,770
+onto the drawing space, onto the canvas.
+
+461
+00:33:34,780 --> 00:33:39,900
+Or sometimes, not very often, but what
+
+462
+00:33:41,990 --> 00:33:46,410
+some approaches that are a little more clever do is they use a so-called pre-layout.
+
+463
+00:33:46,430 --> 00:33:50,163
+What does a pre-layout do? Well, I already hinted at you
+
+464
+00:33:50,663 --> 00:33:54,810
+that we will have clusters in the end. So nodes belonging together somehow,
+
+465
+00:33:55,130 --> 00:33:59,620
+they are clustered together. What these pre-layouts do is they
+
+466
+00:34:00,750 --> 00:34:04,340
+put nodes of the same cluster that we hopefully
+
+467
+00:34:04,810 --> 00:34:08,403
+will have also close by in the end already into the
+
+468
+00:34:08,903 --> 00:34:12,513
+same rough region of that pre-layout so
+
+469
+00:34:13,013 --> 00:34:17,070
+that they are not all scattered about, but that they are all together
+
+470
+00:34:17,570 --> 00:34:21,384
+in the same region. And that speeds up the
+
+471
+00:34:21,440 --> 00:34:25,022
+processing of this algorithm later if you do like
+
+472
+00:34:25,522 --> 00:34:29,292
+a very pragmatic heuristic of just putting nodes
+
+473
+00:34:29,360 --> 00:34:33,100
+that somehow belong together and that we expect to end up together
+
+474
+00:34:33,380 --> 00:34:36,110
+also already from the beginning in a similar spot.
+
+475
+00:34:37,880 --> 00:34:40,978
+Once we have done that, we do a bunch of
+
+476
+00:34:41,478 --> 00:34:44,913
+iterations. And these iterations now do exactly what I
+
+477
+00:34:45,413 --> 00:34:48,569
+just mentioned. So we, for all node pairs,
+
+478
+00:34:49,359 --> 00:34:52,639
+we basically compute this repulsive force.
+
+479
+00:34:53,439 --> 00:34:57,449
+And there is our Coulomb's law here. We have
+
+480
+00:34:57,529 --> 00:35:00,917
+a repulsive constant that basically tells us how
+
+481
+00:35:01,417 --> 00:35:04,870
+much to push these apart from each other. There is a distance
+
+482
+00:35:05,370 --> 00:35:08,620
+between the 2 nodes. And then what we have here are
+
+483
+00:35:08,650 --> 00:35:13,047
+charges. You can imagine charges also
+
+484
+00:35:13,547 --> 00:35:17,760
+as just being the weights of these nodes. So if there are numerical
+
+485
+00:35:18,260 --> 00:35:21,644
+attributes to these nodes you want to take into account, then you
+
+486
+00:35:22,144 --> 00:35:26,357
+do that. So for example, if you have a larger node
+
+487
+00:35:26,857 --> 00:35:30,500
+and a smaller node, you don't necessarily want that smaller node to
+
+488
+00:35:30,660 --> 00:35:34,184
+push that larger node out, but you want that larger node to push that smaller
+
+489
+00:35:34,684 --> 00:35:38,640
+node out. So you can kind of mimic these behaviors
+
+490
+00:35:38,950 --> 00:35:42,307
+through these charges. Once you have
+
+491
+00:35:42,807 --> 00:35:46,000
+computed this force between 2 nodes,
+
+492
+00:35:46,550 --> 00:35:50,240
+then you just move U and V, these 2 nodes
+
+493
+00:35:50,740 --> 00:35:54,840
+apart from each other by a distance that
+
+494
+00:35:55,340 --> 00:35:57,760
+is proportional to that force that you computed.
+
+495
+00:36:00,110 --> 00:36:02,100
+And you do this for all pairs of nodes.
+
+496
+00:36:03,220 --> 00:36:06,843
+Now, after you have kind of expanded the layout
+
+497
+00:36:07,343 --> 00:36:11,110
+and pushed everything outwards, the next step is
+
+498
+00:36:11,390 --> 00:36:14,140
+that for only the edges,
+
+499
+00:36:14,590 --> 00:36:17,070
+not all pairs of nodes, but only the edges,
+
+500
+00:36:17,460 --> 00:36:21,150
+you now compute an attractive force. Why? Because we want
+
+501
+00:36:21,200 --> 00:36:25,150
+nodes that are connected to each other also to end up close to each other.
+
+502
+00:36:25,540 --> 00:36:28,970
+We don't want 2 nodes that are connected to to each other,
+
+503
+00:36:29,280 --> 00:36:32,768
+kind of on opposite ends of the drawing. That would only create a
+
+504
+00:36:32,790 --> 00:36:37,159
+very long edge, and that very long edge would cross
+
+505
+00:36:37,659 --> 00:36:40,808
+a lot of other edges. But if it's close together, we get a short
+
+506
+00:36:41,308 --> 00:36:44,241
+edge. We get this kind of neighborhood.
+
+507
+00:36:44,741 --> 00:36:47,606
+So nodes that are connected to each other kind of end up in the same
+
+508
+00:36:48,106 --> 00:36:51,510
+region. And these short edges, of course, have less of a likelihood
+
+509
+00:36:52,010 --> 00:36:55,733
+of crossing other edges. So in order to do this,
+
+510
+00:36:55,750 --> 00:36:59,160
+we compute the attracting force between these 2 nodes.
+
+511
+00:37:00,070 --> 00:37:03,888
+And here we use Hooke's law that looks a little different. We have
+
+512
+00:37:04,388 --> 00:37:07,010
+a spring constant that again gives us a bit of the,
+
+513
+00:37:10,390 --> 00:37:14,040
+like, allows us to kind of steer how much we want
+
+514
+00:37:14,070 --> 00:37:17,230
+to attract these nodes to each other.
+
+515
+00:37:18,000 --> 00:37:21,870
+And then there is this factor x, and that is the
+
+516
+00:37:21,910 --> 00:37:26,150
+difference between the distance u and v between these nodes
+
+517
+00:37:26,240 --> 00:37:29,880
+and the length of the spring. So if the spring has a certain
+
+518
+00:37:30,370 --> 00:37:33,784
+base length of, I don't know what, 10 pixels or
+
+519
+00:37:34,284 --> 00:37:38,290
+something like this, then you would subtract
+
+520
+00:37:38,380 --> 00:37:42,070
+them from the distance u and v. And then once you have computed that force,
+
+521
+00:37:42,540 --> 00:37:46,200
+you move these 2 nodes u and v closer
+
+522
+00:37:46,700 --> 00:37:50,344
+to each other again by a distance that is
+
+523
+00:37:50,844 --> 00:37:52,480
+proportional to this force.
+
+524
+00:37:55,420 --> 00:37:56,850
+Any questions about this?
+
+525
+00:37:58,660 --> 00:38:02,270
+It's important for the exam that you understand this. Yes, please.
+
+526
+00:38:25,930 --> 00:38:29,143
+Both nodes are usually— it depends a bit how you
+
+527
+00:38:29,643 --> 00:38:33,749
+want to do this. You can basically either just move both nodes, move apart
+
+528
+00:38:34,249 --> 00:38:37,703
+at the same, or you again take into account these charges to say,
+
+529
+00:38:38,203 --> 00:38:41,750
+okay, it's usually if there is a big node and a smaller node, you want
+
+530
+00:38:41,980 --> 00:38:45,321
+the smaller node to be moved further than the bigger node,
+
+531
+00:38:45,821 --> 00:38:50,140
+and you kind of split this distance kind of proportionally between these
+
+532
+00:38:50,640 --> 00:38:54,910
+2, or inverse proportionally, right? So that the smaller node is repelled
+
+533
+00:38:55,410 --> 00:38:58,984
+more from the larger node than the larger node is repelled from the
+
+534
+00:38:59,484 --> 00:39:03,430
+smaller node. Yeah, but these are then— this is then fine-tuning
+
+535
+00:39:04,090 --> 00:39:07,396
+of how exactly you fiddle around with these
+
+536
+00:39:07,896 --> 00:39:11,450
+movements. Yeah, but But the principle is exactly as you describe, yes.
+
+537
+00:39:25,150 --> 00:39:28,660
+Yeah. Yes. It does,
+
+538
+00:39:29,210 --> 00:39:32,851
+which is why this is often done in a randomized fashion
+
+539
+00:39:33,351 --> 00:39:36,551
+so that you are not doing it in the same order every time, but you
+
+540
+00:39:37,051 --> 00:39:40,651
+are going through these pairs of nodes in a random fashion so that
+
+541
+00:39:41,151 --> 00:39:44,749
+sometimes a pair of nodes is
+
+542
+00:39:45,249 --> 00:39:48,780
+very early in this process and sometimes it's very late so that
+
+543
+00:39:49,280 --> 00:39:52,773
+it kind of evens out over time. Again, this is just— this does not
+
+544
+00:39:53,273 --> 00:39:57,093
+have to be like accurate, right? This is not a physics simulation
+
+545
+00:39:57,593 --> 00:40:00,350
+that needs to hold water or anything. It just needs to look nice in the
+
+546
+00:40:00,490 --> 00:40:03,950
+end. And for that, usually this is
+
+547
+00:40:04,450 --> 00:40:07,480
+good enough. Yeah, good questions.
+
+548
+00:40:09,880 --> 00:40:11,220
+More questions about this?
+
+549
+00:40:17,770 --> 00:40:21,440
+Then I have a question. What's the drawback
+
+550
+00:40:21,940 --> 00:40:22,680
+of this approach?
+
+551
+00:40:29,450 --> 00:40:29,810
+Yeah.
+
+552
+00:40:41,880 --> 00:40:45,010
+It's not so much about the readability. That is, of course,
+
+553
+00:40:46,680 --> 00:40:50,290
+an issue that also appears. But if I have a lot of nodes,
+
+554
+00:40:51,380 --> 00:40:53,090
+what happens? Yeah.
+
+555
+00:41:02,420 --> 00:41:05,550
+Yeah, but you could say, okay, this is expressive, right? I mean, if the
+
+556
+00:41:06,050 --> 00:41:09,887
+graph is very dense, then also the visualization will be very dense, right? So in
+
+557
+00:41:10,387 --> 00:41:13,900
+a sense, it may not look pretty,
+
+558
+00:41:14,450 --> 00:41:18,278
+but okay. But what is the issue if I have a lot of nodes
+
+559
+00:41:18,778 --> 00:41:19,040
+here?
+
+560
+00:41:23,140 --> 00:41:24,820
+Say I have a couple of million nodes.
+
+561
+00:41:29,490 --> 00:41:32,950
+Yeah, exactly.
+
+562
+00:41:33,420 --> 00:41:37,266
+It's the computational complexity that we have to compute
+
+563
+00:41:37,766 --> 00:41:40,857
+here for all node pairs. Yeah,
+
+564
+00:41:41,357 --> 00:41:44,669
+so it takes a lot of
+
+565
+00:41:45,169 --> 00:41:48,316
+time. So let's take a look. This is how it
+
+566
+00:41:48,816 --> 00:41:52,730
+looks. I throw a bunch of nodes on the canvas. And you see
+
+567
+00:41:53,230 --> 00:41:58,170
+how the physics simulation slowly but steadily untangles
+
+568
+00:41:58,590 --> 00:42:02,108
+this mess into, yeah, you could say an
+
+569
+00:42:02,608 --> 00:42:05,945
+untangled mess. It does not really, because at
+
+570
+00:42:06,445 --> 00:42:10,390
+some point I need to stop this, right? I cannot wait until this
+
+571
+00:42:10,404 --> 00:42:13,080
+becomes pretty because that could be ages.
+
+572
+00:42:14,000 --> 00:42:18,194
+So what do we do to fix that? 2 things.
+
+573
+00:42:18,290 --> 00:42:20,530
+The first thing is, yep,
+
+574
+00:42:21,610 --> 00:42:23,740
+let's move on here to the next slide. Come on.
+
+575
+00:42:25,210 --> 00:42:29,316
+So that's the result. We add first and foremost
+
+576
+00:42:29,410 --> 00:42:33,820
+simulated annealing to the mix that helps this
+
+577
+00:42:34,320 --> 00:42:37,800
+simulation to converge earlier.
+
+578
+00:42:38,890 --> 00:42:42,470
+So you see our initial algorithm there
+
+579
+00:42:42,570 --> 00:42:46,820
+in black, and then I've added a few steps, and that's the simulated
+
+580
+00:42:47,320 --> 00:42:50,856
+annealing. Simulated annealing is the process of
+
+581
+00:42:51,356 --> 00:42:54,897
+hot metal that's so hot
+
+582
+00:42:55,397 --> 00:42:58,880
+that it's fluid. And then if it cools off,
+
+583
+00:42:59,210 --> 00:43:02,801
+that's called annealing. Simulated annealing is
+
+584
+00:43:03,301 --> 00:43:06,796
+of course then the simulation of that. Again, something that we stole
+
+585
+00:43:06,850 --> 00:43:10,750
+from the real world without really— we are not dealing with hot
+
+586
+00:43:10,790 --> 00:43:14,450
+metal. This has nothing to do with hot metal at all. It's just a process
+
+587
+00:43:14,720 --> 00:43:17,650
+that kind of works well to model what we want.
+
+588
+00:43:18,450 --> 00:43:22,203
+And how do we do this? Well, we are not only initializing node
+
+589
+00:43:22,300 --> 00:43:25,860
+positions here, but we are also initializing a
+
+590
+00:43:26,190 --> 00:43:29,180
+velocity. That velocity is 1 at the beginning.
+
+591
+00:43:30,390 --> 00:43:33,330
+And then in our iterations, we say,
+
+592
+00:43:33,800 --> 00:43:37,749
+as long as the velocity is larger than 0.0001
+
+593
+00:43:38,249 --> 00:43:41,856
+or some other threshold that we set, do the following. And we do
+
+594
+00:43:42,356 --> 00:43:46,570
+our computation of the repulsive force now only we multiply
+
+595
+00:43:46,800 --> 00:43:49,870
+the resulting force with that velocity.
+
+596
+00:43:52,240 --> 00:43:55,924
+So in the beginning, this velocity is 1, so we
+
+597
+00:43:56,424 --> 00:43:59,954
+get just the force as it was before. And we do
+
+598
+00:44:00,454 --> 00:44:04,434
+the same also for the attracting force here. We multiply
+
+599
+00:44:04,934 --> 00:44:08,550
+it with the velocity. And then before ending that
+
+600
+00:44:08,560 --> 00:44:11,820
+loop, we multiply our velocity with a cooling rate.
+
+601
+00:44:12,050 --> 00:44:15,587
+And say, okay, let's lower that velocity a little by
+
+602
+00:44:16,087 --> 00:44:17,850
+a factor of 0.95.
+
+603
+00:44:19,270 --> 00:44:22,975
+So, the next time this loop runs, this velocity will be slightly
+
+604
+00:44:23,475 --> 00:44:26,080
+lower and then will be slightly lower next time around, etc.
+
+605
+00:44:28,060 --> 00:44:31,380
+And that forces our algorithm
+
+606
+00:44:31,780 --> 00:44:35,620
+to converge whether it wants or not because it just
+
+607
+00:44:35,750 --> 00:44:39,586
+over time becomes cooler and cooler. And the particles
+
+608
+00:44:40,086 --> 00:44:43,530
+cannot move as much anymore. They can only move in a certain
+
+609
+00:44:44,030 --> 00:44:47,250
+local neighborhood. And that's what you're going to see in the next video. So I
+
+610
+00:44:47,750 --> 00:44:50,994
+again throw the nodes there. You see
+
+611
+00:44:51,494 --> 00:44:54,200
+in the beginning, the nodes still move all over the place, right? They are like
+
+612
+00:44:54,260 --> 00:44:58,086
+jumping all over. And then you see in the end now, they are only locally
+
+613
+00:44:58,586 --> 00:45:01,930
+kind of trying to optimize, finding locally an optimal
+
+614
+00:45:02,320 --> 00:45:05,850
+position with respect to their neighbors
+
+615
+00:45:06,080 --> 00:45:09,357
+because they cannot move as much anymore. They cannot jump to the other side
+
+616
+00:45:09,857 --> 00:45:13,840
+of the of the drawing anymore. So that
+
+617
+00:45:14,210 --> 00:45:17,918
+generates already a layout that is much better spread
+
+618
+00:45:18,418 --> 00:45:20,080
+apart than what we had before.
+
+619
+00:45:27,609 --> 00:45:29,590
+So that's the simulated annealing.
+
+620
+00:45:30,530 --> 00:45:33,759
+Now, if it's the case, as I mentioned
+
+621
+00:45:34,259 --> 00:45:38,340
+in the beginning, that we have a graph that is pre-clustered.
+
+622
+00:45:39,400 --> 00:45:43,420
+So we have somehow clusters computed in this graph
+
+623
+00:45:43,910 --> 00:45:47,590
+over these nodes. Then of course we want these clusters to be
+
+624
+00:45:47,600 --> 00:45:51,029
+close to each other, whether they are connected or
+
+625
+00:45:51,529 --> 00:45:55,201
+not. Yeah, so the topology is of course one aspect, but also we want
+
+626
+00:45:55,240 --> 00:45:58,506
+these clusters to be observed somehow. What can
+
+627
+00:45:59,006 --> 00:46:02,393
+we do? Well, we can just add more forces. We can add
+
+628
+00:46:02,893 --> 00:46:06,020
+as many forces to this visual— to this simulation as we like.
+
+629
+00:46:06,700 --> 00:46:10,460
+And here we add an additional attracting force that
+
+630
+00:46:10,860 --> 00:46:13,880
+moves clusters, nodes of
+
+631
+00:46:13,940 --> 00:46:17,710
+the same cluster together. What do we do for
+
+632
+00:46:18,210 --> 00:46:22,462
+all clusters? So we cycle through the clusters and then we cycle through
+
+633
+00:46:22,962 --> 00:46:26,830
+all pairs of nodes. And unless these nodes are
+
+634
+00:46:26,930 --> 00:46:30,470
+the same, we compute an additional attracting force
+
+635
+00:46:30,970 --> 00:46:34,580
+between nodes of the same cluster. And move them even
+
+636
+00:46:35,080 --> 00:46:38,809
+closer by this additional attracting force. So it's not
+
+637
+00:46:39,309 --> 00:46:43,660
+just, we don't just move them closer to each other if they
+
+638
+00:46:44,160 --> 00:46:47,666
+have an edge between, but also we move them closer to each other
+
+639
+00:46:48,166 --> 00:46:49,900
+if they belong to the same cluster.
+
+640
+00:46:52,970 --> 00:46:55,220
+Well, the result is still a little underwhelming.
+
+641
+00:46:56,520 --> 00:47:00,356
+If you kind of squint your eye, you could say, yeah, okay,
+
+642
+00:47:00,856 --> 00:47:04,150
+I can kind of see that Maybe here there is a lot of yellow and
+
+643
+00:47:04,220 --> 00:47:08,270
+green, which is kind of— but otherwise this has not really done the trick
+
+644
+00:47:08,370 --> 00:47:12,049
+yet. And that very often happens
+
+645
+00:47:12,549 --> 00:47:16,296
+in these kind of simulations. And the solution
+
+646
+00:47:16,796 --> 00:47:20,616
+is usually you add yet another force. So we
+
+647
+00:47:21,116 --> 00:47:24,701
+are not just pulling those nodes together that belong
+
+648
+00:47:25,201 --> 00:47:28,840
+to the same cluster, but now we are also pushing apart the nodes that
+
+649
+00:47:29,340 --> 00:47:33,404
+do not belong to the same cluster. So when we look at
+
+650
+00:47:33,904 --> 00:47:37,894
+computing this repulsive forces, we compute the repulsive force as
+
+651
+00:47:38,394 --> 00:47:41,887
+usual, and then we check, do these 2 nodes for which we
+
+652
+00:47:42,387 --> 00:47:45,723
+just have computed the repulsive force, do they belong to the
+
+653
+00:47:46,223 --> 00:47:49,020
+same cluster? If so,
+
+654
+00:47:50,030 --> 00:47:51,830
+we just move them apart as usual.
+
+655
+00:47:53,030 --> 00:47:56,293
+If not, they belong to different clusters, we move them
+
+656
+00:47:56,793 --> 00:48:00,350
+apart by 10 times that
+
+657
+00:48:00,363 --> 00:48:03,770
+distance. So they are being pushed much further apart
+
+658
+00:48:03,786 --> 00:48:06,010
+than if they belong to the same cluster.
+
+659
+00:48:07,470 --> 00:48:11,720
+And if you do that, then you already end up with a visualization
+
+660
+00:48:12,270 --> 00:48:16,240
+that is, that is very much better
+
+661
+00:48:16,740 --> 00:48:19,740
+in the sense of keeping the clusters together. Yeah.
+
+662
+00:48:21,640 --> 00:48:25,860
+So you can use this force-based layout
+
+663
+00:48:25,880 --> 00:48:29,221
+as a tool. You just have to I guess,
+
+664
+00:48:29,721 --> 00:48:33,520
+formulate what you want. What do you want to be close to each
+
+665
+00:48:34,020 --> 00:48:38,290
+other and what don't you want to be close to each other as additional forces
+
+666
+00:48:38,680 --> 00:48:42,230
+into this physics-based framework,
+
+667
+00:48:42,730 --> 00:48:46,370
+so to speak. Now let's come
+
+668
+00:48:46,870 --> 00:48:51,877
+back to the issue that we still have this quadratic complexity
+
+669
+00:48:52,377 --> 00:48:56,420
+there. We have for the repulsive force, we need to compute between
+
+670
+00:48:56,920 --> 00:49:00,370
+all pairs of nodes, the forces to push them apart.
+
+671
+00:49:01,290 --> 00:49:04,744
+How do we get around this? Well, I already
+
+672
+00:49:05,244 --> 00:49:08,070
+told you it does not have to be accurate. It's good enough if it looks
+
+673
+00:49:08,570 --> 00:49:11,890
+nice. And one way to do that is the so-called
+
+674
+00:49:11,960 --> 00:49:17,607
+Barnes-Hut optimization. And what Barnes-Hut does is when
+
+675
+00:49:18,107 --> 00:49:22,350
+we have our nodes in here, we construct
+
+676
+00:49:23,780 --> 00:49:27,110
+a quadtree as a spatial index
+
+677
+00:49:27,610 --> 00:49:31,990
+over these nodes. And the further away
+
+678
+00:49:32,340 --> 00:49:36,022
+nodes are from each other, the higher up in that quadtree
+
+679
+00:49:36,522 --> 00:49:39,560
+we go. So for example, instead of— if we have these 2 nodes,
+
+680
+00:49:39,590 --> 00:49:43,316
+5 and 6, we do not compare them individually
+
+681
+00:49:43,390 --> 00:49:47,370
+to node 1, to node 2, 3, and 4, and compute the individual
+
+682
+00:49:48,570 --> 00:49:51,884
+repulsive forces to them, but we say, well, you know, they are so
+
+683
+00:49:52,384 --> 00:49:55,780
+far apart, it doesn't really matter that much anyway. We will
+
+684
+00:49:56,280 --> 00:50:00,163
+just kind of aggregate all the nodes in this region into
+
+685
+00:50:00,663 --> 00:50:04,630
+one bigger node, make this computation once
+
+686
+00:50:04,650 --> 00:50:07,910
+to this one bigger node, and multiply the repulsive force
+
+687
+00:50:07,940 --> 00:50:11,560
+by 4 because that's how many nodes we have aggregated
+
+688
+00:50:11,580 --> 00:50:14,870
+in here, and then just move these apart from each other by this factor of
+
+689
+00:50:14,950 --> 00:50:18,573
+4. So that we do not have to do it like individually for all these
+
+690
+00:50:19,073 --> 00:50:22,706
+tiny nodes, but we can— the further apart it is, the more
+
+691
+00:50:23,206 --> 00:50:26,856
+we aggregate and say, okay, you know, it's good enough. It's at the other end
+
+692
+00:50:27,356 --> 00:50:30,851
+of the drawing, right? There is not much force anyway because they
+
+693
+00:50:31,351 --> 00:50:34,706
+are already so much apart from each other. So we might as
+
+694
+00:50:34,730 --> 00:50:38,020
+well just glob them together. That's the
+
+695
+00:50:38,520 --> 00:50:42,593
+Barnes-Hut optimization that really brings a lot of speedup
+
+696
+00:50:43,093 --> 00:50:46,590
+into this into this computation.
+
+697
+00:50:49,830 --> 00:50:53,390
+As I mentioned before, whenever you have something that you want
+
+698
+00:50:53,430 --> 00:50:56,590
+to keep together,
+
+699
+00:50:57,930 --> 00:51:02,300
+then you formulate that as an additional force.
+
+700
+00:51:02,870 --> 00:51:06,420
+So for example, if you have networks
+
+701
+00:51:06,480 --> 00:51:08,170
+that change over time,
+
+702
+00:51:09,730 --> 00:51:13,303
+You get, yeah, you have maybe a network here at
+
+703
+00:51:13,803 --> 00:51:17,690
+time point 1 and another network at time point 2 and another network
+
+704
+00:51:17,730 --> 00:51:20,730
+at time point 3 and another network at time point 4.
+
+705
+00:51:22,000 --> 00:51:25,040
+In order to visualize those maybe as an animation,
+
+706
+00:51:25,840 --> 00:51:30,560
+you don't want to lay out each network
+
+707
+00:51:30,580 --> 00:51:34,051
+at each time point individually because then the nodes end up
+
+708
+00:51:34,551 --> 00:51:37,508
+all over the place. At one time point it's here, next time point it's there,
+
+709
+00:51:38,008 --> 00:51:40,966
+then it jumps over here, etc. But you want them, if it's once laid out
+
+710
+00:51:41,466 --> 00:51:44,540
+in this area, you want it to kind of stick around that area so that
+
+711
+00:51:44,900 --> 00:51:48,070
+the user does not have to kind of follow all these jumping nodes,
+
+712
+00:51:48,410 --> 00:51:51,841
+but that it's reasonably stable and you can then see
+
+713
+00:51:52,341 --> 00:51:56,317
+only the changes from one network time point to
+
+714
+00:51:56,817 --> 00:52:00,742
+the next time point. They will then kind of jump around. How do
+
+715
+00:52:01,242 --> 00:52:05,230
+you do that? Well, again, you add additional forces.
+
+716
+00:52:05,380 --> 00:52:08,953
+Yeah, so you see here that we have our networks. And then
+
+717
+00:52:09,453 --> 00:52:12,957
+in between the time points, whenever a node persists from
+
+718
+00:52:13,457 --> 00:52:17,320
+one time point to the next, we also have an additional
+
+719
+00:52:17,810 --> 00:52:21,064
+kind of force between them. We add these
+
+720
+00:52:21,564 --> 00:52:25,044
+inter-timeslice edges that pull these nodes together.
+
+721
+00:52:25,544 --> 00:52:28,900
+So this node in the next time point will not be laid out over
+
+722
+00:52:29,400 --> 00:52:32,750
+here because it's still pulled to the position of this node here.
+
+723
+00:52:34,960 --> 00:52:38,597
+So that's what you have here, that nodes that
+
+724
+00:52:39,097 --> 00:52:42,420
+existed before have an added attracting force to the
+
+725
+00:52:42,440 --> 00:52:45,940
+previous position. Yeah, so whenever you lay out the next time step,
+
+726
+00:52:46,480 --> 00:52:50,013
+you also have this additional force that you put
+
+727
+00:52:50,513 --> 00:52:54,840
+in. You can also do something what is called pinning,
+
+728
+00:52:55,740 --> 00:53:00,040
+where we say, okay, the node can only move
+
+729
+00:53:00,540 --> 00:53:04,750
+so much. And the longer a node has
+
+730
+00:53:04,950 --> 00:53:06,940
+stayed in a particular position,
+
+731
+00:53:08,840 --> 00:53:12,696
+the less it can move. So over time, it kind of anchors in
+
+732
+00:53:13,196 --> 00:53:16,440
+its point, in its space. If it's only been there for one time point or
+
+733
+00:53:16,940 --> 00:53:20,424
+2, it's still pretty flexible. It can move about a little bit, right? But if
+
+734
+00:53:20,924 --> 00:53:24,164
+it's been there for 10 or 12 or 20 time points, then it's more or
+
+735
+00:53:24,664 --> 00:53:27,690
+less fixed It might be able to move 2, 3 pixels in either direction,
+
+736
+00:53:27,730 --> 00:53:31,050
+but otherwise it cannot do much, right? So that over time,
+
+737
+00:53:31,580 --> 00:53:34,884
+node positions stabilize if the
+
+738
+00:53:35,384 --> 00:53:38,470
+node sticks around for longer. So again,
+
+739
+00:53:38,480 --> 00:53:42,380
+you can use this velocity and added forces to
+
+740
+00:53:42,880 --> 00:53:47,191
+do your bidding and encode what you want to have when
+
+741
+00:53:47,691 --> 00:53:48,690
+you have cases like this.
+
+742
+00:53:51,940 --> 00:53:55,293
+Finally, nodes can
+
+743
+00:53:55,793 --> 00:53:59,060
+have attributes, sometimes also multiple attributes.
+
+744
+00:53:59,940 --> 00:54:04,024
+Here is an example. Don't mind
+
+745
+00:54:04,524 --> 00:54:08,083
+the really ugly graph layout in the background.
+
+746
+00:54:08,583 --> 00:54:11,350
+So this is not about the graph layout, which is really bad.
+
+747
+00:54:11,620 --> 00:54:15,150
+But you can see here what they have done is they have in each
+
+748
+00:54:15,650 --> 00:54:17,720
+node they have embedded a little glyph.
+
+749
+00:54:19,630 --> 00:54:24,120
+So you, in this case, they show, I think, 4 different attributes
+
+750
+00:54:24,710 --> 00:54:28,373
+for each node. And you can then look at these glyphs
+
+751
+00:54:28,873 --> 00:54:32,765
+and you can immediately see that this one and this one and this
+
+752
+00:54:33,265 --> 00:54:36,430
+one, they all have the same shape. They kind of jump out as being similar
+
+753
+00:54:37,110 --> 00:54:40,520
+attribute-wise to each other.
+
+754
+00:54:40,720 --> 00:54:44,122
+So that really helps if you have Well,
+
+755
+00:54:44,622 --> 00:54:48,720
+maybe not too many attributes. I wouldn't push it to a dozen, but maybe for
+
+756
+00:54:48,770 --> 00:54:51,520
+3 or 4, these kind of glyphs still work quite nicely.
+
+757
+00:54:54,360 --> 00:54:58,140
+Good. Questions about force-directed layouts,
+
+758
+00:54:59,230 --> 00:55:02,270
+node-link layouts? This is just one technique,
+
+759
+00:55:02,360 --> 00:55:06,580
+but it's, I think, the most versatile and most understandable.
+
+760
+00:55:06,730 --> 00:55:09,210
+The others tend to get a little more mathematical.
+
+761
+00:55:10,140 --> 00:55:14,121
+And I don't want to bother you with those. But this
+
+762
+00:55:14,150 --> 00:55:17,540
+one is quite intuitive if you think about it in terms of these
+
+763
+00:55:17,664 --> 00:55:20,890
+forces. Good.
+
+764
+00:55:21,100 --> 00:55:25,570
+Then let's take a break until 10:25,
+
+765
+00:55:25,900 --> 00:55:28,870
+and then we'll talk about matrix representations.
+
+766
+00:55:29,460 --> 00:55:33,310
+10:25, back here. Good. All right.
+
+767
+00:55:34,300 --> 00:55:35,860
+Then let's get started again.
+
+768
+00:55:39,690 --> 00:55:43,358
+So we've talked about node-link representations. These are probably the
+
+769
+00:55:43,858 --> 00:55:47,595
+most well-known visualizations of networks.
+
+770
+00:55:48,095 --> 00:55:51,839
+Now we have nodes and kind of edges in between. There are
+
+771
+00:55:52,339 --> 00:55:56,028
+also matrix representations. I guess for computer
+
+772
+00:55:56,528 --> 00:56:00,138
+scientists, this is not a big surprise that of course
+
+773
+00:56:00,160 --> 00:56:04,602
+each graph can be represented as an adjacency
+
+774
+00:56:05,102 --> 00:56:07,830
+matrix, meaning that whenever I have a node,
+
+775
+00:56:08,260 --> 00:56:11,713
+I can
+
+776
+00:56:12,213 --> 00:56:15,300
+show its incoming and outgoing edges in a matrix.
+
+777
+00:56:15,560 --> 00:56:20,890
+So for example, you can see here in
+
+778
+00:56:21,390 --> 00:56:24,690
+this matrix here that B has—
+
+779
+00:56:25,000 --> 00:56:28,090
+this is from, so the rows are from, the columns are to.
+
+780
+00:56:28,530 --> 00:56:31,480
+So there are edges going from B to A,
+
+781
+00:56:31,840 --> 00:56:35,810
+C, and D. So I have here B, edge to
+
+782
+00:56:36,310 --> 00:56:38,610
+A, edge to C, and edge to D.
+
+783
+00:56:41,280 --> 00:56:44,896
+So this is how it's kind of shown in
+
+784
+00:56:45,396 --> 00:56:47,880
+these matrices. You can also see that on the main diagonal,
+
+785
+00:56:48,880 --> 00:56:50,810
+you would have these,
+
+786
+00:56:52,800 --> 00:56:56,670
+what they're called, these self-edges. So if A was
+
+787
+00:56:57,170 --> 00:57:00,800
+connected to itself somehow, you could encode that on the main diagonal,
+
+788
+00:57:00,920 --> 00:57:04,570
+but that's not happening here. Now,
+
+789
+00:57:05,160 --> 00:57:08,877
+this is another way to represent graphs. Why would you use this? Well,
+
+790
+00:57:09,377 --> 00:57:13,640
+there are a couple of, I guess, reasons why you might want to use these
+
+791
+00:57:13,840 --> 00:57:17,380
+matrices, even though they may not be as common
+
+792
+00:57:17,640 --> 00:57:21,910
+as the node-link diagrams. One is that
+
+793
+00:57:22,130 --> 00:57:26,030
+they serve as very compact representations
+
+794
+00:57:26,090 --> 00:57:28,210
+if you have dense graphs.
+
+795
+00:57:29,700 --> 00:57:34,470
+Or as it's shown in this particular example here, dense subgraphs.
+
+796
+00:57:34,620 --> 00:57:39,222
+So here they use a node-link layout overall,
+
+797
+00:57:39,722 --> 00:57:43,303
+and then for denser subgraphs, basically graphs where you have a
+
+798
+00:57:43,803 --> 00:57:47,840
+lot of edges present, they instead embed matrices there.
+
+799
+00:57:49,250 --> 00:57:52,620
+And the matrix is a nice representation for
+
+800
+00:57:52,690 --> 00:57:57,630
+dense subgraphs because imagine you have a cluster where
+
+801
+00:57:58,080 --> 00:58:01,730
+you have, I don't know, 20, 40, 50 nodes.
+
+802
+00:58:02,360 --> 00:58:07,067
+Each node is connected to each other node. So exactly what
+
+803
+00:58:07,567 --> 00:58:11,460
+Allison was referring to before, we have this hairball of
+
+804
+00:58:11,960 --> 00:58:16,210
+just edges, edges, edges, edges, edges. Yeah, it's basically indecipherable.
+
+805
+00:58:17,210 --> 00:58:21,350
+Except it's not a full
+
+806
+00:58:21,880 --> 00:58:24,670
+clique, meaning there are maybe 2 edges missing.
+
+807
+00:58:26,000 --> 00:58:29,510
+So we have all the edges for all pairwise connections
+
+808
+00:58:29,729 --> 00:58:33,710
+except for 2. Try finding these 2
+
+809
+00:58:34,180 --> 00:58:38,020
+in the hairball. Try identifying which 2 nodes are
+
+810
+00:58:38,400 --> 00:58:40,870
+not connected to each other.
+
+811
+00:58:43,500 --> 00:58:46,710
+In the matrix, you immediately see, okay,
+
+812
+00:58:46,969 --> 00:58:51,510
+it's fully covered except this cell and that cell is still empty.
+
+813
+00:58:52,280 --> 00:58:55,680
+Yeah, so you can see at one glance, oh, look at that.
+
+814
+00:58:56,020 --> 00:58:59,640
+Yeah, this is a very dense graph except for
+
+815
+00:58:59,690 --> 00:59:03,445
+these 2 edges that are missing to make it a full clique. Yeah,
+
+816
+00:59:03,945 --> 00:59:07,431
+so it allows you to make observations that the node-link
+
+817
+00:59:07,931 --> 00:59:12,300
+visualization does not. Another reason why
+
+818
+00:59:12,800 --> 00:59:16,204
+you may want to use a matrix visualization
+
+819
+00:59:16,704 --> 00:59:19,950
+is for what I call edge-centric displays.
+
+820
+00:59:20,570 --> 00:59:25,150
+So node-link layouts are
+
+821
+00:59:25,530 --> 00:59:28,664
+node-centric. So we have the node and
+
+822
+00:59:28,710 --> 00:59:32,240
+the node has a certain area and in that area we saw
+
+823
+00:59:32,740 --> 00:59:36,033
+I can embed a glyph and do all kinds of crazy things. And then I
+
+824
+00:59:36,533 --> 00:59:39,972
+have kind of lines in between. What can I do with lines? Not much.
+
+825
+00:59:40,472 --> 00:59:43,266
+I can maybe give them a color. I can make them a little wider or
+
+826
+00:59:43,766 --> 00:59:46,840
+a little thinner, but that's about it what I can do for lines. But if
+
+827
+00:59:46,860 --> 00:59:50,320
+I want to actually analyze these lines, if the lines
+
+828
+00:59:50,820 --> 00:59:53,791
+are the most important aspects, I don't care so much about the nodes, but the
+
+829
+00:59:54,291 --> 00:59:58,132
+lines is what I'm interested in. Then you need
+
+830
+00:59:58,632 --> 01:00:02,030
+a display that gives these lines a little
+
+831
+01:00:02,530 --> 01:00:06,390
+more drawing space than just a line. And that's exactly what the
+
+832
+01:00:07,090 --> 01:00:10,610
+matrix does. So the edges, the relations
+
+833
+01:00:11,110 --> 01:00:14,332
+are no longer one-dimensional lines
+
+834
+01:00:14,832 --> 01:00:18,590
+that you can adjust only a tiny bit, but they become little drawing spaces
+
+835
+01:00:19,090 --> 01:00:22,254
+in themselves, little two-dimensional areas in which you can,
+
+836
+01:00:22,754 --> 01:00:26,060
+as you can see here, embed glyphs, for example. You can't
+
+837
+01:00:26,100 --> 01:00:30,120
+do that in the node-link diagram. And these glyphs can
+
+838
+01:00:30,400 --> 01:00:34,150
+then show, for example, again, connection strength over
+
+839
+01:00:34,170 --> 01:00:37,872
+time. So you can then see here, okay, the connection
+
+840
+01:00:38,372 --> 01:00:41,910
+started out strong and then it petered off. And then I have for this
+
+841
+01:00:42,410 --> 01:00:46,083
+edge here, it started out weak and then it grew
+
+842
+01:00:46,583 --> 01:00:50,030
+and grew until it became higher, et cetera. So you can kind of see,
+
+843
+01:00:50,660 --> 01:00:54,370
+for example, here a development over different time steps of
+
+844
+01:00:55,040 --> 01:00:58,357
+a certain attribute of that edge, or you can embed whatever
+
+845
+01:00:58,857 --> 01:01:02,954
+else you like. So this is what I call an edge-centric display.
+
+846
+01:01:03,454 --> 01:01:06,886
+The nodes are just squished into these labels here. There's not really much
+
+847
+01:01:07,386 --> 01:01:10,840
+you can do with the nodes here, right? But the edges take the
+
+848
+01:01:11,340 --> 01:01:14,837
+center stage of this visualization. They take up most of the drawing
+
+849
+01:01:15,337 --> 01:01:18,682
+space instead of the nodes. So these are 2
+
+850
+01:01:19,182 --> 01:01:22,840
+good reasons to consider a matrix display.
+
+851
+01:01:24,350 --> 01:01:28,510
+Now, with matrix visualizations, you need to
+
+852
+01:01:29,260 --> 01:01:32,659
+learn how to use them or to read them in the
+
+853
+01:01:33,159 --> 01:01:36,010
+same way as we also did for parallel coordinates.
+
+854
+01:01:37,060 --> 01:01:40,379
+So if you have a star pattern in the
+
+855
+01:01:40,879 --> 01:01:44,138
+node-link display, this would appear as like a
+
+856
+01:01:44,638 --> 01:01:48,360
+solid column in this case here, depending on how
+
+857
+01:01:48,860 --> 01:01:52,700
+you encode to and from. So it could be a column
+
+858
+01:01:53,200 --> 01:01:55,690
+or it could also be a solid row.
+
+859
+01:01:55,910 --> 01:01:59,630
+And that shows that this node X is connected
+
+860
+01:01:59,640 --> 01:02:00,970
+to all these other nodes.
+
+861
+01:02:03,950 --> 01:02:07,540
+And you can see down here, this is a
+
+862
+01:02:07,850 --> 01:02:11,070
+bipartite graph. So we have 2 nodes,
+
+863
+01:02:11,110 --> 01:02:14,697
+A and B, connected to 3 other nodes,
+
+864
+01:02:15,197 --> 01:02:19,217
+C, D, and E. C, D, and E among themselves have
+
+865
+01:02:19,717 --> 01:02:23,140
+no connections. A and B among themselves have no connections.
+
+866
+01:02:23,370 --> 01:02:27,142
+But these— this subset of nodes and this subset of nodes are
+
+867
+01:02:27,642 --> 01:02:30,820
+fully connected among each other. And this shows then up as this block
+
+868
+01:02:31,250 --> 01:02:33,550
+in the adjacency matrix.
+
+869
+01:02:36,710 --> 01:02:39,590
+All right, so what can we do with adjacency matrices?
+
+870
+01:02:40,360 --> 01:02:44,661
+One thing that you will see is, and that comes
+
+871
+01:02:44,700 --> 01:02:48,128
+to the scalability. So of course you have
+
+872
+01:02:48,628 --> 01:02:52,370
+maybe not just a few dozen nodes, but you might have
+
+873
+01:02:52,880 --> 01:02:56,500
+a few thousand nodes or a few hundred
+
+874
+01:02:56,560 --> 01:02:59,838
+thousand nodes. What do you do then? You cannot
+
+875
+01:03:00,338 --> 01:03:03,363
+show a matrix that large. What is
+
+876
+01:03:03,863 --> 01:03:07,080
+usually done is that you do some kind of
+
+877
+01:03:07,580 --> 01:03:11,542
+an aggregation. So you find a way to aggregate over
+
+878
+01:03:12,042 --> 01:03:15,327
+these nodes. You could again do a hierarchical clustering
+
+879
+01:03:15,827 --> 01:03:19,060
+if you wanted, or you have some other form of aggregating these
+
+880
+01:03:19,070 --> 01:03:21,700
+nodes by their semantics to say, okay,
+
+881
+01:03:21,977 --> 01:03:25,432
+I'm no longer looking at these nodes individually,
+
+882
+01:03:25,932 --> 01:03:29,023
+but I consider them as being one cluster. And I just say,
+
+883
+01:03:29,523 --> 01:03:33,037
+okay, within this cluster, so I have within cluster
+
+884
+01:03:33,537 --> 01:03:37,390
+connections from this cluster i to this cluster i,
+
+885
+01:03:37,970 --> 01:03:40,520
+I have actually 5 connections.
+
+886
+01:03:41,470 --> 01:03:44,710
+From i to j, I have only 1 connection and so forth.
+
+887
+01:03:45,080 --> 01:03:49,280
+And then you color code them accordingly.
+
+888
+01:03:51,980 --> 01:03:57,160
+And then there's the question, of course, you see here that we have different
+
+889
+01:03:57,810 --> 01:04:01,260
+grays for the same value.
+
+890
+01:04:02,250 --> 01:04:05,420
+So how do you color code them? You can of course color code
+
+891
+01:04:05,450 --> 01:04:09,320
+them either by the absolute value or as it's done here
+
+892
+01:04:09,660 --> 01:04:12,810
+by the percentage of covered cells.
+
+893
+01:04:13,530 --> 01:04:16,734
+So here it is 1 out of 9 cells is
+
+894
+01:04:17,234 --> 01:04:20,890
+being covered and here we have 1 out of 6 cells being
+
+895
+01:04:21,020 --> 01:04:24,650
+covered. So you can have also relative
+
+896
+01:04:25,280 --> 01:04:27,350
+encoding there in the colors.
+
+897
+01:04:29,520 --> 01:04:31,150
+And now comes the big trick.
+
+898
+01:04:33,780 --> 01:04:36,460
+Often these absolute numbers are worthless.
+
+899
+01:04:37,280 --> 01:04:41,677
+They just show you what you would have kind
+
+900
+01:04:42,177 --> 01:04:45,630
+of expected to find in the data anyway. Oh, there is a lot of connections.
+
+901
+01:04:45,650 --> 01:04:48,993
+Yeah, who knew? Of course there's a lot of connections because I
+
+902
+01:04:49,493 --> 01:04:52,579
+don't know, there is a lot of flight traffic
+
+903
+01:04:53,079 --> 01:04:59,010
+in the US or whatnot. So yes, of course there is a
+
+904
+01:04:59,510 --> 01:05:03,194
+lot of colored matrix cells there from US airports
+
+905
+01:05:03,694 --> 01:05:07,950
+to US airports. So one
+
+906
+01:05:08,450 --> 01:05:12,500
+trick to get a bit more or to tease out a
+
+907
+01:05:12,520 --> 01:05:16,659
+bit more of I guess the underlying
+
+908
+01:05:17,159 --> 01:05:21,770
+patterns there is instead of showing the absolute number of
+
+909
+01:05:22,260 --> 01:05:25,930
+connections, you show
+
+910
+01:05:26,250 --> 01:05:30,110
+the deviation from the expected number
+
+911
+01:05:30,610 --> 01:05:33,810
+of connections. What does that mean?
+
+912
+01:05:34,170 --> 01:05:37,620
+Well, we, for a row,
+
+913
+01:05:38,330 --> 01:05:41,020
+let me sketch this. So if we have a matrix here,
+
+914
+01:05:47,160 --> 01:05:50,970
+2, 3, 4. So we have a matrix like this,
+
+915
+01:05:51,440 --> 01:05:55,010
+and then we want for this, for this cell
+
+916
+01:05:55,510 --> 01:05:59,510
+here, we want to compute the number
+
+917
+01:06:00,010 --> 01:06:03,670
+of expected connections. How many connections would we
+
+918
+01:06:04,170 --> 01:06:07,850
+expect? And let's say this side here is from and
+
+919
+01:06:07,900 --> 01:06:11,220
+this here is 2. Well,
+
+920
+01:06:12,670 --> 01:06:16,717
+we first compute the probability of
+
+921
+01:06:16,770 --> 01:06:20,857
+any edge originating in— what
+
+922
+01:06:21,357 --> 01:06:27,510
+is this here? Let's say this is X and this here is Y— of
+
+923
+01:06:28,010 --> 01:06:31,870
+any edge originating in this node X.
+
+924
+01:06:33,120 --> 01:06:39,092
+How do we do this? Well, we sum up This
+
+925
+01:06:39,592 --> 01:06:42,240
+whole row.
+
+926
+01:06:44,340 --> 01:06:46,270
+Yeah, so this would be,
+
+927
+01:06:49,400 --> 01:06:53,070
+this is what I call here X out.
+
+928
+01:07:01,680 --> 01:07:05,051
+And we can then compute the probability for an edge
+
+929
+01:07:05,551 --> 01:07:08,120
+originating here by saying, well,
+
+930
+01:07:09,400 --> 01:07:14,760
+P equals
+
+931
+01:07:17,790 --> 01:07:21,380
+x_out over all edges.
+
+932
+01:07:25,620 --> 01:07:28,958
+If all edges originate in X, well, then there would
+
+933
+01:07:29,458 --> 01:07:29,850
+be 100%.
+
+934
+01:07:33,020 --> 01:07:37,270
+So, this gives us this first probability.
+
+935
+01:07:38,060 --> 01:07:41,170
+And then I actually, I brought my colored
+
+936
+01:07:41,760 --> 01:07:45,123
+chalk. Let's use that. So,
+
+937
+01:07:45,623 --> 01:07:50,818
+that would
+
+938
+01:07:51,318 --> 01:07:55,310
+be X out. And then let's look at Y_in.
+
+939
+01:07:55,510 --> 01:07:59,960
+So that's the probability for any edge to land
+
+940
+01:08:02,720 --> 01:08:05,700
+in node Y. How do we do this? Well,
+
+941
+01:08:06,200 --> 01:08:09,770
+same as here. Now we sum up the number of edges
+
+942
+01:08:10,310 --> 01:08:14,100
+that end in Y. So we have,
+
+943
+01:08:15,850 --> 01:08:19,230
+we have that sum here, and that's what we call Y_in.
+
+944
+01:08:20,699 --> 01:08:24,489
+And once we have that y_in, we can also compute,
+
+945
+01:08:26,809 --> 01:08:30,389
+we can also compute the probability
+
+946
+01:08:30,789 --> 01:08:34,389
+for y_in.
+
+947
+01:08:34,859 --> 01:08:38,489
+And that's of course y_in
+
+948
+01:08:38,749 --> 01:08:41,199
+over all of our edges.
+
+949
+01:08:44,689 --> 01:08:46,389
+Now we have 2 probabilities.
+
+950
+01:08:48,290 --> 01:08:52,100
+The probability for an edge originating in X and
+
+951
+01:08:52,600 --> 01:08:56,780
+the probability for an edge terminating in Y.
+
+952
+01:08:58,130 --> 01:09:01,980
+And now we can compute using these
+
+953
+01:09:02,480 --> 01:09:06,142
+2 probabilities, we can compute the combined
+
+954
+01:09:06,642 --> 01:09:10,640
+probability. So what about an edge that
+
+955
+01:09:10,794 --> 01:09:13,780
+starts in X and ends in Y.
+
+956
+01:09:15,460 --> 01:09:21,618
+So we say P equals
+
+957
+01:09:22,118 --> 01:09:26,250
+then the probability
+
+958
+01:09:27,940 --> 01:09:31,921
+of X out times the probability of
+
+959
+01:09:32,421 --> 01:09:32,570
+Y in.
+
+960
+01:09:36,840 --> 01:09:40,120
+And then once you have that probability, you can
+
+961
+01:09:40,440 --> 01:09:45,600
+multiply that P times
+
+962
+01:09:45,870 --> 01:09:50,090
+the number of edges we have overall, and that gives you an
+
+963
+01:09:51,530 --> 01:09:54,510
+edge expected.
+
+964
+01:09:55,020 --> 01:09:58,360
+So it gives you an expectation of how many edges
+
+965
+01:09:59,100 --> 01:10:02,830
+out of all the edges you would expect to end up
+
+966
+01:10:03,330 --> 01:10:06,990
+in this particular cell. Just based on the statistics of
+
+967
+01:10:07,070 --> 01:10:08,880
+this row and this column.
+
+968
+01:10:11,680 --> 01:10:15,105
+And once you have this number, this expected
+
+969
+01:10:15,605 --> 01:10:19,050
+value, then you look at how many were actually observed.
+
+970
+01:10:21,270 --> 01:10:23,150
+Do we observe many more than this?
+
+971
+01:10:24,470 --> 01:10:28,378
+Or do we observe less than we would expect statistically
+
+972
+01:10:28,420 --> 01:10:32,033
+based on this computation? And this is then
+
+973
+01:10:32,533 --> 01:10:36,234
+when the magic happens. So in our
+
+974
+01:10:36,734 --> 01:10:40,330
+particular case, I'm going to show you just a little video
+
+975
+01:10:40,910 --> 01:10:43,891
+in a moment. For example, here for these flight patterns,
+
+976
+01:10:44,391 --> 01:10:48,290
+you will suddenly start seeing language
+
+977
+01:10:48,310 --> 01:10:51,726
+patterns appear. You will see that there are way
+
+978
+01:10:52,226 --> 01:10:56,012
+more flights between Portugal and Brazil than
+
+979
+01:10:56,512 --> 01:11:00,309
+you would expect statistically when you look at
+
+980
+01:11:00,400 --> 01:11:03,480
+their overall flight patterns.
+
+981
+01:11:03,617 --> 01:11:07,113
+Yeah, and that of course makes a lot of sense because
+
+982
+01:11:07,613 --> 01:11:11,900
+they both speak Portuguese. And you can then also find
+
+983
+01:11:12,350 --> 01:11:16,440
+a cluster of Scandinavian countries. There's way more flights
+
+984
+01:11:16,940 --> 01:11:20,488
+among the Scandinavian countries than you would expect from just looking
+
+985
+01:11:20,988 --> 01:11:25,122
+at the at the statistics. So instead
+
+986
+01:11:25,622 --> 01:11:29,290
+of showing the absolute number, which is like, meh,
+
+987
+01:11:29,600 --> 01:11:32,322
+yeah, I mean, yeah, it's a small country, of course it has only a few
+
+988
+01:11:32,360 --> 01:11:35,677
+flights, etc. The moment you start looking actually at these
+
+989
+01:11:35,690 --> 01:11:39,156
+distributions and these probabilities, this is then
+
+990
+01:11:39,656 --> 01:11:42,947
+where the interesting patterns come out. Yeah, so when you
+
+991
+01:11:43,447 --> 01:11:47,101
+deal with edges or with matrices, that is one trick that you could
+
+992
+01:11:47,601 --> 01:11:51,521
+use to make them more useful and actually tease out some
+
+993
+01:11:52,021 --> 01:11:55,690
+of these underlying aspects. So let me show you the
+
+994
+01:11:56,020 --> 01:11:58,950
+video that I have on this.
+
+995
+01:12:00,490 --> 01:12:04,238
+Here we go. You see here we have a mirrored cursor
+
+996
+01:12:04,738 --> 01:12:08,630
+because this is a mirrored matrix. So the value above
+
+997
+01:12:08,700 --> 01:12:12,451
+the main diagonal is also the value below the main
+
+998
+01:12:12,951 --> 01:12:18,620
+diagonal. And here we see the deviation from the expected And
+
+999
+01:12:19,120 --> 01:12:23,196
+now let's move into North America. You see that this matrix,
+
+1000
+01:12:23,696 --> 01:12:27,004
+this clustered matrix, you can then zoom in and go to the next level and
+
+1001
+01:12:27,504 --> 01:12:29,780
+go to the next level if you like to. Yeah.
+
+1002
+01:12:30,170 --> 01:12:34,060
+So let's move into Europe. I believe it's
+
+1003
+01:12:34,070 --> 01:12:35,430
+my next move here.
+
+1004
+01:12:41,250 --> 01:12:44,660
+So red cells are the ones where we have
+
+1005
+01:12:45,160 --> 01:12:48,637
+fewer flights than we would expect. No, it's actually where
+
+1006
+01:12:49,137 --> 01:12:51,794
+we have more flights than we would expect, and blue is where we have fewer
+
+1007
+01:12:52,294 --> 01:12:52,880
+than we would expect.
+
+1008
+01:12:56,250 --> 01:12:59,420
+So, and there I'm looking at the German airports and whatnot.
+
+1009
+01:13:01,890 --> 01:13:05,463
+So you get an idea of how
+
+1010
+01:13:05,963 --> 01:13:09,960
+a decent matrix visualization
+
+1011
+01:13:10,040 --> 01:13:13,850
+works. Yeah, and then it gets into the more experimental features. I spare you those,
+
+1012
+01:13:15,980 --> 01:13:19,520
+because you— of course, a matrix cell does not necessarily have to have the same
+
+1013
+01:13:20,020 --> 01:13:22,490
+size all the time. You can actually, like a cartogram,
+
+1014
+01:13:23,950 --> 01:13:27,680
+map the value onto the size of the cell if you wanted that,
+
+1015
+01:13:27,819 --> 01:13:31,050
+but it becomes a little awkward to read. Good.
+
+1016
+01:13:33,460 --> 01:13:37,536
+So that's an important trick to
+
+1017
+01:13:37,560 --> 01:13:41,943
+put in your toolbox that I don't think many people know who
+
+1018
+01:13:42,443 --> 01:13:46,656
+work with matrices. Another important
+
+1019
+01:13:47,156 --> 01:13:50,960
+aspect of working with matrices is that
+
+1020
+01:13:51,630 --> 01:13:55,660
+you need to mind the ordering of the rows and columns.
+
+1021
+01:13:56,210 --> 01:13:59,010
+That's not something that I did in the example I just showed you. It would
+
+1022
+01:13:59,090 --> 01:14:02,970
+probably be even more informative
+
+1023
+01:14:03,680 --> 01:14:06,804
+if I had known about the Robinson matrix back when
+
+1024
+01:14:07,304 --> 01:14:10,930
+I did this project. So here you
+
+1025
+01:14:11,430 --> 01:14:15,187
+see the same data and you see a random order on the left side
+
+1026
+01:14:15,687 --> 01:14:19,599
+and then you see a deliberate order on the right side that actually
+
+1027
+01:14:20,099 --> 01:14:23,903
+brings out these 3 clusters that you see there along the main diagonal to
+
+1028
+01:14:23,970 --> 01:14:28,540
+form. These 3 clusters are completely invisible on
+
+1029
+01:14:28,850 --> 01:14:31,972
+the left side. And please don't mind the
+
+1030
+01:14:32,472 --> 01:14:35,420
+rainbow color scale. I did not put that there.
+
+1031
+01:14:36,770 --> 01:14:40,540
+So how do we create a matrix that is
+
+1032
+01:14:41,040 --> 01:14:43,670
+as clean and informative as this one? Yeah, Allison.
+
+1033
+01:15:01,740 --> 01:15:03,750
+It's even easier than that.
+
+1034
+01:15:05,230 --> 01:15:09,000
+And the mechanism behind that
+
+1035
+01:15:09,860 --> 01:15:12,390
+is so-called Robinson matrix.
+
+1036
+01:15:14,460 --> 01:15:18,140
+And a Robinson matrix here, it gives the definition here.
+
+1037
+01:15:18,640 --> 01:15:22,203
+A matrix is called Robinson if the elements in its rows
+
+1038
+01:15:22,703 --> 01:15:26,340
+and columns do not increase when moving
+
+1039
+01:15:26,840 --> 01:15:30,120
+away horizontally or vertically from its main diagonal.
+
+1040
+01:15:31,650 --> 01:15:35,040
+So meaning if I take a cell here in the main diagonal,
+
+1041
+01:15:35,380 --> 01:15:38,644
+let's pick this one, and I go vertically in
+
+1042
+01:15:39,144 --> 01:15:42,953
+any direction, in this direction or in this direction, or horizontally in
+
+1043
+01:15:43,453 --> 01:15:47,020
+this direction or in this direction, the values should
+
+1044
+01:15:47,660 --> 01:15:51,050
+stay the same or drop. They should not increase.
+
+1045
+01:15:53,820 --> 01:15:57,821
+Now, that cannot be guaranteed
+
+1046
+01:15:58,321 --> 01:16:02,174
+for all kinds of data. So that's why usually
+
+1047
+01:16:02,674 --> 01:16:05,721
+matrices aren't perfect Robinson matrices, but they are
+
+1048
+01:16:06,221 --> 01:16:11,790
+near Robinson matrices where you try to minimize these
+
+1049
+01:16:12,390 --> 01:16:16,185
+increases. And there are
+
+1050
+01:16:16,685 --> 01:16:20,160
+multiple ways of doing this. Usually this is done as an
+
+1051
+01:16:20,390 --> 01:16:24,684
+optimization problem, and this optimization problem, as any optimization
+
+1052
+01:16:25,184 --> 01:16:29,380
+problem, needs a cost function. We've already seen this last time for the treemap
+
+1053
+01:16:29,590 --> 01:16:32,697
+algorithm, yeah, where the cost function had these different
+
+1054
+01:16:33,197 --> 01:16:36,522
+terms. The cost function in this case
+
+1055
+01:16:37,022 --> 01:16:40,595
+is any of these 3, and I don't want you to learn any
+
+1056
+01:16:41,095 --> 01:16:44,007
+of these. You just need to know, you know, how to kind of— what they
+
+1057
+01:16:44,507 --> 01:16:48,527
+mean, what would you count, or what
+
+1058
+01:16:49,027 --> 01:16:52,000
+would you pay attention to when computing the cost.
+
+1059
+01:16:52,290 --> 01:16:56,000
+So the first cost function just sums up the number
+
+1060
+01:16:56,500 --> 01:16:59,980
+of Robinson violations. So it goes along the main diagonal
+
+1061
+01:17:00,720 --> 01:17:04,200
+and looks horizontally, looks vertically, and whenever
+
+1062
+01:17:04,235 --> 01:17:06,450
+the Robinson criterion is violated,
+
+1063
+01:17:07,810 --> 01:17:11,390
+Plus 1, plus 1, plus 1. Yeah,
+
+1064
+01:17:11,700 --> 01:17:15,398
+that's the easiest you can do. And then you try to
+
+1065
+01:17:15,898 --> 01:17:20,060
+find an order that minimizes this number of Robinson violations.
+
+1066
+01:17:23,360 --> 01:17:26,390
+Now, clever people came about and said, well, you know,
+
+1067
+01:17:26,880 --> 01:17:31,168
+there is kind of a difference. If I have a Robinson violation that where
+
+1068
+01:17:31,668 --> 01:17:34,420
+only— yes, there is an increase in value which we don't want to have,
+
+1069
+01:17:34,440 --> 01:17:38,243
+but that increase is tiny. It's like only 0.1 or
+
+1070
+01:17:38,743 --> 01:17:42,504
+something like this, right? On the other end here, we have an
+
+1071
+01:17:43,004 --> 01:17:46,971
+increase of, I don't know, 200. We want that increase to
+
+1072
+01:17:47,471 --> 01:17:51,500
+be penalized much more than the one of 0.1.
+
+1073
+01:17:52,840 --> 01:17:58,093
+So this is then where you use the second cost
+
+1074
+01:17:58,130 --> 01:18:01,760
+function here that is a little more complicated, that takes this
+
+1075
+01:18:02,260 --> 01:18:05,810
+into account. So instead of just counting the numbers of Robinson violations,
+
+1076
+01:18:05,980 --> 01:18:10,083
+It actually weighs them by how much does
+
+1077
+01:18:10,583 --> 01:18:14,750
+it violate the Robinson criterion. Is it just a little or
+
+1078
+01:18:15,250 --> 01:18:18,790
+is it a lot? And then even more clever
+
+1079
+01:18:18,820 --> 01:18:21,670
+people came about and said, well, you know,
+
+1080
+01:18:23,020 --> 01:18:26,710
+I'm sitting here at my main diagonal and I'm going
+
+1081
+01:18:26,991 --> 01:18:30,437
+in this direction and it all looks dandy and oh, it's all Robinson,
+
+1082
+01:18:30,937 --> 01:18:34,400
+all Robinson, still all Robinson. And then boom, I have a violation
+
+1083
+01:18:35,760 --> 01:18:38,959
+that should count much more
+
+1084
+01:18:39,459 --> 01:18:43,682
+because I have kind of, I had this streak of
+
+1085
+01:18:44,182 --> 01:18:48,190
+Robinson, Robinson, Robinson, Robinson, Robinson, boom, violation. That is much worse
+
+1086
+01:18:48,192 --> 01:18:51,980
+than just having done Robinson and then the violation.
+
+1087
+01:18:52,740 --> 01:18:57,170
+So you should take into account also the distance
+
+1088
+01:18:58,610 --> 01:19:02,033
+to last violation. Yeah, so if I have to
+
+1089
+01:19:02,533 --> 01:19:06,141
+violate the Robinson criterion, I want to do it like close by and then have
+
+1090
+01:19:06,641 --> 01:19:10,350
+like my long streak afterwards so that it's not that I don't
+
+1091
+01:19:10,850 --> 01:19:14,950
+have a spike at the end or something like this. So this is
+
+1092
+01:19:15,180 --> 01:19:19,304
+what this 3rd cost function takes
+
+1093
+01:19:19,440 --> 01:19:22,530
+into account as well. It weighs not only
+
+1094
+01:19:22,890 --> 01:19:26,000
+by The, I guess,
+
+1095
+01:19:27,370 --> 01:19:30,450
+by the magnitude of the deviation, but also the
+
+1096
+01:19:30,490 --> 01:19:34,730
+index difference of this violation.
+
+1097
+01:19:36,460 --> 01:19:40,880
+And that gives you these nice orders without doing any clustering.
+
+1098
+01:19:42,520 --> 01:19:46,020
+The clustering will fall out of it kind of
+
+1099
+01:19:46,620 --> 01:19:48,150
+as a byproduct, so to speak.
+
+1100
+01:19:52,480 --> 01:19:57,587
+Good. Just as
+
+1101
+01:19:58,087 --> 01:20:01,211
+a pointer, a matrix does not
+
+1102
+01:20:01,711 --> 01:20:05,474
+necessarily have to look like a matrix. So here are 2 examples
+
+1103
+01:20:05,974 --> 01:20:09,347
+where we have a matrix display that actually uses a
+
+1104
+01:20:09,847 --> 01:20:13,567
+node-link kind of look and feel for showing
+
+1105
+01:20:14,067 --> 01:20:17,460
+these connections. Of course, at the expense of having quite a number of
+
+1106
+01:20:19,140 --> 01:20:22,050
+of edge crossings. Yeah,
+
+1107
+01:20:22,560 --> 01:20:26,350
+but this is absolutely possible to
+
+1108
+01:20:26,680 --> 01:20:30,150
+use it like this, or also as it
+
+1109
+01:20:30,200 --> 01:20:34,117
+does in this case where they actually turned the matrix so that you can a
+
+1110
+01:20:34,617 --> 01:20:38,250
+little more easy read the labels, right? You don't have the labels sitting here
+
+1111
+01:20:38,750 --> 01:20:41,264
+on the— you have to turn your head in order to read them. Yeah,
+
+1112
+01:20:41,764 --> 01:20:45,400
+so that's of course also possibility. But that only works if the matrix is rather
+
+1113
+01:20:45,900 --> 01:20:49,890
+sparse. So for the case that I mentioned before where we use the matrix
+
+1114
+01:20:50,200 --> 01:20:53,526
+to show dense networks, this won't work because it
+
+1115
+01:20:54,026 --> 01:20:57,462
+would just be too many crossings
+
+1116
+01:20:57,962 --> 01:21:00,080
+here and too many edges. Yes.
+
+1117
+01:21:02,860 --> 01:21:05,848
+Yes, they are. You can see there's a tree view here and this is a
+
+1118
+01:21:05,910 --> 01:21:09,450
+tree view and here they also have little pluses that you can click.
+
+1119
+01:21:10,100 --> 01:21:13,880
+To, yeah, in the same way as I just showed you for the other matrix
+
+1120
+01:21:15,460 --> 01:21:18,973
+with the flights, right, where we zoomed into North America and
+
+1121
+01:21:19,010 --> 01:21:22,550
+back out again, or we could zoom into them further from North America into the
+
+1122
+01:21:24,100 --> 01:21:27,777
+individual countries or states or whatnot, right? So the same
+
+1123
+01:21:28,277 --> 01:21:31,119
+would be possible here. Yeah, of course,
+
+1124
+01:21:31,619 --> 01:21:35,540
+somehow you need this to scale up and having these
+
+1125
+01:21:35,790 --> 01:21:39,640
+trees on the side or making them collapsible is a
+
+1126
+01:21:39,670 --> 01:21:42,200
+common way of dealing with this in matrices.
+
+1127
+01:21:45,810 --> 01:21:49,580
+Good. Let's move on. These are matrices.
+
+1128
+01:21:51,840 --> 01:21:53,590
+Implicit tree visualizations.
+
+1129
+01:21:56,520 --> 01:21:59,840
+Let's talk about implicit layouts first. So what does that
+
+1130
+01:22:00,340 --> 01:22:04,291
+mean? So far you have seen explicit layouts. Explicit layouts mean that
+
+1131
+01:22:04,791 --> 01:22:08,200
+you have edges that are explicitly shown as edges.
+
+1132
+01:22:08,700 --> 01:22:13,000
+There is a line or there is a matrix cell that represents
+
+1133
+01:22:13,500 --> 01:22:16,710
+that edge. Implicit layouts
+
+1134
+01:22:16,840 --> 01:22:20,588
+go the exact opposite direction. Say there is nothing anymore that represents
+
+1135
+01:22:21,088 --> 01:22:24,840
+the edge. Edges are represented by how
+
+1136
+01:22:25,340 --> 01:22:28,230
+the nodes are being positioned with respect to each other.
+
+1137
+01:22:30,480 --> 01:22:34,195
+I have here 2 very common examples.
+
+1138
+01:22:34,695 --> 01:22:37,850
+The first one is an interval graph where you
+
+1139
+01:22:37,860 --> 01:22:41,383
+take— so this is our interval graph, and in order
+
+1140
+01:22:41,883 --> 01:22:45,843
+to represent this graph in an interval representation,
+
+1141
+01:22:46,343 --> 01:22:50,370
+you have intervals here, and whenever 2 intervals overlap
+
+1142
+01:22:50,720 --> 01:22:54,330
+or intersect, then there is an edge in between.
+
+1143
+01:22:54,350 --> 01:22:57,170
+So you see that A has an edge with B and E.
+
+1144
+01:22:57,670 --> 01:23:00,900
+Let's see, A has an edge with B and E. Yes, perfect. Yeah.
+
+1145
+01:23:03,330 --> 01:23:03,920
+The,
+
+1146
+01:23:06,580 --> 01:23:11,525
+I guess, interesting aspect of these interval
+
+1147
+01:23:12,025 --> 01:23:15,339
+representations is that the algorithmic challenge is to find
+
+1148
+01:23:15,839 --> 01:23:19,197
+one that is of minimal height. Yeah, so you want
+
+1149
+01:23:19,697 --> 01:23:23,750
+a compact representation and you can see that this here is not as compact
+
+1150
+01:23:23,810 --> 01:23:27,390
+as this one. Which represents the very same graph,
+
+1151
+01:23:27,890 --> 01:23:31,520
+but it only needs a height of 3 stacked
+
+1152
+01:23:31,560 --> 01:23:33,320
+intervals to do so.
+
+1153
+01:23:35,250 --> 01:23:38,880
+Who knows where interval graphs
+
+1154
+01:23:39,380 --> 01:23:42,820
+are being used? The bioinformaticians among you,
+
+1155
+01:23:42,950 --> 01:23:45,400
+if there are any in the room. Yeah.
+
+1156
+01:23:48,740 --> 01:23:52,320
+Again? Yes, exactly. So this is
+
+1157
+01:23:52,670 --> 01:23:57,820
+for sequence alignment. So basically, when you do a DNA sequencing.
+
+1158
+01:23:58,760 --> 01:24:02,177
+There is no technique out there that can take the full length of
+
+1159
+01:24:02,677 --> 01:24:05,918
+a DNA strand, but what has been done is these strands are kind of chopped
+
+1160
+01:24:06,418 --> 01:24:09,739
+up into little pieces of— I don't know what the current state is
+
+1161
+01:24:10,239 --> 01:24:14,241
+there, let's just say 100 different base pairs roundabout
+
+1162
+01:24:14,741 --> 01:24:18,270
+each— and they are being sequenced individually. And then you have these
+
+1163
+01:24:18,660 --> 01:24:21,999
+strings of 100 characters, so to
+
+1164
+01:24:22,499 --> 01:24:26,944
+speak, and you, from these, you need to puzzle together the original sequence,
+
+1165
+01:24:27,444 --> 01:24:30,610
+as it were. And the algorithms that do this puzzling,
+
+1166
+01:24:30,980 --> 01:24:34,140
+they use interval graphs or probe interval graphs
+
+1167
+01:24:34,640 --> 01:24:38,250
+to do this. Another example,
+
+1168
+01:24:39,050 --> 01:24:43,060
+permutation diagrams. So you see here our explicit representation.
+
+1169
+01:24:43,200 --> 01:24:46,391
+So this is our graph, and this is the permutation
+
+1170
+01:24:46,891 --> 01:24:51,079
+diagram for this graph, meaning that we have here all
+
+1171
+01:24:51,190 --> 01:24:56,499
+our nodes in a row, and then we have here a permutation
+
+1172
+01:24:56,999 --> 01:25:00,246
+of the order of these nodes, and then we just connect them with each other.
+
+1173
+01:25:00,746 --> 01:25:03,610
+So E is connected to E, and A is connected to A, and so forth.
+
+1174
+01:25:04,950 --> 01:25:08,880
+And then whenever 2 of these lines intersect, that means that
+
+1175
+01:25:08,910 --> 01:25:13,120
+they have an edge together. So you can see again that A intersects
+
+1176
+01:25:13,150 --> 01:25:16,587
+with the line E and D. So that means
+
+1177
+01:25:17,087 --> 01:25:19,568
+A has an edge with E and D. So let's take a look. A has
+
+1178
+01:25:20,068 --> 01:25:22,530
+an edge with D and and E. Yes. Yeah.
+
+1179
+01:25:23,370 --> 01:25:27,780
+So this is a permutation diagram. Again, it uses
+
+1180
+01:25:27,930 --> 01:25:31,653
+the positioning of the nodes to signify whether
+
+1181
+01:25:32,153 --> 01:25:34,020
+they have an edge or not with each other.
+
+1182
+01:25:36,450 --> 01:25:40,140
+Now there is an issue with these, and that is not
+
+1183
+01:25:40,640 --> 01:25:44,880
+all networks have an interval representation or have a permutation
+
+1184
+01:25:45,080 --> 01:25:48,190
+representation. That is only interval graphs
+
+1185
+01:25:48,690 --> 01:25:52,412
+have an interval representation. Only permutation graphs have a permutation diagram.
+
+1186
+01:25:52,912 --> 01:25:56,822
+So these are not general purpose representations
+
+1187
+01:25:57,322 --> 01:25:59,290
+that can be used on any kind of network.
+
+1188
+01:26:01,250 --> 01:26:03,670
+That's a little different for trees. Yeah, there's a question.
+
+1189
+01:26:12,870 --> 01:26:16,850
+I don't know whether there is a use case, honestly. It is something that the
+
+1190
+01:26:17,350 --> 01:26:20,840
+graph theorists look into and that,
+
+1191
+01:26:20,950 --> 01:26:25,530
+yeah, is more of an algorithmic interest.
+
+1192
+01:26:26,610 --> 01:26:30,472
+But I
+
+1193
+01:26:30,972 --> 01:26:33,988
+don't think that— I have to read up on this. I don't think there is
+
+1194
+01:26:34,488 --> 01:26:36,350
+a real-world use case. I might be mistaken,
+
+1195
+01:26:37,780 --> 01:26:40,600
+but yeah. I can, I can take a look.
+
+1196
+01:26:42,590 --> 01:26:46,680
+This is all just a precursor to show you the following, and that is for
+
+1197
+01:26:46,720 --> 01:26:47,300
+trees.
+
+1198
+01:26:49,530 --> 01:26:52,507
+So again, here we have a small little tree.
+
+1199
+01:26:53,007 --> 01:26:55,990
+Here's our root node, and here are 4 leaves dangling from that root node.
+
+1200
+01:26:56,450 --> 01:27:00,170
+So these nodes stand in a parent-child relationship. A is
+
+1201
+01:27:00,190 --> 01:27:03,367
+the parent, and these are the children. This is the
+
+1202
+01:27:03,867 --> 01:27:07,269
+explicit variant. So we have lines showing here our edges and how
+
+1203
+01:27:07,769 --> 01:27:12,210
+they connect to each other. Now, the implicit representation
+
+1204
+01:27:12,440 --> 01:27:17,040
+is then to use how
+
+1205
+01:27:17,540 --> 01:27:21,160
+these nodes are related to each other or positioned
+
+1206
+01:27:21,410 --> 01:27:25,130
+with respect to each other so that we can infer that
+
+1207
+01:27:25,170 --> 01:27:28,650
+they have an edge. So, for example, if one node
+
+1208
+01:27:29,150 --> 01:27:32,850
+overlaps another, we can say these
+
+1209
+01:27:33,350 --> 01:27:36,480
+nodes are children of the parent down here.
+
+1210
+01:27:36,990 --> 01:27:40,471
+Or if one node is adjacent
+
+1211
+01:27:40,520 --> 01:27:44,930
+to another, we could say, okay, you know, this adjacency reflects a
+
+1212
+01:27:45,010 --> 01:27:48,984
+parent-child relationship. Or if one node is included
+
+1213
+01:27:49,484 --> 01:27:52,750
+in another, this reflects a parent-child relationship.
+
+1214
+01:27:53,270 --> 01:27:56,560
+Again, there is no edges shown anymore. It's just about how I position these
+
+1215
+01:27:57,060 --> 01:28:00,580
+nodes. And this principle
+
+1216
+01:28:01,430 --> 01:28:05,400
+is visible in a lot of different representations,
+
+1217
+01:28:05,460 --> 01:28:09,610
+right? So here the icicle plot, yeah, using adjacency.
+
+1218
+01:28:09,690 --> 01:28:13,304
+So you have the root node at the top and
+
+1219
+01:28:13,804 --> 01:28:16,422
+you have the leaf nodes at the bottom here or in the outskirts. And then
+
+1220
+01:28:16,922 --> 01:28:20,200
+you can kind of see whenever this node is adjacent to this, this means this
+
+1221
+01:28:20,700 --> 01:28:23,507
+is a child to this, and then this is a child to this, and this
+
+1222
+01:28:24,007 --> 01:28:26,190
+is a child to this, and this is a child to this, and so forth.
+
+1223
+01:28:26,650 --> 01:28:29,640
+Yeah. So no edges anymore,
+
+1224
+01:28:30,030 --> 01:28:33,185
+just the nodes. The beauty of this is, of course,
+
+1225
+01:28:33,685 --> 01:28:37,227
+that we have now a lot of space that
+
+1226
+01:28:37,727 --> 01:28:40,790
+is assigned to the nodes. We can encode a lot of interesting aspects here.
+
+1227
+01:28:40,980 --> 01:28:43,320
+Yes. And here is the original,
+
+1228
+01:28:44,270 --> 01:28:48,112
+I guess, ASCII art diagram from the paper where Kruskal
+
+1229
+01:28:48,612 --> 01:28:51,860
+and Lundberg introduced the icicle plot in 1983.
+
+1230
+01:28:51,950 --> 01:28:52,900
+Okay. There's a question.
+
+1231
+01:28:58,450 --> 01:29:00,130
+This is an icicle plot.
+
+1232
+01:29:04,090 --> 01:29:07,800
+Yeah, the starburst is on the next slide. Yeah, or sunburst.
+
+1233
+01:29:14,050 --> 01:29:17,340
+Theoretically, maybe, but not in terms of visualization.
+
+1234
+01:29:18,780 --> 01:29:22,470
+So here you have an
+
+1235
+01:29:22,910 --> 01:29:26,840
+inside-out arrangement, the sunburst.
+
+1236
+01:29:27,090 --> 01:29:31,560
+So here the icicle plot has, of course, a clear
+
+1237
+01:29:32,140 --> 01:29:35,676
+left-to-right orientation. So if you have a particular order
+
+1238
+01:29:36,176 --> 01:29:39,577
+of the nodes, that is something that you can put— can
+
+1239
+01:29:39,650 --> 01:29:43,118
+encode here. That is not as easily
+
+1240
+01:29:43,618 --> 01:29:47,020
+done here where you don't really have an start or endpoint.
+
+1241
+01:29:48,050 --> 01:29:52,620
+What you have here though is that of course with each layer you
+
+1242
+01:29:53,120 --> 01:29:56,703
+get more drawing space as the circumference becomes wider and
+
+1243
+01:29:57,203 --> 01:30:00,875
+wider and wider with each layer. So given that you can expect more
+
+1244
+01:30:01,375 --> 01:30:04,868
+and more and more nodes with each layer, this scales very
+
+1245
+01:30:05,368 --> 01:30:09,468
+nicely in that regard, which the icicle plot does not. It always assigns
+
+1246
+01:30:09,500 --> 01:30:13,200
+the same the same width to all layers,
+
+1247
+01:30:13,700 --> 01:30:17,197
+no matter how many nodes there are.
+
+1248
+01:30:17,697 --> 01:30:21,755
+Yeah, unless you use something crazy like the space-reclaiming
+
+1249
+01:30:22,255 --> 01:30:24,460
+icicle plot or something like this. Yeah.
+
+1250
+01:30:43,450 --> 01:30:48,070
+Yeah, so you can envision this
+
+1251
+01:30:48,570 --> 01:30:51,510
+like this. Yeah, so this is for adjacency.
+
+1252
+01:30:51,740 --> 01:30:55,990
+Yeah, so here we have adjacency in practical
+
+1253
+01:30:57,740 --> 01:31:00,860
+use, and then we have inclusion,
+
+1254
+01:31:01,360 --> 01:31:03,680
+and that's our treemap.
+
+1255
+01:31:06,370 --> 01:31:10,189
+Here using the slice-and-dice algorithm, meaning that in
+
+1256
+01:31:10,689 --> 01:31:14,223
+order to show this tree that you see here on the
+
+1257
+01:31:14,723 --> 01:31:19,526
+side, it first subdivides
+
+1258
+01:31:20,026 --> 01:31:23,103
+into these, I guess, vertical areas.
+
+1259
+01:31:23,603 --> 01:31:26,740
+So we have one subdivision, another subdivision, another subdivision,
+
+1260
+01:31:27,240 --> 01:31:30,665
+and another subdivision. And then it swaps
+
+1261
+01:31:30,680 --> 01:31:33,717
+direction as we did for the mosaic plot, if you
+
+1262
+01:31:34,217 --> 01:31:37,650
+recall. Yeah, so the next subdivision is then in this,
+
+1263
+01:31:38,200 --> 01:31:41,852
+in this, and in this direction, and in this direction, and then
+
+1264
+01:31:42,352 --> 01:31:45,710
+it swaps again and subdivides vertically
+
+1265
+01:31:46,020 --> 01:31:49,950
+again. Yeah, here vertically, this, this, and this, and then it swaps again,
+
+1266
+01:31:50,140 --> 01:31:52,370
+subdividing horizontally again, etc.
+
+1267
+01:31:52,920 --> 01:31:56,667
+At each subdivision It scales the area
+
+1268
+01:31:57,167 --> 01:32:00,640
+so that they are proportional to whatever value you are encoding, or maybe the
+
+1269
+01:32:01,140 --> 01:32:03,100
+number of nodes being shown there.
+
+1270
+01:32:07,550 --> 01:32:10,600
+In the interest of time, yeah, this is the slice-and-dice algorithm.
+
+1271
+01:32:11,030 --> 01:32:14,190
+The slice-and-dice algorithm suffers from the
+
+1272
+01:32:15,920 --> 01:32:19,500
+downside that it creates these very
+
+1273
+01:32:20,050 --> 01:32:22,690
+elongated thin regions,
+
+1274
+01:32:24,010 --> 01:32:26,540
+and that becomes very hard to read.
+
+1275
+01:32:28,030 --> 01:32:31,310
+And as an alternative to that,
+
+1276
+01:32:33,340 --> 01:32:37,136
+van Wijk— Bruls and van Wijk have introduced
+
+1277
+01:32:37,636 --> 01:32:38,520
+the squarified treemap.
+
+1278
+01:32:41,200 --> 01:32:43,570
+I'm not going through the algorithm here.
+
+1279
+01:32:45,720 --> 01:32:49,925
+But what it does is basically it tries to optimize
+
+1280
+01:32:50,425 --> 01:32:54,414
+the aspect ratio so that it hopefully prevents
+
+1281
+01:32:54,914 --> 01:32:58,490
+these elongated subdivisions, but at
+
+1282
+01:32:58,530 --> 01:33:03,282
+the expense of being slightly more expensive computationally
+
+1283
+01:33:03,782 --> 01:33:05,390
+because you have to kind of test things out.
+
+1284
+01:33:07,490 --> 01:33:11,450
+The computational complexity of this is
+
+1285
+01:33:11,470 --> 01:33:14,852
+n log n because this is a greedy algorithm, the squarified
+
+1286
+01:33:15,352 --> 01:33:20,742
+treemap algorithm. So you have to first sort all the nodes that
+
+1287
+01:33:20,760 --> 01:33:24,530
+you want to lay out in a particular area and you start then
+
+1288
+01:33:25,030 --> 01:33:28,234
+with the largest node first. So you take the large and then you squeeze in
+
+1289
+01:33:28,734 --> 01:33:32,250
+the smaller nodes at the end. And then you can of course
+
+1290
+01:33:32,750 --> 01:33:36,070
+do this recursively. So once you have laid out this level,
+
+1291
+01:33:36,440 --> 01:33:40,224
+then you can then take this drawing space and lay out the children
+
+1292
+01:33:40,724 --> 01:33:42,710
+inside and so forth and so forth.
+
+1293
+01:33:46,270 --> 01:33:50,295
+That's the squarified treemap layout. You will find that in most visualization
+
+1294
+01:33:50,795 --> 01:33:54,533
+libraries. You don't have to concern yourself too much with how it's
+
+1295
+01:33:55,033 --> 01:33:58,378
+constructed. And then finally,
+
+1296
+01:33:58,878 --> 01:34:01,950
+we have the cascaded treemap that uses overlap. So you
+
+1297
+01:34:02,450 --> 01:34:06,630
+can see that in terms of the subdivision, it uses the squarified layout.
+
+1298
+01:34:07,330 --> 01:34:10,299
+But it does not just subdivide the area,
+
+1299
+01:34:10,799 --> 01:34:14,570
+but it kind of overlays it. So there is— it's always
+
+1300
+01:34:15,070 --> 01:34:18,000
+kind of, how should I say,
+
+1301
+01:34:18,500 --> 01:34:21,842
+shifted a little bit so that you can still see the
+
+1302
+01:34:22,342 --> 01:34:28,722
+underlying parent, which is an issue in the treemap
+
+1303
+01:34:29,222 --> 01:34:32,863
+layout because there, once you have a drawing
+
+1304
+01:34:33,363 --> 01:34:36,942
+space, you start subdividing that drawing space. And put the children
+
+1305
+01:34:37,442 --> 01:34:40,470
+in, then nothing of that parent is left anymore because you use that space for
+
+1306
+01:34:40,970 --> 01:34:44,590
+the children. So usually the squarified treemap layout is
+
+1307
+01:34:44,600 --> 01:34:48,193
+a very nice way of looking at all the leaves, but it's very hard
+
+1308
+01:34:48,220 --> 01:34:52,323
+to see the internal nodes of the tree. And that's what the cascaded
+
+1309
+01:34:52,370 --> 01:34:55,590
+treemap tries to kind of remedy.
+
+1310
+01:34:57,760 --> 01:34:59,590
+If you're interested,
+
+1311
+01:35:01,100 --> 01:35:04,880
+I might already have mentioned it, my hobby
+
+1312
+01:35:05,380 --> 01:35:09,310
+website, www.trevis.net, where I collect different tree visualizations.
+
+1313
+01:35:09,830 --> 01:35:13,330
+You will find a bunch of different treemaps on that
+
+1314
+01:35:13,412 --> 01:35:16,548
+website as well. Some of them
+
+1315
+01:35:17,048 --> 01:35:20,729
+my own doing. So you can take a
+
+1316
+01:35:21,229 --> 01:35:24,690
+look at all the different variants of tree visualizations that are out
+
+1317
+01:35:24,770 --> 01:35:28,160
+there. Good.
+
+1318
+01:35:29,080 --> 01:35:32,990
+Now, to the last part,
+
+1319
+01:35:33,210 --> 01:35:37,447
+which is not that long, about partially ordered sets
+
+1320
+01:35:37,540 --> 01:35:39,760
+or directed acyclic graphs.
+
+1321
+01:35:41,040 --> 01:35:44,980
+When do we need this? Well, common examples
+
+1322
+01:35:45,240 --> 01:35:47,130
+are these food webs.
+
+1323
+01:35:48,250 --> 01:35:52,214
+If you want to lay them out, there is a particular structure to these
+
+1324
+01:35:52,714 --> 01:35:56,038
+networks where you have the apex predators
+
+1325
+01:35:56,538 --> 01:35:59,759
+at the top, And you have usually some plankton or
+
+1326
+01:36:00,259 --> 01:36:03,897
+whatever, right? The basis that always gets
+
+1327
+01:36:04,397 --> 01:36:07,962
+eaten and doesn't eat anything themselves at the bottom. And then
+
+1328
+01:36:08,462 --> 01:36:12,310
+you have in the middle the animals that eat other animals and
+
+1329
+01:36:12,360 --> 01:36:14,630
+get eaten by larger animals.
+
+1330
+01:36:15,780 --> 01:36:21,010
+So here you
+
+1331
+01:36:21,510 --> 01:36:24,970
+have a particular hierarchy that you want preserved
+
+1332
+01:36:25,020 --> 01:36:29,700
+in any network layout. The force-directed
+
+1333
+01:36:29,710 --> 01:36:33,649
+network layout can't do that. It cannot take this into account.
+
+1334
+01:36:34,149 --> 01:36:37,900
+It cannot show these hierarchical relations to each other and maintain them.
+
+1335
+01:36:38,610 --> 01:36:42,136
+That's what the Sugiyama framework for
+
+1336
+01:36:42,636 --> 01:36:46,720
+layered graph drawing does. And that framework
+
+1337
+01:36:47,220 --> 01:36:50,850
+has a bunch of different steps. The 3 most important steps that I want
+
+1338
+01:36:50,870 --> 01:36:54,313
+to get across to you are layer assignment,
+
+1339
+01:36:54,813 --> 01:36:57,980
+crossing reduction, and horizontal coordinate assignment.
+
+1340
+01:37:00,830 --> 01:37:03,710
+So the layer assignment is the first step,
+
+1341
+01:37:03,930 --> 01:37:07,647
+and that is what I sometimes call produces
+
+1342
+01:37:08,147 --> 01:37:12,140
+a hanging. So you take all the apex predators, all the
+
+1343
+01:37:12,690 --> 01:37:16,523
+sinks that where the network stops,
+
+1344
+01:37:17,023 --> 01:37:19,830
+no one else is kind of eating them anymore. They belong at the top.
+
+1345
+01:37:20,110 --> 01:37:23,750
+Of that drawing. And you take these and then
+
+1346
+01:37:23,960 --> 01:37:26,750
+all the other nodes kind of fall in place right under it.
+
+1347
+01:37:27,890 --> 01:37:31,510
+That's the hanging you create. And then
+
+1348
+01:37:32,010 --> 01:37:35,690
+once you have this layer assignment, so you have all the nodes at the
+
+1349
+01:37:36,190 --> 01:37:39,450
+right level, then you start swapping them around to
+
+1350
+01:37:39,950 --> 01:37:43,420
+reduce edge crossings. And then finally,
+
+1351
+01:37:44,040 --> 01:37:47,410
+you keep the order, but you might want to adjust the
+
+1352
+01:37:47,440 --> 01:37:50,949
+horizontal coordinate to create edges that are
+
+1353
+01:37:51,449 --> 01:37:54,483
+a little more favorable than others. So let me show you what I mean by
+
+1354
+01:37:54,520 --> 01:37:57,770
+that. The layer assignment works the following
+
+1355
+01:37:58,270 --> 01:38:02,310
+way. Again, I take all the top nodes here
+
+1356
+01:38:04,920 --> 01:38:08,050
+and I put them at the top level,
+
+1357
+01:38:08,180 --> 01:38:12,120
+and then I let the other nodes hang from them. And you see that
+
+1358
+01:38:12,140 --> 01:38:16,240
+sometimes you need to introduce these dummy vertices,
+
+1359
+01:38:16,860 --> 01:38:20,610
+vertices, because if
+
+1360
+01:38:21,350 --> 01:38:24,936
+this node is connected via an edge to this node and this is connected via
+
+1361
+01:38:25,436 --> 01:38:29,120
+an edge to this node, but this node is also connected directly to this
+
+1362
+01:38:29,620 --> 01:38:32,940
+node, but I cannot put this on here because then I would have an edge
+
+1363
+01:38:33,030 --> 01:38:36,400
+on the same level and that's not allowed, right? So it's either
+
+1364
+01:38:37,150 --> 01:38:40,950
+an edge to the level above or an edge to the level below,
+
+1365
+01:38:41,450 --> 01:38:44,944
+but never on the same level. So, in order to remedy this, I need to
+
+1366
+01:38:45,444 --> 01:38:49,451
+introduce a vertex, a dummy vertex here that is
+
+1367
+01:38:49,951 --> 01:38:53,080
+added so that this node kind of falls in place down there.
+
+1368
+01:38:56,790 --> 01:38:59,200
+And then we have the sink nodes down here. Yeah.
+
+1369
+01:38:59,950 --> 01:39:03,745
+So, that's the layer assignment. Now we have all our nodes on the right
+
+1370
+01:39:04,245 --> 01:39:07,350
+layers. And now the question is,
+
+1371
+01:39:07,490 --> 01:39:10,750
+how do we need to order them so that For example,
+
+1372
+01:39:11,090 --> 01:39:16,592
+this edge crossing these 3 other edges does
+
+1373
+01:39:17,092 --> 01:39:20,710
+not happen anymore, or this here, to minimize the number of edge crossings.
+
+1374
+01:39:22,070 --> 01:39:25,246
+And what we do here is,
+
+1375
+01:39:25,746 --> 01:39:30,020
+and that is proven in the, I guess, through heuristics
+
+1376
+01:39:30,520 --> 01:39:34,241
+or through benchmarks in the literature, to use so-called
+
+1377
+01:39:34,741 --> 01:39:37,380
+barycentric optimization or the barycentric method.
+
+1378
+01:39:37,730 --> 01:39:42,460
+What do we do? We basically take— we
+
+1379
+01:39:42,960 --> 01:39:46,810
+go level by level. First, we go down or up, doesn't really matter, one direction,
+
+1380
+01:39:47,210 --> 01:39:50,548
+and we assign these nodes numbers. So this is
+
+1381
+01:39:50,630 --> 01:39:52,950
+position 1, position 2, position 3.
+
+1382
+01:39:54,430 --> 01:39:57,580
+And then these nodes get
+
+1383
+01:39:58,080 --> 01:40:02,216
+a number assigned that is the average of all the nodes
+
+1384
+01:40:02,340 --> 01:40:06,080
+they are connected to. So for example, this node here is connected to 1
+
+1385
+01:40:06,580 --> 01:40:10,190
+and 2. If I average them out, this node gets the
+
+1386
+01:40:10,690 --> 01:40:14,452
+number 1.5 assigned. This one node here is connected
+
+1387
+01:40:14,952 --> 01:40:18,480
+to node 1 and 3. If I average them out, then this node gets
+
+1388
+01:40:18,620 --> 01:40:19,940
+the number 2 assigned.
+
+1389
+01:40:21,820 --> 01:40:25,334
+So I can do this. I can average
+
+1390
+01:40:25,390 --> 01:40:28,644
+all the— form all
+
+1391
+01:40:29,144 --> 01:40:32,430
+these averages and assign them to the nodes. And then I reorder these
+
+1392
+01:40:32,930 --> 01:40:36,057
+nodes based on these averages. So I start with 1.5,
+
+1393
+01:40:36,557 --> 01:40:39,779
+then these are all in good shape here. But I would swap these 2 because
+
+1394
+01:40:40,279 --> 01:40:43,567
+2.5 is smaller than 3. And you see immediately that this would get rid of
+
+1395
+01:40:43,630 --> 01:40:45,250
+this edge crossing here.
+
+1396
+01:40:47,920 --> 01:40:51,594
+And then once I have done this, then I do
+
+1397
+01:40:52,094 --> 01:40:55,410
+the same for the next level. So I take this level,
+
+1398
+01:40:55,431 --> 01:40:58,630
+yeah, I assign them. This would then be position 1, 2,
+
+1399
+01:40:58,790 --> 01:41:02,070
+3, 4. I have swapped these 2 nodes, so this would
+
+1400
+01:41:02,110 --> 01:41:06,437
+be 5 and this would be 6. And then I again compute these
+
+1401
+01:41:06,450 --> 01:41:09,940
+numbers for the layer below, again as the averages,
+
+1402
+01:41:09,980 --> 01:41:13,637
+and I rearrange them based on these numbers. And then I move
+
+1403
+01:41:14,137 --> 01:41:16,640
+another layer down and another layer down all the way until I'm at the end.
+
+1404
+01:41:17,180 --> 01:41:20,240
+And once I'm at the end, I move up again.
+
+1405
+01:41:20,420 --> 01:41:23,692
+So now I'm taking the positions
+
+1406
+01:41:24,192 --> 01:41:27,590
+I have here, and now I compute the averages
+
+1407
+01:41:27,980 --> 01:41:30,340
+on these here. So I look, okay, this one here,
+
+1408
+01:41:30,950 --> 01:41:34,989
+Let's say this one here is connected to this and this one, so it
+
+1409
+01:41:35,489 --> 01:41:38,320
+would get an average based on these.
+
+1410
+01:41:38,670 --> 01:41:41,843
+So I'm kind of percolating, going down, going up, going down,
+
+1411
+01:41:42,343 --> 01:41:46,002
+going up, going down, going up until the order more or less
+
+1412
+01:41:46,100 --> 01:41:47,270
+stabilizes.
+
+1413
+01:41:50,070 --> 01:41:53,800
+And that gives me an order on each level that
+
+1414
+01:41:54,300 --> 01:41:56,860
+is close to optimal. This is a heuristic.
+
+1415
+01:41:57,760 --> 01:41:59,040
+But it works really well.
+
+1416
+01:42:01,910 --> 01:42:03,290
+And then, oh, this is botched.
+
+1417
+01:42:06,260 --> 01:42:10,210
+The third, the horizontal coordinate assignment does bend
+
+1418
+01:42:10,710 --> 01:42:15,063
+minimization. What does bend minimization mean? That means that, for example,
+
+1419
+01:42:15,563 --> 01:42:18,827
+if I have— so this should connect here
+
+1420
+01:42:19,327 --> 01:42:22,632
+and here, it doesn't really matter. So the issue is here that I have these
+
+1421
+01:42:23,132 --> 01:42:27,380
+orders now and I see that there is an edge going from this node
+
+1422
+01:42:27,890 --> 01:42:31,570
+to this node, which means that I need to draw an edge that has these
+
+1423
+01:42:31,610 --> 01:42:35,620
+2 edge bends. But if I move
+
+1424
+01:42:36,290 --> 01:42:40,180
+that node over here onto this other position, which is still free,
+
+1425
+01:42:40,910 --> 01:42:44,593
+then I can actually connect from this node all the way down here. Yeah,
+
+1426
+01:42:45,093 --> 01:42:48,700
+so from this node all the way down here and have
+
+1427
+01:42:49,200 --> 01:42:51,980
+no edge bends at all, only straight edges.
+
+1428
+01:42:52,370 --> 01:42:56,160
+Yeah, so I'm basically keeping the order, but I'm moving the
+
+1429
+01:42:56,660 --> 01:43:00,200
+nodes a little bit around in one direction or the other so
+
+1430
+01:43:00,700 --> 01:43:03,773
+that I minimize edge bends. And that gives me
+
+1431
+01:43:04,273 --> 01:43:04,820
+then the final layout.
+
+1432
+01:43:08,080 --> 01:43:10,870
+So this is the Sugiyama layout in a nutshell.
+
+1433
+01:43:11,670 --> 01:43:15,140
+Much of the Sugiyama layout is also being reused.
+
+1434
+01:43:15,640 --> 01:43:19,613
+So for example, we have used this barycentric
+
+1435
+01:43:20,113 --> 01:43:23,400
+method in a completely different context because it also works in other
+
+1436
+01:43:23,430 --> 01:43:27,360
+kinds of contexts. It's quite handy to know about these stages because
+
+1437
+01:43:27,700 --> 01:43:31,190
+you might want to reuse the particular algorithm
+
+1438
+01:43:33,140 --> 01:43:36,269
+in a different— for a different problem, layout problem
+
+1439
+01:43:36,290 --> 01:43:40,066
+you may have. So what we had there was we had a bipartite
+
+1440
+01:43:40,566 --> 01:43:44,340
+graph. So we had 2 node sets that were connected with
+
+1441
+01:43:44,840 --> 01:43:48,130
+each other. And we wanted to minimize
+
+1442
+01:43:48,420 --> 01:43:51,710
+the edge crossings of these interconnections of one node
+
+1443
+01:43:51,730 --> 01:43:54,827
+set being shown as a list here and the other node set being shown as
+
+1444
+01:43:55,327 --> 01:43:58,480
+a list here. And in order to do that, we also use
+
+1445
+01:43:58,980 --> 01:44:02,827
+the barycentric method, reordering these lists to reduce the number of
+
+1446
+01:44:03,327 --> 01:44:07,800
+node sets. You can use that, and that's what we did for
+
+1447
+01:44:08,270 --> 01:44:11,877
+parallel sets, for example. You remember parallel
+
+1448
+01:44:12,377 --> 01:44:15,804
+sets? You have categories on the axis,
+
+1449
+01:44:16,304 --> 01:44:19,806
+and categories are freely reorderable. So if you want your
+
+1450
+01:44:20,306 --> 01:44:23,563
+ribbons not to cross as much with each other, you can use
+
+1451
+01:44:24,063 --> 01:44:28,010
+the barycentric method to reorder these categories so that you minimize the
+
+1452
+01:44:28,510 --> 01:44:29,830
+number of ribbon crossings.
+
+1453
+01:44:33,490 --> 01:44:34,460
+Any questions?
+
+1454
+01:44:41,610 --> 01:44:45,807
+Good. Then let's go into the break until
+
+1455
+01:44:46,307 --> 01:44:50,629
+half past 11, and then we do our 2 visualization critiques.
+
+1456
+01:44:51,129 --> 01:44:52,830
+Half past 11, back here.
+

@@ -1,0 +1,1740 @@
+1
+00:00:00,180 --> 00:00:02,030
+All right, good.
+
+2
+00:00:04,200 --> 00:00:08,374
+Then on to our visualization critiques.
+
+3
+00:00:08,874 --> 00:00:11,050
+2 more today to think and speak through.
+
+4
+00:00:12,260 --> 00:00:15,390
+And the first one, again,
+
+5
+00:00:15,890 --> 00:00:19,890
+you can find them as always on the Brightspace
+
+6
+00:00:20,660 --> 00:00:24,465
+here under this week geospatial visualization,
+
+7
+00:00:24,480 --> 00:00:28,600
+3rd hour. And we start with the beer map.
+
+8
+00:00:30,910 --> 00:00:34,360
+So this shows the beer consumption per week
+
+9
+00:00:34,427 --> 00:00:38,033
+per person for the European Union up
+
+10
+00:00:38,533 --> 00:00:40,680
+here and then for the US down here.
+
+11
+00:00:45,140 --> 00:00:48,700
+Yeah, that's already, I guess, everything we need to know about this chart.
+
+12
+00:00:48,810 --> 00:00:52,123
+So I give you 5 minutes as always to discuss
+
+13
+00:00:52,623 --> 00:00:56,720
+with your neighbor. To find all the critical
+
+14
+00:00:57,220 --> 00:01:01,147
+issues with this map, and then
+
+15
+00:01:01,647 --> 00:01:05,290
+we compare notes. Yeah, so 5 minutes starting now.
+
+16
+00:01:06,190 --> 00:01:09,920
+So what
+
+17
+00:01:09,940 --> 00:01:13,653
+do you think sinks the boat here? What is the most egregious
+
+18
+00:01:14,153 --> 00:01:17,800
+mistake that they make— made? If you only
+
+19
+00:01:18,300 --> 00:01:22,600
+were allowed to criticize one thing Which
+
+20
+00:01:23,100 --> 00:01:23,930
+one would it be?
+
+21
+00:01:40,540 --> 00:01:42,730
+Yeah, what's the biggest mistake you found?
+
+22
+00:01:48,420 --> 00:01:59,904
+Yeah, instead of— it's
+
+23
+00:02:00,404 --> 00:02:04,411
+not— you're almost there, you're almost there. It's not adult population,
+
+24
+00:02:04,911 --> 00:02:11,830
+but Yeah,
+
+25
+00:02:11,890 --> 00:02:18,190
+we get to that in a moment. But yeah,
+
+26
+00:02:18,550 --> 00:02:21,410
+but you are on to something, but it's not necessarily adult.
+
+27
+00:02:22,020 --> 00:02:23,690
+What do you want to normalize it by?
+
+28
+00:02:24,370 --> 00:02:28,160
+Yeah, legal drinking age. Exactly, because the
+
+29
+00:02:28,660 --> 00:02:31,140
+legal drinking age is not the same in all these countries.
+
+30
+00:02:32,800 --> 00:02:36,130
+Yeah, so that means as it's
+
+31
+00:02:36,630 --> 00:02:40,120
+currently normalized, we are comparing apples with
+
+32
+00:02:40,140 --> 00:02:44,077
+oranges, and that should not be
+
+33
+00:02:44,577 --> 00:02:48,810
+the case. So we need to normalize
+
+34
+00:02:49,110 --> 00:02:52,103
+by the adult population,
+
+35
+00:02:52,603 --> 00:02:56,324
+where adult means those of legal beer drinking age, because there
+
+36
+00:02:56,824 --> 00:03:00,536
+is of course different legal drinking ages of beer versus hard alcohol or something
+
+37
+00:03:01,036 --> 00:03:04,598
+like that, right? So that needs to be taken
+
+38
+00:03:05,098 --> 00:03:08,489
+into account first. Yeah, and that would be the one
+
+39
+00:03:08,989 --> 00:03:12,740
+that disqualifies, yeah, regardless of whether we have
+
+40
+00:03:12,810 --> 00:03:16,730
+this strange map or not,
+
+41
+00:03:16,970 --> 00:03:20,170
+but the underlying values in themselves are already skewed.
+
+42
+00:03:22,080 --> 00:03:26,380
+So that's the first one. Then we come back to you, Allison. So what,
+
+43
+00:03:26,650 --> 00:03:31,120
+what is it that, that you criticize about the the
+
+44
+00:03:31,620 --> 00:03:32,460
+cartogram here.
+
+45
+00:03:56,810 --> 00:04:00,610
+Yeah. So this particular cartogram is
+
+46
+00:04:01,110 --> 00:04:05,198
+called a unit cartogram. Yeah, because every region becomes
+
+47
+00:04:05,698 --> 00:04:09,047
+the same unit. Sometimes you will see
+
+48
+00:04:09,547 --> 00:04:12,727
+also the term gridded cartogram, which I gave you
+
+49
+00:04:13,227 --> 00:04:16,087
+just in the lecture before for the mosaic cartogram. So there is a bit of
+
+50
+00:04:16,587 --> 00:04:19,977
+an overlap in nomenclature there, right? But this is
+
+51
+00:04:20,477 --> 00:04:23,390
+a unit cartogram. You will find unit cartograms a lot.
+
+52
+00:04:25,060 --> 00:04:28,170
+In the IPCC report, for example,
+
+53
+00:04:28,389 --> 00:04:31,490
+from climate impact. Yeah,
+
+54
+00:04:32,560 --> 00:04:36,628
+because then the issue
+
+55
+00:04:37,128 --> 00:04:40,720
+with the visualizations in the IPCC report is that
+
+56
+00:04:40,798 --> 00:04:44,961
+they need to be agreed upon
+
+57
+00:04:45,461 --> 00:04:48,930
+unanimously. If there is a small
+
+58
+00:04:49,160 --> 00:04:51,780
+island state in the middle of nowhere that says, no,
+
+59
+00:04:52,500 --> 00:04:56,378
+you know, my country is barely visible in here, even though I have
+
+60
+00:04:56,878 --> 00:04:58,850
+a full vote in the IPCC.
+
+61
+00:05:00,487 --> 00:05:04,186
+I disagree with that. So what they do for political reasons to put everyone
+
+62
+00:05:04,686 --> 00:05:08,054
+on par, the big players, the small players, everyone is as
+
+63
+00:05:08,554 --> 00:05:10,590
+important as the other. Yeah, very Janteløg,
+
+64
+00:05:11,320 --> 00:05:13,890
+Janteløg, Løg, Løg-esque.
+
+65
+00:05:14,120 --> 00:05:16,890
+That's right. Jantelov-esque, yeah,
+
+66
+00:05:18,720 --> 00:05:22,486
+then that's where you will
+
+67
+00:05:22,986 --> 00:05:27,058
+usually find these unit cartograms. Now here they have chosen
+
+68
+00:05:27,558 --> 00:05:30,980
+them. Why, I can only, I guess,
+
+69
+00:05:31,780 --> 00:05:35,045
+yeah, speculate. But the idea,
+
+70
+00:05:35,545 --> 00:05:39,360
+of course, is that for how much beer
+
+71
+00:05:39,640 --> 00:05:43,290
+they drink, the actual area of the state is
+
+72
+00:05:43,790 --> 00:05:47,570
+rather unimportant. And it allows
+
+73
+00:05:48,070 --> 00:05:51,306
+us to have a reasonable
+
+74
+00:05:51,806 --> 00:05:55,540
+drawing space also for the smaller states or smaller countries
+
+75
+00:05:55,603 --> 00:05:59,570
+that otherwise we would have a hard time fitting the data into.
+
+76
+00:06:00,820 --> 00:06:05,540
+Yeah, so that I have a
+
+77
+00:06:05,980 --> 00:06:09,334
+before and after, you know, just so I can show you how it would
+
+78
+00:06:09,834 --> 00:06:13,400
+look like as a regular choropleth map. And you can then decide for yourself which
+
+79
+00:06:13,900 --> 00:06:17,255
+one you like better. But at least it's
+
+80
+00:06:17,755 --> 00:06:21,310
+a trade-off that they make. Yeah, and I have other issues with
+
+81
+00:06:21,810 --> 00:06:25,277
+that. I go into the details in just a moment. But otherwise,
+
+82
+00:06:25,777 --> 00:06:29,522
+it is a design choice that is defensible to a certain
+
+83
+00:06:30,022 --> 00:06:30,350
+degree.
+
+84
+00:06:47,790 --> 00:06:51,876
+I'm so actually, so I'm quite
+
+85
+00:06:52,376 --> 00:06:55,943
+fond honestly of the binning. I have to say sorry for pushing back
+
+86
+00:06:56,443 --> 00:07:00,117
+again, because I think what the binning
+
+87
+00:07:00,617 --> 00:07:04,547
+does currently, I mean, they have this stepwise increase of 0.5,
+
+88
+00:07:05,047 --> 00:07:08,360
+right? So you have under 1 liter, 1 liter to 1.5,
+
+89
+00:07:08,390 --> 00:07:12,783
+1.5 to 2, and 2 and
+
+90
+00:07:13,283 --> 00:07:17,339
+more. The intervals are not clearly described
+
+91
+00:07:17,390 --> 00:07:20,720
+here, right? They say 1 liter of beer and more.
+
+92
+00:07:21,220 --> 00:07:24,635
+That would usually also include the other bins, which is of course misleading in terms
+
+93
+00:07:25,135 --> 00:07:29,151
+of how they label it. But what you can see is that using
+
+94
+00:07:29,651 --> 00:07:33,900
+this binning, they get exactly 4 countries that
+
+95
+00:07:33,940 --> 00:07:37,353
+are in the top, or 4 regions that are in the top bin,
+
+96
+00:07:37,853 --> 00:07:41,474
+yeah, that are black. And they also get exactly 4 regions that are in
+
+97
+00:07:41,974 --> 00:07:46,144
+the bottom bin, which is this dark green. So it really
+
+98
+00:07:46,644 --> 00:07:50,306
+helps you besides doing comparison, you can also nicely
+
+99
+00:07:50,806 --> 00:07:54,681
+spot the extremes on one end as well as on the other. So I
+
+100
+00:07:55,181 --> 00:07:58,170
+actually, I think this is quite well chosen.
+
+101
+00:07:59,010 --> 00:08:03,442
+To serve these both tasks, not only to compare
+
+102
+00:08:03,942 --> 00:08:07,080
+across them, but also to highlight the extremes on both ends
+
+103
+00:08:07,160 --> 00:08:11,340
+without being too many or too few in either of the
+
+104
+00:08:11,570 --> 00:08:15,386
+extreme bins. So that is probably a lucky coincidence,
+
+105
+00:08:15,886 --> 00:08:17,530
+but it worked well in this case.
+
+106
+00:08:22,590 --> 00:08:25,971
+Yeah, yeah, yeah, yeah, yeah, that's— this is completely— yeah, yeah, of course.
+
+107
+00:08:26,471 --> 00:08:30,000
+Yeah, it looks as if the European Union grows out of the United States.
+
+108
+00:08:30,330 --> 00:08:33,220
+Extremely hard to tell them apart. Yes, absolutely.
+
+109
+00:08:33,450 --> 00:08:36,860
+But there is one bigger issue at
+
+110
+00:08:37,360 --> 00:08:40,740
+foot here as well. Yes.
+
+111
+00:08:45,210 --> 00:08:49,100
+It's not just luminance. What is with the colours? I mean, there is
+
+112
+00:08:49,600 --> 00:08:51,380
+so much wrong with the colours. So.
+
+113
+00:08:55,930 --> 00:08:59,010
+Gray is not for highlighting. I don't know what black or gray has to
+
+114
+00:08:59,020 --> 00:09:02,203
+do there at all, right? There is no inherent— there is
+
+115
+00:09:02,703 --> 00:09:07,070
+nothing that says gray is always the largest value and
+
+116
+00:09:07,090 --> 00:09:10,350
+green is always the smallest. Also, there is
+
+117
+00:09:10,850 --> 00:09:14,750
+an apparent clustering here. So the 2 bottom categories
+
+118
+00:09:14,880 --> 00:09:17,730
+are both green and then the others get other colors.
+
+119
+00:09:17,760 --> 00:09:20,982
+Why? Why? Yeah, so there is— the colors
+
+120
+00:09:21,482 --> 00:09:24,753
+don't make sense at all. They are not expressive of the underlying
+
+121
+00:09:24,780 --> 00:09:29,523
+data, right? The underlying data is quantitative
+
+122
+00:09:30,023 --> 00:09:33,914
+continuous, and that's not what this color scale shows, not at
+
+123
+00:09:34,414 --> 00:09:38,117
+all. Yeah, and yeah, there would be better ways
+
+124
+00:09:38,617 --> 00:09:42,330
+of coloring this, but the black has to go. And also this— either
+
+125
+00:09:42,830 --> 00:09:46,170
+you have different color use for each of them, or yeah,
+
+126
+00:09:46,330 --> 00:09:50,080
+and then the luminance to tell them apart in terms of which one is the
+
+127
+00:09:50,440 --> 00:09:54,619
+lower and which one is the higher, or you have a the
+
+128
+00:09:55,119 --> 00:09:57,830
+same color value or yeah, the same color hue,
+
+129
+00:09:57,934 --> 00:10:01,150
+blue or green or whatever it is, and then in different shades
+
+130
+00:10:01,650 --> 00:10:05,419
+so that you can tell them apart. Yeah. So this is, I don't know who
+
+131
+00:10:05,919 --> 00:10:09,409
+made that choice. Yeah. Good. And then there are a few more
+
+132
+00:10:09,909 --> 00:10:13,721
+details. Anything else you want to add before I show you my solution?
+
+133
+00:10:14,221 --> 00:10:14,460
+Yes, please.
+
+134
+00:10:22,590 --> 00:10:24,360
+Yeah, that is a good question.
+
+135
+00:10:26,350 --> 00:10:29,880
+It is a problem, but it is sometimes one that you cannot fix.
+
+136
+00:10:30,430 --> 00:10:34,040
+You often do not necessarily have the
+
+137
+00:10:34,590 --> 00:10:38,377
+correct numbers to
+
+138
+00:10:38,877 --> 00:10:40,760
+normalize, like,
+
+139
+00:10:42,670 --> 00:10:46,850
+as best as possible. Like theoretical possible. You only
+
+140
+00:10:47,350 --> 00:10:50,820
+have to estimate or have to use whatever values are there.
+
+141
+00:10:51,960 --> 00:10:56,290
+So it's well spotted, would give you definitely
+
+142
+00:10:56,610 --> 00:10:57,810
+points in the exam.
+
+143
+00:10:59,860 --> 00:11:03,620
+But I don't think, yeah, it's data availability. If they have the
+
+144
+00:11:04,120 --> 00:11:07,610
+other data available, then sure, why not use it? But usually it's hard to
+
+145
+00:11:07,640 --> 00:11:11,233
+come by. In particular, if you make another request like we had
+
+146
+00:11:11,733 --> 00:11:15,271
+with the legal drinking age, right? And maybe the legal drinking
+
+147
+00:11:15,771 --> 00:11:19,087
+age changed over time and they have new legislation that suddenly you have
+
+148
+00:11:19,090 --> 00:11:22,372
+to normalize. So you have to really
+
+149
+00:11:22,872 --> 00:11:26,488
+have good population data over the different age brackets to
+
+150
+00:11:26,988 --> 00:11:30,940
+allow you to know exactly how many people you have to normalize by.
+
+151
+00:11:31,970 --> 00:11:34,710
+I think it can be a bit hard, yeah.
+
+152
+00:11:36,450 --> 00:11:38,750
+But well spotted, absolutely. Yeah.
+
+153
+00:11:51,600 --> 00:11:58,500
+You mean next to— so
+
+154
+00:11:59,130 --> 00:12:02,440
+we have a little one. I don't know. There is a bit of stuff here
+
+155
+00:12:02,461 --> 00:12:06,300
+for the non-EU. So for UK and Norway
+
+156
+00:12:06,800 --> 00:12:10,193
+and Switzerland and Iceland, we have the data kind of squished in
+
+157
+00:12:19,400 --> 00:12:22,370
+Okay, yeah. Yes, yes,
+
+158
+00:12:22,870 --> 00:12:27,035
+that's true. And here we have an arrow going up. Yeah, I think that's the
+
+159
+00:12:27,535 --> 00:12:30,481
+absolute minimum and the absolute maximum. Exactly.
+
+160
+00:12:30,981 --> 00:12:34,225
+Oh, here we have another one. Yeah, and here. So it's
+
+161
+00:12:34,725 --> 00:12:38,641
+the absolute— the minimum and maximum in Europe and the minimum and maximum
+
+162
+00:12:39,141 --> 00:12:43,550
+in the US. Exactly. Yeah, which makes
+
+163
+00:12:44,050 --> 00:12:46,910
+sense, right? I mean, they drink wine.
+
+164
+00:12:47,980 --> 00:12:51,380
+So good. Let me move over
+
+165
+00:12:55,310 --> 00:12:57,270
+and let's take a look here.
+
+166
+00:12:58,450 --> 00:13:01,080
+So that's the visualization. You've seen that already.
+
+167
+00:13:01,284 --> 00:13:04,400
+The chart type is a unit cartogram,
+
+168
+00:13:04,465 --> 00:13:07,340
+gridded cartogram, or grid cartogram.
+
+169
+00:13:08,170 --> 00:13:11,608
+The data context is the geographical
+
+170
+00:13:12,108 --> 00:13:15,383
+areas in the US states or EU countries and a fixed time point,
+
+171
+00:13:15,883 --> 00:13:19,923
+2018-2019. The data content is the beer consumption per
+
+172
+00:13:20,423 --> 00:13:23,637
+week and the population counts. And the
+
+173
+00:13:24,137 --> 00:13:28,420
+task is geospatial overview and identifying outliers and extremes.
+
+174
+00:13:33,780 --> 00:13:36,990
+Expressiveness. So, as was
+
+175
+00:13:37,490 --> 00:13:41,550
+mentioned, the gridded cartogram is not expressive of the underlying geospatial
+
+176
+00:13:42,360 --> 00:13:43,500
+data context.
+
+177
+00:13:47,070 --> 00:13:50,792
+Well, first of all, a gridded cartogram cannot be like
+
+178
+00:13:51,292 --> 00:13:55,250
+100% expressive in itself, but also as a gridded cartogram,
+
+179
+00:13:55,920 --> 00:13:59,470
+they have this awkward placement of
+
+180
+00:13:59,710 --> 00:14:03,380
+Sweden, which is, I think,
+
+181
+00:14:03,420 --> 00:14:07,180
+placed up here, right on top of Denmark, where I would usually
+
+182
+00:14:08,590 --> 00:14:11,960
+expect Norway to sit. And they
+
+183
+00:14:12,460 --> 00:14:16,482
+have awkward gaps like Switzerland here, and then they instead put the
+
+184
+00:14:16,982 --> 00:14:19,000
+Swiss numbers down here for some reason.
+
+185
+00:14:20,350 --> 00:14:24,633
+So here you see how it currently
+
+186
+00:14:25,133 --> 00:14:27,923
+is, and I would, for example, Yeah,
+
+187
+00:14:28,423 --> 00:14:32,101
+so I would, yeah, that's just how I would do it. I would put Sweden
+
+188
+00:14:32,601 --> 00:14:36,057
+here where it belongs and then next
+
+189
+00:14:36,080 --> 00:14:39,950
+to Denmark and then I would put Norway up here and put Switzerland
+
+190
+00:14:40,450 --> 00:14:44,441
+at least to have labels here to label the white spots
+
+191
+00:14:44,941 --> 00:14:49,904
+so that it's clear that this is not just body of water like
+
+192
+00:14:50,404 --> 00:14:52,390
+it's here for Ireland.
+
+193
+00:14:53,730 --> 00:14:57,491
+Yeah, so I don't know why they chose to make this placement
+
+194
+00:14:57,991 --> 00:14:58,740
+in such a way.
+
+195
+00:15:01,730 --> 00:15:05,543
+And then, yes, as I mentioned, there is this trade-off with effectiveness.
+
+196
+00:15:06,043 --> 00:15:09,956
+So having this unit cartogram allows us to
+
+197
+00:15:10,456 --> 00:15:14,314
+actually embed also detailed values in regions
+
+198
+00:15:14,814 --> 00:15:18,723
+that would otherwise be too small to do so. So it's
+
+199
+00:15:18,730 --> 00:15:22,405
+a different way. If you again, coming back to the educational
+
+200
+00:15:22,905 --> 00:15:26,541
+investment map, right, where they, in order to have enough space,
+
+201
+00:15:27,041 --> 00:15:30,280
+they just kind of spaced out the map a little and add a little
+
+202
+00:15:30,550 --> 00:15:33,830
+gap in between the regions so that they could actually show whatever
+
+203
+00:15:34,330 --> 00:15:37,572
+they needed to show. This is another way of doing or of dealing with this
+
+204
+00:15:38,072 --> 00:15:41,790
+issue. And here is how the map would look like
+
+205
+00:15:42,270 --> 00:15:46,510
+if it was not a cartogram, right? So this is the original.
+
+206
+00:15:46,920 --> 00:15:51,040
+And you can see that they— I
+
+207
+00:15:51,540 --> 00:15:54,823
+think they only label the extremes here and the others they just cut out
+
+208
+00:15:54,870 --> 00:15:58,090
+the labels because it's just too complicated
+
+209
+00:15:58,220 --> 00:16:01,809
+to squeeze labels into some of these very tiny regions that we have.
+
+210
+00:16:03,300 --> 00:16:06,500
+Again, it's a design choice. I think it's defensible
+
+211
+00:16:07,480 --> 00:16:10,890
+because the region is not, or the area of these regions are
+
+212
+00:16:11,390 --> 00:16:15,073
+not really important. For interpreting the
+
+213
+00:16:15,100 --> 00:16:15,390
+beer map.
+
+214
+00:16:18,290 --> 00:16:22,474
+Then it was mentioned the color scale does not match the discrete
+
+215
+00:16:22,974 --> 00:16:26,661
+or ordinal data. So you could also say it's continuous data that
+
+216
+00:16:27,161 --> 00:16:30,140
+has been discretized here into intervals. That's fine.
+
+217
+00:16:30,286 --> 00:16:33,821
+And then of course, as mentioned before, the legal drinking
+
+218
+00:16:34,321 --> 00:16:38,068
+age is different across countries. So we have this comparison of apples to
+
+219
+00:16:38,100 --> 00:16:41,910
+oranges. So a lot of things That, I guess, could be
+
+220
+00:16:42,440 --> 00:16:46,350
+mentioned here about this map. Actually, this was an exam
+
+221
+00:16:46,840 --> 00:16:49,070
+visualization critique a few years back.
+
+222
+00:16:52,140 --> 00:16:53,060
+Effectiveness.
+
+223
+00:16:56,160 --> 00:16:59,660
+The geospatial overview works
+
+224
+00:16:59,970 --> 00:17:03,349
+well. It would work even better
+
+225
+00:17:03,849 --> 00:17:07,428
+if we had a better color scale that allows us to immediately discern
+
+226
+00:17:07,520 --> 00:17:10,590
+what is high, what is low. But it's okay.
+
+227
+00:17:12,780 --> 00:17:17,010
+The discretization, as I mentioned, of the scale
+
+228
+00:17:17,180 --> 00:17:20,330
+of the value range works really well because we get the
+
+229
+00:17:20,830 --> 00:17:24,704
+4 countries in the lowest bin and the 4 countries in
+
+230
+00:17:25,204 --> 00:17:28,710
+the highest bin, which really helps to identify the extremes.
+
+231
+00:17:29,130 --> 00:17:32,373
+They have these min and max indicated with arrows. Whether that
+
+232
+00:17:32,873 --> 00:17:36,070
+is a good indication, I don't know,
+
+233
+00:17:36,630 --> 00:17:40,320
+it's at least some. A sequential color
+
+234
+00:17:40,820 --> 00:17:44,396
+scale would have been better for this task though. And then
+
+235
+00:17:44,896 --> 00:17:48,097
+finally, efficiency. So if you
+
+236
+00:17:48,597 --> 00:17:51,300
+were to create this cartogram yourself,
+
+237
+00:17:51,670 --> 00:17:54,010
+it's a lot of work.
+
+238
+00:17:55,030 --> 00:17:58,960
+And then I would probably just go for a regular map.
+
+239
+00:17:59,460 --> 00:18:03,690
+But if you can find a shapefile, that is already pre-made,
+
+240
+00:18:04,020 --> 00:18:07,200
+that way you only have to color-code the regions, then you should go for it.
+
+241
+00:18:07,850 --> 00:18:11,313
+So I've had a student project some years
+
+242
+00:18:11,320 --> 00:18:14,590
+back trying to create a unit cartogram for Denmark,
+
+243
+00:18:15,160 --> 00:18:19,460
+and the result was underwhelming.
+
+244
+00:18:19,610 --> 00:18:23,620
+It is complex. It is really not easy
+
+245
+00:18:24,070 --> 00:18:27,780
+to create something that still resembles
+
+246
+00:18:28,060 --> 00:18:32,090
+reality, in particular around Copenhagen where you have a lot of municipalities
+
+247
+00:18:32,680 --> 00:18:36,430
+that are really small and clustered together, and you have
+
+248
+00:18:36,930 --> 00:18:41,774
+then this bulge growing out of Denmark there. It's really a— it
+
+249
+00:18:42,274 --> 00:18:45,730
+requires a lot of manual tuning, etc., to do that.
+
+250
+00:18:46,230 --> 00:18:49,120
+It's not easy to create these unit cartograms in a decent way.
+
+251
+00:18:51,810 --> 00:18:56,090
+And a couple of further pointers, the source,
+
+252
+00:18:56,870 --> 00:19:00,672
+and here, some, a really good article
+
+253
+00:19:01,172 --> 00:19:04,552
+about these grid cartograms or unit cartograms if you're interested, also showing
+
+254
+00:19:05,052 --> 00:19:08,880
+you a couple of other, use cases for them.
+
+255
+00:19:10,110 --> 00:19:13,663
+Good. Any last questions about the beer
+
+256
+00:19:17,450 --> 00:19:21,288
+Then let's move on to
+
+257
+00:19:21,788 --> 00:19:25,135
+the— oh, let's Scale this
+
+258
+00:19:25,635 --> 00:19:29,440
+a bit. So this is
+
+259
+00:19:30,390 --> 00:19:34,400
+the Republican— let me see— the Republican
+
+260
+00:19:34,900 --> 00:19:37,650
+presidential nomination in 2012.
+
+261
+00:19:39,570 --> 00:19:42,839
+And yeah, that's basically
+
+262
+00:19:43,339 --> 00:19:46,660
+it. 5 minutes to discuss with your neighbor,
+
+263
+00:19:46,870 --> 00:19:50,140
+and then we compare notes. All right.
+
+264
+00:19:51,570 --> 00:19:55,820
+So again, the question:
+
+265
+00:19:56,550 --> 00:20:00,460
+what do you think is the most problematic issue with
+
+266
+00:20:00,960 --> 00:20:04,443
+this chart? Yeah, I see the hand in the back.
+
+267
+00:20:04,943 --> 00:20:07,725
+You get your chance. I see that hand in the back. I see the hand
+
+268
+00:20:08,225 --> 00:20:11,100
+in front. Anyone else? Any other hand?
+
+269
+00:20:15,900 --> 00:20:22,350
+See yours? Yeah. So yes,
+
+270
+00:20:22,390 --> 00:20:25,699
+so the x-axis— there is something up with the x-axis, with the
+
+271
+00:20:26,199 --> 00:20:28,870
+time axis. What do you think is the issue here?
+
+272
+00:20:33,380 --> 00:20:37,257
+What do you say? Yeah, but what
+
+273
+00:20:37,757 --> 00:20:40,930
+is the likely explanation for what happened here? Let's put it like that then.
+
+274
+00:20:50,780 --> 00:20:53,440
+Nope, nope, nope.
+
+275
+00:20:56,570 --> 00:20:57,010
+Yeah,
+
+276
+00:20:59,300 --> 00:21:02,680
+exactly. So during the summer, they just
+
+277
+00:21:03,180 --> 00:21:06,760
+don't poll as often, so they don't have as many voter
+
+278
+00:21:07,260 --> 00:21:11,000
+polls. During the summer months as they
+
+279
+00:21:11,500 --> 00:21:14,790
+have in the other, also November. Yeah, they don't
+
+280
+00:21:14,890 --> 00:21:18,314
+poll a lot in November for some reason. Maybe it's Thanksgiving or whatever is going
+
+281
+00:21:18,814 --> 00:21:22,160
+on there, right? So basically what they have done is they
+
+282
+00:21:22,660 --> 00:21:25,760
+have just for every date for which they actually have poll data,
+
+283
+00:21:26,150 --> 00:21:29,880
+they have kind of plotted it. And then next
+
+284
+00:21:30,080 --> 00:21:33,979
+point, next poll data they have. Next point, next poll data they have. So For
+
+285
+00:21:34,479 --> 00:21:37,750
+some months they only have a few of them, for others they
+
+286
+00:21:38,250 --> 00:21:41,790
+have more. Instead of actually putting this on
+
+287
+00:21:42,580 --> 00:21:46,623
+a regular time axis and then if necessary interpolating in between
+
+288
+00:21:47,123 --> 00:21:50,763
+where they don't have data so that time
+
+289
+00:21:51,263 --> 00:21:54,529
+is not distorted. Yeah. So, but the observation is
+
+290
+00:21:55,029 --> 00:21:58,990
+absolutely right. The distortion of time is here the main
+
+291
+00:21:59,520 --> 00:22:01,560
+the main issue that we have?
+
+292
+00:22:02,880 --> 00:22:03,250
+Yeah?
+
+293
+00:22:07,680 --> 00:22:11,390
+Yes, the yellow line is unlabeled, so that's a candidate called
+
+294
+00:22:11,430 --> 00:22:15,457
+Cain, and they didn't find it necessary
+
+295
+00:22:15,957 --> 00:22:18,990
+to label the guy. Tough luck.
+
+296
+00:22:19,270 --> 00:22:23,590
+Yeah, absolutely. What else? Other issues?
+
+297
+00:22:26,960 --> 00:22:30,150
+Yeah, in which way?
+
+298
+00:22:35,420 --> 00:22:39,107
+It's not really a rainbow color scale. Rainbow color scale is something for continuous
+
+299
+00:22:39,607 --> 00:22:41,912
+data. Yeah, so if we have a quantity,
+
+300
+00:22:42,412 --> 00:22:46,050
+that's— so this is a, I guess,
+
+301
+00:22:46,360 --> 00:22:49,530
+a valid categorical color
+
+302
+00:22:50,030 --> 00:22:53,660
+scale. I don't know which one, Tableau 10 or something like that.
+
+303
+00:22:54,610 --> 00:22:58,060
+But of course, the issue that you run into if you have
+
+304
+00:22:58,560 --> 00:23:02,391
+more than, I don't know, a handful of different categories is
+
+305
+00:23:02,891 --> 00:23:06,460
+that you will be hard-pressed to find enough different color
+
+306
+00:23:06,960 --> 00:23:09,810
+use to make the plot color-blind safe.
+
+307
+00:23:11,250 --> 00:23:13,260
+And that's the issue here.
+
+308
+00:23:14,290 --> 00:23:15,730
+How could we improve this?
+
+309
+00:23:18,370 --> 00:23:23,430
+How could we improve the colors to
+
+310
+00:23:23,930 --> 00:23:25,860
+make this color-blind safe?
+
+311
+00:23:28,250 --> 00:23:29,510
+Any idea? Yeah.
+
+312
+00:23:34,060 --> 00:23:37,643
+Well, again, we don't have enough colors in the color-blind safe scheme to
+
+313
+00:23:38,143 --> 00:23:39,210
+make that happen. Yeah.
+
+314
+00:23:41,850 --> 00:23:45,113
+Which ones again? No,
+
+315
+00:23:45,613 --> 00:23:49,760
+no, no, no, you're thinking too complicated. I don't
+
+316
+00:23:50,260 --> 00:23:53,903
+want to complicate the chart further. I want to actually simplify
+
+317
+00:23:54,403 --> 00:23:54,680
+it.
+
+318
+00:24:02,860 --> 00:24:06,360
+Well, when this appears in the newspaper,
+
+319
+00:24:07,670 --> 00:24:11,301
+Which candidates only matter anymore? The ones that
+
+320
+00:24:11,801 --> 00:24:15,183
+are there at the, the 4 that are still in the race,
+
+321
+00:24:15,683 --> 00:24:18,550
+right? So we have Gingrich, we have Romney, we have Santorum, and Paul.
+
+322
+00:24:18,990 --> 00:24:22,370
+These are the 4 that are still in the race. Everyone else dropped out already.
+
+323
+00:24:22,820 --> 00:24:26,440
+They are just there for embellishment, for context, yeah,
+
+324
+00:24:26,510 --> 00:24:29,839
+to kind of show the historical perspective. So it
+
+325
+00:24:30,339 --> 00:24:33,890
+would be absolutely fine to color-code everyone who has already
+
+326
+00:24:33,920 --> 00:24:37,490
+dropped out in a shade of gray, have some direct
+
+327
+00:24:37,570 --> 00:24:40,989
+labels as they already have for most of them, and then
+
+328
+00:24:41,489 --> 00:24:44,716
+only have 4 colors for those lines that actually
+
+329
+00:24:44,750 --> 00:24:48,566
+still matter at that point in time when this appeared in the— I
+
+330
+00:24:49,066 --> 00:24:52,550
+mean, we know that Romney made the race in the end and
+
+331
+00:24:53,050 --> 00:24:56,532
+was in the election against Obama. That was what I showed you in
+
+332
+00:24:57,032 --> 00:25:00,455
+the beginning of the lecture with this modifiable aerial unit
+
+333
+00:25:00,955 --> 00:25:04,420
+problem. Right, that was the Romney versus Obama in 2012
+
+334
+00:25:05,050 --> 00:25:08,740
+election. So yeah,
+
+335
+00:25:09,680 --> 00:25:11,300
+anything else you found?
+
+336
+00:25:15,690 --> 00:25:18,500
+These were the main issues that I also had.
+
+337
+00:25:18,750 --> 00:25:22,740
+Let me show you my take here.
+
+338
+00:25:23,410 --> 00:25:27,434
+So this is the visualization again. Again, it In
+
+339
+00:25:27,934 --> 00:25:32,170
+the exam, it gives you bonus points
+
+340
+00:25:32,200 --> 00:25:35,658
+if instead of going right in and saying, okay, this is the largest piece of
+
+341
+00:25:36,158 --> 00:25:39,900
+bullcrap I've ever seen and here's what's wrong with it, you first state what
+
+342
+00:25:39,920 --> 00:25:43,520
+kind of chart are we looking at. This is a line chart/spaghetti plot
+
+343
+00:25:43,550 --> 00:25:47,030
+since we have multiple lines. What is the data
+
+344
+00:25:47,050 --> 00:25:50,762
+context? What is the data content? Yeah, what is
+
+345
+00:25:51,262 --> 00:25:55,164
+the likely task that is
+
+346
+00:25:55,664 --> 00:26:00,020
+supported with this visualization. So temporal overview comparison,
+
+347
+00:26:00,700 --> 00:26:04,570
+because only when you state the data and the task
+
+348
+00:26:04,653 --> 00:26:09,080
+can you then talk about expressiveness and effectiveness
+
+349
+00:26:09,180 --> 00:26:12,520
+with respect to the data that you have identified, with respect
+
+350
+00:26:12,570 --> 00:26:16,170
+to the task that you assume is to be supported. Yeah.
+
+351
+00:26:17,850 --> 00:26:19,420
+So Expressiveness.
+
+352
+00:26:21,410 --> 00:26:25,663
+Yes, so again, distortion of the time axis through excluding
+
+353
+00:26:25,670 --> 00:26:27,910
+time points where we don't have any polls.
+
+354
+00:26:29,410 --> 00:26:32,806
+And the alternative would here be to simply interpolate
+
+355
+00:26:32,830 --> 00:26:35,880
+across dates where we don't have any data from polls.
+
+356
+00:26:38,970 --> 00:26:41,100
+Then in terms of effectiveness,
+
+357
+00:26:41,970 --> 00:26:45,774
+it's not color-blind safe. Here is the—
+
+358
+00:26:46,274 --> 00:26:48,270
+if we run it through the color blindness simulator,
+
+359
+00:26:49,900 --> 00:26:53,241
+we see this. It's not a huge issue since
+
+360
+00:26:53,741 --> 00:26:57,510
+we have for most of the lines direct labeling, but still
+
+361
+00:26:59,010 --> 00:27:02,933
+it's unnecessary. So one
+
+362
+00:27:03,433 --> 00:27:06,390
+line is not labeled, the yellow one.
+
+363
+00:27:08,930 --> 00:27:12,720
+For a temporal overview, I think it is okay-ish.
+
+364
+00:27:15,440 --> 00:27:18,990
+A possible alternative to try out would be a stacked area chart
+
+365
+00:27:19,610 --> 00:27:23,212
+because after all these percentages should add
+
+366
+00:27:23,712 --> 00:27:27,471
+up to 100. So it would be kind of interesting
+
+367
+00:27:27,510 --> 00:27:32,280
+to kind of see how it breaks down instead of having these
+
+368
+00:27:32,570 --> 00:27:34,990
+lines crossing each other.
+
+369
+00:27:36,970 --> 00:27:40,650
+But what the lines of course show us nicely is, for example here,
+
+370
+00:27:41,020 --> 00:27:45,363
+So we see how Newt Gingrich kind
+
+371
+00:27:45,863 --> 00:27:49,026
+of tanks even with this little saddle or plateau in
+
+372
+00:27:49,526 --> 00:27:52,777
+between. And you see how at the same time Rick
+
+373
+00:27:53,277 --> 00:27:56,975
+Santorum gains again also with a little saddle or plateau
+
+374
+00:27:57,475 --> 00:28:01,220
+here at the same time point. So you can kind of see which candidate
+
+375
+00:28:01,330 --> 00:28:04,710
+loses to which other candidate and vice versa.
+
+376
+00:28:19,240 --> 00:28:22,786
+Could be. It's— I don't have a chart like this.
+
+377
+00:28:23,286 --> 00:28:25,840
+It would be interesting to see that, yeah.
+
+378
+00:28:34,120 --> 00:28:37,210
+No, exactly. Yeah, yes, yes, yes.
+
+379
+00:28:37,760 --> 00:28:41,174
+Yeah, so if you have multiple timelines like this, it's not enough to
+
+380
+00:28:41,180 --> 00:28:44,650
+turn this into a horizon graph because we only have a handful of lines.
+
+381
+00:28:45,150 --> 00:28:48,546
+I mean, that's, you know, we don't need to squish and stack them, but it's
+
+382
+00:28:49,046 --> 00:28:52,306
+at least something to try out. If I was a designer, it's a design option
+
+383
+00:28:52,806 --> 00:28:55,170
+that I would try out to kind of see, you know, which one wins out
+
+384
+00:28:55,670 --> 00:28:59,510
+and A/B test them maybe to kind of see, okay, or can I see
+
+385
+00:29:00,010 --> 00:29:03,291
+something in the stacked area chart that I can't see in the spaghetti
+
+386
+00:29:03,380 --> 00:29:06,543
+plot and vice versa. Just for good measure, just to—
+
+387
+00:29:06,650 --> 00:29:07,490
+yeah.
+
+388
+00:29:11,600 --> 00:29:15,040
+For comparison, it's likely a little too
+
+389
+00:29:15,110 --> 00:29:19,669
+cluttered. Yeah, you could also use instead of superimposition—
+
+390
+00:29:20,169 --> 00:29:23,759
+here we use superimposition, so we have all the lines put on top of each
+
+391
+00:29:24,259 --> 00:29:27,606
+other. We could also use juxtaposition by having Like a little
+
+392
+00:29:28,106 --> 00:29:31,712
+chart, like small multiples, one for each candidate to kind of
+
+393
+00:29:32,212 --> 00:29:36,144
+compare them as they align horizontally
+
+394
+00:29:36,644 --> 00:29:39,150
+in time. Efficiency,
+
+395
+00:29:39,860 --> 00:29:43,390
+yes, it is, I guess, easy to read, easy to create.
+
+396
+00:29:44,420 --> 00:29:48,455
+One other observation that I had is with respect to
+
+397
+00:29:48,955 --> 00:29:52,690
+the percentages, what I did not quite understand is when one
+
+398
+00:29:52,730 --> 00:29:55,790
+candidate drops out, like Cain here, for example, right?
+
+399
+00:29:56,020 --> 00:29:59,540
+That guy had, what is that here, 12, 13%? Of the
+
+400
+00:30:00,040 --> 00:30:02,330
+votes. Where do these votes go?
+
+401
+00:30:03,520 --> 00:30:07,250
+Usually when in the US presidential
+
+402
+00:30:07,750 --> 00:30:12,020
+race there, a candidate drops out, they are endorsing another
+
+403
+00:30:12,180 --> 00:30:15,680
+president and say, okay, everyone who was kind of
+
+404
+00:30:15,700 --> 00:30:19,490
+behind myself for now, please go and vote for this guy instead
+
+405
+00:30:19,530 --> 00:30:23,510
+because I'm not going to make it anyway. So he's the next best choice.
+
+406
+00:30:23,640 --> 00:30:27,166
+So when this guy drops out and endorses someone else,
+
+407
+00:30:27,190 --> 00:30:31,277
+what we would expect to see is a sharp spike of
+
+408
+00:30:31,777 --> 00:30:35,530
+whoever he endorsed. But I
+
+409
+00:30:36,030 --> 00:30:39,110
+was not able for any of the dropouts along the way to find any of
+
+410
+00:30:39,170 --> 00:30:43,298
+these sharp spikes, which kind of brought this whole figure
+
+411
+00:30:43,798 --> 00:30:47,810
+into question for me. Yeah, that's not something that I expect
+
+412
+00:30:47,840 --> 00:30:51,340
+you to find at the exam, but it is certainly an observation that one
+
+413
+00:30:51,380 --> 00:30:54,914
+can make that kind of, hmm, I don't Quite no, it's— there is
+
+414
+00:30:55,414 --> 00:30:58,370
+something that's not plausible for me in this chart, right?
+
+415
+00:30:59,320 --> 00:31:03,550
+So yeah,
+
+416
+00:31:03,850 --> 00:31:07,860
+image source and spaghetti
+
+417
+00:31:07,890 --> 00:31:11,130
+plot. And here, this is an interesting blog post
+
+418
+00:31:11,220 --> 00:31:15,299
+about strategies for avoiding spaghetti graphs. So if you
+
+419
+00:31:15,799 --> 00:31:18,310
+have a spaghetti graph and you think, I don't want a spaghetti graph,
+
+420
+00:31:18,700 --> 00:31:22,220
+what else can you do? Yeah, so a couple of alternatives here.
+
+421
+00:31:23,470 --> 00:31:26,783
+Good. So that concludes our discussion for today.
+
+422
+00:31:27,283 --> 00:31:30,540
+Anything you want to add to this? Any further questions?
+
+423
+00:31:32,500 --> 00:31:36,380
+If that is not the case, then let's
+
+424
+00:31:36,880 --> 00:31:40,500
+call it a day. I will be at the office for the
+
+425
+00:31:41,000 --> 00:31:44,150
+office hours. So if you have questions about your project, come by.
+
+426
+00:31:44,250 --> 00:31:47,594
+Also, make sure to discuss
+
+427
+00:31:48,094 --> 00:31:51,780
+with your project group whether you want to present
+
+428
+00:31:51,890 --> 00:31:54,820
+your project in the TA session.
+
+429
+00:31:55,900 --> 00:32:00,065
+You can sign up where the groups are in Brightspace,
+
+430
+00:32:00,565 --> 00:32:03,940
+right? So where you also signed up for a project group, there you can also
+
+431
+00:32:04,440 --> 00:32:08,631
+sign up for a presentation slot. I will put an announcement
+
+432
+00:32:09,131 --> 00:32:12,593
+on the Brightspace later today. And yeah,
+
+433
+00:32:13,093 --> 00:32:17,243
+otherwise we'll see each other on Wednesday for our industrial client
+
+434
+00:32:17,743 --> 00:32:20,984
+and see how we can help them. Yeah, good. Thank you very
+
+435
+00:32:21,484 --> 00:32:22,270
+much. Have a nice day.
+
