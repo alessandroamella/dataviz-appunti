@@ -10,6 +10,7 @@ Needs pandoc, chromium-browser, ImageMagick and poppler (pdfinfo).
 
 import os
 import re
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -23,6 +24,7 @@ ASSETS = NOTES / "assets"
 PDF = ROOT / "print" / "pdf" / "DataVis - all notes.pdf"
 CSS = ROOT / "print" / "print.css"
 CHROME = os.environ.get("CHROME", "chromium-browser")
+MAGICK = shutil.which("magick") or "convert"  # ImageMagick 6 (Ubuntu) has no `magick`
 
 EMBED = re.compile(r"!\[\[([^\]|\\]+)(?:\\?\|[^\]]*)?\]\]")
 WIKILINK = re.compile(r"\[\[([^\]|#\\]*)(#[^\]|\\]*)?(?:\\?\|([^\]]*))?\]\]")
@@ -141,7 +143,7 @@ def main():
         # 1500 px is ~200 dpi across an A4 page: enough for print, far smaller
         with ThreadPoolExecutor(4) as ex:
             list(ex.map(lambda n: subprocess.run(
-                ["magick", ASSETS / n, "-background", "white", "-flatten", "-resize", "1500x1500>",
+                [MAGICK, ASSETS / n, "-background", "white", "-flatten", "-resize", "1500x1500>",
                  "-quality", "90", tmp / f"{n}.jpg"], check=True), used))
         ctx = {"notes": {p.stem for p in paths}, "img": tmp, "pages": {}, "refs": set()}
         for i in range(5):
