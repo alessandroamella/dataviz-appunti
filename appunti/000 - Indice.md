@@ -3,6 +3,10 @@
 Mappa del corso. Una riga per lezione, in ordine di programma: link alla nota più
 una frase su cosa copre. Le voci senza link non hanno ancora una nota.
 
+⭐ **Per il ripasso orale:** [[001 - Exam Prep]] — le 14 aperture da 1–1.5 minuti in inglese con i follow-up, le frasi per la critique e 18 chart su cui allenarsi con la soluzione nascosta.
+
+⭐ **Per la parte sul progetto:** [[002 - Progetto ChessViz]] — il pitch da 3 minuti centrato su Compare groups, le decisioni con l'alternativa scartata, i punti deboli e le risposte pronte.
+
 ## Programma
 
 1. **Introduction** — [[2026-08-24 - Lecture 1]] — cos'è la DataVis, il pipeline dai dati alla vista, perché visualizzare.
