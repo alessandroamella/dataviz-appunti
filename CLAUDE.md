@@ -28,7 +28,7 @@ The user will keep dropping new PDFs into `docs/` and new recordings + transcrip
 
 **Check what already exists.** `ls appunti/` and grep for the topic before starting a new note. If it's already covered, extend that note. Two notes that each half-cover the same thing are worse than one that covers it.
 
-`appunti/000 - Indice.md` is the map of the course — one line per topic, in syllabus order. Add the note to it when you create one.
+`appunti/000 - Index.md` is the map of the course — one line per topic, in syllabus order. Add the note to it when you create one.
 
 ## Course outline (from the deck's recurring agenda slide)
 
@@ -39,7 +39,9 @@ Useful for placing a new deck in context: a lecture is one numbered section of t
 ## Note conventions (match existing files exactly)
 
 - Filename: `YYYY-MM-DD - Lecture N.md`, in `appunti/` (e.g. `2026-08-31 - Lecture 2.md`). The date is the lecture date. Don't use `:` in filenames — Obsidian rejects it.
-- **Prose in Italian, terminology in English.** The exam is in English, so every technical term keeps its English name — *mark*, *channel*, *visual encoding*, *ordinal*, *categorical*, *color scale*, *overplotting*, *pre-attentive*, *Gestalt*, *scatterplot*, *aspect ratio*, *overcrowding*, *trend line*. Italian is only the connective tissue (articles, verbs, explanations), because it's faster to think in. Keep Italian gender/articles around the English noun (*la mark*, *il channel*, *la trend line*) and don't translate general terms (grafico, asse, colore, dato). `Lecture 2` predates this convention and stays in English as written; when extending it, match its existing language rather than translating it wholesale. Every new note follows this Italian-with-English-terminology rule.
+- **Everything in English**: prose, headings, tables, captions, text inside generated figures. The exam is in English and the notes are shared with classmates. (They were first written in Italian and translated in December 2026; the Italian version is at the git tag `italian-notes`.)
+- **«…» is for the lecturer's exact words only.** A paraphrase goes in “…” or in plain prose.
+- **Private lines.** `print/build.py` makes two PDFs, everything and one to share. The shared one leaves out the notes in `PRIVATE` and every line carrying the comment `%%private%%`: put it on anything personal (own exam slot, own project).
 - Structure: `##`/`###` headings per topic/subtopic; `---` between major sections. Lecture 1 numbers its top-level sections (`## 1. Che cos'è la Data Visualization?`), Lecture 2 doesn't — follow the file.
 - Heavy use of **bold** for key terms, `-` bullet lists, and Markdown tables for side-by-side comparisons (e.g. the operations × data-types matrix with ✅ cells).
 - Blockquotes (`>`) for verbatim definitions/quotes from slides or the lecturer, with the citation (`*(Card, 2008)*`, `[Stevens 1946]`, `Munzner 2014`).
@@ -156,14 +158,14 @@ Not when you've covered every slide. When:
 - [ ] What the lecturer said aloud and isn't on the slides is in there, and the moments worth re-hearing carry a **timestamped link**.
 - [ ] Terms defined in another note are linked with `[[...]]`, not redefined.
 - [ ] Every figure passes the *"this image shows X"* test, and nothing that has to be *seen* was left as prose.
-- [ ] It closes with a short **`## Da ricordare`** section: the 3–8 things you'd re-check the night before the exam — exact definitions, the operations × data-types matrix, conditions, traps. It's the most-read part of the note, so keep it tight.
+- [ ] It closes with a short **`## Key takeaways`** section: the 3–8 things you'd re-check the night before the exam — exact definitions, the operations × data-types matrix, conditions, traps. It's the most-read part of the note, so keep it tight.
 - [ ] Anything the lecturer said about the exam is marked prominently.
-- [ ] It's listed in `appunti/000 - Indice.md`.
+- [ ] It's listed in `appunti/000 - Index.md`.
 
 ## What "helping" means here
 
 - Explain concepts clearly, correctly, and at the right level — the user is using this as a learning tool, not a transcription service.
-- The existing notes expand well beyond the slides: they unpack terse bullets into worked micro-examples (what "interpolate" actually means for ordinal data, why an OS version number isn't a quantity), add tables the slides don't have, and add "perché?" digressions. **That style is wanted** — when something is subtle, expand on it rather than copying the slide verbatim.
+- The existing notes expand well beyond the slides: they unpack terse bullets into worked micro-examples (what "interpolate" actually means for ordinal data, why an OS version number isn't a quantity), add tables the slides don't have, and add "why?" digressions. **That style is wanted** — when something is subtle, expand on it rather than copying the slide verbatim.
 - **Show, don't just tell.** This is a course about visual explanation, so use visuals — slide crops, Markdown tables, ASCII diagrams, purpose-built figures — under the test in *Images and figures* above.
 - Flag when something in the slides/transcripts seems inconsistent, or when you're inferring beyond what's stated.
 - If you didn't understand something from the sources, **say so** rather than filling the gap with something plausible. A note with an honest question mark is worth more than a paragraph that turns out to be wrong in the exam hall.
