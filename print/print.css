@@ -55,7 +55,7 @@ table { border-collapse: collapse; margin: 1em 0; font-size: .92rem; break-insid
 th, td { border: 1px solid #bbb; padding: .3em .55em; vertical-align: top; text-align: left; }
 th { background: #eee; }
 
-img { display: block; max-width: 100%; max-height: 72mm; margin: .8em auto; break-inside: avoid; }
+img { display: block; max-width: 100%; max-height: 64mm; margin: .8em auto; break-inside: avoid; }
 
 code { font-family: "JetBrains Mono", "Noto Sans Mono", monospace; font-size: .88em; background: #f2f2f2; padding: 0 .2em; }
 pre { background: #f4f4f4; padding: .6em .8em; font-size: .85rem; white-space: pre-wrap; break-inside: avoid; }
@@ -73,3 +73,16 @@ img + br { display: none; }
 table { break-inside: auto; }
 tr { break-inside: avoid; }
 thead { display: table-header-group; }
+
+/* the critique charts, two per row */
+.row { display: grid; grid-template-columns: 1fr 1fr; gap: 0 4mm; break-inside: avoid; margin: .5em 0; }
+.row .callout { margin: 0; padding: .4em .6em; display: flex; flex-direction: column; }
+.row img { max-height: 62mm; margin: .3em auto; }
+.row p { font-size: .85em; }
+.row .callout > p:has(img) { margin: auto 0 0; }
+/* a figure that is not wide shares its row with the text that explains it */
+.note > p:has(> img.side:first-child) { float: right; clear: right; width: 48%; margin: .2em 0 .6em 5mm; font-size: .88em; }
+.note > p > img.side:first-child { max-height: 58mm; margin: 0 auto .3em; }
+h1, h2, h3, hr, table { clear: both; }
+blockquote, table, pre, .callout { overflow: hidden; }
+img.alone { max-height: 54mm; }

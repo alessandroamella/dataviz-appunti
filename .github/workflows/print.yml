@@ -66,8 +66,9 @@ jobs:
         run: |
           # spaces in asset names become dots on GitHub: give it a clean name
           mv "print/pdf/DataVis - all notes.pdf" print/pdf/datavis-all-notes.pdf
+          mv "print/pdf/DataVis - notes.pdf" print/pdf/datavis-notes.pdf
           gh release delete latest --cleanup-tag --yes || true
-          gh release create latest print/pdf/datavis-all-notes.pdf \
+          gh release create latest print/pdf/datavis-all-notes.pdf print/pdf/datavis-notes.pdf \
             --target "$GITHUB_SHA" \
             --title "Notes ($(date -u +%F))" \
-            --notes "Built from ${GITHUB_SHA::7}."
+            --notes "Built from ${GITHUB_SHA::7}. datavis-notes.pdf is the one to share: it leaves out the private project note."
