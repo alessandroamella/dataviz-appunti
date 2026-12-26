@@ -2,6 +2,8 @@
 
 `banks/LNN.yaml` holds the questions of one lecture. `python3 practice/build.py` checks every bank, crops the images and writes the page data to `practice/site/`. `index.html` and `trainer.js` are the page. The artifact has four files: those two plus the generated `lectures.json` and `images.json` (`data/` and `img/` are only intermediate).
 
+Results are private to each viewer. `trainer.js` stores every row in the browser first, then moves it to `data/users/<id>` in the artifact's database, which nobody else can read. Viewers who may not write there (people outside the owner's Claude organization) keep their rows in the browser. The artifact must declare `db`, `user`, `sample`, `dictation` and `tts`. Claude calls count against the plan of whoever has the page open.
+
 ## Format
 
 Every bank has `title`, `note` (file name in `appunti/`) and `questions`. Each question has `t` (type), `topic` (2-3 words), `q` and `ref`.

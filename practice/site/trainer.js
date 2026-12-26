@@ -15,10 +15,10 @@ const mark = g => `<svg viewBox="0 0 18 18" aria-hidden="true">${SHAPE[g]}</svg>
 const ORAL_SECONDS = 7 * 60;
 
 // ---------- state ----------
-const C = {};                       // capabilities once they arrive: db, sample, dictation, tts
+const C = {};                       // capabilities once they arrive: sample, dictation, tts
 let lectures = [], byId = {};
-let attempts = [], unsaved = 0;     // attempts: newest first, {q, score, at, ...}
-let saving = 'wait';                // wait | on | off
+let attempts = [];                  // newest first, {k, q, score, at, ...}
+let saving = 'wait';                // wait | on | local | off
 let S = {view: 'home'};             // plain JSON, so it survives a reload
 let set = Object.assign({lec: null, kinds: ['choice', 'term', 'free'], n: 10, voice: true, vq: false}, keep('settings'));
 let ctl = null, tick = null, note = '';
@@ -26,12 +26,29 @@ let ctl = null, tick = null, note = '';
 const last = id => attempts.find(a => a.q === id)?.score ?? null;
 const stat = () => { const m = new Map(); for (const a of attempts) if (!m.has(a.q)) m.set(a.q, a.score); return m; };
 
-async function record(a) {
-  a = {...a, at: Date.now()};
+// Results are private to each viewer. A row goes to this browser first, then to the viewer's own
+// part of the database (data/users/<id>). People who may not write there keep their rows here.
+let mine = null, sending = false, mem = null;
+const unsent = () => mem ?? keep('unsent') ?? [];
+const setUnsent = rows => { if (mem || keep('unsent', rows) === null) mem = rows; };
+const showNote = () => { if (S.view === 'home' && $('note')) $('note').textContent = noteText(); };
+const noteText = () => note || {wait: 'Loading your earlier results…', on: '', local: 'Your results are kept in this browser only. They are not on your other devices, and clearing the browser data deletes them.', off: 'Results are not being saved here. They count until you close the page.'}[saving];
+
+function record(a) {
+  a = {...a, at: Date.now(), k: Date.now().toString(36) + Math.random().toString(36).slice(2, 10)};
   attempts.unshift(a);
-  if (!C.db) { unsaved++; return; }
-  try { await C.db.collection('attempts').add(a); }
-  catch (e) { unsaved++; note = 'The last result could not be saved (' + (e?.code || 'error') + '). It counts until you close the page.'; const n = $('note'); if (n) n.textContent = note; }
+  setUnsent([a, ...unsent()].slice(0, 1000));
+  send();
+}
+async function send() {
+  if (sending || saving === 'wait') return;
+  sending = true;
+  try {
+    for (let a; mine && (a = unsent().at(-1));) { await mine.doc(a.k).set(a); setUnsent(unsent().filter(x => x.k !== a.k)); }
+  } catch { /* the row stays in this browser and is tried again with the next one */ }
+  sending = false;
+  saving = mine && !unsent().length ? 'on' : mem ? 'off' : 'local';
+  showNote();
 }
 
 // ---------- home ----------
@@ -62,7 +79,7 @@ function drawHome() {
     const p = pool(), s = stat(), nw = p.filter(q => !s.has(q.id)).length, wk = p.filter(q => s.has(q.id) && s.get(q.id) < .8).length;
     $('go').disabled = !p.length; $('oral').disabled = !set.lec.length;
     $('count').textContent = p.length ? `${p.length} questions: ${nw} new, ${wk} to improve. New and weak ones come first.` : 'Tick at least one lecture and one kind of question.';
-    $('note').textContent = note || (saving === 'wait' ? 'Loading your earlier results…' : saving === 'off' ? 'Results are not being saved here. Open the page signed in on claude.ai to keep them.' : '');
+    showNote();
   };
   upd();
   $('all').onchange = e => { const on = e.target.checked; app.querySelectorAll('[data-lec]').forEach(c => { c.checked = on; c.closest('.lec').classList.toggle('sel', on); }); set.lec = on ? lectures.map(l => l.id) : []; keep('settings', set); upd(); };
@@ -441,6 +458,7 @@ async function boot(saved) {
     lectures = await getJson('lectures.json');
   } catch { app.innerHTML = '<p>The questions could not be loaded. Reload the page.</p>'; return; }
   for (const l of lectures) for (const q of l.questions) { q.lecture = l; byId[q.id] = q; }
+  attempts = unsent().slice();
   const ids = saved?.S?.ids || (saved?.S?.id ? [saved.S.id] : []);
   if (saved?.S && ids.every(i => byId[i])) { S = saved.S; if (S.cur) S.cur.busy = false; if (S.view === 'oral') clock(); }
   draw();
@@ -450,14 +468,16 @@ async function boot(saved) {
   use('sample').then(x => { C.sample = x; if (x) late(); });
   use('tts').then(x => { C.tts = x; if (x && S.view === 'oral') late(); });
   use('dictation').then(x => { C.dictation = x; if (x) { wireDictation(x); late(); } });
-  const db = await use('db');
-  if (!db) { saving = 'off'; if (S.view === 'home') draw(); return; }
-  try {
-    const snap = await db.collection('attempts').orderBy('at', 'desc').limit(1000).get();
-    const here = attempts; attempts = [...here, ...snap.docs.map(d => d.data()).filter(a => a?.q)];
-    C.db = db; saving = 'on';
-    for (const a of here) db.collection('attempts').add(a).then(() => unsaved--, () => {});
-  } catch (e) { saving = 'off'; }
+  const [db, user] = await Promise.all([use('db'), use('user')]);
+  const id = db && await user?.id();
+  if (id) try {
+    const col = db.collection('data/users/' + id);
+    const snap = await col.orderBy('at', 'desc').limit(1000).get();
+    const have = new Set(attempts.map(a => a.k));
+    attempts = [...attempts, ...snap.docs.map(d => d.data()).filter(a => a?.q && !have.has(a.k))].sort((a, b) => b.at - a.at);
+    mine = col;
+  } catch { /* results stay in this browser */ }
+  saving = 'local'; await send();
   if (S.view === 'home') { if (!keep('settings')) set.lec = null; draw(); }
 }
 const hot = window.claude?.hot;
