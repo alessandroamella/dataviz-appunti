@@ -1,0 +1,437 @@
+# Critique charts. facts, killer, flaws, fixes and good become the key points, in this order.
+# Format and rules: README.md
+charts:
+- name: Gun deaths in Florida
+  note: 2026-09-09 - Lecture 3.md
+  ref: Vis critique 1 —
+  img: lecture03-viscrit01-gun-deaths-original-02.png
+  facts:
+  - An area chart of gun deaths per year, with the y-axis turned upside down
+  - The task is an overview of the trend, since the axes are too coarse to look up single years
+  killer: Because of the flipped axis, the white area looks like the data, so an increase in deaths looks like a decrease at first sight
+  flaws:
+  - The lines between the yearly points suggest values between the years, which do not exist
+  - The title says gun deaths but the subtitle says murders, and these are not the same thing
+  fixes:
+  - Use columns instead of an area, so that nothing can be read as negative space or as interpolated
+  - Move the x-axis to the top, so that it is clear that the values hang down from it
+  good:
+  - The label for the 2005 law offers a possible explanation for the jump, or few colors that stay readable for colorblind people
+  follow:
+  - q: Is a flipped y-axis always a mistake?
+    a: No. If the x-axis is at the top, it is clear that values grow downwards. The problem is the flipped axis together with an x-axis at the bottom.
+  - q: Would a line chart be better than an area chart for this data?
+    a: An area is fine in principle, because deaths are an amount that adds up. The real problems are the flipped axis and the interpolation.
+  model: This is an area chart. It maps the year to the x-axis and the number of gun deaths to the y-axis, which runs from top to bottom. I assume the task is to see the trend. The most serious problem is that the axis is upside down while the x-axis stays at the bottom. The white area looks like the data, so I first see fewer deaths after 2005, although there were more. I would use columns and move the x-axis to the top, so that the values clearly hang down. That also solves a second problem, because the lines suggest values between two years that do not exist. The title is confusing too, since gun deaths include more than murders, so I would name exactly what is counted. What works is the label for the 2005 law, which offers a possible reason for the jump, and the restrained use of color.
+
+- name: Covid cases in Georgia
+  note: 2026-09-09 - Lecture 3.md
+  ref: Vis critique 2 —
+  img: lecture03-viscrit02-georgia-covid.png
+  facts:
+  - A grouped column chart with Covid cases per day, and one bar per county in each group
+  - Days are ordered by their total and counties by their value, so the task seems to be finding the highest values
+  killer: The days are not in chronological order, which makes a downward trend appear that is not in the data
+  flaws:
+  - The order of the counties changes from group to group, so one county is hard to follow
+  - The groups invite us to compare counties with very different populations by their absolute numbers
+  fixes:
+  - Sort the days chronologically and keep the same order of counties everywhere
+  - Group by county instead of by day, or normalize the cases by population
+  good:
+  - Muted colors that are not red against green, bright borders around the bars, or horizontal labels in two rows
+  follow:
+  - q: Could sorting the bars by value within each group ever be right?
+    a: Yes, if the task is to find the county with the most cases on each day. Experts disagree here. For following one county over time, a fixed order is better.
+  - q: Why does grouping by county solve the comparison problem?
+    a: Neighboring bars then belong to the same county, so we compare days within one population. That comparison is fair even without normalization.
+  model: This is a grouped column chart. It shows the number of Covid cases per day for five counties, with color for the county. The task seems to be to find the maximum values, because everything is sorted by size. What sinks it is the time axis. The days are not in chronological order, so the bars get smaller from left to right and we see a decline that does not exist. When there are dates on an axis, readers expect them in order, so I would sort them. The counties also change their order in every group, which makes it hard to follow one of them, so I would keep the order fixed. The groups also invite me to compare counties of very different size by absolute numbers. I would group by county, so that I compare the days within a county, or normalize by population. The muted colors with bright borders work well.
+  fix: {img: lecture03-viscrit02-cairo-redesign.png, cap: "Alberto Cairo's version. It groups by county, and the days are in order."}
+
+- name: Republican primaries 2016
+  note: 2026-09-14 - Lecture 4.md
+  ref: Vis critique 3 —
+  img: lecture04-viscrit03-republican-primaries-02.png
+  facts:
+  - A column chart with the state on the x-axis, the day of the month as the height and the month as the color
+  - No clear task can be recognized, or the question would be when each state votes
+  killer: The day of the month is an index and not an amount, so the height of a bar claims something that is not in the data
+  flaws:
+  - Months have an order, but hue is an identity channel and does not show it
+  - The strongest channel, position, is used for the states instead of the time
+  - The colors are not safe for colorblind people, or the order of the states is not explained
+  fixes:
+  - Put time on the x-axis and place the states at their dates as labeled blocks
+  - Let the height show a real amount, such as the number of delegates, or use a simple list of dates
+  good: []
+  follow:
+  - q: Why can't you just say that the 26th is more than the 14th?
+    a: The day is only a position in the calendar. The 26th is later, but it is not a larger amount. The 7th of June is later than the 26th of April, but its bar is much shorter.
+  - q: How would you encode the months if you had to keep color?
+    a: With a scale that goes from light to dark, because lightness shows an order and hue does not.
+  model: This is a column chart. Each column is a state, its height is the day of the month of the primary, and the color is the month. I can't find a task that this chart supports. I assume that people want to know when each state votes. What sinks it is that a day of the month is not a quantity. The 26th is not more than the 14th, but bars encode amounts by their length. So the chart is not expressive. The months are ordinal but use hue, which shows no order, so I need the legend all the time. And the strongest channel, position, is wasted on the states, although time is the interesting attribute. I would put time on the x-axis and stack the states at their dates as labeled blocks, with the number of delegates as the height. Then the height is a real amount, and direct labels replace the legend. The current colors are also a problem for colorblind people.
+  fix: {img: lecture04-viscrit03-wapo-redesign-10.png, cap: "The Washington Post puts time on the x-axis, and the height is the number of delegates."}
+
+- name: History of pandemics
+  note: 2026-09-14 - Lecture 4.md
+  ref: Vis critique 4 —
+  img: lecture04-viscrit04-pandemics-original-02.png
+  facts:
+  - A bubble timeline in perspective (2.5D), with 3D marks on a flat plane
+  - The position along the plane is the year and the size of the ball is the number of deaths
+  killer: The perspective makes distant balls smaller, so the size depends on the date and not only on the deaths, which creates a lie factor
+  flaws:
+  - Absolute deaths are not comparable over 2000 years, because the world population was much smaller
+  - The colors and the furry look of the balls have no meaning, or suggest one that does not exist
+  - The horizontal position only avoids overlaps, so a strong channel is wasted
+  fixes:
+  - Draw it in 2D, or at least without perspective, with the area proportional to the value
+  - Show the deaths as a share of the world population at that time
+  good: []
+  follow:
+  - q: The marketing team says that old pandemics matter less today, so they may look smaller. What do you answer?
+    a: This is a question of expressiveness and not of taste. Readers take the size as the number of deaths, and it no longer shows that. Importance could be shown in another way, for example with labels.
+  - q: How would you check whether the sizes are proportional to the data?
+    a: Measure two balls and compare the ratio of their sizes with the ratio of their values. That is the lie factor, and it should be close to 1.
+  model: This is a bubble timeline in 2.5D, so 3D balls on a flat plane in perspective. The position along the plane encodes the year and the size encodes the number of deaths. I assume that the task is an overview for a lay audience. The main problem is the perspective. Balls that are further back get smaller, so the size mixes the deaths with the date. That is a lie factor. A plague with ten times as many deaths as the swine flu does not even look twice as large. I would draw it in 2D and make the area proportional to the value. The numbers also need normalization, because the world population was much smaller in the past. I would show the share of the world population. The colors and the furry surface encode nothing, so I would drop them. Moving the balls sideways only avoids overlaps, which wastes position, the strongest channel.
+  fix: {img: lecture04-viscrit04-population-redesign-06.png, cap: "Sized by the share of the world population. The Black Death now dominates. The perspective is still a problem."}
+
+- name: Displaced people
+  note: 2026-09-21 - Lecture 5.md
+  ref: Vis critique 5 —
+  img: lecture05-viscrit05-displaced-people-02.png
+  facts:
+  - A parallel sets chart (calling it a Sankey diagram is accepted) with displaced people by cause and by country
+  - The task is an overview of the main causes and of the countries that are affected most
+  killer: The total in the middle cuts the connection between cause and country, so the ribbons show no relation and the chart type is wrong
+  flaws:
+  - The categories are not clearly separate, for example armed, political and criminal conflicts
+  - Data from war zones is incomplete, but the chart looks exact and does not say so
+  fixes:
+  - Remove the axis in the middle and connect causes and countries directly, if that data exists
+  - Otherwise use two stacked column charts, one by cause and one by country
+  good:
+  - Direct labels, so that two colors are enough and no legend is needed
+  follow:
+  - q: What are parallel sets good for?
+    a: They show how the items of one category are distributed over the categories of another axis. Here that would be which cause affects which country.
+  - q: The numbers are not normalized by population. Is that a mistake here?
+    a: Not necessarily. You can argue that every displaced person counts the same, so absolute numbers are a deliberate choice. For comparing how hard a country is hit, you would need the share of its population.
+  model: This is a parallel sets chart, similar to a Sankey diagram. It shows millions of displaced people in 2017, by cause on the left and by country on the right. Color separates disasters from conflicts. The task is probably an overview of the main causes and countries. The thing that sinks it is the total in the middle. Parallel sets should show how two categories are related, for example which disasters hit China. But everything is merged in the middle, so I can't follow a ribbon from cause to country. If the data exists, I would remove that axis. If not, I would use two stacked column charts, because they only break down a total. I also doubt the categories. A political conflict can be armed as well, so they need an explanation. Numbers from war zones are incomplete, and I would mention that in the chart. The direct labels work well, because two colors are enough.
+  fix: {img: lecture05-viscrit05-redesign-12.png, cap: "Two stacked column charts. They only break down the total, and that is all the data can show."}
+
+- name: Covid deaths and their change
+  note: 2026-09-21 - Lecture 5.md
+  ref: Vis critique 6 —
+  img: lecture05-viscrit06-covid-connected-scatter-02.png
+  facts:
+  - A connected scatterplot with one line per country
+  - The y-axis is the number of deaths per day and the x-axis is the change in deaths per day, both smoothed
+  killer: Both axes show the same variable, because the change is only the derivative of the deaths, and we could read it from the slope of a line chart
+  flaws:
+  - The lines overlap heavily at the bottom, so most countries can't be read
+  - The deaths are not normalized by population, or the data is so strongly smoothed that it is unclear what is real
+  - Red and green are used together, or labels and legend are hard to use
+  fixes:
+  - Use simple line charts over time, for example one per country
+  - Or keep the chart type with a second real variable, such as hospitalizations
+  good:
+  - It is original and catches attention, or it shows that the numbers rise and fall again in all the countries
+  follow:
+  - q: When does a connected scatterplot make sense?
+    a: When you have two different variables that both change over time, and you want to see how their relation develops. Hospitalizations and deaths would be an example.
+  - q: What would you do for readers who do not know this chart type?
+    a: Add a short reading guide, label the start and the end, and explain what a loop means. Or choose a chart that people already know.
+  model: This is a connected scatterplot. Each line is a country over about four months. The y-axis shows the deaths per day and the x-axis shows how much this number changes. The task could be to compare the countries, but the chart doesn't make that clear. What sinks it is that both axes show the same thing. The change is the derivative of the deaths, and people can already see it as the slope in a normal line chart. So the unusual chart adds effort but no information. I would use one small line chart per country, aligned in time. If I kept this chart type, I would put a second real variable on the x-axis, such as hospitalizations. The lines also overlap at the bottom, and the numbers are not normalized by population. Red and green together are a problem for colorblind people. What works is that it is original, and one can see that the numbers go up and then down everywhere.
+  fix: {img: lecture05-viscrit06-lambrechts-25.png, cap: "A connected scatterplot that makes sense. Hospitalizations and deaths are two different variables."}
+
+- name: Wireless signal in a building
+  note: 2026-10-19 - Lecture 8.md
+  ref: Vis critique 7 —
+  img: viscrit07-wireless-map-02.png
+  facts:
+  - A 3D view of a building with one heatmap per floor, where color shows the signal strength
+  - The task is to find the places with a weak signal, which is an inverse lookup
+  killer: The floors cover each other (occlusion), so the weak spots cannot be found
+  flaws:
+  - The rainbow color scale is not perceptually even, its luminance goes up and down, and it is not colorblind-safe
+  - The signal fades smoothly through the walls, although it should drop there
+  - The floors have no labels, so you have to count them
+  fixes:
+  - Make the uninteresting zones transparent, so that only the relevant ones stay visible
+  - Use a color scale with steadily changing luminance, such as viridis
+  good:
+  - 3D is justified, because the data is spatial in three dimensions and the building gives the context
+  follow:
+  - q: Why not just show one small 2D map per floor?
+    a: That solves the occlusion and is good for reading values, but you lose how the floors lie above each other. Transparency is the smaller change. Both can also be linked.
+  - q: The basement shows no data. What do you make of this?
+    a: It is unclear whether nothing was measured or there is no signal. Missing data should be marked, because these two cases mean very different things.
+  model: This is a 3D view of a building with a heatmap on every floor. Color encodes the signal strength, from blue for weak to red for strong. The task is to find the zones without signal, so it is an inverse lookup. I start from a value and look for the place. 3D is justified here, because the data and the building are three-dimensional. But the floors cover each other, so I can't find the weak spots inside. This occlusion sinks the chart. The smallest fix is to make all the zones with a good signal transparent, so that only the problems remain visible. The color scale is a rainbow. It is not perceptually even, its luminance goes up and down, and it is not colorblind-safe, so I would use viridis. The signal also fades smoothly where walls should block it, so the interpolation may be wrong. And I would label the floors, because now I have to count them.
+  fix: {img: viscrit07-nocke-translucent-05.png, cap: "Other data, same idea. The uninteresting regions are transparent, so you can see through the layers."}
+
+- name: Investment in education
+  note: 2026-10-19 - Lecture 8.md
+  ref: Vis critique 8 —
+  img: viscrit08-education-map-02.png
+  facts:
+  - A map of the US with a glyph (a polygon) on each state
+  - Size is the total investment, color is the private share and the number of sides is the investment per student
+  killer: The size shows the total investment, which mostly reflects how many people live in a state
+  flaws:
+  - The value is mapped to the radius, so the area exaggerates large values
+  - The number of sides is hard to read, because the steps are not perceptually even and you have to count
+  - States have numbers instead of their abbreviations, so you need a lookup
+  fixes:
+  - Drop the total investment and use the size for the investment per student
+  good:
+  - The color works and shows that the private share is higher in the east
+  - Moving the states slightly apart avoids overlaps, which is a sensible compromise
+  follow:
+  - q: What is wrong with the number of sides as a channel?
+    a: Between 3 and 4 sides the difference is obvious, between 17 and 18 nobody sees it. It is also discrete, while the investment per student is continuous, and it is not preattentive.
+  - q: The states are not exactly in their real position. Is that a flaw?
+    a: It costs some expressiveness but improves effectiveness, because the glyphs do not overlap. You can't have both, so it is a reasonable choice.
+  model: This is a map with embedded glyphs. Each state has a polygon. Its size is the total investment in education, its color is the share of private money, and its number of sides is the average investment per student. The task is an overview of the regions. What sinks it is the size, because the total depends on the population. California and Texas are large simply because many people live there. In addition, the value is mapped to the radius, so the area exaggerates the differences. The interesting value, the investment per student, is hidden in the number of sides. I can tell a triangle from a square, but not 17 from 18 sides. So I would drop the total and use the size for the investment per student. Then two clear channels remain. I would also write the state abbreviations instead of numbers. The color works well and shows the higher private share in the east.
+
+- name: Religion in the US
+  note: 2026-10-26 - Lecture 9.md
+  ref: Vis critique 9 —
+  img: viscrit09-religious-landscape-02.png
+  facts:
+  - A pie chart with the share of religious groups in the US, partly split by ethnicity
+  - It is meant for comparison and should support the claim in the title
+  killer: Only some religions are split by ethnicity, until each slice is smaller than "unaffiliated", so the comparison is unfair and misleading
+  flaws:
+  - The percentages add up to 102%, so the parts do not form a whole
+  - There are too many similar colors, which are not colorblind-safe and need a legend
+  - You have to add up slices yourself to know how many Protestants there are, or the slices are in a strange order
+  fixes:
+  - Split all groups in the same way or none, for example with religion inside and ethnicity outside in a sunburst
+  - Label the slices directly instead of using a legend with 18 colors
+  good: []
+  follow:
+  - q: Is this a problem of expressiveness or of ethics?
+    a: Of both. The chart suggests something that the data does not say, and the split supports the claim of the publisher. All Protestants together are about 45%, much more than the 24% unaffiliated.
+  - q: Would a bar chart solve the main problem?
+    a: No. Bars are easier to compare, but the unfair split of the groups would still be there. You have to fix the categories first.
+  model: This is a pie chart. It shows the share of religious groups in the US, and some of them are split by ethnicity. It should support the claim that no group is larger than the people without a religion. This is what sinks it. Protestants are cut into white evangelical, white mainline, black, Hispanic and so on, until each slice is smaller than the unaffiliated ones. Together they are about 45 percent. So the claim only works because of an unfair split, and I would call this unethical. Either all groups are split or none. If both attributes matter, I would use a sunburst with religion in the inner ring and ethnicity in the outer one. The numbers also add up to 102 percent because of rounding, so I would show decimals. There are 18 colors, many of them similar and not colorblind-safe. I would label the slices directly.
+
+- name: Income and education in Wisconsin
+  note: 2026-10-26 - Lecture 9.md
+  ref: Vis critique 10 —
+  img: viscrit10-wisconsin-bivariate-02.png
+  facts:
+  - A choropleth map with bubbles on top, for the counties of Wisconsin
+  - Color is the median household income and the size of the bubble is the number of residents with a high school degree
+  killer: The number of graduates is not normalized by population, so the bubbles only show where many people live
+  flaws:
+  - The value is mapped to the diameter and not to the area, which creates a lie factor
+  - The income classes have different widths, and the reason is not given
+  - Bubbles overlap or lie outside the center of their county
+  fixes:
+  - Show the percentage of graduates and map it to the area of the bubble
+  - Use a scatterplot in addition, if the task is to see how income and education are related
+  good:
+  - A map is right for the spatial distribution, and both attributes are on magnitude channels
+  follow:
+  - q: You want to know whether income and education are correlated. Is this map the right chart?
+    a: No. You would have to compare color and size for each county. A scatterplot with one point per county shows the relation directly, but loses the geography.
+  - q: Why is mapping a value to the diameter a problem?
+    a: People see the area. If the value is ten times as large, the diameter is ten times as large and the area a hundred times. So large values are exaggerated.
+  model: This is a choropleth map with bubbles on top. The color of a county is its median household income, and the size of the bubble is the number of residents with a high school degree. The task is to see the spatial distribution and maybe the relation between the two. What sinks it is that the number of graduates is absolute. The large bubbles are simply the big cities, such as Milwaukee and Madison. I would show the percentage of graduates. The size is also wrong, because the value is mapped to the diameter, so the area exaggerates large values. I would map it to the area, which also reduces the overlaps. The income classes have different widths, so I would use a common classification or explain it. If the correlation is the task, a scatterplot with one point per county is better. For the spatial overview, the map is a good choice.
+
+- name: Beer in the US and the EU
+  note: 2026-11-02 - Lecture 10.md
+  ref: Vis critique 11 —
+  img: lecture10-viscrit11-beermap-02.png
+  facts:
+  - A unit cartogram (grid map) in which every US state and EU country is one tile of the same size
+  - Color shows the liters of beer per person per week in classes, and the task is an overview with the extremes
+  killer: The beer is divided by the whole population, children included, instead of the people who may legally drink
+  flaws:
+  - The colors do not show an order, since two greens, yellow and black do not form a sequential scale
+  - The positions are misleading, for example Sweden above Denmark, an empty hole for Switzerland, or the EU directly attached to the US
+  - The legend is not precise, because "1 liter and more" also includes the higher classes
+  fixes:
+  - Divide by the people of legal drinking age in each country
+  - Use a sequential color scale with one hue from light to dark
+  good:
+  - Equal tiles make sense, because the size of a country does not matter here and small countries stay readable
+  follow:
+  - q: When is a unit cartogram the right choice?
+    a: When every region should count the same, for example when each country has one vote. It is wrong if the size or the exact position matters.
+  - q: The chart says in small print that the numbers for adults would be higher. Is this enough?
+    a: No. The share of children and the legal age differ between countries, so the values are still not comparable. The note only admits the problem.
+  model: This is a unit cartogram. Every US state and every EU country is one tile of the same size, and color shows the liters of beer per person per week. The task is an overview and finding the extremes. The main problem is the normalization. The beer is divided by the whole population, including children, so countries with many children look as if they drink less. It should be divided by the people of legal drinking age. The second problem is the color scale. The data is quantitative, but two greens, a yellow and a black have no visible order. I would use one hue from light to dark. The map also confuses me. Sweden is above Denmark, there is a hole where Switzerland should be, and the EU touches the US. I would label the gaps and separate the two maps. The equal tiles are a good choice, because the area of a country does not matter here and even Malta can be read.
+
+- name: Republican nomination 2012
+  note: 2026-11-02 - Lecture 10.md
+  ref: Vis critique 12 —
+  img: lecture10-viscrit12-nomination-2012-02.png
+  facts:
+  - A line chart with several lines, one per candidate, from June to January
+  - The y-axis is the percentage of voters, and the task is to compare the candidates over time
+  killer: The time axis is distorted, because the months have different widths, so the slopes can't be compared
+  flaws:
+  - The yellow line has no label
+  - There are many colors that are hard to tell apart, especially for colorblind people
+  fixes:
+  - Use a regular time axis and interpolate where there are no polls
+  - Use color only for the candidates who are still in the race and gray with direct labels for the others
+  good:
+  - Direct labels next to the lines, or the overlapping lines show who loses when another one gains
+  follow:
+  - q: Would small multiples be better here?
+    a: They avoid the crossing lines and show each candidate clearly. But comparing two candidates at one moment gets harder. With eight lines, both can be defended.
+  - q: Why does the width of the months matter so much?
+    a: The slope is what we read as growth. If a month is drawn narrower, the same growth looks steeper, so the chart shows a speed that is not in the data.
+  model: This is a line chart, or a spaghetti plot, with one line per candidate. The x-axis is the time from June to January and the y-axis is the percentage of voters. The task is to follow and compare the candidates. The main problem is the time axis. July, August and November are narrower than September and October, probably because each poll takes one step. So the same growth looks steeper in some months, and I can't compare the slopes. I would use a regular time axis and interpolate where polls are missing. Then the yellow line has no label at all, so I don't know who it is. There are also too many colors to tell apart safely. I would color only the four candidates who are still in the race and draw the others in gray with direct labels. That keeps the context and directs attention to what matters. The direct labels are already a good idea.
+
+- name: Deaths by gun type
+  note: 2026-11-09 - Lecture 11.md
+  ref: Vis critique 13 —
+  img: lecture11-viscrit13-gun-deaths-02.png
+  facts:
+  - A stacked bar chart with one bar per gun type and one segment per shooting
+  - The length is the number of deaths and the color is the year, and the task is probably to compare the gun types
+  killer: The categories overlap, such as "handgun" and "rifle/handgun", so you can't tell how many deaths belong to one type
+  flaws:
+  - Time is mapped to color, although position would show it much better
+  - The color scale is diverging, but 2014 is not explained as a meaningful middle
+  - Segments of the same years are not aligned, so you can't compare over time
+  fixes:
+  - Put time on the x-axis and draw the cumulative number of deaths as lines
+  - Use categories that do not overlap, or explain what each one contains
+  good:
+  - The largest shootings take up a lot of space and have labels
+  follow:
+  - q: When would a diverging color scale be right for time?
+    a: When there is a meaningful point in the middle, such as the year in which a law came into force. Then the chart has to say so.
+  - q: Why are cumulative lines a good idea here?
+    a: Deaths add up, so the total has a meaning. A steeper line shows a deadlier period, and a law can be marked with a vertical line.
+  model: This is a stacked bar chart. Each bar is a gun type, each segment is a shooting, the length is the number of deaths, and the color is the year. The task is probably to compare gun types. The biggest problem is the categories. There is "handgun", but also "rifle/handgun" and "shotgun/rifle/handgun", so I can't say how many people were killed with handguns. This is already a problem in the data, and I would need categories that don't overlap. The second big problem is that time is mapped to color, although it should be on the strongest channel, position. The scale is also diverging, with white at 2014, and the chart does not say why this year is special. I would put time on the x-axis and draw the cumulative deaths as one line per type. Then one sees directly that the numbers grew fast in the last years. The labels of the largest shootings are helpful.
+
+- name: Top 10 films
+  note: 2026-11-09 - Lecture 11.md
+  ref: Vis critique 14 —
+  img: lecture11-viscrit14-movies-original-02.png
+  facts:
+  - A bubble chart with the year on the x-axis and the production budget on the y-axis
+  - The size and the label show the box office, the color shows the film, and the task is not clear
+  killer: The size of the bubbles is not proportional to the box office, so Titanic looks far more than twice as large as Shrek 2, which is a lie factor
+  flaws:
+  - The colors have no logic, because shades of the same color suggest groups that do not exist
+  - The colors are not colorblind-safe and the reader needs a long legend
+  fixes:
+  - Make the area of the bubbles proportional to the value
+  - Label the films directly with leader lines and drop the legend
+  good:
+  - The box office is also written as a number, which helps because there is no legend for the size
+  follow:
+  - q: How can you check the size with two films?
+    a: Titanic made 1.84 billion and Shrek 2 made 0.92, so exactly half. The area of Shrek 2 should be half of Titanic's. Here even two Shrek bubbles next to each other don't fill the diameter of Titanic.
+  - q: Somebody replaces this with a dot plot of the box office. What do you gain and lose?
+    a: The values are easy to compare, because they are on a common axis. But the year and the budget are gone, and with them any trend. It is cleaner because it shows less.
+  model: This is a bubble chart. The x-axis is the release year, the y-axis is the production budget, and the size is the box office. The color stands for the film. The task is not clear. I assume it is an overview of the most successful films. What sinks it is the size of the bubbles. Shrek 2 made half as much as Titanic, so its area should be half. But two Shrek bubbles don't even fill the diameter of Titanic. So the area exaggerates the difference, which is a lie factor. I would map the value to the area. The colors are confusing too, because several greens suggest that these films belong together. They are also not colorblind-safe. As there is enough space between the bubbles, I would write the titles next to them and drop the legend. What works is that the box office is also written as a number, because there is no legend for the size.
+  fix: {img: lecture11-viscrit14-movies-lie-factor-03.png, cap: "The check from the lecture. Two Shrek bubbles should fill the area of Titanic, but they do not even fill its diameter."}
+
+- name: Students' academic stress
+  note: 2026-11-16 - Lecture 12.md
+  ref: Vis critique 15 —
+  img: lecture12-viscrit15-academic-stressors-02.png
+  hide: 86 86 2.5 2.5
+  facts:
+  - A stacked bar chart with one bar per source of stress and one segment per area of study
+  - It shows the percentage of students, and the task is to compare the stressors
+  killer: The percentages must not be stacked, because the groups have different bases and the overall value is already their average, so the total means nothing
+  flaws:
+  - The segments have no common baseline, so the areas of study can't be compared
+  - There are no gaps between the bars, so it looks like a histogram although the axis is categorical
+  - Gray for the social sciences looks inactive, or as if it belonged to the overall value
+  fixes:
+  - Use grouped bars, or a ranking of the stressors for each area of study (a bump chart)
+  good:
+  - The bars are sorted and the values are written on them
+  follow:
+  - q: The percentages of one area add up to more than 100%. Is that a mistake?
+    a: No. Each student could choose three factors, so the sum can be up to 300%. The mistake is to stack different groups of students on top of each other.
+  - q: The title talks about the biggest stressors. What does this mean for the design?
+    a: The message is the ranking. So a chart that shows the rank in each area of study fits, and small differences such as 54% and 56% matter less.
+  model: This is a stacked bar chart. Each bar is a source of stress, and the segments show the percentage of students in each area of study who chose it, plus the overall value. The task is to compare the stressors. The problem that sinks it is the stacking. Stacking says that the parts form a total, but 69 percent of the science students plus 54 percent of the social science students is not a percentage of anything. And the overall value is already the average of the three groups, so it is counted again. The segments also have no common baseline, so I can't compare the areas of study. I would use grouped bars. Since the title is about the biggest stressors, I could also show the ranking in each area with a bump chart. The bars touch each other, so it looks like a histogram, and I would add gaps. The gray for social sciences looks inactive. The sorted bars are helpful.
+  fix: {img: lecture12-viscrit15-bump-redesign.png, cap: "The ranking in each area of study. Exams are first for two areas, but only fourth for arts and humanities."}
+
+- name: Canadian home prices
+  note: 2026-11-16 - Lecture 12.md
+  ref: Vis critique 16 —
+  img: lecture12-viscrit16-canadian-home-prices-02.png
+  facts:
+  - Grouped bars with a line on top and two y-axes, for ten cities and three months
+  - The bars are the average home prices and the line is the change in price, and the task is comparison
+  killer: The change is shown in dollars and not in percent, so expensive and cheap cities can't be compared
+  flaws:
+  - The line connects cities, which have no order, so it shows a trend that does not exist
+  - The months have an order, but hue does not show it
+  - The colors include red and green, or the grid lines only fit the left axis
+  fixes:
+  - Show the relative change in percent
+  - Draw the change as separate marks or bars and not as a line
+  good: []
+  follow:
+  - q: Is it always wrong to combine bars and a line in one chart?
+    a: No. Rain as bars and temperature as a line over the months is a common and useful combination. The line only needs an axis with an order, such as time.
+  - q: The chart compares August with October and leaves out June. Is this a mistake?
+    a: No, it is an editorial decision, and the axis says so. You can discuss it, but it does not misrepresent the data.
+  model: This chart combines grouped bars with a line and uses two y-axes. The bars show the average home price in ten cities for three months, and the line shows the change from August to October. The task is to compare the cities. The most serious problem is that the change is in dollars. A drop of 27,000 dollars is about 5 percent in Halifax but only about 2 percent in Toronto, so I compare apples and oranges. I would show the change in percent. The second problem is the line. It connects cities, and cities have no order. If I sort them differently, the curve changes completely, so the trend is not in the data. I would use separate dots or bars. The months are ordered but shown with different hues, so I would go from light to dark. Red and green are also hard to tell apart for colorblind people, and the grid lines only fit the left axis.
+
+- name: Map of the Market
+  note: 2026-11-30 - Lecture 14.md
+  ref: David
+  start: "**Critique: Map of the Market.**"
+  img: exam-map-of-the-market-900.png
+  own: This chart comes from a mock exam. The lecturer gave no solution, so the key points are from the notes.
+  facts:
+  - A treemap of the stock market, with sectors that contain companies
+  - The area is the market value and the color is the change in the stock price
+  - The task is an overview of which sectors and companies win or lose
+  killer: Red and green are the hardest pair of colors for colorblind people, and here they carry the main information
+  flaws:
+  - Values near zero are black like the borders, so these companies merge and can't be told apart
+  - The color scale ends at 32.8%, so a loss of 56% looks the same as a loss of 33%
+  - Companies have no labels and need the mouse, or the level between sector and company is not labeled
+  fixes:
+  - Use blue and orange with a light neutral middle
+  - Put names and values on the large rectangles, and write in the legend that the scale is cut off
+  good:
+  - A treemap fits, because the data is a hierarchy with values that add up, and a diverging scale fits data with a natural zero
+  follow:
+  - q: Which alternatives to the treemap do you know, and what would you lose?
+    a: An icicle plot or a sunburst shows the levels of the hierarchy better. But with hundreds of companies, each one gets much less space.
+  - q: Red and green are a convention in finance. Isn't that a good reason to use them?
+    a: It is a real argument, because users know the meaning. But the meaning is reversed in some cultures, and colorblind users are left out. At least an alternative scale should be offered.
+  model: This is a treemap, so an implicit layout of a hierarchy. Each rectangle is a company inside its sector. The area is the market value, and the color is the change in price. The task is an overview of who wins and who loses. A treemap fits, because the values add up, and a diverging scale fits, because zero is a natural middle. The biggest problem is effectiveness. Red and green are the worst pair for colorblind people, and the main information depends on them. I know that it is a convention in finance, but I would offer blue and orange. Also, zero is black like the borders, so companies with little change merge. I would use a light neutral color. The scale stops at 32.8 percent, but Research in Motion lost 56, so I would mark that in the legend. And I can't see any company names without the mouse, so I would label at least the large rectangles.
+
+- name: Hardest places to live
+  note: 2026-11-30 - Lecture 14.md
+  ref: Markus
+  start: "**Markus's critique: Where Are the Hardest Places to Live?**"
+  img: exam-choropleth-hardest-places-1000.png
+  own: This chart comes from a mock exam. The lecturer only commented on some points, so the key points are from the notes.
+  facts:
+  - A choropleth map of the US counties
+  - Color shows a composite ranking on a diverging scale, and the task is an overview of where life is harder
+  killer: The color shows a rank, and ranks are not evenly spaced in quality of life, so equal color steps do not mean equal differences
+  flaws:
+  - Large counties dominate the picture, although few people may live there
+  - It is not clear how the indicators are combined into one ranking
+  fixes:
+  - Show one map per indicator, or let the user change the weights
+  - Show the underlying score instead of the rank, or explain what the middle of the scale means
+  good:
+  - The map shows clear regional patterns, for example that the South does worse and New England does better
+  follow:
+  - q: What does the light color in the middle of this scale mean?
+    a: It is the middle of the ranking, not a neutral quality of life. A diverging scale suggests a meaningful zero, and a rank does not have one.
+  - q: How could you reduce the effect of the county size?
+    a: With a cartogram, where the area shows the population, or with equal tiles. In return, the counties are harder to recognize.
+  model: This is a choropleth map. Each US county is colored by a composite ranking of how hard it is to live there, on a diverging scale from blue-green to orange. The task is a geographic overview for a broad audience. The most serious problem is that the color shows a rank. A rank is not a quantity. The difference between two neighboring ranks can be tiny or huge, but equal color steps suggest equal differences. A diverging scale also suggests a meaningful middle, and here it is only the middle of the list. I would show the score itself or explain the middle. Second, large counties in the west dominate the picture although few people live there. A cartogram would correct that. Third, I don't know how the indicators are combined. I would show one map per indicator or let users change the weights. What works well is that regional patterns are visible at once, such as the South doing worse and New England doing better.

@@ -1,8 +1,8 @@
 # Practice banks
 
-`banks/LNN.yaml` holds the questions of one lecture. `python3 practice/build.py` checks every bank, crops the images and writes the page data to `practice/site/`. `index.html` and `trainer.js` are the page. The artifact has four files: those two plus the generated `lectures.json` and `images.json` (`data/` and `img/` are only intermediate).
+`banks/LNN.yaml` holds the questions of one lecture. `python3 practice/build.py` checks every bank, crops the images and writes the page data to `practice/site/`. `index.html` and `trainer.js` are the page. The artifact has six files: those two plus the generated `lectures.json`, `images.json`, `critiques.json` and `critique-images.json` (`data/` and `img/` are only intermediate).
 
-Results are private to each viewer. `trainer.js` stores every row in the browser first, then moves it to `data/users/<id>` in the artifact's database, which nobody else can read. Viewers who may not write there (people outside the owner's Claude organization) keep their rows in the browser. The artifact must declare `db`, `user`, `sample`, `dictation` and `tts`. Claude calls count against the plan of whoever has the page open. The model is set in `ASK` in `trainer.js`.
+Results are private to each viewer. `trainer.js` stores every row in the browser first, then moves it to `data/users/<id>` in the artifact's database, which nobody else can read. Viewers who may not write there (people outside the owner's Claude organization) keep their rows in the browser. The artifact must declare `db`, `user`, `sample`, `dictation` and `tts`; `sample` needs `images: true`, so that Claude can look at the chart when it grades a critique (without it, it grades from the key points). Claude calls count against the plan of whoever has the page open. The model is set in `ASK` in `trainer.js`.
 
 ## Format
 
@@ -29,4 +29,14 @@ Every bank has `title`, `note` (file name in `appunti/`) and `questions`. Each q
 - Wrong options are plausible misconceptions, about as long as the right one and clearly wrong. No "all of the above".
 - `why` says why the right one is right and what is wrong about the tempting one. 1-3 sentences.
 - Plain, short English that a student could say at an oral exam. No em dashes, no "not X but Y" flourishes.
-- Critiques of charts are a separate section to come later: don't turn the "Vis critique" sections into questions.
+- Critiques of charts live in `critiques.yaml`: don't turn the "Vis critique" sections into questions.
+
+## Critiques
+
+`banks/critiques.yaml` holds one entry per chart. The student gets 7 minutes, speaks or types a whole critique, and the examiner asks up to three questions afterwards.
+
+- `name` is shown next to the result, so it must not reveal a flaw. `note` and `ref` point to the solution; `start` cuts off everything before that text.
+- `img` is the original chart. `hide: x y w h` (percent) paints over something that is not part of it. `fix` shows a better version after grading.
+- `facts`, `killer` (the one error that sinks the chart), `flaws`, `fixes` and `good` become the key points, in this order. Alternatives go in one point with "or".
+- `follow` has the examiner's likely questions with answers, `model` a spoken critique of about 160 words.
+- `own` says so when the key points don't come from the lecturer.

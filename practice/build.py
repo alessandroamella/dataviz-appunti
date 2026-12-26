@@ -68,6 +68,10 @@ def image(q):
     im = Image.open(src).convert("RGBA")
     im = Image.alpha_composite(Image.new("RGBA", im.size, "white"), im).convert("RGB")
     name = src.stem
+    if "hide" in q:  # paint over something that is not part of the chart
+        x, y, w, h = (float(v) / 100 for v in q["hide"].split())
+        W, H = im.size
+        im.paste("white", (int(x * W), int(y * H), int((x + w) * W), int((y + h) * H)))
     if "crop" in q:
         x, y, w, h = (float(v) / 100 for v in str(q["crop"]).split())
         W, H = im.size
@@ -152,17 +156,54 @@ def main():
             kinds[q["t"]] = kinds.get(q["t"], 0) + 1
         longest = sum(len(q["opts"][0]) == max(map(len, q["opts"])) for q in b["questions"] if q["t"] == "mc")
         print(f"{p.stem} {b['title']}: {kinds}, images {sum('img' in q for q in b['questions'])}, right option is the longest in {longest}/{kinds.get('mc', 0)}")
-    pack()
+    bad = bool(pack()) or bad
     sys.exit(bad)
 
 
+PARTS = ["facts", "killer", "flaws", "fixes", "good"]
+
+
+def critiques():
+    """banks/critiques.yaml: one chart per entry. Its parts become the key points of an oral question."""
+    out, errs, keys = [], [], {"name", "note", "ref", "img", "follow", "model", *PARTS}
+    d = yaml.safe_load((HERE / "banks" / "critiques.yaml").read_text())
+    for n, c in enumerate(d["charts"], 1):
+        try:
+            if keys - set(c) or set(c) - keys - {"start", "own", "fix", "hide"}:
+                raise ValueError(f"wrong keys: {sorted(keys ^ set(c))}")
+            points = [(p, x) for p in PARTS for x in ([c[p]] if p == "killer" else c[p])]
+            if not all(isinstance(x, str) for _, x in points) or any(set(f) != {"q", "a"} for f in c["follow"]):
+                raise ValueError("points must be text, follow needs q and a")
+            _, text = section((NOTES / c["note"]).read_text().split("\n"), c["ref"])
+            if "start" in c:
+                text = text[text.index(c["start"]):]
+            q = {"t": "crit", "id": f"crit-{n}", "topic": c["name"], "q": "Here is a visualization. Please critique it.", "ref": c["name"],
+                 "points": [x for _, x in points], "parts": [p for p, _ in points], "model": c["model"], "follow": c["follow"], "own": c.get("own", ""),
+                 "from": int(re.search(r"Lecture (\d+)", c["note"])[1]), "sections": {c["name"]: text}}
+            q["img"], q["size"] = image(c)
+            if "fix" in c:
+                f, size = image(c["fix"])
+                q["fix"] = {"img": f, "size": size, "cap": c["fix"]["cap"]}
+            out.append(q)
+        except (ValueError, KeyError, StopIteration) as e:
+            errs.append(f"critique {n}: {e}")
+    return out, errs
+
+
 def pack():
-    """The page loads two files: all lectures, and all images as data URIs."""
+    """The page loads the questions first (lectures, critiques), then the images as data URIs."""
     lectures = [json.loads(p.read_text()) for p in sorted((SITE / "data").glob("L*.json"))]
     used = sorted({q["img"] for b in lectures for q in b["questions"] if "img" in q})
     uri = lambda f: "data:image/webp;base64," + base64.b64encode((SITE / "img" / f).read_bytes()).decode()
     (SITE / "lectures.json").write_text(json.dumps(lectures, ensure_ascii=False, indent=1))
     (SITE / "images.json").write_text(json.dumps({f: uri(f) for f in used}, indent=1))
+    crits, errs = critiques()
+    table, size = image({"img": "lecture02-p027.png"})
+    (SITE / "critiques.json").write_text(json.dumps({"charts": crits, "table": {"img": table, "size": size}}, ensure_ascii=False, indent=1))
+    used = {table, *(q["img"] for q in crits), *(q["fix"]["img"] for q in crits if "fix" in q)}
+    (SITE / "critique-images.json").write_text(json.dumps({f: uri(f) for f in sorted(used)}, indent=1))
+    print(f"critiques: {len(crits)} charts", *errs, sep="\n")
+    return errs
 
 
 if __name__ == "__main__":

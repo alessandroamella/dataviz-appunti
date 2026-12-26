@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>DataVis exam trainer</title>
-<meta name="claude:search" content="Practice page for a Data Visualization oral exam. Pick lectures, then answer multiple choice, terminology and open questions, some about a chart image. Claude grades the open answers against key points and plays the examiner in a spoken dialogue. A chart of marks, one per question, shows what is solid, weak or new. A quiz, flashcard and mock oral exam tool.">
+<meta name="claude:search" content="Practice page for a Data Visualization oral exam. Pick lectures, then answer multiple choice, terminology and open questions, some about a chart image. A critique mode shows one flawed chart and gives 7 minutes to describe, criticize and improve it. Claude grades the open answers against key points and plays the examiner in a spoken dialogue. A chart of marks, one per question, shows what is solid, weak or new. A quiz, flashcard and mock oral exam tool.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap">
@@ -76,6 +76,13 @@ textarea:focus,input[type=text]:focus{border-color:var(--good);outline:none;box-
 .note{background:var(--badbg);border-radius:7px;padding:12px 15px}.say{background:var(--goodbg);border-radius:7px;padding:12px 15px}.note b,.say b{display:block}
 details{border-top:1px solid var(--line);padding-top:4px}.res details+details{margin-top:-8px}summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center;gap:10px;list-style:none}summary::-webkit-details-marker{display:none}summary span{flex:1}summary .i{color:var(--soft)}summary .i:first-child{color:var(--good)}summary:hover span{text-decoration:underline;text-underline-offset:3px}details[open]>summary .i:last-child{transform:rotate(180deg)}
 .md{font-size:15.5px;overflow-x:auto;padding-bottom:10px}.md table{border-collapse:collapse;font-size:14.5px}.md td,.md th{border:1px solid var(--line);padding:6px 9px;text-align:left;vertical-align:top}.md blockquote{margin:12px 0;padding-left:14px;border-left:2px solid var(--line)}.md pre{overflow-x:auto;font-size:13px}.md h3,.md h4,.md h5{margin-top:16px}
+/* critique */
+.crits p{padding:11px 0;color:var(--soft)}.crits p b{color:var(--ink);margin-right:6px}.crits .marks{display:block}.part{border-top:1px solid var(--line);padding-top:16px;display:grid;gap:10px}
+@media(min-width:861px){.card.im.wide{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}.wide>.fig>img{max-height:max(280px,calc(100vh - 330px))}}
+.fig{cursor:zoom-in}.zoom{display:flex;align-items:center;gap:6px;margin:6px 0 -6px auto;min-height:40px;padding:0 6px;border:0;background:none;color:#0b5a73;font:inherit;font-size:14px;font-weight:600;cursor:zoom-in}
+.fig.tab,figure .fig{position:relative;top:0}figure{margin:0;display:grid;gap:8px}.helps details:last-child{border-bottom:1px solid var(--line)}.plan{margin:0 0 12px;padding-left:22px;display:grid;gap:5px}.helps .fig{margin-bottom:12px}
+.pts .grp{display:block;margin-top:8px}.pts .grp h3{font-size:16px}
+dialog{border:0;border-radius:10px;padding:12px;max-width:96vw;max-height:94vh;background:#fff;color:#10222c}dialog::backdrop{background:rgb(4 20 27/.75)}dialog div{overflow:auto;max-width:calc(96vw - 24px);max-height:calc(94vh - 84px)}dialog img{display:block;width:calc(96vw - 24px);height:calc(94vh - 84px);object-fit:contain}@media(max-width:760px){dialog img{width:820px;max-width:none;height:auto}}dialog .btn{margin-bottom:10px;color:#0b5a73;border-color:#0b5a73}
 /* oral */
 .talk{display:grid;gap:14px}.turn{max-width:92%}.turn b{display:block;font-size:14px;color:var(--soft)}.turn.ex p{font-size:20px;line-height:1.4;font-weight:500}.turn.me{justify-self:end;background:var(--goodbg);border-radius:10px;padding:10px 15px;white-space:pre-wrap}
 .clock{font-size:26px;font-weight:800;font-variant-numeric:tabular-nums;color:var(--ink)}.clock.late{color:var(--bad)}
@@ -89,6 +96,7 @@ details{border-top:1px solid var(--line);padding-top:4px}.res details+details{ma
 <body>
 <header><div class="w"><div><h1>DataVis exam trainer</h1><p>Finish a lecture, tick it, practice it. Open answers are graded by Claude against the lecture notes.</p></div><div class="days" id="days"></div></div></header>
 <main class="w" id="app"><p>Loading the questions…</p></main>
+<dialog id="big" aria-label="Enlarged figure"><button class="btn">Close</button><div><img alt="Enlarged figure"></div></dialog>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/marked/12.0.2/marked.min.js" defer></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js" defer></script>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
