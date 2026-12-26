@@ -1,0 +1,197 @@
+title: Interaction
+note: 2026-09-14 - Lecture 4.md
+questions:
+- t: mc
+  topic: Overview and detail
+  img: lecture04-overview-detail-vs-focus-context-034.png
+  crop: 51 0 49 100
+  q: Which technique does this map use to show the detail and the big picture?
+  opts:
+  - Focus and context, because the detail is embedded in the map itself
+  - Overview and detail with spatial separation, like a minimap
+  - Overview and detail with temporal separation, like zooming
+  - Multiple coordinated views that are linked by brushing
+  why: The enlarged region sits inside the same view. In overview and detail the two are separate, either in space (a minimap) or in time (zooming).
+  ref: Visual Information Seeking Mantra
+- t: mc
+  topic: Overview and detail
+  q: Why is ordinary zooming called a temporal separation of overview and detail?
+  opts:
+  - Both use the same space, so you see either the overview or the detail at one moment
+  - The animation between the two takes some time, which costs the user attention
+  - It is mostly used for time series, where the user zooms along the time axis
+  - The user needs more time to find the detail than with a minimap
+  why: Once you have zoomed in, the overview is gone until you zoom out again. The time spent exploring is not what the term means, and this was a common mistake in the quiz.
+  ref: "Temporal separation: zoom"
+- t: mc
+  topic: Focus and context
+  img: lecture04-magnification-fisheye-plateau-010.png
+  crop: 66 0 34 94
+  q: What is the advantage of this lens over a plain fisheye?
+  opts:
+  - The center is not distorted, and the border still blends into the context
+  - The center is enlarged more strongly, because the border is cut off sharply
+  - The context keeps its original scale everywhere outside the circle and at its border
+  - The distortion is spread evenly, so straight lines stay straight everywhere
+  why: This is the plateau. Magnification has an undistorted center but a hard cut at the border, a fisheye is continuous but distorts the focus itself. The plateau combines the good parts.
+  ref: What happens at the border
+- t: mc
+  topic: Lenses
+  q: What is the main advantage of building an interactive lens as its own visualization pipeline, parallel to the base one?
+  opts:
+  - Lenses can be stacked, since a lens can attach to another lens
+  - Lenses render faster, since the base is not drawn below them
+  - Lenses keep the same encoding as the base visualization
+  - Lenses can be used without any base visualization
+  why: A lens reads from any stage of a pipeline and writes back to any stage. As it is a pipeline itself, the next lens can attach to it, and their functions combine.
+  ref: Why model a lens as a pipeline
+- t: mc
+  topic: Smooth navigation
+  q: In smooth navigation, how far do you zoom out before moving towards the target?
+  opts:
+  - Until the origin and the target are both visible
+  - Until the whole dataset is visible
+  - Until the origin has left the view
+  - Until the target fills half of the view
+  why: That moment is the turning point. From there you zoom in on the target, and the user always sees how the two places are related, so the mental map survives.
+  ref: Smooth navigation
+- t: mc
+  topic: Coordinated views
+  img: lecture04-highlight-dim-filter-047.png
+  crop: 77 0 23 80
+  q: The full graph had many more nodes. After a selection, this is what is left in another view. What was done to the unselected items?
+  opts:
+  - Filtering, which removes them
+  - Dimming, which fades them
+  - Highlighting, which accents the others
+  - Aggregating, which merges them
+  why: The levels go from highlighting to dimming to filtering. Filtering is information hiding, and it also makes the data small enough for the small views of a dashboard.
+  ref: (De-)emphasizing & hiding
+- t: mc
+  topic: Coordinated views
+  q: In one view of a dashboard the survivors are green, in the next one they are blue. Which rule for multiple views is broken?
+  opts:
+  - Consistency
+  - Complementarity
+  - Parsimony
+  - Diversity
+  why: The same variable needs the same color everywhere, and the same input (such as the mouse wheel) needs the same effect. Complementarity means that each view shows a different aspect.
+  ref: When and how to use them
+- t: multi
+  topic: Lenses
+  q: Which statements about interactive lenses are true?
+  right:
+  - They are a form of focus and context
+  - They may show a completely different visualization inside
+  - They may show less data than the base, for example by sampling
+  wrong:
+  - They are a form of overview and detail
+  - They need multiple coordinated views to work
+  - They always magnify what is below them
+  why: The lens content sits in the base view, so it is focus and context. It can magnify, sample, cluster, label or replace the encoding.
+  ref: Interactive lenses
+- t: term
+  topic: Mantra
+  q: "Complete Shneiderman's mantra: overview first, ___, then details on demand."
+  a: [zoom and filter, zoom & filter, zoom, filter]
+  why: The lecturer said you need to know this in your sleep. It describes a workflow that most systems followed, and is not a law.
+  ref: Visual Information Seeking Mantra
+- t: term
+  topic: Coordinated views
+  q: You select points in a scatterplot and the same items light up in all the other views. What is this technique called?
+  a: [brushing and linking, brushing & linking, brushing, linking, linked brushing]
+  why: Brushing is the selection, linking is the highlighting in the other views. It only exists with multiple coordinated views.
+  ref: Brushing & Linking
+- t: term
+  topic: Focus and context
+  img: lecture04-table-lens-036.png
+  crop: 0 8 100 88
+  q: Only some rows of this spreadsheet show their values, and the others are squashed to colored lines of one pixel. What is this technique called?
+  a: [table lens, tablelens, the table lens]
+  why: It is focus and context with distortion in one direction. The squashed rows use two-tone pseudo coloring, so you can still see where a move of the focus is worthwhile.
+  ref: Table lens
+- t: term
+  topic: Zoom and pan
+  q: What is the diagram called that shows zooming and panning as movements of a window, with zoom level on the vertical axis?
+  a: [space-scale diagram, space scale diagram, space-scale diagrams]
+  why: Zooming moves the window along the vertical axis, panning moves it sideways. Smooth navigation is a curve in this diagram.
+  ref: A theory of zoom & pan
+- t: term
+  topic: Overview and detail
+  q: A small overview in the corner shows a rectangle for the part that the large view is showing. What is this element called?
+  a: [minimap, mini map, mini-map, overview window, inset]
+  why: It is the standard form of overview and detail with spatial separation.
+  ref: "Spatial separation: the minimap"
+- t: free
+  topic: Overview and detail
+  q: Compare overview and detail with focus and context. How does each keep the big picture, and what does each cost?
+  points:
+  - Overview and detail keeps the two separate
+  - The separation can be in space (minimap) or in time (zooming)
+  - Focus and context combines both in one view, for example with a fisheye or a lens
+  - Cost of overview and detail is that the eye moves between views, or that the overview disappears while zoomed in
+  - Cost of focus and context is that the context is distorted or compressed to make room
+  model: Both want to show the detail without losing the big picture. Overview and detail separates them. With a minimap they are in two places on the screen, so my eyes go back and forth. With zooming they are in the same place at different times, so the overview is gone while I look at the detail. Focus and context puts the detail inside the overview, for example with a fisheye or a lens, and the price is that the surrounding context has to be compressed or distorted.
+  ref: Visual Information Seeking Mantra
+- t: free
+  topic: Smooth navigation
+  img: lecture04-smooth-navigation-019.png
+  q: Explain what happens here and why it is better than just panning or jumping to the target.
+  points:
+  - It zooms out, pans and zooms in as one combined movement
+  - It zooms out until origin and target are both visible
+  - Pure panning is slow and crosses a lot of irrelevant content
+  - Jumping loses the mental map, because you don't know where you moved
+  model: This is smooth navigation. Instead of panning at one zoom level, the view zooms out while it moves, until I can see the start and the target together, and then it zooms in on the target. A plain pan takes long and shows me regions I don't care about. A jump is fast, but I lose my mental map, since I don't know in which direction or how far I went. Here I always see how the two places relate.
+  ref: Smooth navigation
+- t: free
+  topic: Coordinated views
+  q: When should you use multiple coordinated views, and which rules help to design them well?
+  points:
+  - Use them when there are many attributes, tasks or user groups, or the data is too complex for one view
+  - Don't use them if one view is enough (parsimony), because each view costs space and attention
+  - Each view should show a different aspect (complementarity)
+  - Encodings and interactions must be consistent across views
+  - Coordinated means that an interaction in one view affects the others, as in brushing and linking
+  model: I use them when one view can't carry everything, for example many attributes or different users. Then I split the problem into simple views that are linked, so if I select something in one, it is highlighted in the others. For the design I use Baldonado's rules. Parsimony means no more views than necessary, since each one costs space. Complementarity means that each view shows something new. Consistency means that a color or a mouse gesture means the same everywhere. And the user's attention should be guided to the right view.
+  ref: Multiple Coordinated Views (MCV)
+- t: free
+  topic: Navigation cues
+  img: lecture04-zoom-cues-result-030.png
+  q: The line chart has about a million points. What do the colored bands below it tell the user, and how are they computed?
+  points:
+  - They show where zooming in would reveal something that is hidden at the current scale
+  - The curve at the current scale is compared with the next finer scale, for example by the sign of the slope
+  - The differences are counted per pixel and shown as a one-dimensional heatmap
+  - There is one band per zoom level, so you also see how deep to zoom
+  model: With a million points on about a thousand pixels, every pixel hides about a thousand values, so I can't see where it is worth zooming in. The bands give me that hint. For every zoom level the system compares the coarse curve with the finer one, here by checking whether the slope goes up in one and down in the other. It counts these differences per pixel and draws them as a heatmap. An intense color means there is hidden detail, and as the bands are stacked by zoom level I also see how deep I have to go.
+  ref: "Navigational cues: where to zoom?"
+- t: free
+  topic: Why interact
+  q: What does interaction give you that a static chart cannot?
+  points:
+  - The user can explore and adapt the view instead of only looking at it
+  - Visual queries, so selecting directly on the chart instead of writing a filter
+  - One visualization can serve different users and tasks
+  - Readers can check a claim themselves, so there is less suspicion of a manipulated view
+  model: A static chart shows one view that somebody chose. With interaction the reader can explore, so zoom, filter or change the encoding. They can ask questions directly on the picture, for example by drawing a rectangle around some points. One visualization can fit different users and tasks. And it is also about honesty, because if my zoom level makes a correlation look strong, the reader can zoom out and check.
+  ref: Why talk about interaction?
+- t: oral
+  topic: Interaction
+  q: What do you know about interaction in visualization?
+  points:
+  - Shneiderman's mantra is overview first, zoom and filter, then details on demand
+  - Overview and detail separates the two in space (minimap) or in time (zooming)
+  - Focus and context integrates them in one view by distorting the context, for example with a fisheye or a lens
+  - Multiple coordinated views are linked by brushing and linking
+  follow:
+  - q: You want to move from one region to another far away. How does smooth navigation do it?
+    a: It zooms out until origin and target are both visible, pans, and zooms in again, so the mental map survives.
+  - q: What is a lens, technically?
+    a: A second pipeline that reads from and writes to any stage of the base pipeline, which is why lenses can be stacked.
+  - q: Which rules do you know for using multiple views?
+    a: Diversity, complementarity, decomposition, parsimony, self-evidence, consistency, attention management. In short, why you need a second view and what it costs.
+  - q: What are the problems of a fisheye?
+    a: It distorts the focus, and straight lines become curves, as on a metro map. A plateau keeps the center flat.
+  model: Data rarely fits on one screen, so we interact. Shneiderman's mantra is overview first, zoom and filter, then details on demand. To keep overview and detail together there are two strategies. Overview plus detail separates them, either in space with a minimap or in time with zooming. Focus plus context integrates them in one view, usually by distorting the context, as with a fisheye or a lens. If one view isn't enough, multiple coordinated views are linked, typically by brushing and linking.
+  ref: Key takeaways

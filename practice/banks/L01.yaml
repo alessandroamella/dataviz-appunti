@@ -1,0 +1,183 @@
+title: Introduction
+note: 2026-08-24 - Lecture 1.md
+questions:
+- t: mc
+  topic: Definitions
+  q: Card says visualizations "should do for the mind what automobiles do for the feet". Which view of visualization is this?
+  opts:
+  - Visualization as a cognitive amplifier, with the emphasis on the product
+  - Visualization as a method of computing, with the emphasis on the process
+  - Visualization as a perceptual mapping, with the emphasis on the process
+  - Visualization as a communication channel, with the emphasis on the audience
+  why: Card (2008) wants visualization to amplify cognitive performance. Marty and Card describe the product. McCormick (a method of computing) and Owen (a mapping to perceptual representations) describe the process.
+  ref: The 4 key definitions
+- t: mc
+  topic: Pipeline
+  img: lecture01-pipeline-opacity-046-049.png
+  crop: 62 0 38 100
+  q: Both scatterplots use the same data, the same axes and the same colors for the clusters. Which pipeline stage was changed between the top one and the bottom one?
+  opts:
+  - Rendering
+  - Mapping
+  - Filtering
+  - Data analysis
+  why: Only the opacity changed (1 to 0.25), and opacity is set when the geometry is drawn. Mapping would change what is assigned to axes or colors, filtering would change which cars are shown, analysis would change the clusters.
+  ref: 3. The visualization pipeline
+- t: mc
+  topic: Pipeline
+  q: An analyst changes k from 3 to 5 in the k-means clustering behind a colored scatterplot. Which stage of the pipeline is this feedback going to?
+  opts:
+  - Data analysis
+  - Filtering
+  - Mapping
+  - Rendering
+  why: Clustering turns raw data into prepared data, so its parameter belongs to data analysis. The cluster-to-color assignment is mapping and has not changed.
+  ref: The fundamental role of interaction
+- t: mc
+  topic: Design space
+  img: lecture01-hype-cycle-065.png
+  q: Where does this line chart sit in Berinato's design space?
+  opts:
+  - Conceptual and declarative
+  - Data-driven and declarative
+  - Conceptual and exploratory
+  - Data-driven and exploratory
+  why: The axes have no numbers, so it illustrates an idea and not measurements (conceptual), and it asserts something already known (declarative). The quadrant is Idea Illustration. The same chart type with stock prices would be data-driven, because the axes of the design space do not depend on the chart type.
+  ref: 7. The design space
+- t: mc
+  topic: Distributions
+  q: Your data on ages may have two peaks. Which chart is the one most likely to hide this from you?
+  opts:
+  - Box plot
+  - Violin plot
+  - Beeswarm plot
+  - Histogram with narrow bins
+  why: A box plot summarizes five numbers, and very different distributions can share those five numbers. The violin adds a density estimate, the beeswarm shows each item, and narrow bins reveal the second peak.
+  ref: Comparing chart types for distributions
+- t: mc
+  topic: Distributions
+  q: Which binning rule replaces the standard deviation with the interquartile range, so that outliers matter less?
+  opts:
+  - Freedman–Diaconis
+  - Scott
+  - Sturges
+  - Rice
+  why: Freedman–Diaconis uses h = 2·IQR/∛n. Scott has the same form with 3.5σ. Sturges and Rice only use the number of items n.
+  ref: Comparing chart types for distributions
+- t: multi
+  topic: Why visualize
+  q: What do the four datasets of Anscombe's quartet have (almost) in common?
+  right:
+  - The mean of x and of y
+  - The variance of x and of y
+  - The correlation between x and y
+  - The regression line
+  wrong:
+  - The shape of the point cloud
+  - The number of outliers
+  why: Every listed statistic matches, but one set is noisy and linear, one is a curve, one is a perfect line with an outlier, and one is a vertical stack with a leverage point. That difference only shows when you plot them.
+  ref: Anscombe's quartet
+- t: mc
+  topic: 3D
+  q: Which of these is a justified use of 3D, according to the introductory lecture?
+  opts:
+  - Showing nerve fibre bundles from a brain scan
+  - Showing revenue per region and product as 3D bars
+  - Showing three survey scores in a static 3D scatterplot
+  - Showing market shares as a tilted 3D pie
+  why: The brain has its own geometry in the real world. The others are abstract data, where the third dimension only adds occlusion and perspective distortion.
+  ref: 11. 2D vs. 3D
+- t: term
+  topic: Perception
+  q: A person sees lips saying "ga" while hearing "ba", and perceives "da". Which effect is this?
+  a: [McGurk effect, McGurk]
+  why: It shows that vision dominates the other senses. With eyes closed, the listener hears the right syllable again.
+  ref: Visual dominance
+- t: term
+  topic: Modalities
+  q: What do we call the encoding of data in sound, such as the beeping heart monitor in an operating room?
+  a: [sonification, data sonification]
+  why: It is useful when the eyes are busy, as for the surgeon who has to look at the patient.
+  ref: Non-visual and multimodal
+- t: term
+  topic: Pipeline
+  q: Which pipeline step turns focus data into geometric data?
+  a: [mapping, visual mapping, visual encoding, encoding]
+  why: Mapping assigns data attributes to marks and channels. Rendering then turns the geometry into an image.
+  ref: 3. The visualization pipeline
+- t: term
+  topic: Why visualize
+  q: What is the name of the modern extension of Anscombe's quartet, with 13 datasets that include a dinosaur?
+  a: [Datasaurus Dozen, Datasaurus, the Datasaurus]
+  why: All 13 share means, standard deviations and correlation to two decimals. It is a reminder to look at the raw data before trusting a number.
+  ref: The Datasaurus
+- t: free
+  topic: Pipeline
+  q: Describe the visualization pipeline from raw data to image, and say where the user comes in.
+  points:
+  - Data analysis or preprocessing turns raw data into prepared data (cleaning, aggregating, clustering)
+  - Filtering selects the relevant part, giving focus data
+  - Mapping assigns data to marks and channels, giving geometric data
+  - Rendering turns the geometry into image data
+  - Through interaction the user can go back and change any of the stages, not only the last one
+  model: Raw data is first analysed, that is cleaned, normalised or clustered, which gives prepared data. Filtering keeps the part I am interested in, the focus data. Mapping translates it into marks and channels, so I get geometric data, and rendering draws that as an image. It is not a one-way street. The user looks at the image and can go back to every stage, for example change the opacity in the rendering, the colors in the mapping, a threshold in the filter, or the number of clusters in the analysis.
+  ref: 3. The visualization pipeline
+- t: free
+  topic: Why visualize
+  q: Why isn't it enough to compute the mean, variance and correlation of a dataset?
+  points:
+  - Summary statistics are blind to the shape or structure of the data
+  - Anscombe's quartet or the Datasaurus have the same statistics but look completely different
+  - A plot reveals outliers, clusters or non-linear patterns at a glance
+  - Without a plot you would first have to know which statistic to compute
+  model: Because very different datasets can share the same statistics. Anscombe's quartet has four datasets with the same means, variances, correlation and regression line, but one is a noisy line, one a curve, one has a single outlier and one is a vertical stack. The Datasaurus makes the same point with a dinosaur. A plot shows the difference immediately, and I don't need to know in advance which statistic would reveal it.
+  ref: 5. The limits of descriptive statistics
+- t: free
+  topic: Storytelling
+  q: Is storytelling the goal of data visualization? Explain your view.
+  points:
+  - Storytelling or persuasion is only the last step of the analysis
+  - Visualization supports every step, starting with a sanity check on the raw data and including guiding or checking models
+  - A pattern has to be found and verified before there is a story to tell
+  - The visualization must not alter the data, or be chosen to confirm a thesis decided beforehand
+  model: It is only the last step. Visualization supports the whole analysis. First I look at the raw data to see whether it makes sense, then I use visualization to guide and check the modelling, and only when a pattern has been verified do I have a story to tell. If I start from the story, I will be tempted to pick or bend the data so that it fits. We follow the data wherever it leads.
+  ref: 6. DataVis for persuasion
+- t: free
+  topic: Distributions
+  q: You have the ages of everyone in this room. How would you visualize them, and what does your choice depend on?
+  points:
+  - Names suitable charts for a distribution, such as histogram, box plot, violin plot or beeswarm
+  - It depends on the amount of data (a beeswarm is fine for few items but does not scale)
+  - It depends on the task (median, outliers, comparing groups, seeing the shape)
+  - It depends on the audience or users
+  - Names a limit, such as the box plot hiding two peaks or the histogram depending on its bins
+  model: For one room I would start with a beeswarm, because there are few people and I can show each of them. With thousands I would use a histogram, but its shape depends on the bin width, so I would try several. If I only need the median and the outliers a box plot is enough, but it hides a bimodal distribution, for example students and lecturers, and there a violin plot is safer. It also depends on the audience, because not everybody can read a violin plot.
+  ref: 8. Worked example
+- t: free
+  topic: Design space
+  q: Explain Berinato's design space and place one example in each quadrant.
+  points:
+  - One axis is conceptual versus data-driven
+  - The other axis is exploratory versus declarative
+  - Gives valid examples, such as a dashboard (visual discovery), a newspaper chart (everyday dataviz), a mind map (idea generation) and a pipeline diagram (idea illustration)
+  - The quadrant does not depend on the chart type, since the same line chart can appear in two quadrants
+  model: The first axis asks whether I show ideas or data, conceptual versus data-driven. The second asks whether I am exploring or declaring something. An interactive analysis dashboard is data-driven and exploratory, a newspaper chart is data-driven and declarative, a mind map is conceptual and exploratory, and the pipeline diagram is conceptual and declarative. The chart type doesn't decide the quadrant. A line chart of stock prices is data-driven, while Gartner's hype cycle is a line chart without any numbers, so it is conceptual.
+  ref: 7. The design space
+- t: oral
+  topic: Introduction
+  q: Let's start simple. What is visualization, and why do we need it?
+  points:
+  - It amplifies cognition, or uses vision to help people think
+  - It is both a product (the image) and a process (the pipeline)
+  - The pipeline has the steps analysis, filtering, mapping and rendering, and interaction can go back to any step
+  - Summary statistics hide structure, as in Anscombe's quartet or the Datasaurus
+  - It supports every step of the analysis, not only the final story
+  follow:
+  - q: How would you show the ages of everyone in this room?
+    a: Histogram, box, violin or beeswarm. The box plot hides bimodality, the histogram depends on the bins, the beeswarm does not scale.
+  - q: What are the four quadrants of the design space of visualization?
+    a: Conceptual versus data-driven, and exploratory versus declarative (Berinato). The same line chart can sit in two of them.
+  - q: Could a visualization use another sense than vision?
+    a: Yes, for example sonification or haptic displays. Vision has the highest bandwidth, so the best use is multimodal enrichment.
+  model: Visualization amplifies cognition. Card says it should do for the mind what cars do for the feet. The word means both a product, the image, and a process, in which raw data is analysed, filtered, mapped to geometry and rendered, and through interaction the user can go back to any of those stages. We need it because summary statistics hide structure, as in Anscombe's quartet or the Datasaurus, and because vision is our highest-bandwidth sense. It isn't only for storytelling. It supports every step of the analysis, from the sanity check on raw data to the final message.
+  ref: Key takeaways

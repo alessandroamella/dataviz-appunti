@@ -1,0 +1,200 @@
+title: "Recap: the Three Models"
+note: 2026-10-05 - Lecture 7.md
+questions:
+- t: mc
+  topic: Three models
+  q: Which model describes how a visualization produces knowledge in the person who looks at it?
+  opts:
+  - Van Wijk's model
+  - The nested model
+  - The visualization pipeline
+  - The Design Activity Framework
+  why: Van Wijk's model is about use, the nested model about design, the pipeline about the creation of the image.
+  ref: "The three models: design, creation, use"
+- t: mc
+  topic: Expressiveness
+  q: Adapting a chart to what the user has to do mainly improves which quality?
+  opts:
+  - Effectiveness
+  - Expressiveness
+  - Efficiency
+  - Equidistance
+  why: When you hear "task", think effectiveness. When you hear "data", think expressiveness.
+  ref: Expressiveness and effectiveness
+- t: mc
+  topic: Color
+  q: What is contrast?
+  opts:
+  - A difference in luminance
+  - A difference in hue
+  - A difference in saturation
+  - A Gestalt principle that separates groups
+  why: The lecturer called this the expected answer at the exam. Luminance is the perceived brightness, which is what remains in a grayscale copy. Gestalt principles group things, contrast separates them.
+  ref: The third-hour quiz
+- t: mc
+  topic: Channels
+  q: Four cities are shown in four shades of blue, from light to dark. What is the mistake?
+  opts:
+  - A magnitude channel is used for categorical data
+  - An identity channel is used for quantitative data
+  - The shades are not perceptually equidistant
+  - Blue is hard to see for most colorblind people
+  why: Lightness has an order, so the chart claims that one city is more than another. This is a problem of expressiveness. Hue would be right, because it is an identity channel.
+  ref: "Simulation 1"
+- t: mc
+  topic: Context and content
+  q: Latitude and longitude are recorded every second during your morning run. What are they in this dataset?
+  opts:
+  - Content, because they are the values measured over time
+  - Context, because positions are always independent variables
+  - Metadata, because they describe how the run was recorded
+  - Neither, because they depend on each other
+  why: For a weather station the position is the context. In a GPS track, time is the context and the position is what is measured. It depends on the scenario.
+  ref: Data context vs. data content
+- t: mc
+  topic: Pipeline
+  q: In a spaghetti plot, you draw the strongly fluctuating lines first and the calm ones last. Which pipeline stage does this decision belong to?
+  opts:
+  - Rendering
+  - Mapping
+  - Filtering
+  - Analysis
+  why: The geometry of the lines stays the same. Only the drawing order changes, and with it which line covers which.
+  ref: The visualization pipeline, redone
+- t: mc
+  topic: Van Wijk
+  img: lecture07-vanwijk-model-005.png
+  crop: 0 0 62 100
+  q: In this model an arrow leads from K back to P. What does it mean?
+  opts:
+  - What you already know changes what you see in the image
+  - What you have seen is stored as new knowledge over time
+  - What you know lets you change the settings of the visualization
+  - What you have learned is written back into the data
+  why: K is knowledge and P is perception. The other direction, dK/dt, is learning. Changing the settings goes through E (exploration) to the specification S.
+  ref: Van Wijk's model
+- t: multi
+  topic: Histogram
+  q: What is true for a histogram?
+  right:
+  - All bins have the same width
+  - The bars touch each other
+  - The y-axis starts at zero
+  wrong:
+  - The bars are sorted by height if the task is a comparison
+  - The x-axis shows categories
+  why: The x-axis is quantitative, so the order of the bars is fixed and there are no gaps.
+  ref: The third-hour quiz
+- t: mc
+  topic: Coordinated views
+  q: Which stages of the pipelines behind multiple coordinated views have to be synchronized, apart from brushing?
+  opts:
+  - Filtering and mapping
+  - Only rendering
+  - Only data analysis
+  - Rendering and perception
+  why: If one view filters and the other doesn't, they show different datasets. If a color changes in one view, it must change everywhere (consistency).
+  ref: Multiple coordinated views
+- t: term
+  topic: Channels
+  q: Hue only tells you whether two items are the same or different. What kind of channel is it?
+  a: [identity channel, identity]
+  why: Channels that show how much, such as length or brightness, are magnitude channels.
+  ref: The third-hour quiz
+- t: term
+  topic: Color
+  q: What is the technical term for perceived brightness, which remains when you photocopy a picture in grayscale?
+  a: [luminance]
+  why: Yellow and blue can have the same nominal brightness, and the blue still looks darker.
+  ref: The third-hour quiz
+- t: term
+  topic: Van Wijk
+  img: lecture07-vanwijk-model-005.png
+  crop: 0 0 62 100
+  q: In this model, what does the S stand for?
+  a: [specification, the specification]
+  why: The specification defines how the data is turned into an image, for example as code or settings. Exploration changes it, which restarts the loop.
+  ref: Van Wijk's model
+- t: term
+  topic: Three models
+  q: Which model has the levels domain situation, data and task abstraction, encoding and interaction, and algorithm?
+  a: [nested model, the nested model, Munzner's nested model, Munzner nested model, Munzner]
+  why: It describes the design. The steps understand, ideate, make and deploy lie between its levels.
+  ref: The nested model and the DAF
+- t: term
+  topic: Pipeline
+  q: Which stage of the pipeline is the one where you leave the data space and something visual is created for the first time?
+  a: [mapping, visual mapping, the mapping]
+  why: Before it there are only tables. After it there is geometry, which rendering turns into pixels.
+  ref: The visualization pipeline, redone
+- t: free
+  topic: Three models
+  img: lecture07-three-models-006.png
+  q: Explain how these three models fit together.
+  points:
+  - The nested model describes the design of a visualization
+  - The pipeline describes how the image is created from the data
+  - Van Wijk's model describes the use, how looking at the image leads to knowledge
+  - The nested model produces a pipeline, and the pipeline is used in van Wijk's loop
+  model: They describe three phases. Munzner's nested model is about design, so how I get from a domain problem over the abstraction to an encoding and an algorithm. What comes out of that is a pipeline, which creates the image from raw data by analysis, filtering, mapping and rendering. And van Wijk's model is about using it. The user perceives the image, gains knowledge and then explores by changing the specification. So the first model produces the second, and the second is one step inside the third.
+  ref: "The three models: design, creation, use"
+- t: free
+  topic: Expressiveness
+  q: Expressiveness looks backwards and effectiveness looks forwards. What does the lecturer mean by this?
+  points:
+  - Expressiveness goes from the image back to the data and asks whether everything shown is true
+  - Effectiveness goes towards the user and asks whether they can perceive it and solve their task
+  - Gives an example of an artifact, such as a border on a map that only comes from the color scale
+  - Expressiveness belongs to data and mapping, effectiveness to task, perception and interaction
+  model: For expressiveness I start with the image and go back to the data, asking whether every pattern I see is really there. On the evapotranspiration map there is a sharp border that only comes from the color scale, so that map isn't expressive. For effectiveness I look forward to the user. Can they perceive it, does it fit their task, and is it fast enough? So data goes with expressiveness and task with effectiveness. A chart can be perfectly true and still be useless for the person who has to work with it.
+  ref: Expressiveness and effectiveness
+- t: free
+  topic: Van Wijk
+  q: Explain van Wijk's model of visualization. What should a good visualization maximize?
+  points:
+  - Data and a specification go into the visualization, which gives an image
+  - The user perceives the image and gains knowledge
+  - Existing knowledge influences what is perceived
+  - Knowledge drives exploration, which changes the specification, so it is a loop
+  - A good visualization maximizes the knowledge gained over time (dK/dt)
+  model: The visualization takes the data and a specification and produces an image. The user perceives the image, and that adds to their knowledge. What they already know also influences what they see, so an expert reads the same picture differently. Their knowledge makes them explore, which means changing the specification, for example a filter or a color scale, and then the loop starts again. A good visualization maximizes the knowledge gained over time. So it either tells me something new, or it tells me the same thing faster.
+  ref: Van Wijk's model
+- t: free
+  topic: Interaction
+  q: Go through the visualization pipeline and give an example of interaction for each stage.
+  points:
+  - Analysis, for example changing the level of aggregation or the handling of missing values
+  - Filtering, for example a slider for an age or time range
+  - Mapping, for example switching to a colorblind-safe color scale
+  - Rendering, for example changing transparency or jitter
+  model: In the analysis stage the user could switch from hours to weeks, or change how missing values are treated. In filtering they could move a slider for the age range. In mapping they could choose another color scale, for example a colorblind-safe one, or another attribute for the axis. In rendering they could change the transparency when many points overlap. So the user sits at the end of the pipeline, but can turn the knobs of every stage.
+  ref: The visualization pipeline, redone
+- t: free
+  topic: Algorithm speed
+  q: Can a slow algorithm make a visualization ineffective? Explain.
+  points:
+  - Yes, effectiveness includes perception and interaction, and not only the picture
+  - If every change takes minutes, the loop of exploring and learning breaks
+  - It depends on the situation, for example a computation that runs overnight can be fine
+  model: Yes. Effectiveness means that the visualization is useful for the task, and exploring needs quick answers. If I move a slider and wait ten minutes, the loop in van Wijk's model hardly runs and I gain little knowledge over time, even if the picture is perfect. But it depends on the use. If the result is computed once overnight and I only look at it in the morning, a slow algorithm is acceptable.
+  ref: Expressiveness and effectiveness
+- t: oral
+  topic: The three models
+  q: We had three models of visualization in this course. Walk me through them.
+  points:
+  - The nested model is about design, with domain, abstraction, encoding and algorithm
+  - The pipeline is about creation, from raw data to the image
+  - Van Wijk's model is about use, a loop of image, perception, knowledge and exploration
+  - The value of a visualization is the knowledge gained over time
+  - Expressiveness looks back from the image to the data, effectiveness forward to the user
+  follow:
+  - q: Where in these models do you find expressiveness?
+    a: In the data abstraction and encoding of the nested model, in the mapping of the pipeline, and in the specification of van Wijk's model.
+  - q: Where do interactive lenses fit into the pipeline?
+    a: A lens is a parallel pipeline that reads from and writes to any stage of the base pipeline.
+  - q: The user already knows a lot about the domain. Where is that in van Wijk's model?
+    a: In the arrow from knowledge back to perception. What you know changes what you see.
+  - q: What is contrast?
+    a: A difference in luminance, which is perceived brightness.
+  model: Three models describe three phases. The nested model is about design, so domain, abstraction, encoding, algorithm. The pipeline is about creation, from raw data to the image. Van Wijk's model is about use. Data and specification give an image, perception turns it into knowledge, and knowledge drives exploration, which changes the specification. Its measure of value is knowledge gained over time. Expressiveness looks backwards, from the image to the data, and effectiveness looks forward, to the user.
+  ref: Key takeaways

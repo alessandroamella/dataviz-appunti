@@ -1,0 +1,212 @@
+title: Multivariate DataVis
+note: 2026-10-19 - Lecture 8.md
+questions:
+- t: mc
+  topic: Adding channels
+  q: You show five attributes in one scatterplot, using x, y, size, color and shape. What is the main problem?
+  opts:
+  - The channels distract from each other, so each gets harder to read
+  - Size, color and shape cannot be combined with position in the same scatterplot
+  - Five attributes need five different marks, but a scatterplot only has points
+  - The points need more space, so a dataset of this kind no longer fits the screen
+  why: For every channel you want to read, the other four distract. Asking whether color and size correlate becomes almost impossible. Combining the channels is technically possible, and one mark can carry many channels.
+  ref: Why a lecture on multivariate data?
+- t: mc
+  topic: SPLOM
+  q: In a scatterplot matrix, why can you replace the panels on one side of the diagonal with density contours?
+  opts:
+  - They show the same pairs as the other side, only with the axes swapped
+  - They show pairs of attributes that are not correlated with each other
+  - They show each attribute against itself, which gives only a straight line
+  - They show the same items again, which are already linked by brushing
+  why: The matrix is mirrored at the diagonal, so one half is free for something else. The attribute against itself is the diagonal, where a histogram or density curve goes.
+  ref: Scatterplot matrix
+- t: mc
+  topic: RadViz
+  img: lecture08-radviz-deluxe-013.png
+  crop: 8 24 29.5 72
+  q: In this RadViz, Fe and Co are positively correlated. Why do the points form a narrow vertical strip?
+  opts:
+  - The anchors are opposite each other, so their pulls cancel out
+  - The two anchors pull with a force that ignores the data values
+  - There are too few anchors to spread the points over the circle
+  - There are so many points that they hide each other in the center
+  why: When Fe is high, Co is high too, and the opposite forces balance. RadViz Deluxe puts correlated anchors close together. The force of a spring is proportional to the value, so the second option is wrong.
+  ref: RadViz
+- t: mc
+  topic: Parallel coordinates
+  img: lecture08-pc-patterns-018.png
+  crop: 22.3 0 24.5 43
+  q: What does this pattern between two parallel axes tell you about the two attributes?
+  opts:
+  - They have a negative correlation
+  - They have a positive correlation
+  - They form two separate clusters
+  - They are not correlated at all
+  why: High values on the left go to low values on the right, so all the lines cross. They meet in a single point only if the correlation is perfect. A positive correlation gives nearly parallel lines, and clusters give separate bundles.
+  ref: Parallel coordinates
+- t: mc
+  topic: Parallel coordinates
+  q: You print parallel coordinates on a poster. Weight should be compared with three other attributes, but an axis only has two neighbours. What do you do?
+  opts:
+  - Repeat the weight axis, so that it gets different neighbours
+  - Use alpha blending, so that distant axes can be compared too
+  - Bundle the lines, so that they can be followed over all the axes
+  - Put a histogram on the weight axis, so that it shows the relations
+  why: Only relations between adjacent axes are visible. On a screen you could reorder the axes, on paper you repeat one. Alpha blending and bundling help against clutter, and a histogram only shows the distribution of one attribute.
+  ref: Parallel coordinates
+- t: mc
+  topic: Parallel sets
+  q: Which of these datasets needs a Sankey diagram and cannot be shown with parallel sets?
+  opts:
+  - Energy in a factory, where some heat is lost and some is fed back
+  - Titanic passengers by sex, age group, class and survival
+  - Survey participants by gender, education and favourite party
+  - Cars by drive type, vehicle type and country of origin
+  why: A Sankey shows flows, which can have cycles and can leave the system. Parallel sets show how categorical variables are related, and every item appears on every axis. The other three are cross-tabulated categories.
+  ref: Parallel sets
+- t: mc
+  topic: Trellis display
+  q: Why is brushing & linking useless between the panels of a trellis display, but essential in a scatterplot matrix?
+  opts:
+  - In a trellis each item is in only one panel, in a SPLOM it is in every panel
+  - In a trellis the panels are too small to select in, in a SPLOM they are large
+  - In a trellis the panels show categories, which cannot be selected with a brush
+  - In a trellis all panels have the same axes, so the selected points overlap
+  why: A trellis partitions the data, so nothing would light up elsewhere. In a SPLOM all panels show the same items on different axes. The panels of a trellis can be scatterplots, so selecting itself would work.
+  ref: Trellis display
+- t: mc
+  topic: Trellis display
+  img: lecture08-trellis-cars-032.png
+  crop: 0 7 100 93
+  q: Color is the number of cylinders. What does this display show that one single scatterplot of MPG and weight, with the same colors, would not?
+  opts:
+  - Which combinations of drive and vehicle type do not exist in the data
+  - Whether MPG tends to go down when the weight of the cars goes up
+  - Whether cars with more cylinders tend to be heavier than the others
+  - Which values of MPG and weight occur for the cars in the dataset
+  why: Empty panels show the absence of data. Here there are no rear-wheel-drive SUVs and no front-wheel-drive pickups. The other three can be read from one scatterplot with colored points.
+  ref: Trellis display
+- t: multi
+  topic: Techniques
+  q: Which of these statements about multivariate techniques are correct?
+  right:
+  - Parallel sets show the distribution of each single variable on its axis
+  - In a mosaic plot, the widest gaps belong to the first cut
+  - In RadViz, only the relative position between points matters
+  wrong:
+  - Parallel coordinates work especially well for categorical data
+  - Star glyphs work best when many of them are drawn on top of each other
+  - In a mosaic plot, every cut divides the area into equal parts
+  why: Categories have no high and low, so they belong in parallel sets. Star glyphs work as small multiples, one per item. The cuts of a mosaic plot are proportional to the frequencies.
+  ref: Key takeaways
+- t: term
+  topic: Points
+  q: Which plot shows three variables that always add up to 100%, for example sand, silt and clay in a soil sample?
+  a: [ternary plot, ternary, ternary diagram, ternary chart, triangle plot, triangular plot]
+  why: The fixed total leaves only two degrees of freedom, so a triangle is enough. The triangle is the whole design space and can be divided into named regions.
+  ref: Ternary plot
+- t: term
+  topic: Nesting
+  img: lecture08-mosaic-plot-035.png
+  crop: 0 0 45 97
+  q: What is this type of chart called?
+  a: [mosaic plot, mosaic, mosaic chart, mosaic display, marimekko, marimekko chart, mekko chart]
+  why: A square is cut by one categorical attribute after the other, alternating the direction (slice and dice). Size is proportional to frequency. In the lecture, Marimekko was the name for the same idea on quantitative variables.
+  ref: Mosaic plot
+- t: term
+  topic: Lines
+  q: What is the counterpart of parallel coordinates for purely categorical data called?
+  a: [parallel sets, parallel set, parsets, parallel sets plot]
+  why: Each axis is divided according to the number of items in each category, and ribbons connect the combinations between adjacent axes.
+  ref: Parallel sets
+- t: term
+  topic: Glyphs
+  q: Which glyphs encode data in features such as the size of the eyes and the shape of the mouth, and were shown not to work?
+  a: [chernoff faces, chernoff face, chernoff, chernoff's faces]
+  why: The idea was that people are very good at reading faces. A study from 2000 showed that this does not carry over to reading data.
+  ref: Glyph
+- t: term
+  topic: Pixel-based
+  q: What do we call arrangements such as Hilbert or Morton, which keep neighbouring items close together and leave no gaps?
+  a: [space-filling curve, space-filling curves, space filling curve, space filling curves, spacefilling curve, spacefilling curves]
+  why: They order the pixels when the data has no natural structure. If the data has a temporal meaning, a calendar arrangement is an alternative.
+  ref: Pixel-based techniques
+- t: free
+  topic: Parallel coordinates
+  q: How do parallel coordinates work, what is their main limit, and what do you do about clutter?
+  points:
+  - The axes are parallel instead of orthogonal, and each data item becomes a polyline across them
+  - Crossing lines (an X) mean negative correlation and nearly parallel lines mean positive correlation
+  - Only relations between adjacent axes are visible
+  - Remedy for this limit is to reorder the axes or to repeat an axis
+  - Clutter is reduced with alpha blending, a sampling lens or edge bundling
+  model: I put the axes next to each other instead of at right angles, so each item becomes a polyline that crosses all of them. If the lines between two axes cross in an X, the correlation is negative, and if they are nearly parallel it is positive. Dense bundles are clusters. The main limit is that I only see the relation between neighbouring axes. So I reorder them, or in print I repeat an axis. Each item takes a whole line, so it gets cluttered quickly. Then I use transparency, a sampling lens or edge bundling.
+  ref: Parallel coordinates
+- t: free
+  topic: Radar chart
+  img: lecture08-radar-sports-027.png
+  crop: 3 22 60 78
+  q: You used a radar chart in your project. Why is it often a bad choice, and when could you defend it?
+  points:
+  - It does not scale with the number of data items, because the shapes cover each other
+  - It does not scale with the number of axes, because the angles get narrow and only neighbouring axes can be compared
+  - The filled area has no meaning
+  - It can be defended with very few items and few axes, or as small multiples where only the shapes are compared
+  model: A radar chart is parallel coordinates in a radial layout. With 60 sports on top of each other, as here, I can't read anything. More axes don't help either, since the angles get narrow and I can only compare neighbours. And the filled area looks important but means nothing. I would defend it for two or three items on a few axes, where I only want to compare the overall profile, for example how a child, the parents and a teacher rate the same skills. With around ten items I would use small multiples. For anything bigger I would take parallel coordinates.
+  ref: Radar chart
+- t: free
+  topic: Comparison
+  img: lecture08-practice-pc-vs-bubble-037.png
+  crop: 0 0 100 77
+  q: "Both charts show the same cars. The axes on the left are weight, horsepower, acceleration and MPG. On the right, x is horsepower, y is MPG, size is acceleration and color is weight. What do you see more easily on the left, and what on the right?"
+  points:
+  - On the left, the negative correlation between horsepower and acceleration, because the lines cross in an X
+  - On the right this relation is hidden, because it is between x position and bubble size
+  - On the right, the negative correlation between horsepower and MPG, because both are on position
+  - On the left this relation is hidden, because the two axes are not adjacent
+  model: On the left the lines between horsepower and acceleration cross in an X, so I see at once that they are negatively correlated. On the right I would have to compare the x position with the size of the bubbles, and that doesn't pop out. On the right I see immediately that MPG goes down as horsepower goes up, because both use position. On the left I can't see that, because acceleration is between those two axes. I would have to move them next to each other.
+  ref: Chart practice
+- t: free
+  topic: Trellis display
+  q: What is a trellis display, and how can you use it when the attribute you want to split by is continuous, such as the depth of earthquakes?
+  points:
+  - A grid that splits the data by the values of one or two attributes
+  - Each cell shows the same kind of chart, with only the items of that combination
+  - A continuous attribute is split into quantiles, so each cell has about the same number of items
+  - It reduces overcrowding, so patterns appear that were hidden in one chart (the fishhook in the deep earthquakes)
+  - It also shows which combinations have no data
+  model: A trellis display is a grid of small charts. Rows and columns stand for the values of one or two attributes, and each cell shows only the items with that combination. An empty cell tells me that the combination doesn't exist. If the attribute is continuous, I cut it into quantiles so that every cell gets the same number of items. For the earthquakes, one map with depth as color was overcrowded. Split into eight depth ranges, a fishhook pattern became visible in the deeper ones.
+  ref: Trellis display
+- t: free
+  topic: Pixel-based
+  q: How do pixel-based techniques work, and why is the arrangement of the pixels so important?
+  points:
+  - One pixel per value, with the value encoded in color
+  - There is one region per attribute, and an item has the same place in every region
+  - The space is filled completely, so the technique scales to very many values
+  - The order of the pixels decides which patterns become visible
+  - Gives an example, such as a calendar arrangement showing months, or a space-filling curve for data without a natural structure
+  model: Every value becomes one colored pixel, so this is the most compact way to show data. Each attribute gets its own region, and the same item is at the same place in each region. Position is not free, because I want no empty pixels, so I have to decide in which order I fill the region. That order changes what I see. With a calendar arrangement monthly and quarterly patterns appear, but I lose the continuous reading from start to end that line by line gives me. If the data has no natural structure, I use a space-filling curve, which keeps neighbours close together.
+  ref: Pixel-based techniques
+- t: oral
+  topic: Multivariate data
+  q: Your dataset has ten attributes. How do you visualize multivariate data?
+  points:
+  - Adding more and more channels to one chart does not scale, because they disturb each other
+  - With points, there are the scatterplot matrix, RadViz and the ternary plot
+  - With lines, there are parallel coordinates for quantitative and parallel sets for categorical data
+  - With nesting, there are trellis displays and mosaic plots
+  - There are also glyphs and pixel-based displays
+  - For an unknown dataset, start with a scatterplot matrix or parallel coordinates
+  follow:
+  - q: What is the main limit of parallel coordinates?
+    a: Only adjacent axes can be compared. You reorder the axes or repeat one. Against clutter you use alpha blending or bundling.
+  - q: Why is there no brushing & linking in a trellis display?
+    a: Each item is in exactly one panel, so a selection has nothing to light up in the others.
+  - q: Why would you not use a radar chart?
+    a: It does not scale with items or axes, and its filled area has no meaning.
+  - q: What is the difference between parallel sets and a Sankey diagram?
+    a: Parallel sets show how categories are combined. A Sankey shows flows, which may have losses and cycles.
+  model: I can't just add channels, because after three to five they disturb each other. So there are dedicated layouts. With points I have the scatterplot matrix, RadViz and the ternary plot. With lines I have parallel coordinates for quantitative data and parallel sets for categorical data. With nesting there are trellis displays and mosaic plots. And then there are glyphs and pixel-based displays. On a dataset I don't know yet, I would start with a scatterplot matrix or parallel coordinates. Which one should I go into?
+  ref: Key takeaways

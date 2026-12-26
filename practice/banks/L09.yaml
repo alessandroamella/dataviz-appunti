@@ -1,0 +1,210 @@
+title: Temporal DataVis
+note: 2026-10-26 - Lecture 9.md
+questions:
+- t: mc
+  topic: Time scale
+  q: A time scale can be ordinal, discrete or continuous. Why is there no categorical time scale?
+  opts:
+  - Time always has a before and an after, so it is always ordered
+  - Time is always measured with a clock, so it is always a number
+  - Time never stops, so there is always a value between two instants
+  - Time repeats itself, so the same category would occur many times
+  why: If you remove the order, it is no longer time. The ordinal scale is the minimum, and it needs no timestamps at all, for example baby, child, teenager.
+  ref: "Principles: what is time?"
+- t: mc
+  topic: Reading time
+  img: lecture09-p010.png
+  crop: 0 0 46 71
+  q: Which time scale and which time scope does this chart express?
+  opts:
+  - Continuous scale, time points
+  - Continuous scale, time intervals
+  - Discrete scale, time points
+  - Discrete scale, time intervals
+  why: The points are connected, so you may interpolate between them, which makes the scale continuous. Each value is measured at one instant. Bars would express a discrete scale with intervals.
+  ref: Reading time from a chart
+- t: mc
+  topic: Time scope
+  q: Can a continuous time scale be combined with time intervals?
+  opts:
+  - Yes, as in a Gantt chart, where bars can start and end at any instant
+  - Yes, as in a bar chart by weekday, where each bar covers a whole day
+  - No, because an interval always starts and ends on a fixed grid of units
+  - No, because a continuous scale only allows measurements at time points
+  why: Scale and scope are independent aspects. An interval has a start and an end, and both can be any instant. A bar chart by weekday also shows intervals, but its scale is discrete.
+  ref: Reading time from a chart
+- t: mc
+  topic: Periodicity
+  img: lecture09-spiral-periodicity-015.png
+  crop: 0 0 100 82
+  q: Both spirals show the same data on visits to the doctor. Why is a pattern visible only in (b)?
+  opts:
+  - One turn of (b) is a multiple of the period in the data
+  - Each segment of (b) covers more days, which removes noise
+  - The color scale of (b) has more steps, so peaks stand out
+  - The turns of (b) are ordered by similarity instead of by time
+  why: In (b) one turn is exactly four weeks, so the same weekdays line up. In (a) one turn is a month, which does not match the weekly rhythm. That is why the cycle length should be adjustable.
+  ref: The task decides the visualization
+- t: mc
+  topic: Channels for time
+  q: You want to show in which year each point was measured. Why is shape the worst channel for this?
+  opts:
+  - The order of the years is lost, and you always need the legend
+  - The shapes suggest that a later year is bigger than an earlier one
+  - The shapes suggest values in between, although years are discrete
+  - The number of shapes is unlimited, so the reader is overwhelmed
+  why: Shape only tells you that things are different, but time is always ordered. Suggesting that a later year is bigger is the problem of size.
+  ref: Mapping time onto visual channels
+- t: mc
+  topic: Triangular model
+  img: lecture09-triangular-queries-031.png
+  crop: 0 85.7 24 14.3
+  q: The dot in the center is an interval X in the triangular model. Which intervals lie in the black area?
+  opts:
+  - Those that start before X and end after X
+  - Those that start after X and end before X
+  - Those that overlap with one end of X only
+  - Those that are finished before X has begun
+  why: Higher up means a longer duration, so the diamond above X holds the intervals that contain X. The intervals during X are in the triangle below the dot, overlaps are in the diamonds at the sides.
+  ref: The triangular model
+- t: mc
+  topic: Broken axis
+  img: tasession09-call-center-axis-004.png
+  q: Each bubble is a call to a call center. Which problem is a factual error and not just a debatable choice?
+  opts:
+  - The ticks on the y-axis are equally spaced, but their values are not
+  - The bubbles lie on top of each other, so single calls are hard to see
+  - The day and the time of day are on two axes, although both are time
+  - The time of day is on a linear axis, although it is a cyclic attribute
+  why: The labels go 6, 8, 9, 11, 12, so equal distances mean one or two hours. The other points are legitimate choices that could be improved, for example with a cyclic arrangement.
+  ref: An axis that does not add up
+- t: mc
+  topic: Time map
+  q: In a time map of someone's messages, a point is far to the left and near the top. What does it mean?
+  opts:
+  - It came shortly after the previous message, and the next one came much later
+  - It came long after the previous message, and the next one followed shortly
+  - It was sent early in the day, and it belongs to one of the later days
+  - It was sent early in the period, and it was longer than most messages
+  why: x is the time since the previous event and y the time until the next one. This is typical of the last tweet of the day. A time map shows neither the time of day by position nor the content.
+  ref: Time map
+- t: multi
+  topic: Ordering
+  q: Which techniques depend heavily on how you order the axes, layers, rows or pixels?
+  right:
+  - Parallel coordinates
+  - Pixel-based techniques
+  - Stacked area charts
+  - Horizon graphs
+  wrong:
+  - Scatterplots
+  - Time maps
+  - Triangular model
+  why: "This is a possible exam question. In the first four you choose an order: of the axes, the pixels, the layers or the series. In the others the data values alone fix the position of every point."
+  ref: Clarifications from the quiz
+- t: term
+  topic: Critique
+  img: tasession09-glass-slipper-pyramid-003.png
+  q: Data was forced into a nice shape that does not fit it, such as this pyramid. What is this mistake called?
+  a: [glass slipper, glass slippers, the glass slipper, cinderella's shoe, cinderella's glass slipper]
+  why: The name comes from Cinderella's shoe. Warning signs are titles like "periodic table of" or "metro map of".
+  ref: "Glass slipper: data forced into a shape"
+- t: term
+  topic: Stacking
+  q: Rainfall amounts can be added up, temperatures cannot. What do we call quantities that can be added up?
+  a: [extensive, extensive quantities, extensive quantity]
+  why: Only extensive quantities can be stacked. Quantities such as temperature are intensive, and at most you can average them.
+  ref: Extensive vs. intensive quantities
+- t: term
+  topic: Temporal tasks
+  q: In periodic data, the amplitude stays the same but the frequency varies. What is this kind of fluctuation called?
+  a: [jitter, jittering]
+  why: If the amplitude varies, it is called noise. Both are deviations from a periodicity.
+  ref: Tasks on temporal data
+- t: term
+  topic: Sequences
+  q: Which diagram connects repeated subsequences along a timeline, for example a theme that returns in a piece of music?
+  a: [arc diagram, arc diagrams, arc chart, arc plot]
+  why: The thickness of an arc is the length of the sequence, and its span is the distance in time. For periodicity you would use a spiral plot.
+  ref: The task decides the visualization
+- t: term
+  topic: Interaction
+  q: You select a region of a time series and it appears enlarged in a new row below. You can select again in that row, and no level is lost. What is this technique called?
+  a: [stack zooming, stack zoom, stacked zooming, stack-zooming]
+  why: It is a hierarchical overview + detail, a tree of zooms. If you move a selection in the parent, all its children move too.
+  ref: Stack zooming
+- t: free
+  topic: Aspects of time
+  q: Why does time need its own visualization techniques? Explain the four aspects that describe it.
+  points:
+  - Time is not an ordinary quantity, a later date is not "more" than an earlier one
+  - Scale is ordinal, discrete or continuous
+  - Scope is time points or time intervals
+  - Arrangement is linear, cyclic or branching
+  - Granularity is the unit, such as days or weeks, and several granularities together form a calendar
+  model: Time has its own structure, and the 26th is not more than the 13th. The scale can be ordinal, so I only know before and after, or discrete with timestamps on a grid, or continuous. The scope says whether a value holds for an instant or for a whole interval. The arrangement is usually linear, but it can be cyclic, for example seasons, or branching, like versions in git. And there is the granularity, such as days, weeks or months. If I have several of them at once, that is a calendar.
+  ref: "Principles: what is time?"
+- t: free
+  topic: Horizon graph
+  img: lecture09-horizon-graph-027.png
+  crop: 51.5 0 44.5 92
+  q: Explain step by step what happens here. What is the result good for, and what do you have to do with the order of the series?
+  points:
+  - The area is colored in bands, with one hue above zero and another below, darker when further from zero
+  - The negative values are flipped above the axis
+  - The bands are collapsed on top of each other, so the strip needs only a fraction of the height (one sixth)
+  - It lets you show dozens of time series below each other
+  - The series should be ordered by similarity, so that series with similar behaviour are neighbours
+  model: This is how you build a horizon graph. First I color the area in bands, blue above zero and red below, and darker the further away from zero. Then I flip the negative part up, because the color already tells me that it's negative. Then I collapse the bands on top of each other, and I need only a sixth of the height. So I can show dozens of series, such as stocks, where a line chart would become spaghetti. I should order the rows by similarity, otherwise two stocks that fall at the same moment end up far apart and I don't notice it.
+  ref: "Line chart, and what if there are many series: horizon graph"
+- t: free
+  topic: Time to space or time
+  q: Compare small multiples and animation for showing change over time. When would you use which?
+  points:
+  - Small multiples map time to space, animation maps time to time
+  - Small multiples let you compare different moments at a glance, but each chart is small and shows few details
+  - In an animation each frame has the full size, but you see only one moment at a time
+  - An animation can also serve analysis, for example when selected items leave a trail as in Gapminder
+  model: With small multiples I map time to space, so there is one small chart for each moment. I can compare the moments directly, but each chart is small. With animation I map time to time. Each frame uses the whole space, but I only see one moment and have to remember the others, so I need at least a slider and a pause button. I would use small multiples for comparing and animation for following a change. In Gapminder, the selected countries leave a trail, so I can still see their past, and then it also works for analysis.
+  ref: "The main mappings"
+- t: free
+  topic: Triangular model
+  q: You have 10,000 time intervals. Why is a Gantt chart a bad idea, and how does the triangular model help?
+  points:
+  - A Gantt chart needs a row for each interval, so it gets very tall and you have to scroll
+  - In the triangular model an interval becomes one point, with its center in time on x and its duration on y
+  - It is a scatterplot, so binning or heatmaps can be used against overplotting
+  - Relations between intervals, such as during or overlaps, become regions you can select
+  - It has a cost, because people have to learn to read it or selections have to be triangular
+  model: A Gantt chart needs one row per interval, so with 10,000 I scroll forever and can't compare them. In the triangular model each interval is a single point. Its x is the center of the interval and its y is the duration, so an instant lies directly on the time axis. Since it's a scatterplot, I can bin it if there are too many points. Relations also become regions, for example everything that happens during an interval is in the triangle below its point. The price is that users have to learn it, and that I need triangular selections instead of rectangles.
+  ref: The triangular model
+- t: free
+  topic: Breaking the rules
+  q: A histogram of patients' ages has bins of five years, but the last bin is "80+". Is that an error? What do you say about it in a critique?
+  points:
+  - Bins of a histogram should have the same width, because a wider bin collects more items
+  - Says it openly in the critique, even if there is a good reason
+  - The reason is privacy, since a narrow bin with a single very old patient could identify that person
+  - So it is a deliberate exception that is justified by an argument
+  model: Ideally all bins have the same width, because a wider bin collects more people and looks too important. So I would mention it. But here there is probably a good reason. If only one patient is 95 years old, a narrow bin would reveal who that is, so the high ages are put together to protect privacy. I would say that ideally the bins would be equal, and that here they chose differently on purpose. Rules can be broken if you can argue for it.
+  ref: "⭐ The catalogue of problems"
+- t: oral
+  topic: Temporal data
+  q: Tell me about temporal data. What is special about time, and how do you visualize it?
+  points:
+  - "Time has its own structure: scale, scope, arrangement and granularity"
+  - Time can be mapped to space, for example line charts or small multiples
+  - Time can be mapped to time, which is animation
+  - Space is better for comparing moments, animation for following change
+  - Names techniques for special cases, such as horizon graphs for many series, the triangular model for intervals or the time map for events
+  follow:
+  - q: Which visualization techniques depend on the ordering?
+    a: Pixel-based techniques, parallel coordinates, stacked area charts and horizon graphs. You choose the order of the pixels, axes, layers or rows.
+  - q: What are the axes of a time map?
+    a: x is the time since the previous event and y is the time until the next event, both on a log scale.
+  - q: How does a horizon graph save space?
+    a: The values are colored in bands, the negative ones are flipped up, and all the bands are collapsed into one.
+  - q: How would you show data that repeats every week?
+    a: With a cyclic arrangement such as a spiral plot. One turn has to match the period, for example one or four weeks, so its length should be adjustable.
+  model: Time deserves its own techniques because it has structure. There is the scale, from ordinal to continuous, the scope, which is points or intervals, the arrangement, which is linear, cyclic or branching, and granularities like days and weeks. Then I choose where time goes. I can map time to space, for example with line charts or small multiples, or time to time, which is animation. Space is better for comparing, animation for following change. For many series I'd use horizon graphs, for intervals the triangular model, and for irregular events the time map.
+  ref: Key takeaways

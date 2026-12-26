@@ -1,0 +1,206 @@
+title: Basic Chart Types
+note: 2026-09-09 - Lecture 3.md
+questions:
+- t: mc
+  topic: Line chart
+  img: lecture03-p035.png
+  q: What is the main problem with this chart?
+  opts:
+  - The x-axis is categorical, so the line claims values and a trend between products that do not exist
+  - The y-axis does not start at zero, which is never allowed for a line chart
+  - The aspect ratio is wrong, because the segments are far from 45 degrees
+  - The values are labelled directly, although the y-axis already shows them
+  why: A line asserts interpolation, and there is nothing between Laptop and Mobile. The categories could be reordered to give any trend, so the trend line is meaningless too. Cutting the y-axis is acceptable in a line chart.
+  ref: "The line chart > Does it make sense?"
+- t: mc
+  topic: Y-axis
+  q: Why may you cut the y-axis of a line chart but never that of a bar chart?
+  opts:
+  - Bars encode the value by length, a line encodes it by position
+  - Bars show categories, a line shows quantitative data
+  - Bars are 2D marks, and 2D marks need more space than lines
+  - Bars show absolute values, a line always shows relative values
+  why: If the baseline is not zero, the lengths of the bars no longer match the values. Position stays correct with any baseline, and cutting the axis makes the variation visible.
+  ref: Always show the full Y axis
+- t: mc
+  topic: Scatterplot
+  q: You have a scatterplot with two classes and far too many points. You still want to see where each class is dense, and its outliers. Which variant fits best?
+  opts:
+  - Splatterplot
+  - Hexagonal binning
+  - Jittering
+  - Connected scatterplot
+  why: A splatterplot outlines the dense region of each class and keeps the outliers as points. Binning two classes needs a muddy bivariate color scale. Jittering helps against overplotting, not overcrowding.
+  ref: And if the plot is heavily overcrowded?
+- t: mc
+  topic: Area chart
+  img: lecture03-demo-stacked-temperatures-4075.png
+  q: What is wrong with this chart?
+  opts:
+  - It stacks temperatures, and their sum has no meaning
+  - It uses an area chart although the time axis is continuous
+  - It does not start the y-axis at zero, so areas are distorted
+  - It places the larger series on top instead of at the bottom
+  why: The top of a stacked area chart is a sum. Minimum plus maximum temperature gives about 60 °C, which is not a temperature of anything. Only amounts that add up can be stacked.
+  ref: "The area chart > Does it make sense?"
+- t: mc
+  topic: Area chart
+  img: lecture03-stacked-discontinuities-053.png
+  q: Both charts show the same data. On the left, many layers seem to jump at the arrows. Why?
+  opts:
+  - A new layer starts below them and pushes them up
+  - Their own values change suddenly at those times
+  - The left chart uses linear and the right chart curved interpolation
+  - The left chart is stacked and the right chart is overlapping
+  why: In a stacked chart, each layer inherits every change below it. In the better order the new layers enter at the top, and the others stay calm.
+  ref: Ordering the layers
+- t: mc
+  topic: Histogram
+  img: lecture03-histogram-unequal-bins-070.png
+  crop: 0 0 62 100
+  q: This chart suggests a collapse after 2009. Why is that conclusion wrong?
+  opts:
+  - The first bin covers six years and the others only two
+  - The bars have no gaps, although years are categories
+  - The y-axis is cut, so the first bar looks too tall
+  - The bars are not sorted by their value
+  why: Wide bins collect more items. With two bins of six years each, the values are 1135 and 1400, which is growth. All the bins of a histogram need the same width. It is a problem of expressiveness and was a question in the final quiz.
+  ref: Bin size and offset
+- t: mc
+  topic: Bar chart
+  q: Users want to check whether Slovakia has more inhabitants than Denmark. How should a bar chart of European countries be ordered?
+  opts:
+  - By value, because the task is a comparison
+  - Alphabetically, because the task is a lookup
+  - Randomly, because countries have no natural order
+  - By region, because neighbours should be compared
+  why: Sorted by value, two similar bars are next to each other and the order itself gives the answer. Alphabetical order is better for looking up one country.
+  ref: Order of the categories
+- t: multi
+  topic: Bar chart
+  q: Which of these follow the rules of thumb for bar charts from the lecture?
+  right:
+  - Bars at least ten times as long as they are thick
+  - A gap of about 50–75% of the bar width
+  - A y-axis that always starts at zero
+  wrong:
+  - A segment slope of about 45 degrees
+  - A gap of 150% of the bar width
+  - Up to 100 bars before it gets too crowded
+  why: Banking to 45 degrees is for line charts. With gaps above 100% the group falls apart, and around 40 bars the chart is already at its limit.
+  ref: The bar/column chart
+- t: mc
+  topic: Tick marks
+  q: What does the Extended Wilkinson algorithm improve over the plain Wilkinson algorithm?
+  opts:
+  - It chooses nice numbers for the ticks, such as multiples of 5 or 10
+  - It leaves more empty space around the data
+  - It guarantees at most one tick on each axis
+  - It cuts the axis at zero for every chart type
+  why: Heckbert wastes space, R's pretty can leave a single tick, Wilkinson gives odd steps such as 36, 45, 54. Extended Wilkinson is the current gold standard.
+  ref: Where to place the tick marks
+- t: term
+  topic: Scatterplot
+  q: Many points lie exactly on top of each other, so you cannot tell one from a thousand. What is this problem called?
+  a: [overplotting, over-plotting, overdraw]
+  why: Remedies are transparency and jittering. Overcrowding is different, because there nothing is hidden but there are too many points to see a structure.
+  ref: And if the plot is heavily overplotted?
+- t: term
+  topic: Line chart
+  q: What is the rule called that sets the aspect ratio of a line chart so that its segments have a slope of about 45°?
+  a: [banking to 45, banking to 45°, banking, banking to 45 degrees]
+  why: From Cleveland et al. (1988). People read the features of a line best around 45 degrees.
+  ref: What is the right aspect ratio?
+- t: term
+  topic: Scatterplot
+  img: lecture03-p047.png
+  q: What is this type of chart called?
+  a: [connected scatterplot, connected scatter plot, connected scatter]
+  why: Position shows two variables (miles driven and gas price), and the points are connected in the order of time.
+  ref: The connected scatterplot
+- t: term
+  topic: Bar chart
+  q: A bar is replaced by a dot at the value and a thin stem to the axis. What is this chart called?
+  a: [lollipop chart, lollipop, lollipop plot]
+  why: It avoids the filled length, which would claim an accumulated amount. That suits values such as temperature.
+  ref: Shape of the bars
+- t: term
+  topic: Radial charts
+  q: What is the radial version of a bar chart called, in which the value is on the radius, as in Nightingale's famous diagram?
+  a: [coxcomb, coxcomb chart, windrose, windrose chart, polar area chart, rose chart, nightingale rose]
+  why: If the value is on the angle instead, it is a racetrack plot, like the rings on the Apple Watch.
+  ref: Radial variants
+- t: free
+  topic: Scatterplot
+  q: What is the difference between overplotting and overcrowding in a scatterplot, and what can you do about each?
+  points:
+  - Overplotting means points hide each other, so you cannot see how many there are
+  - Transparency or jittering help against overplotting
+  - Overcrowding means there are too many points to see a structure
+  - Binning, splatterplots or heatmaps help against overcrowding
+  - Names a side effect, such as transparency hiding outliers or jittering distorting the data
+  model: With overplotting, points lie on top of each other, so I can't tell one point from many. I can use transparency, but then single outliers nearly vanish, or jittering, but a large jitter distorts the data. Overcrowding means that nothing is hidden, but there are so many points that I see no structure. There I aggregate, with hexagonal bins, with a heatmap from a density kernel, or with a splatterplot, which outlines the dense regions and keeps the outliers.
+  ref: And if the plot is heavily overplotted?
+- t: free
+  topic: Line chart
+  q: When does a line chart make sense? Give two cases where it does not and say what you would use instead.
+  points:
+  - The x-axis must be continuous or nearly so, because the line claims that values in between exist
+  - It is wrong for categorical x, where the order and so the trend is arbitrary; use bars
+  - It is wrong for discrete x such as the number of threads; use points or bars
+  - If the value jumps instantly, as with the gear of a car, use a step chart
+  model: The line claims that I can interpolate, so x has to be continuous, usually time. If x is a category, such as product types, I could reorder it and get any trend I like, so I would use a bar chart. If x is discrete, such as the number of threads, there is nothing at 3.5, so points or bars are more honest. And if the value itself jumps, such as the gear of a car, I would draw a step chart.
+  ref: "The line chart > Does it make sense?"
+- t: free
+  topic: Area chart
+  img: lecture03-p049.png
+  q: Explain the difference between these two charts and when you may use the second one.
+  points:
+  - In the ordinary area chart the areas overlap and the top outline is the maximum
+  - In the stacked area chart the areas are added and the top outline is the sum
+  - Stacking needs values whose sum is meaningful, such as counts or revenue but not temperatures
+  - In a stacked chart only the lowest layer has a flat baseline, so the order of the layers matters
+  model: In the first one the areas overlap, so the silhouette gives me the maximum at each moment. In the second one they are stacked, so the silhouette is the sum. That is only allowed if the sum means something, for example revenue per division, but not for temperatures. I also have to think about the order, because every layer inherits the movement of the layers below it. I would put flat layers at the bottom.
+  ref: The area chart
+- t: free
+  topic: Histogram
+  q: How is a histogram different from a bar chart, and what do you have to decide when you make one?
+  points:
+  - A bar chart has categories on x, a histogram has a numerical axis divided into bins
+  - The height of a histogram bar is a frequency
+  - A histogram has no gaps, because the bins cover a continuous range
+  - The bin width changes the shape, and so does the bin offset
+  - All bins must have the same width
+  model: A bar chart has one bar per category, with gaps. A histogram has a numerical axis cut into bins, and the height is how many items fall into each bin. There are no gaps, because the axis is continuous. I have to choose the bin width and the offset, and both can change the shape I see, so I would try several. All bins need the same width, otherwise a wide bin looks tall just because it collects more.
+  ref: The histogram
+- t: free
+  topic: Maps and counts
+  img: lecture03-p031.png
+  q: What is this comic criticizing, and how do you avoid the problem?
+  points:
+  - Maps of absolute counts mostly show where people live
+  - So maps of very different topics look the same and say nothing about the topic
+  - Normalize, for example by population or density (a rate per inhabitant)
+  model: All three maps look the same, because they show absolute counts, and there are more of everything where more people live. So each one is really a population map. I have to normalize, for example show users per 1000 inhabitants, and then the map says something about the topic itself.
+  ref: Works for dot maps too
+- t: oral
+  topic: Basic charts
+  q: Let's talk about the basic chart types. What do I have to watch out for when I choose one?
+  points:
+  - Each chart type makes a claim about its data
+  - A scatterplot shows two quantitative attributes with the strongest channel, position
+  - A line chart claims interpolation, so x must be continuous
+  - Stacking claims that the sum is meaningful
+  - Bars encode values by length, so the y-axis must not be cut, while in a line chart it may be
+  - A histogram shows binned numbers, not categories
+  follow:
+  - q: My scatterplot has a million points. What now?
+    a: Overplotting is treated with transparency or jitter, overcrowding with binning, a splatterplot or a heatmap.
+  - q: How do you choose the aspect ratio of a line chart?
+    a: Banking to 45 degrees, because differences in slope are easiest to see there.
+  - q: In which order would you stack the layers of a stacked area chart?
+    a: So that the upper layers inherit as little movement as possible, for example the flat ones at the bottom, and new layers on top.
+  - q: Two scatterplot axes, and I add a trend line. Is that fine?
+    a: Only if the trend is the message. It is a helper line, so it should be dashed or gray, and weak trends should not be exaggerated.
+  model: Each basic chart makes a claim about its data. A scatterplot shows two quantitative attributes with the strongest channel, position. A line chart claims that I can interpolate between points, so x must be continuous. An area chart adds the claim that the area under the line means something, and stacking requires that the sum is meaningful. A bar chart encodes values by length, for categories. A histogram is about binned numbers. Those claims tell me what may go wrong. I never cut the y-axis of a bar chart, but I usually do cut it in a line chart.
+  ref: Key takeaways

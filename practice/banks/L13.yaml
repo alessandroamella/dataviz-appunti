@@ -1,0 +1,207 @@
+title: Visual Analytics
+note: 2026-11-23 - Lecture 13.md
+questions:
+- t: mc
+  topic: Ability matrix
+  img: lecture13-ability-matrix-010.png
+  q: This is Keim's matrix of what computers and humans are good at. In visual analytics, what does the red line stand for?
+  opts:
+  - The visualization, which connects the two sides
+  - The trend of how computers catch up with humans
+  - The time limit after which the user takes over
+  - The tasks that neither side is able to solve
+  why: The visualization is the channel between the two. It shows the machine's output to the human, and the human interacts with it to start new computations. The tasks near the line, such as planning, are those where working together pays off.
+  ref: Keim's ability matrix
+- t: mc
+  topic: Human timing
+  q: A slider in a side panel and a lens that is dragged over the chart both need one second to update. Where is this a problem?
+  opts:
+  - Only for the lens, because direct manipulation needs about 100 ms
+  - Only for the slider, because side panels need the fastest response
+  - For both, because every interaction has to respond within 100 ms
+  - For neither, because users accept up to 10 seconds for any interaction
+  why: The more direct the action, the less waiting is tolerated. About 1 second is fine for indirect interaction such as a slider in a panel, and about 10 seconds for a command line.
+  ref: "The problem: human timing"
+- t: mc
+  topic: PVA process
+  q: Progressive visual analytics reaches the complete result later than one monolithic computation. Why is it still worth it?
+  opts:
+  - A result that is good enough to work with arrives much earlier
+  - Its complete result is more accurate than the monolithic one
+  - It needs less bookkeeping, so the interface is easier to build
+  - Its first result is already reliable, so no more data is needed
+  why: Constant updates cost extra bookkeeping, so the end comes later, and the final result is the same. But almost nobody has to wait for the end. The first result is only meaningful, and reliable results come after it.
+  ref: The process over time
+- t: mc
+  topic: Types of PVA
+  q: A force-directed layout of a graph is redrawn every 1,000 steps while it is computed. What can the user rely on in an early picture?
+  opts:
+  - All the nodes are there, but their positions are still rough
+  - The nodes shown are placed correctly, but many are still missing
+  - Both the number and the positions of the nodes are final
+  - The clusters are final, only the nodes inside them still move
+  why: This is iterative progression. It splits the process, so the quality grows while the data is complete from the start. The second option describes incremental progression, which splits the data.
+  ref: "The two types: incremental and iterative"
+- t: multi
+  topic: User roles
+  q: What does an explorer do that an observer or a searcher does not do?
+  right:
+  - Change parameters while the computation is running
+  - Run two algorithms in parallel and stop the worse one
+  - Try out what-if scenarios during a simulation
+  wrong:
+  - Watch whether the process is still alive
+  - Stop as soon as a partial result is good enough
+  - Wait for the final result and see how it is reached
+  why: The explorer steers, because the computation itself is interesting and not only its result. Stopping early is typical of the searcher. Watching the progress up to the final result is typical of the observer.
+  ref: "Using PVA: the three roles"
+- t: mc
+  topic: Early termination
+  q: A user stops early and concludes that Saturday has fewer delays than Friday. How do progressive guards protect this conclusion?
+  opts:
+  - The computation continues in the background and warns if new results violate it
+  - The computation is stopped and only repeated when the user opens the chart again
+  - The user cannot go on until the partial result has become statistically reliable
+  - The rows that contradict the conclusion are removed before the next partial result
+  why: The conclusion is written down as a condition, almost like a small unit test. The user moves on at once, while the process keeps checking the condition and raises an alert if it fails.
+  ref: "Early termination: progressive guards"
+- t: mc
+  topic: Steering
+  img: lecture13-sherpa-042.png
+  q: Zooming and panning set which data is processed first. Why does the priority fade out around the window rather than drop to zero?
+  opts:
+  - Users often move to a nearby region next, and then find data already there
+  - Users would otherwise not notice where the border of the window is
+  - The data outside the window is needed to draw the points inside it
+  - The whole dataset has to be finished at the same time everywhere
+  why: The visible region comes first, but a small pan is the most likely next step. The user steers with ordinary zoom and pan and has no new command to learn.
+  ref: "Steering: SHERPA"
+- t: mc
+  topic: Visual sedimentation
+  img: lecture13-visual-sedimentation-046.png
+  q: New items fall as balls and then merge into the area below. What do the balls tell you that a normal bar chart cannot?
+  opts:
+  - The process is still running, even if the bars hardly grow
+  - The bars have reached their final height and will not change
+  - The exact number of items that have not been loaded yet
+  - The statistical uncertainty of the height of each bar
+  why: This is a signal of aliveness. With a lot of data the bars barely move, and you can't tell whether they are stable or the program has crashed. Falling balls show that data is still arriving.
+  ref: Visual sedimentation
+- t: mc
+  topic: Architecture
+  q: A view is drawn in three layers, first the axes, then the points, then the labels. The user zooms in while the labels are being computed. What has to be redone?
+  opts:
+  - All three layers, because zooming changes the axes
+  - Only the labels, because they were not finished yet
+  - The points and the labels, because axes stay valid
+  - Nothing, because finished layers can always be reused
+  why: The axes are the lowest layer, and a zoom changes the coordinate system that everything else depends on. An interaction that leaves the coordinate system alone would keep the axes valid.
+  ref: "Implementing PVA: software architecture"
+- t: term
+  topic: Foraging
+  q: In information foraging, what do we call the user's estimate of how promising a source looks before entering it?
+  a: [scent, information scent, the scent]
+  why: An animal judges in the same way how likely it is to find food somewhere. The patch is the place itself, for example a website or a database, and the diet is the set of sources you can consider.
+  ref: Information foraging
+- t: term
+  topic: Sensemaking
+  q: In Klein's model of sensemaking, data is fitted to the user's mental model, and the mental model is fitted to the data. What is this mental model called?
+  a: [frame, the frame, frames]
+  why: When the data does not fit the frame, either the data or the frame is wrong. Confirming the expected means that the data fits, discovering the unexpected means that it does not.
+  ref: Sensemaking
+- t: term
+  topic: User roles
+  q: Which user role of progressive visual analytics looks for an intermediate result that is good enough, and then stops the process?
+  a: [searcher, the searcher]
+  why: It is like looking at the first results of a web search and then deciding or changing the query. For this role, the interesting results must arrive first.
+  ref: R2
+- t: term
+  topic: Types of PVA
+  q: Which type of progressive visual analytics splits the computation instead of the data, so that the quality of the result grows?
+  a: [iterative, iterative PVA, iterative progressive visual analytics, iterative progression, process chunking]
+  why: The incremental type splits the data, and there the quantity or completeness grows.
+  ref: "The two types: incremental and iterative"
+- t: term
+  topic: Beyond PVA
+  q: Which kind of visual analytics also removes data that is no longer needed, and so never reaches a complete view?
+  a: [transient, transient visual analytics, TVA, transient VA]
+  why: It pairs the progression, which adds data, with a regression, which removes it. This way it can follow the user from one question to the next.
+  ref: "Outlook: Transient Visual Analytics"
+- t: free
+  topic: Visual analytics
+  q: Why do we need visual analytics? Why not let the computer do everything, or give the user an ordinary chart?
+  points:
+  - It combines automated analysis with interactive visualization
+  - Computers are good at storing, computing and searching
+  - Humans are good at common knowledge, cognition and creativity, for example judging whether something is plausible
+  - The goals are ill-defined, subjective or change with every answer, so they can't be written as a query or an optimization problem
+  - The visualization mediates in both directions, in a loop of output and interaction
+  model: A computer is great at storing, calculating and searching, but it lacks background knowledge and intuition. A goal such as “find something interesting” can't be written as a query, and as soon as I answer one question, the next one appears. So I need a human in the loop. But an ordinary chart isn't enough for very large and complex data, where I also need automated analysis. Visual analytics combines both. The visualization shows me the output, and by interacting with it I start the next computation.
+  ref: What is Visual Analytics?
+- t: free
+  topic: PVA
+  q: Explain in your own words what progressive visual analytics is, the two ways to do it, and why you would not combine them.
+  points:
+  - It shows intermediate results that approximate the final one
+  - The reason is human timing, because long waiting interrupts the analytic flow
+  - The incremental type processes the data chunk by chunk, so the completeness grows
+  - The iterative type runs the process step by step on all the data, so the quality grows
+  - If both are combined, the user has no certainty left and can't judge the result
+  model: A big computation can take minutes or hours, but if I wait too long, I lose my train of thought. So a progressive system shows me intermediate results that get closer to the final one. The first way is to split the data, for example statistics on 1 percent, then 2, then 5. That's incremental, and the result becomes more complete. The second is to split the process, as in a force-directed layout, where all the nodes are there and their positions improve. That's iterative. If I do both, I know neither whether the data is complete nor whether what I see is correct, so I can't trust anything.
+  ref: "The two types: incremental and iterative"
+- t: free
+  topic: PVA process
+  img: lecture13-pva-process-027.png
+  crop: 0 0 100 51.5
+  q: Explain the difference between the two timelines. What can the user do from each of the four moments on, and when should they stop at the latest?
+  points:
+  - In the monolithic version (MVA) nothing is visible until the complete result, in the progressive one results appear early
+  - Response is the first meaningful result, for orientation and basic interaction
+  - Reliable is the first trustworthy result, good enough for exploring the data
+  - Stable is the last significant change, for verifying findings, and you should stop here at the latest
+  - The progressive version completes later than the monolithic one
+  model: At the top, everything is computed in one go, so I see nothing until the end. At the bottom, I get a first meaningful result at Response, where I can zoom, pan and get an orientation. From Reliable on I can trust the result enough to explore the data. From Stable on nothing important changes anymore, so I can verify my findings. After that I only waste computation, so I stop there at the latest. The progressive version completes later because of its overhead, but I rarely need to wait for that.
+  ref: The process over time
+- t: free
+  topic: Partial results
+  img: lecture13-flight-delays-035.png
+  q: You want to fly on a day with few delays. This chart is based on 0.32% of the flight data, and day 1 is Monday. What can you do with it, and what is the risk?
+  points:
+  - The pattern is already visible, delays grow until Friday and are lower at the weekend
+  - You can decide now and stop early
+  - Or you can refine the query, for example continue only with the days that look good
+  - The result is uncertain, because the bounds of the days overlap or because the sample may not be random
+  - Showing the uncertainty or setting a progressive guard reduces the risk
+  model: I already see that the average delay grows until Friday and drops on Saturday and Sunday. So I could stop here and book for the weekend, or continue the query only for the days that look promising. The risk is that this is a partial result. The dots show the upper and lower bounds, and they overlap between the days, so the order could still change. The first rows may also not be a random sample. So I would show the uncertainty, and set a guard that says Saturday has fewer delays than Friday. If later data violates it, I get a warning.
+  ref: R2
+- t: free
+  topic: Beyond PVA
+  q: What problem does progressive visual analytics run into if the data keeps growing, and how does transient visual analytics deal with it?
+  points:
+  - The data piles up until memory or pixels run out, for example as overplotting
+  - Aggregation saves space, but single items such as outliers disappear
+  - Transient visual analytics also removes data that is no longer needed
+  - It stays intermediate and offers the right part of the data at the right moment
+  - It follows the user when the question changes, while a progression is set up for one task
+  model: A progressive system adds more and more data, so at some point I run out of memory or pixels. With one mark per item, parallel coordinates become a solid blob. I can aggregate, but then I don't see single outliers anymore. Transient visual analytics adds data and also removes what I no longer need. For example, when I zoom in, the data outside the view is thrown away and the space is used for detail inside it. So it never completes, but it can follow me when my question changes.
+  ref: "Outlook: Transient Visual Analytics"
+- t: oral
+  topic: Visual analytics
+  q: What is visual analytics, and what is the idea behind progressive visual analytics?
+  points:
+  - Visual analytics combines automated analysis with interactive visualization, so computer and human each do what they are good at
+  - The visualization mediates between the two
+  - Interaction needs answers in about a second, or 100 milliseconds for direct manipulation, and big computations take longer
+  - Progressive visual analytics therefore shows intermediate results
+  - It chunks the data, which is incremental, or the process, which is iterative
+  follow:
+  - q: Which three user roles are there?
+    a: The observer watches the result build up, the searcher stops early with a good enough result, and the explorer steers while it runs.
+  - q: What is the risk of working with partial results?
+    a: You may conclude something that the full data does not support. Progressive guards and visible uncertainty help.
+  - q: Why not chunk both the data and the process?
+    a: The user no longer knows what to trust. At least one thing should be certain, either the data is complete or what is shown is correct.
+  - q: What happens if the system responds too slowly?
+    a: The analytic flow is interrupted. Users find fewer insights and look at less of the data.
+  model: Visual analytics combines automated analysis with interactive visualization, so that computer and human each do what they're good at, and the visualization mediates between them. The trouble is time. Interaction needs answers in a second, or in 100 milliseconds for direct manipulation, and big computations take longer. Progressive visual analytics therefore shows intermediate results that get closer to the final one. There are two ways. I can chunk the data, which is incremental, or the process, which is iterative.
+  ref: Key takeaways

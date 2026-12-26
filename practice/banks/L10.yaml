@@ -1,0 +1,207 @@
+title: Geospatial DataVis
+note: 2026-11-02 - Lecture 10.md
+questions:
+- t: mc
+  topic: Projections
+  img: lecture10-tissot-three-projections-021.png
+  crop: 31 14 36 56
+  q: The orange shapes are circles of identical size on the globe. What does this projection preserve?
+  opts:
+  - Areas, but not angles
+  - Angles, but not areas
+  - Distances between all pairs of points
+  - Both angles and areas
+  why: The circles become ellipses of equal area, so areas are right and angles are not. If angles were preserved, the circles would stay circles and change in size, as in the Mercator.
+  ref: "How distortion shows up: Tissot's indicatrix"
+- t: mc
+  topic: Projections
+  q: You make a world map in which readers compare how much of each country is farmland. Which projection fits best?
+  opts:
+  - Mollweide, because the task is to compare surfaces
+  - Mercator, because it keeps the direction between countries correct
+  - Werner, because it keeps the distances from one reference point correct
+  - Web Mercator, because readers already know it from Google Maps
+  why: The task decides. Comparing surfaces needs an area-preserving projection. The Mercator is made for navigation and inflates countries near the poles, and being familiar or the default is not a reason.
+  ref: The three desirable properties
+- t: mc
+  topic: Spatial statistics
+  img: lecture10-spatial-statistics-013.png
+  q: The gray circle and the gray square both summarize the center of these points. Why are they in different places?
+  opts:
+  - The circle is the mean, pulled away by the outer clusters, and the square is the median
+  - The circle is the median, pulled away by the outer clusters, and the square is the mean
+  - The circle uses latitude and longitude, and the square uses projected coordinates
+  - The circle marks the center of the map area, and the square marks the largest cluster in it
+  why: The mean lands where there are almost no points, because every cluster pulls on it. The spatial median minimizes the sum of the distances to all points and is robust, so it stays near the densest cluster.
+  ref: Spatial statistics
+- t: mc
+  topic: Spatial statistics
+  q: Two weather stations are at longitudes 355° and 5°. A program computes their average longitude as 180°. What went wrong?
+  opts:
+  - It ignored that longitude wraps around the globe
+  - It should have used the median instead of the mean
+  - It should have projected the points with the Mercator first
+  - It forgot to weight the stations by their accuracy
+  why: The stations are only 10° apart, so their middle is at 0°, but the naive mean lands on the other side of the planet. You need circular or spherical statistics. The median of the two raw numbers would be wrong too.
+  ref: Spatial statistics
+- t: mc
+  topic: Choropleth
+  q: For which data is a choropleth map by district a better choice than an isopleth map?
+  opts:
+  - A mortality rate that was calculated for each district
+  - The air temperature measured by a network of weather stations
+  - The types of soil found in different parts of the country
+  - The travel time by train from the capital to any other place
+  why: The rate is only valid within its district, so the given borders are the right areas. Temperature and travel time don't stop at borders and call for isolines. Soil types are categories in space, so they call for a chorochromatic map.
+  ref: "Areas: choropleth vs. isopleth"
+- t: multi
+  topic: Cartograms
+  q: In which of these maps is the area of a region proportional to its data value?
+  right:
+  - Dorling cartogram
+  - Demers cartogram
+  - Mosaic cartogram
+  wrong:
+  - Unit cartogram with one tile per region
+  - Choropleth map in the Mollweide projection
+  - Schematized map drawn with a few circle arcs
+  why: Dorling uses circles, Demers squares, and a mosaic cartogram uses as many tiles as the region has units. In a unit cartogram all the regions are equal. Mollweide shows true land areas, and schematization only simplifies the outline.
+  ref: Gridded / mosaic cartogram
+- t: mc
+  topic: RecMap
+  q: A rectangular cartogram of the US fills the whole drawing area, but California now touches Washington state. How would you change the cost function to bring the states back to where people look for them?
+  opts:
+  - Lower the weight for empty space
+  - Raise the weight for empty space
+  - Lower the weight for topology
+  - Raise the weight for area only
+  why: Penalizing empty space forces a full rectangle and pushes states away from their places. If gaps are allowed, the optimizer can respect position and adjacency. Raising the area weight only makes the sizes more exact.
+  ref: "The RecMap algorithm"
+- t: mc
+  topic: Space-time cube
+  img: lecture10-space-time-cube-045.png
+  q: What does the almost vertical part of the line at Moscow mean?
+  opts:
+  - The travelers stayed there for some time
+  - The travelers moved very fast at this point
+  - The travelers climbed to a higher altitude
+  - The travelers went back the way they had come
+  why: The vertical axis is time, so a vertical line means time passes and the position stays the same. Fast movement is nearly horizontal. On the floor projection these stops disappear.
+  ref: Space-time cube
+- t: mc
+  topic: Interaction
+  q: A lens moves over a world map, and charts about the country in its center are drawn around it. How does this excentric display differ from a usual lens?
+  opts:
+  - It uses the space outside the lens for the data and leaves the inside almost unchanged
+  - It magnifies the inside of the lens and compresses the space outside of it
+  - It filters the data inside the lens and hides the map everywhere else
+  - It replaces the whole map with a more detailed one as soon as the user zooms in
+  why: A usual lens changes what is inside it. Here the area outside, which matters least at that moment, holds the charts, and the map stays visible as a frame of reference.
+  ref: Interactive excentric display
+- t: term
+  topic: Projections
+  q: You put identical small circles on the globe and look at their shapes after the projection. What is this tool called?
+  a: ["Tissot's indicatrix", tissot indicatrix, tissots indicatrix, tissot, indicatrix, "tissot's indicatrices", tissot circles]
+  why: Circles that stay circles mean that angles are preserved. Ellipses of equal area mean that areas are preserved.
+  ref: "How distortion shows up: Tissot's indicatrix"
+- t: term
+  topic: Cartograms
+  img: lecture10-mosaic-cartogram-037.png
+  q: Each tile stands for one vote in the Electoral College. What is this type of map called?
+  a: [mosaic cartogram, gridded cartogram, mosaic, gridded mosaic cartogram, mosaic map, tile cartogram]
+  why: Each region gets as many tiles as it has units, so you can count the value. A unit cartogram would give every state a single tile.
+  ref: Gridded / mosaic cartogram
+- t: term
+  topic: Cartograms
+  q: Every region is replaced by a circle whose area is proportional to the value. What is this cartogram called?
+  a: [Dorling cartogram, dorling, dorling map]
+  why: The version with squares is the Demers cartogram. Simple shapes are easier to compare than deformed outlines, but you need labels.
+  ref: Dorling and Demers
+- t: term
+  topic: Travel time
+  q: What do we call a map that outlines the regions you can reach within a similar time from a starting point?
+  a: [isochrone map, isochrone, isochrones, travel time map, travel-time map, isochronic map]
+  why: It is an isopleth map whose attribute is time. Red islands far from the center are probably places near a station.
+  ref: Travel time map
+- t: term
+  topic: Simplification
+  q: The borders of a country are reduced to a small number of circle arcs. What is this called?
+  a: [map schematization, schematization, schematisation, map schematisation, arc schematization, schematized map]
+  why: Only the outline gets simpler. It is not a cartogram, because the areas are not adapted to any data.
+  ref: Map schematization
+- t: free
+  topic: Expressiveness
+  img: lecture10-land-vs-people-2012-006.png
+  q: Both maps show the same US election by county. Why do they look so different, and which one is right?
+  points:
+  - On the left each county has its geographic area, on the right its area is proportional to its population
+  - On the left, large counties with few people dominate, so area misleads about the number of votes
+  - The left map is expressive of the data context, the geography
+  - The right map is expressive of the data content, the votes, but the shape of the map is lost
+  - You cannot have both, so the choice depends on the question or message
+  model: On the left every county has its real area, so huge counties where almost nobody lives dominate and the country looks red. But land doesn't elect people. On the right, a cartogram, the area is proportional to the population, and blue at least draws level. The left map is expressive of the data context, the geography, and the right one of the data content, the votes. I can't have both. If the question is who won, I'd take the right one, and if I need to find a county, the left one.
+  ref: "«Land doesn't elect people, people elect people»"
+- t: free
+  topic: Projections
+  q: You have a map in your project. Which projections could you choose from, and how do you justify your choice?
+  points:
+  - A sphere cannot be flattened without distortion, so no flat map preserves everything
+  - Mercator preserves angles and suits navigation, but inflates areas near the poles
+  - Mollweide preserves areas and suits comparing surfaces, for example in a world choropleth
+  - Werner preserves distances, but only from one reference point
+  - The justification names the task; "it was the default" is not enough
+  model: I can't flatten a sphere without distortion, so I have to decide what to keep. Mercator preserves angles, which is good for navigation, but Greenland and Russia become far too big. Mollweide preserves areas. Werner preserves distances, but only from a single point. A compromise such as Robinson preserves nothing exactly but doesn't distort anything too much. My map is a world choropleth in which people compare colored surfaces, so I need an area-preserving projection.
+  ref: The three desirable properties
+- t: free
+  topic: Choropleth vs isopleth
+  img: lecture10-choropleth-vs-isopleth-temperature-027.png
+  crop: 0 13 100 87
+  q: Both maps show temperature in the US. Name the two map types, explain the difference and say which one you would use here.
+  points:
+  - Left is a choropleth map, right is an isopleth map
+  - In a choropleth the areas come from the data context, that is, from existing borders
+  - In an isopleth the areas come from the data content, by drawing isolines around similar values
+  - Temperature is continuous and does not stop at state borders, so the isopleth fits better here
+  model: The left one is a choropleth. Its areas are the states, which exist before the data, and each gets one color. The right one is an isopleth. There the areas are extracted from the data itself, by drawing isolines around zones of similar values. For temperature I'd take the isopleth, since the choropleth suggests that it suddenly changes at a state border. For a rate that was calculated per state, I'd take the choropleth.
+  ref: "Areas: choropleth vs. isopleth"
+- t: free
+  topic: Overplotting
+  q: You draw all the flight routes in the US as lines on a map and only see clutter. What can you do, and what does it cost?
+  points:
+  - A flow map summarizes the main flows in a few arrows
+  - Edge bundling groups similar routes into bundles
+  - Bundling shows the general pattern, such as main corridors and hubs
+  - The bundled lines no longer follow their real geometry, so single routes are lost
+  model: I have two options. I can aggregate the routes into a flow map with a few arrows for the main flows. Or I can use edge bundling, which pulls similar routes together. Then I see the coast-to-coast highway, the other corridors and the hubs. The price is that the lines are no longer in their real position and I can't follow a single route any more. So it's good for an overview, and not for looking up one connection.
+  ref: Data on maps > Lines
+- t: free
+  topic: Metro maps
+  q: A metro map is geographically wrong. Why is that acceptable, and which rules make a good one?
+  points:
+  - The task is to follow a line and count stops, so real distances and angles are not needed
+  - The topology is kept, that is, which stations are connected
+  - Lines use only eight directions (octilinearity) and wide angles where they cross
+  - Stops are evenly spaced, so they are easy to count and there is room for labels
+  - Labels are placed consistently, for example all on the same side
+  model: The map is adapted to the task. Underground I don't look at the landscape, I follow a line and count the stops until I get off. So I can give up distances and angles, as long as the topology, meaning which stations are connected, stays the same. Usually only eight directions are used, which is called octilinearity. Lines cross at wide angles, the stops are evenly spaced, and the labels are on the same side. It's an optimization, so small violations are allowed.
+  ref: Metromap layout
+- t: oral
+  topic: Geospatial vis
+  q: Let's talk about geospatial visualization. What is special about maps, and what are your options?
+  points:
+  - Position is already taken by the data context, the geography
+  - Large regions dominate even if few people live there
+  - A projection preserves angles, areas or distances from one point, never everything
+  - Data can be put on the map, as a dot, flow, choropleth or isopleth map
+  - The map can be adapted to the data (cartogram) or to the task (metro map)
+  follow:
+  - q: What is the difference between a choropleth and an isopleth map?
+    a: In a choropleth the regions come from the context, such as state borders. In an isopleth they come from the content, as isolines around similar values.
+  - q: Which projection did you use for your map, and why?
+    a: The answer must name the task. For example, a world choropleth compares colored surfaces, so it needs an area-preserving projection such as Mollweide.
+  - q: What is the first thing you check on a choropleth map?
+    a: Whether the values are normalized, and by the right population. Beer consumption, for example, should be divided by the people who are allowed to drink, not by everyone.
+  - q: How can you show space and time together?
+    a: With a space-time cube, an isochrone map, small multiples or animation.
+  model: On a map, position is already taken by the data context, and big regions dominate even if few people live there. Land doesn't elect people. First I choose a projection. Mercator preserves angles, Mollweide areas, and Werner distances from one point, but none preserves everything. Then I have two directions. I can put data on the map, as a dot map, a flow map, a choropleth or an isopleth. Or I adapt the map itself, either to the data, which gives a cartogram, or to the task, as in a metro map.
+  ref: Key takeaways

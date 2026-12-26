@@ -1,0 +1,208 @@
+title: Graph DataVis
+note: 2026-11-09 - Lecture 11.md
+questions:
+- t: mc
+  topic: Force-directed layout
+  q: In a force-directed layout, springs pull connected nodes together. Why do you also need a force that pushes all pairs of nodes apart?
+  opts:
+  - Otherwise the whole graph could collapse into a single point
+  - Otherwise the edges could never have the same length
+  - Otherwise the algorithm would need quadratic time per iteration
+  - Otherwise the result would depend on the random start positions
+  why: With attraction only, putting all the nodes in one place is a trivial solution. Nothing would keep unconnected nodes from overlapping. The repulsion is what causes the quadratic cost.
+  ref: Force-directed layout
+- t: multi
+  topic: Layout criteria
+  q: Which of these should a good node-link layout minimize?
+  right:
+  - The number of edge crossings
+  - The number of bends in the edges
+  - The drawing area
+  wrong:
+  - The angles at which edges cross
+  - The symmetries of the drawing
+  - The number of straight edges
+  why: If edges have to cross, they should do so at large angles, ideally 90°, so crossing angles are maximized. Symmetries are maximized too. Straight edges are wanted, because the eye can follow them easily.
+  ref: What makes a layout good
+- t: mc
+  topic: Force-directed layout
+  q: Your graph has a million nodes, and every single iteration of the force-directed layout takes far too long. Which remedy targets this problem directly?
+  opts:
+  - Barnes-Hut, because it treats distant nodes as one aggregate node
+  - Simulated annealing, because it lowers the velocity in every iteration
+  - Pre-layout, because related nodes already start in the same area of the drawing
+  - Random visiting order, because no pair of nodes is favored over the others
+  why: One iteration is slow because the repulsion looks at all pairs. Barnes-Hut approximates it with a quadtree. Simulated annealing and a pre-layout reduce the number of iterations, but each one still costs the same.
+  ref: "Remedy 2: Barnes-Hut"
+- t: mc
+  topic: Matrix patterns
+  img: lecture11-matrix-patterns-028.png
+  crop: 0 52 21 48
+  q: Which graph does this adjacency matrix show?
+  opts:
+  - Two groups, with every node of one linked to every node of the other
+  - Two separate groups, with every node linked to all others in its own group
+  - One central node that is linked to every other node
+  - One group in which every pair of nodes is linked
+  why: The block is where A and B meet C, D and E, and there are no cells inside the two groups. That is a complete bipartite graph. A star would be one full row or column, and a clique would also have cells such as A with B.
+  ref: Reading the patterns
+- t: mc
+  topic: Expected value
+  q: In a flight network with 100 flights, 20 leave from X and 30 arrive at Y. There are 2 flights from X to Y. What does the matrix show if you color it by deviation from the expected value?
+  opts:
+  - Fewer flights than expected, because 6 were expected
+  - More flights than expected, because 0.6 were expected
+  - Fewer flights than expected, because 50 were expected
+  - Exactly as many flights as expected, because 2 were expected
+  why: If departure and arrival were independent, you would expect 20 · 30 / 100 = 6 flights. Observed minus expected is −4. Raw counts mostly show that big places have many flights.
+  ref: "The trick: deviation from the expected value"
+- t: mc
+  topic: Squarified treemap
+  q: The squarified treemap adds a rectangle to the current row, and the aspect ratio gets worse. What does the algorithm do?
+  opts:
+  - It takes the rectangle back and starts a new row in the remaining space
+  - It keeps the rectangle and changes the size of the whole row to a square
+  - It sorts all the nodes again and starts from the beginning with a new order
+  - It swaps the rectangle with a random one and keeps the better result
+  why: It is a greedy algorithm. The nodes are sorted once from largest to smallest, then each row is filled as long as the rectangles get closer to squares. Nothing is random, and sizes cannot change because they encode the data.
+  ref: "Inclusion: treemap"
+- t: mc
+  topic: Cascaded treemap
+  img: lecture11-cascaded-treemap-043.png
+  q: This treemap places the children slightly offset on top of their parent. What does it show better than an ordinary treemap?
+  opts:
+  - The internal nodes of the tree
+  - The exact values of the leaves
+  - The order of the siblings
+  - The links between different branches
+  why: In an ordinary treemap the children fill the whole parent, so you see the leaves and hardly the internal nodes. Here a border of each parent stays visible. The layout is otherwise the same squarified one.
+  ref: "Overlap: cascaded treemap"
+- t: mc
+  topic: Lie factor
+  img: tasession11-linkedin-bubbles-05.png
+  q: The numbers in the circles are the data, and r is the measured radius. What is the lie factor, roughly?
+  opts:
+  - "10"
+  - "2.9"
+  - "4.2"
+  - "1.7"
+  why: We perceive the area, so the graphical change is 72² / 28.5² − 1 = 538%. The data change is 726 / 474 − 1 = 53%, which gives about 10. With the radii you get 2.9, and without subtracting 1 you get 4.2.
+  ref: The lie factor > The examples
+- t: mc
+  topic: Sugiyama
+  q: In the Sugiyama framework, an edge runs from layer 1 to layer 4. What happens to it in the first step?
+  opts:
+  - It gets a dummy node on layers 2 and 3
+  - It is removed and drawn again at the very end
+  - Its lower node is moved up to layer 2
+  - It is bundled with other long edges
+  why: With dummy nodes every edge connects two consecutive layers. The crossing reduction needs this, because it always compares one layer with the next.
+  ref: "1. Layer assignment"
+- t: term
+  topic: Interpolation
+  q: You have values from a few weather stations and want a continuous field. Each point gets an average of its nearest stations, and closer ones count more. What is this method called?
+  a: [inverse distance weighting, IDW, inverse distance weighted interpolation, inverse-distance weighting, inverse distance interpolation]
+  why: The lecturer called this "the exam question". Plain "linear interpolation" is not the right answer.
+  ref: Clarifications from the quiz
+- t: term
+  topic: Force-directed layout
+  q: A force-directed layout gets a velocity that is multiplied by 0.95 in every iteration, so the movements get smaller and smaller. What is this technique called?
+  a: [simulated annealing, annealing, simulated cooling]
+  why: At first the nodes make large jumps and find the right area, later they only settle locally. The layout is forced to converge.
+  ref: "Remedy 1: simulated annealing"
+- t: term
+  topic: Implicit layouts
+  img: lecture11-icicle-sunburst-039-040.png
+  crop: 0 0 52.5 100
+  q: What is this tree visualization called?
+  a: [icicle plot, icicle, icicle chart, icicle diagram, icicles]
+  why: Each child touches its parent, so the relation is shown by adjacency. The radial version is the sunburst, which has more space on the outer levels.
+  ref: "Adjacency: icicle plot and sunburst"
+- t: term
+  topic: Matrix ordering
+  q: In a similarity matrix, the values never increase when you move away from the main diagonal along a row or column. What is such a matrix called?
+  a: [Robinson matrix, robinson, robinsonian matrix, robinsonian, robinson form, near-robinson matrix]
+  why: Real data almost never allows a perfect one, so you look for a near-Robinson matrix by minimizing the violations.
+  ref: The ordering decides everything
+- t: term
+  topic: Sugiyama
+  q: To reduce crossings, each node is placed at the average position of its neighbors in the layer above. What is this method called?
+  a: [barycenter method, barycentre method, barycenter, barycentre, barycenter heuristic, barycentric method, barycenter ordering]
+  why: You sort each layer by these averages and go down and up until the order is stable. It is a heuristic, so the optimum is not guaranteed.
+  ref: "2. Crossing reduction"
+- t: free
+  topic: Force-directed layout
+  q: Explain how a force-directed layout works. What is its main weakness, and how can you deal with it?
+  points:
+  - Edges act as springs and attract connected nodes (Hooke)
+  - All pairs of nodes repel each other (Coulomb), which spreads the graph out
+  - You start from random positions or a pre-layout and move the nodes over many iterations
+  - The weakness is the cost, because the repulsion is quadratic in every iteration
+  - Barnes-Hut makes an iteration cheaper, simulated annealing makes it converge sooner
+  model: I start with random positions and simulate forces. Every edge is a spring that pulls its two nodes together, following Hooke's law. At the same time all pairs of nodes repel each other like electric charges, otherwise everything could collapse into one point. In each iteration I compute the forces and move the nodes. The weakness is that the repulsion looks at all pairs, so it's quadratic. Barnes-Hut uses a quadtree and treats distant nodes as one, which makes an iteration cheaper. Simulated annealing slows the nodes down, so that the layout converges sooner.
+  ref: Force-directed layout
+- t: free
+  topic: Node-link vs matrix
+  q: When would you show a graph as an adjacency matrix instead of a node-link diagram? What are the disadvantages of the matrix?
+  points:
+  - A matrix suits dense graphs, where a node-link diagram becomes a hairball
+  - It also suits cases where the edges matter, since each edge is a cell that can hold color or a glyph
+  - It needs space quadratic in the number of nodes
+  - It depends on the ordering, because without a good one the patterns disappear
+  - For sparse graphs or attributes on the nodes, node-link is better
+  model: I'd use a matrix when the graph is dense, because then a node-link diagram is just a hairball. If two edges are missing among fifty nodes, I see the two empty cells at once. I'd also use it when the edges are what matters, because each edge gets a cell, where I can put a color or even a small histogram. The disadvantages are that the space grows quadratically and that I need a good ordering, otherwise I see only noise. If just some parts are dense, I can mix both, as NodeTrix does.
+  ref: Matrix representations
+- t: free
+  topic: Matrix ordering
+  img: lecture11-matrix-ordering-032.png
+  q: Both matrices show the same data. What was done here, what is the goal, and how can an algorithm measure how close it is to that goal?
+  points:
+  - Only the order of the rows and columns changed
+  - Similar items are now next to each other, so clusters appear along the diagonal
+  - The goal is a (near-)Robinson matrix, in which similarity never increases when moving away from the diagonal
+  - The algorithm minimizes a cost function based on the violations of this rule
+  - Violations can be counted, weighted by their size, or also weighted by the index distance
+  model: The rows and columns were reordered, and the values stayed the same. Now similar items are next to each other, so three clusters show up along the diagonal, although nobody ran a clustering algorithm. The ideal is a Robinson matrix, where similarity only stays equal or falls when I move away from the diagonal. Here the colors show distance, so it's the other way round and the values should grow. Real data rarely allows a perfect one, so I minimize the violations. I can count them, weight them by how large they are, or also by how far apart the two cells are.
+  ref: The ordering decides everything
+- t: free
+  topic: Sugiyama
+  q: You want to draw a food web, a directed graph without cycles. Why not use a force-directed layout, and how does the Sugiyama framework do it?
+  points:
+  - Force-directed only knows near and far, so the hierarchy from top to bottom is lost
+  - Step 1 is layer assignment, which gives each node its y and adds dummy nodes for long edges
+  - Step 2 is crossing reduction, which orders each layer by the average position of the neighbors
+  - Step 3 is horizontal coordinate assignment, which sets x to reduce bends and keeps the order
+  model: A force-directed layout only knows near and far, so I would lose who is above whom. Sugiyama has three steps. First, layer assignment. The sources go on the top layer and the rest hangs below them, and an edge that skips a layer gets a dummy node there. Second, crossing reduction. Each node gets the average position of its neighbors in the layer before, and I sort by that, going down and up until the order is stable. Third, horizontal coordinates. The order is fixed now, and I only shift nodes left or right so that edges have fewer bends.
+  ref: "Partially ordered sets: the Sugiyama framework"
+- t: free
+  topic: Lie factor
+  img: tasession11-cut-axis-09.png
+  q: "In the 2018-2019 column, the blue segment stands for 490.1 and is 325 pixels high. The magenta one stands for 1213.7 and is 225 pixels high. How do you compute the lie factor, and what does the result tell you?"
+  points:
+  - The lie factor is the graphical change divided by the data change
+  - Both changes are relative, so you divide second by first and subtract 1
+  - The graphical change is about −31% and the data change about +148%, so the result is about −0.2
+  - A negative value means the difference is reversed, so the larger number has the smaller mark
+  - The cause is the broken axis; an honest chart has a value between 0.95 and 1.05
+  model: The lie factor is graphical change over data change. I go from blue to magenta for both. The graphical change is 225 over 325 minus 1, so about minus 31 percent. The data change is 1213.7 over 490.1 minus 1, so about plus 148 percent. That gives roughly minus 0.2. An honest chart would be close to 1. The negative sign means that the chart reverses the difference, since the larger number has the shorter bar. The reason is that the axis is broken in the middle of the magenta segment.
+  ref: The lie factor > The examples
+- t: oral
+  topic: Graph vis
+  q: How can you visualize a graph? Give me an overview of the options and when you would use each.
+  points:
+  - The options differ in how an edge is represented
+  - Node-link diagrams draw edges as lines and suit sparse graphs
+  - Adjacency matrices draw edges as cells and suit dense graphs or attributes on edges
+  - Implicit layouts draw no edges, position shows the relation, for example a treemap for trees
+  - Partially ordered sets are drawn with the Sugiyama framework
+  follow:
+  - q: How does a force-directed layout work?
+    a: Springs along the edges attract, and all pairs of nodes repel. The repulsion is quadratic per iteration, so Barnes-Hut approximates it. Simulated annealing makes the layout converge.
+  - q: What makes a matrix useful, and how do you get there?
+    a: The ordering. You look for a near-Robinson matrix by minimizing the violations, which you count, weight by size, or also weight by index distance.
+  - q: How does a squarified treemap work?
+    a: You sort the nodes by size and fill rows greedily, keeping the aspect ratios close to 1. If the next rectangle makes it worse, you start a new row.
+  - q: What are the steps of the Sugiyama framework?
+    a: Layer assignment with dummy nodes, then crossing reduction with the barycenter method, then horizontal coordinate assignment.
+  model: I can show a graph in three ways, depending on how I draw an edge. As a line, that's a node-link diagram, which is good for sparse graphs and often laid out with forces. As a cell, that's an adjacency matrix, which is good for dense graphs and for attributes on the edges. Or not at all, that's an implicit layout, where the position shows the relation, such as a treemap for a tree. Partially ordered sets have their own method, the Sugiyama framework, which draws them in layers.
+  ref: Key takeaways

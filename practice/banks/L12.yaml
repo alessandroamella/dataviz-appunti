@@ -1,0 +1,211 @@
+title: 3D DataVis
+note: 2026-11-16 - Lecture 12.md
+questions:
+- t: mc
+  topic: Third axis
+  img: lecture12-geometry-vs-encoding-003.png
+  q: Both charts show the same three temperature sensors in a room. What can you read from the left chart but not from the right one?
+  opts:
+  - How high above the floor each sensor is
+  - Which of the sensors measures the highest value
+  - Where on the floor plan each sensor stands
+  - How many degrees lie between sensors A and C
+  why: On the left the vertical axis is data geometry, it says where the sensor is. On the right it is a visual encoding of the temperature, so the real height is lost. The temperatures are in both charts, on the left as labels.
+  ref: Data geometry vs. visual encoding
+- t: multi
+  topic: Perspective distortion
+  q: Which statements about perspective distortion are true?
+  right:
+  - It is a depth cue that helps us to estimate distances
+  - It can introduce a lie factor when sizes are compared
+  - It can be used to indicate scale
+  wrong:
+  - It should be removed from every good 3D visualization
+  - It only appears when a stereo headset is used
+  - It makes it easier to compare the lengths of 3D bars
+  why: It is a problem and a resource at the same time. The mechanism that lets us see depth also spoils the comparison of sizes. Without it, as the lecturer says, it is not 3D anymore.
+  ref: "Perspective distortion: problem"
+- t: multi
+  topic: Benefits
+  q: Which of these are real benefits that 3D can have?
+  right:
+  - One more position channel for the data
+  - Showing spatial relationships in data that is 3D by nature
+  - Engagement and collaboration
+  wrong:
+  - Easy navigation, because it works like the real world
+  - More precise comparison of values than in 2D
+  - Fewer items that cover each other than in 2D
+  why: Easy navigation is the classic wrong answer. In 3D you have to manage your point of view, the camera and perhaps the light, which costs cognitive load. For comparing values, 2D is better.
+  ref: "Conclusion: what does 3D add?"
+- t: mc
+  topic: Depth cues
+  img: lecture12-depth-cues-distance-008.png
+  q: The chart shows how small a depth difference each cue can reveal. Higher up means more precise. Which conclusion is right?
+  opts:
+  - Aerial perspective only starts to help for things that are far away
+  - Binocular disparity becomes more and more precise with distance
+  - Occlusion is a precise cue nearby but loses its value far away
+  - Convergence and accommodation work best at a hundred meters
+  why: The line of aerial perspective starts at tens of meters. Binocular disparity goes down with distance, occlusion is constant, and convergence and accommodation work only within a few meters.
+  ref: Which cue matters
+- t: mc
+  topic: Displays
+  q: Fish-tank VR uses a normal monitor, like a 3D viewer on the desktop. What does it add?
+  opts:
+  - The perspective follows the movement of the user's head
+  - The eyes can focus at different distances, as in reality
+  - The room around the user is covered with projections
+  - The user can walk around a physical model of the data
+  why: Head tracking gives motion parallax from the user's own movement, so the monitor looks like a box you look into. In the desktop viewer the parallax comes from moving the camera. Projections on the walls are a CAVE.
+  ref: Which cues each display offers
+- t: mc
+  topic: Augmented reality
+  q: Why is occlusion, normally the most basic depth cue, difficult in augmented reality?
+  opts:
+  - The system has to know the geometry of the real objects that should cover the virtual ones
+  - The virtual objects are shown to one eye only, and occlusion needs an image for both eyes
+  - The lenses have a fixed focus, so near and far objects are always equally sharp to the user
+  - The user moves around all the time, and occlusion only works for a viewer who stands still
+  why: A virtual object behind a real wall must be hidden, and for that the system needs a model of the wall. Occlusion is a pictorial cue, so it works with one eye and without movement.
+  ref: Which cues each display offers
+- t: mc
+  topic: Curved views
+  img: lecture12-cyclic-cylinder-egocentric-020.png
+  crop: 0 22 100 78
+  q: A cyclic time axis is wrapped around the viewer, who stands inside. What is the main drawback of this kind of view?
+  opts:
+  - There is data behind the viewer, who may forget that it exists
+  - The start and the end of the day are now far away from each other
+  - The front of the cylinder hides the data on its far side
+  - The viewer has to turn the whole cylinder with a controller
+  why: This is an egocentric view, as in a planetarium. That the front covers the back is the problem of the exocentric view, where you look from outside. Joining the start and the end is the benefit of the cylinder.
+  ref: 2. Curved views
+- t: mc
+  topic: Situated vis
+  img: lecture12-sitelens-pollution-031.png
+  q: The spheres show air pollution measured in this street. What kind of visualization is this?
+  opts:
+  - Embedded, because each mark sits where its value was measured
+  - Situated, because it is a complete chart on a handheld device
+  - Non-situated, because the values are only shown on a screen
+  - Embedded physicalization, because the marks are real 3D objects
+  why: What matters is where the marks are, and the handheld device is only the window. In a situated visualization you would carry a separate, complete chart to the place. In a physicalization the object itself would change.
+  ref: "The spectrum: from non-situated"
+- t: mc
+  topic: Occlusion
+  q: An inspector looks for cold spots in a room whose air is filled with temperature values in 3D. The warm values block the view. What helps most?
+  opts:
+  - Making everything that is not cold transparent
+  - Drawing a cast shadow below each of the values
+  - Encoding the temperature as the height of 3D bars
+  - Making the marks bigger the warmer they are
+  why: If only the cold points matter, the warm ones are useless occlusion. Filtering by transparency is a technique from 2D that works in 3D too. Bigger warm marks or bars would hide even more.
+  ref: "Exercise: the temperature in the rooms"
+- t: term
+  topic: Depth cues
+  q: Distant mountains look blurred, less saturated and bluish. What is this depth cue called?
+  a: [aerial perspective, atmospheric perspective, aerial, atmospheric, aerial/atmospheric perspective]
+  why: It comes from the scattering of light in the atmosphere and concerns color. Linear perspective concerns geometry, such as a road that narrows.
+  ref: "Pictorial: one image and one eye"
+- t: term
+  topic: Depth cues
+  q: From a train window, near things rush past while far things hardly move. What is this depth cue called?
+  a: [motion parallax, motion perspective, parallax]
+  why: It needs movement of the observer, the camera or the object. So a print cannot offer it, but a 3D viewer on a normal screen can.
+  ref: Binocular, oculomotor and motion
+- t: term
+  topic: Depth cues
+  q: Your two eyes see the scene from slightly different positions, and the brain uses the difference to see depth. What is this cue called?
+  a: [binocular disparity, disparity, stereo disparity, retinal disparity, stereopsis, binocular parallax]
+  why: The difference is larger for near points. The display must show a separate image to each eye, as a headset or a CAVE with stereo glasses does.
+  ref: Binocular, oculomotor and motion
+- t: term
+  topic: Early 3D
+  img: lecture12-early-3d-005.png
+  crop: 51.5 0 48.5 62
+  q: This is the perspective wall. The central panel shows the table normally, the side panels recede into the distance. Which general interaction concept does it implement?
+  a: [focus + context, focus+context, focus and context, focus plus context, "focus & context", focus context]
+  why: The central panel is the focus and the side panels are the context. The compression is done by the perspective, not by a fisheye lens.
+  ref: Why 3D has a bad reputation
+- t: term
+  topic: Situated vis
+  q: A car tire is made of a smart material that changes its color with the pressure. What do we call it when the object itself shows the data like this?
+  a: [embedded physicalization, physicalization, physicalisation, embedded physicalisation, data physicalization, embedded data physicalization, physical visualization]
+  why: In an embedded visualization there would be a small display on each tire. Here there is no display, because the object itself changes its appearance.
+  ref: "The spectrum: from non-situated"
+- t: free
+  topic: Meanings of 3D
+  q: "“3D visualization” can mean three different things. Explain them, give an example of each and say whether you would accept it."
+  points:
+  - Three abstract variables mapped to x, y and z, for example a 3D scatterplot; it has to be evaluated, because the position is an encoding we chose
+  - Data that lives in real 3D space, for example terrain, molecules or CT; 3D is justified
+  - Gratuitous 3D, where depth is only styling, for example a 3D pie chart; never acceptable
+  - Gratuitous 3D adds no variable, only distortion
+  model: First, I can map three abstract variables to x, y and z, as in a 3D scatterplot of car data. That is an encoding I chose, so I have to justify it. Second, the data can be spatial by nature, such as a CT scan, a terrain or a molecule, and then 3D is justified. Third, there is gratuitous 3D, such as a 3D pie chart. The depth shows no variable and only adds distortion, so I would never use it.
+  ref: What does "3D" mean?
+- t: free
+  topic: 3D bars
+  img: lecture12-geometry-vs-encoding-003.png
+  crop: 48.5 0 51.5 100
+  q: This chart shows the temperature at three points of a room. What is wrong with it, and how would you improve it?
+  points:
+  - The 3D perspective distorts the bars and they stand at different depths, so their heights are hard to compare
+  - Bars don't suit temperature, because zero degrees Celsius is arbitrary or because temperature is not an amount that accumulates
+  - The bar lengths don't match the values, 24 °C looks several times as much as 18 °C, so the axis is cut
+  - Red and green are used together, which is not colorblind-safe
+  - Suggests an improvement, such as a flat floor plan with colored or labeled points, linked to a 2D chart for comparing the values
+  model: Bars are there for comparing, but here they stand at different depths and are distorted by perspective, so I have to read the numbers. Bars are also the wrong mark. Zero degrees Celsius is arbitrary, and temperature isn't an amount that adds up. The axis seems to be cut as well, since 24 degrees looks about four times as big as 18. And red with green is a problem for colorblind people. I would draw a flat floor plan with a colored point for each sensor, and link it to a simple dot plot to compare the values.
+  ref: The discussion about the bars
+- t: free
+  topic: Situated vis
+  q: Explain the difference between non-situated, situated and embedded visualization. Use the data of a car as your example.
+  points:
+  - Non-situated means away from the place the data is about, for example analyzing the car's data in the office
+  - Situated means on site, but as a complete chart on its own display, for example the panel in the car
+  - Embedded means single marks placed on the objects they describe, for example a pressure display on each tire
+  - The criterion between situated and embedded is a complete chart versus marks distributed in space
+  model: If I analyze the car's data at my desk in the office, that is non-situated. If I look at the panel inside the car, it is situated, since the data is shown where it matters, but still as a chart of its own on its own display. If every tire had a small display with its own pressure, that would be embedded. So for situated against embedded I ask whether I have one complete chart or single marks spread over the objects.
+  ref: "The spectrum: from non-situated"
+- t: free
+  topic: Displays
+  q: Why does the same 3D scene look more or less spatial depending on the display? Go from a printed image to a headset and to a physical model.
+  points:
+  - Each display supports only some of the depth cues
+  - A print has only the pictorial cues, such as occlusion, relative size and perspective
+  - A 3D viewer on a monitor adds motion parallax by moving the camera
+  - A stereo headset adds binocular disparity and head movement, but ordinary ones have a fixed focus, so no accommodation
+  - A physical model offers all the natural cues, including accommodation, but there is no virtual camera to move
+  model: Every display gives me only some of the depth cues. On a print I have just the pictorial ones, such as occlusion, size, perspective and shadows. If I can turn the scene on a monitor, I also get motion parallax. A headset gives each eye its own image, so I get binocular disparity, and it follows my head. But ordinary headsets have a fixed focus, so accommodation is missing. A physical model has all of these, because it's real, but I have to walk around it instead of moving a camera.
+  ref: Which cues each display offers
+- t: free
+  topic: Preference
+  q: Your client loves 3D and wants it for abstract business data. In a small study, users also preferred the 3D version. What do you answer?
+  points:
+  - Preferring a view does not mean performing better with it
+  - The study should also measure accuracy and time, and perhaps long-term effects such as memory
+  - 3D costs something, such as occlusion, distortion and harder navigation
+  - 3D for abstract data must add something, for example a variable whose structure becomes visible
+  - For comparing precise values, 2D is the better choice, possibly linked to a 3D view
+  model: I would say that the study only shows what people like. It doesn't show that they read the data faster or more accurately, so I would measure that too. Then I would ask what the third dimension adds. It costs occlusion, distortion and more effort for navigation, so it has to reveal a structure that I can't see in 2D. For business data the task is mostly to compare values, and there 2D is better. If 3D only makes it look fancy, I would stay away from it.
+  ref: 5. Engagement
+- t: oral
+  topic: 3D DataVis
+  q: Tell me about 3D in data visualization. When is it a good idea?
+  points:
+  - 3D can mean abstract variables on three axes, data that is really spatial, or gratuitous 3D, which is never fine
+  - The problems are occlusion, perspective distortion, navigation and data size
+  - Depth can help when the data is three-dimensional, when the spatial context matters, or in immersive and situated settings
+  - The available depth cues depend on the display
+  - Usually 3D for orientation, linked with 2D for comparing values
+  follow:
+  - q: What is the difference between situated and embedded visualization?
+    a: Situated is a whole chart placed on site. Embedded means single marks on the objects themselves.
+  - q: Which is the strongest depth cue?
+    a: Occlusion, at every distance. But it only gives the order, not how far apart things are.
+  - q: Is a 3D bar chart ever OK?
+    a: On a terrain or a map it can be. Ask whether the third axis is data geometry or encoding. For comparing the values, link a 2D chart.
+  - q: Can you do 3D without perspective distortion?
+    a: No, it is also the cue that lets us see depth. It is a trade-off, good for understanding a shape and bad for comparing sizes.
+  model: 3D can mean three things. I can put abstract variables on three axes, my data can be really spatial, or the 3D is gratuitous, which is never fine. The problems are occlusion, perspective distortion, navigation and data size. But depth can help when the data is three-dimensional, when I need its spatial context, or in immersive and situated settings. Which depth cues I get depends on the display. A print has only the pictorial ones, a headset adds stereo and motion parallax. The usual answer is 3D for orientation, linked with 2D for comparing values.
+  ref: Key takeaways

@@ -1,0 +1,208 @@
+title: Visualization Design
+note: 2026-09-21 - Lecture 5.md
+questions:
+- t: mc
+  topic: Data abstraction
+  q: A weather station records temperature and wind speed every hour. What is the data context?
+  opts:
+  - The position of the station and the time
+  - The temperature and the wind speed
+  - The accuracy of the sensors and their unit
+  - The person who will use the measurements
+  why: The context is the frame of reference, so the independent variables. The measured values are the content, so the dependent variables.
+  ref: "The data space: context vs. content"
+- t: mc
+  topic: Data abstraction
+  q: How do you find out whether a measured value is also valid around the point where it was measured?
+  opts:
+  - You have to ask whoever collected the data
+  - You compare it with the values nearby
+  - You compute it with inverse distance weighting
+  - You read it from the data type of the attribute
+  why: The extent of validity (point, local or global) cannot be derived from the data. It decides whether interpolation is legitimate at all.
+  ref: Data context — extent of validity
+- t: mc
+  topic: Interpolation
+  img: lecture05-idw-power-parameter-011.png
+  crop: 0 0 88 78
+  q: The same few measurements were interpolated four times. Only one parameter grows from left to right. What is it?
+  opts:
+  - The power on the distance, so near stations count more and more
+  - The number of stations that are used, so the field gets smoother
+  - The number of colors in the scale, so more detail becomes visible
+  - The size of the grid cells, so the values are averaged more
+  why: This is inverse distance weighting. With a high power each point takes almost only the value of the nearest station, and the map turns into a Voronoi tessellation.
+  ref: "Data context — interpolation: Inverse Distance Weighting"
+- t: mc
+  topic: Tasks
+  q: '"On which days was the stock worth 200 dollars?" Which task in the framework of Andrienko and Andrienko is this?'
+  opts:
+  - Inverse lookup
+  - Lookup
+  - Inverse comparison
+  - Relation seeking
+  why: The value is known and the reference (the date) is sought. Lookup goes from the date to the value.
+  ref: The task framework of Andrienko
+- t: mc
+  topic: Comparison
+  img: lecture05-comparison-gleicher-030.png
+  crop: 70 0 30 86
+  q: Two time series should be compared, and this chart shows X minus Y. Which way of supporting comparison is this?
+  opts:
+  - Explicit encoding
+  - Superposition
+  - Juxtaposition
+  - Aggregation
+  why: The difference itself is computed and shown, so the reader needs no mental arithmetic. Juxtaposition puts the series side by side, superposition draws them on the same axes.
+  ref: Why abstract the tasks
+- t: mc
+  topic: Design process
+  q: In which step of the Design Activity Framework is the high-fidelity prototype created?
+  opts:
+  - Make
+  - Ideate
+  - Deploy
+  - Understand
+  why: Ideate ends with sketches (low fidelity), make with a testable high-fidelity prototype, deploy with a usable system. Make does not mean building the real system.
+  ref: Design Activity Framework (DAF)
+- t: mc
+  topic: Nested model
+  q: Your encoding is hard to read, but you only run a benchmark, and it says that everything is fast. What went wrong?
+  opts:
+  - The validation method belongs to another level than the problem
+  - The benchmark needed several datasets instead of the same one
+  - The benchmark should have been run after deployment
+  - The algorithm level should have been validated first
+  why: In the nested model each level has its own threat and its own validation. A benchmark only checks the algorithm. An ineffective encoding shows up in a lab study or by analysing the resulting image.
+  ref: "Evaluation: Munzner's nested model"
+- t: multi
+  topic: Design principles
+  q: Which of these are design principles from the lecture?
+  right:
+  - Functional design
+  - Deliberate design
+  - Intuitive design
+  - Ethical design
+  wrong:
+  - Reactive design
+  - Decorative design
+  why: Reactive design was the trap in the quiz. Deliberate design matters most for the exam, because every visual feature needs a reason.
+  ref: Guiding design principles
+- t: mc
+  topic: Data structure
+  img: lecture05-vector-vs-tensor-016.png
+  crop: 53 0 22 74
+  q: At each point of the dataset, values are measured in many directions, as shown here. What is this data structure called?
+  opts:
+  - Tensor
+  - Vector
+  - Scalar
+  - Graph
+  why: One magnitude and one direction would be a vector, such as wind. As soon as one point needs more than one direction it is a tensor, as in diffusion imaging of the heart.
+  ref: Data content — type and structure
+- t: term
+  topic: Interpolation
+  q: You estimate the temperature between weather stations with a weighted average in which near stations count more. What is this method called?
+  a: [inverse distance weighting, IDW, Shepard's method, shepard, shepard method, inverse-distance weighting]
+  why: It is called inverse because the weight falls with the distance. Calling it linear interpolation cost points in a mock exam.
+  ref: "Data context — interpolation: Inverse Distance Weighting"
+- t: term
+  topic: Tasks
+  q: Tasks about single items are called elementary. What are tasks about whole sets, such as finding a trend, called?
+  a: [synoptic, synoptic tasks, synoptic task]
+  why: Every elementary task has a synoptic counterpart, for example lookup becomes pattern definition.
+  ref: The task framework of Andrienko
+- t: term
+  topic: Tasks
+  q: Undo and redo, or add and remove, are pairs of opposite tasks. What is a task with a natural opposite called?
+  a: [bipolar, bipolar task, bipolar tasks]
+  why: If you support one of the pair, support the other as well. Tasks without an opposite, such as search, are unipolar.
+  ref: Unipolar vs. bipolar
+- t: term
+  topic: Design process
+  q: Which method takes you from brainstorming to one final design with a fixed number of sketched pages?
+  a: [five design sheets, five design sheet method, FDS, 5 design sheets, five design-sheets, five design sheet, five design sheets method]
+  why: Sheet 1 is the brainstorm, sheets 2 to 4 work out three alternatives, sheet 5 is the realization design.
+  ref: Five Design Sheet method (FDS)
+- t: term
+  topic: DIKW
+  q: Data, information, ___, wisdom. Which level is missing?
+  a: [knowledge]
+  why: Information says what is in the data (patterns), knowledge is a model that explains why, and wisdom is about what to do.
+  ref: What is data? The DIKW hierarchy
+- t: free
+  topic: Abstraction
+  q: Why do we abstract the data and the tasks before designing a visualization?
+  points:
+  - It gives a domain-independent language for the problem
+  - It lets you find and reuse existing solutions for the same kind of data or task
+  - Data abstraction leads to expressive visualizations
+  - Task abstraction leads to effective visualizations
+  - It shows whether you have understood the client and collected the requirements
+  model: A client talks about ice cream and restocking, and nobody has published "visualization for ice cream". If I say that I have categorical data over time and a comparison task, I can look for existing solutions. The data abstraction tells me which channels are allowed, so it drives expressiveness. The task abstraction tells me which of those options helps the user, so it drives effectiveness. And if I can't name the abstract task, I haven't asked the client enough questions.
+  ref: Why abstract the tasks
+- t: free
+  topic: Interpolation
+  q: You have measurements from ten weather stations and want a continuous temperature map. How do you get there, and when would it be wrong?
+  points:
+  - Use inverse distance weighting
+  - Each point is a weighted average of the nearest stations
+  - The weight decreases with the distance, and near stations count more
+  - The power controls how fast the influence falls, and a high power gives a Voronoi-like map
+  - It is wrong if the values are only valid at the point or change abruptly, so the extent has to be known
+  model: I would use inverse distance weighting. For each point without a station I take the nearest stations and average their values, where the weight is one over the distance to some power, so near stations count more. With a small power the map is smooth, with a large one each point just copies its nearest station, like a Voronoi diagram. It is only allowed if the value is valid in the neighbourhood. For temperature outdoors that is fine, but not for something that changes abruptly from room to room.
+  ref: "Data context — interpolation: Inverse Distance Weighting"
+- t: free
+  topic: Nested model
+  img: lecture05-nested-model-evaluation-045.png
+  crop: 0 0 49 100
+  q: Explain this model. What can go wrong at each level, and how do you check it?
+  points:
+  - Domain situation, where you may solve the wrong problem; observe or interview users, look at adoption
+  - Data and task abstraction, where the abstraction may be wrong; test with target users or run a field study
+  - Encoding and interaction, which may be ineffective; lab study or analysis of the resulting image
+  - Algorithm, which may be too slow; complexity analysis or benchmark
+  - The levels are nested, so an error further out spoils everything inside it
+  model: This is Munzner's nested model. On the outside is the domain situation, and the threat is that I solve the wrong problem, so I observe and interview the users. Next is the abstraction of data and tasks, which may be wrong, and a field study with real users shows that. Then the encoding and interaction, which may be ineffective, and that I check in a lab study with time and errors. Inside is the algorithm, which may be too slow, and that is a benchmark. Because the levels are nested, a mistake outside makes everything inside useless.
+  ref: "Evaluation: Munzner's nested model"
+- t: free
+  topic: Design process
+  q: Describe the Design Activity Framework. What happens in each step, and why is it not a waterfall?
+  points:
+  - Understand collects the requirements, for example with interviews or observation
+  - Ideate produces many ideas on paper, for example with the Five Design Sheets
+  - Make builds a quick prototype that can be tested
+  - Deploy turns it into a usable system
+  - After a failed test you go back, to another idea or even to understanding the problem
+  model: There are four activities. In understand I collect the requirements by interviewing or observing the users. In ideate I sketch as many ideas as possible, for example with the Five Design Sheets. In make I build a quick prototype, without login or a real backend, only to test it. In deploy I build the usable system. It isn't a waterfall, because if the test fails I go back. Maybe I take another idea from my sketches, or I find that I misunderstood the problem and start again from the users.
+  ref: Design Activity Framework (DAF)
+- t: free
+  topic: Deliberate design
+  q: Which design principle will the examiner have in mind when asking "why is this here?" about your project, and how do you answer such a question?
+  points:
+  - Deliberate design, meaning no visual feature without a reason
+  - The reason comes from the data, the task or human perception
+  - Refers to principles from the lecture, for example Mackinlay's ranking or a color scale that suits the data
+  - '"It looked nice" or "it was the default" is not a reason'
+  model: That is deliberate design. No visual feature should be there without a purpose. So I answer with a reason from the lecture. For example, I used position because it is the strongest channel for quantitative values and my task is to compare them, or this hue scale because the attribute is categorical and the palette is colorblind-safe. If theory doesn't decide between two options, I can say that I tested them with users. "We found it visually pleasing" or "it was the default" doesn't count.
+  ref: Guiding design principles
+- t: oral
+  topic: Visualization design
+  q: How do you design a visualization for a real problem?
+  points:
+  - Abstract the data into context (where, when) and content (what was measured), which drives expressiveness
+  - Abstract the tasks, for example lookup, comparison and relation seeking, which drives effectiveness
+  - Follow a process such as the Design Activity Framework (understand, ideate, make, deploy)
+  - Generate alternatives, for example with the Five Design Sheets
+  - Validate with Munzner's nested model, where every level has its own threat and test
+  follow:
+  - q: How do you get from a few weather stations to a continuous field?
+    a: Inverse distance weighting, a weighted average of the neighbours with weights that fall with distance.
+  - q: What is the difference between elementary and synoptic tasks?
+    a: Elementary tasks are about single items, synoptic tasks about sets and patterns.
+  - q: Your algorithm is very fast. Isn't that enough as an evaluation?
+    a: No, a benchmark validates only the algorithm level. A wrong abstraction or encoding further out makes it useless.
+  - q: What is the difference between identify and locate?
+    a: Identify goes from an item to its value, locate from a value to the items that have it.
+  model: Design starts by abstracting the domain problem. Data abstraction separates context, where or when something was measured, from content, what was measured, and it drives expressiveness. Task abstraction, for example with Andrienko's lookup, comparison and relation seeking, drives effectiveness. The process is the design activity framework, with understand, ideate, make and deploy, and for ideation we used the five design sheets. To validate, Munzner's nested model has four levels, each with its own threat and its own test.
+  ref: Key takeaways

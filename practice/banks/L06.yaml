@@ -1,0 +1,208 @@
+title: Data Preprocessing
+note: 2026-09-28 - Lecture 6.md
+questions:
+- t: mc
+  topic: Profiling
+  img: lecture06-baltic-placeholders-003.png
+  crop: 0 14 100 76
+  q: A ship measured the Baltic Sea. In the red boxes, oxygen and salinity reach 100% and the water 100 °C. What is the most likely explanation?
+  opts:
+  - The values are placeholders for missing data
+  - The values are rare but correct outliers
+  - The sensors drifted slowly over the years
+  - The columns were normalized to percent
+  why: These values are physically impossible in the sea, and the experts used them to mark missing data. The remedy is to look at the data and ask before building anything.
+  ref: Why talk about preprocessing?
+- t: mc
+  topic: Stages
+  q: You notice that arrival times lie before departure times and convert everything to UTC. Finding the problem belongs to which stage?
+  opts:
+  - Data profiling
+  - Data wrangling
+  - Data transformation
+  - Data mapping
+  why: Profiling is the diagnosis, so formats, ranges, time zones and consistency. Wrangling then repairs what you found.
+  ref: Access modalities
+- t: mc
+  topic: Missing values
+  img: lecture06-missing-values-020.png
+  crop: 0 18 26 66
+  q: The records of 1890 were lost in a fire. How was the missing value treated in this chart?
+  opts:
+  - A placeholder of zero was drawn as if it were a value
+  - The value was imputed by linear interpolation
+  - The value was amputated, so nothing is drawn
+  - The last observation was carried forward
+  why: The sudden drop to zero is not real. Zero is a valid number, so nothing tells the reader that it is fake.
+  ref: "Missing values: four ways to draw a hole"
+- t: mc
+  topic: Missing values
+  q: Which way of drawing a missing value is truthful and also lets the reader follow the trend?
+  opts:
+  - Impute it and mark the segment as computed
+  - Impute it and draw it like the other values
+  - Leave a gap in the line at that point
+  - Draw it at zero and explain this in the caption
+  why: A gap is the most expressive option, but the slope is lost. An unmarked imputed value looks like a measurement. Imputation with explicit encoding gives both.
+  ref: "Missing values: four ways to draw a hole"
+- t: mc
+  topic: Imputation
+  q: Some T-shirt sizes (S, M, L, XL) are missing. Which statistic is the right one for imputing them?
+  opts:
+  - The median
+  - The mean
+  - The standard deviation
+  - The interquartile range
+  why: Sizes are ordinal. There is an order, so a middle value exists, but you can't do arithmetic on them. The mean is for quantitative data, the mode for categorical data.
+  ref: Forms of imputation
+- t: mc
+  topic: Amputation
+  q: An attribute is missing in 60% of the records. What does the rule of thumb say?
+  opts:
+  - Delete the column
+  - Delete the incomplete rows
+  - Impute the missing values
+  - Keep everything as it is
+  why: Under 5% you delete rows, between 5 and 40% you impute, above 40% you delete the column, because deleting the rows would destroy most of the dataset.
+  ref: Forms of amputation
+- t: mc
+  topic: Sampling
+  q: 30% of the students are in Natural Sciences. You draw exactly 300 of your 1000 students at random from that faculty, and do the same for the others. Which sampling is this?
+  opts:
+  - Stratified sampling
+  - Random sampling
+  - Quota sampling
+  - Systematic sampling
+  why: The keyword is proportional. Quota sampling guarantees a minimum per group and is not random. Plain random sampling only comes close to the proportions.
+  ref: Sampling
+- t: mc
+  topic: Missing values
+  img: lecture06-missingness-map-025.png
+  crop: 22 13 48.5 84
+  q: Blue cells are present, orange cells are missing, and rows and columns are sorted. What should you consider doing with the attributes in the red box?
+  opts:
+  - Column-wise deletion, since they are missing in many records
+  - Row-wise deletion, since only a few records are affected
+  - Pair-wise deletion, since they are missing together in pairs
+  - Mean imputation, since enough values are left to average
+  why: This is a missingness map. The sorted columns on the right are mostly empty, so you delete them. The green rows at the top are candidates for row-wise deletion.
+  ref: "Vis support: missingness map"
+- t: multi
+  topic: Benford
+  q: What is true about Benford's law?
+  right:
+  - It describes the distribution of the first digit
+  - A first digit of 1 is much more frequent than a 9
+  - It can hint at problems in data that should follow it
+  wrong:
+  - It says that all first digits are equally frequent
+  - It holds for every real dataset, so a deviation proves fraud
+  - It describes how often words occur in a text
+  why: About 30% of the first digits are a 1. It does not hold for vote counts per district, so a deviation there proves nothing. Word frequencies are Zipf's law.
+  ref: "Data space characteristics: is it plausible?"
+- t: term
+  topic: Missing values
+  q: Filling in a missing value with an estimate is called imputation. What do we call leaving out the missing data instead?
+  a: [amputation, data amputation, deletion]
+  why: It can be done by row, by column or pair-wise. It is the more truthful choice, but you lose data.
+  ref: Data wrangling
+- t: term
+  topic: Line simplification
+  img: lecture06-pip-douglas-peucker.png
+  crop: 0 12 100 88
+  q: The line is simplified by always adding the point that is farthest from the current segment. Which algorithm is this?
+  a: [Douglas-Peucker, Douglas–Peucker, Ramer-Douglas-Peucker, Douglas Peucker, RDP, perceptually important points]
+  why: It is applied recursively to each new segment. It keeps the shape, which a random sample does not guarantee, and it also simplifies outlines on maps.
+  ref: Perceptually important points
+- t: term
+  topic: Imputation
+  q: You fill gaps in a time series with the most recent known value. What is this kind of imputation called?
+  a: [last observation carried forward, LOCF]
+  why: It gives a stepped line chart. It is imputation, but not interpolation, because the value stays the same until the next one arrives.
+  ref: Forms of imputation
+- t: term
+  topic: De-duplication
+  q: There is no ID, so you combine similar names, date of birth and sex to find the same person twice. What is such a combination called?
+  a: [quasi-identifier, quasi identifier, quasiidentifier]
+  why: Similar names are found with fuzzy or phonetic matching, such as Metaphone.
+  ref: De-duplication
+- t: term
+  topic: Profiling
+  q: In a long text, a word's frequency is inversely proportional to its rank. Which law is this?
+  a: [Zipf's law, Zipf, Zipfs law, Zipf law]
+  why: On log-log axes it is a straight line. Like Benford's law, it can be used to check whether data is plausible.
+  ref: "Data space characteristics: is it plausible?"
+- t: free
+  topic: Missing values
+  q: Some values in your dataset are missing. Which options do you have, and how do you decide?
+  points:
+  - Imputation fills in an estimate, which keeps the data complete but invents values
+  - Amputation removes rows or columns, which is honest but loses data
+  - The share of missing values matters (under 5% delete rows, 5-40% impute, above 40% delete the column)
+  - The imputation method depends on the data type (mean, median or mode)
+  - Imputed values should be shown as such, or the reader should be told
+  model: I can impute or amputate. Imputation keeps the dataset complete, but the values are invented. Amputation is honest, but I lose data. As a rule of thumb, if less than 5% are missing I delete those rows, between 5 and 40% I impute, and above 40% I drop the attribute. For imputing, I use the mean for quantitative, the median for ordinal and the mode for categorical data. If I impute, I show it in the chart, for example with a lighter line, so nobody takes the value for a measurement.
+  ref: Data wrangling
+- t: free
+  topic: Sampling
+  q: Explain random, stratified and quota sampling, and say when you would use each one.
+  points:
+  - Random sampling picks any items, and the proportions are only approximately right
+  - Stratified sampling picks randomly within groups and keeps their exact proportions
+  - Quota sampling guarantees a fixed number or a minimum per group and is not random
+  - Quotas help when a small group would otherwise have too few members to say anything
+  model: In random sampling I pick items by chance, so the groups come out roughly in proportion. In stratified sampling I fix the proportions first, for example 30% from one faculty, and draw randomly within each group. I use it when the proportions must be exact. In quota sampling I set the number per group, for example at least ten people from each country. That isn't random any more, but it makes sure that small minorities are represented well enough to say something about them.
+  ref: Sampling
+- t: free
+  topic: Profiling
+  q: You get an unknown dataset. What do you check before you visualize it?
+  points:
+  - Formats, such as encoding, number format, dates and time zones
+  - Whether values lie in a plausible range and have the right unit
+  - Placeholders that stand for missing values
+  - Consistency or structure, for example time going backwards or a tree that contains cycles
+  - Ask the person who provided the data if something looks odd
+  model: First how the data arrives, so the encoding, the number and date formats and the time zones. Then whether the values are plausible. A latitude above 90 is wrong, and so is a temperature below absolute zero. I look for placeholders, such as salinity at 100%, which really mean "missing". I check the consistency, for example whether timestamps go backwards or whether a hierarchy really has no cycles. I could also check distributions such as Benford's law, if it applies. And if something looks odd, I ask the people who collected the data.
+  ref: Data profiling
+- t: free
+  topic: Aggregation
+  img: lecture06-dotmap-sampling-005.png
+  crop: 0 0 100 74
+  q: The left map shows all 700,000 crimes, the right one far fewer. Why can the right map be the better one, and what else could you do?
+  points:
+  - On the left the points cover each other, so differences in density disappear
+  - A sample makes hotspots and quiet areas visible again
+  - The sample must be representative, for example random, and better methods exist for spatial data
+  - Alternatives are aggregation such as binning, or a heatmap
+  model: On the left there are so many points that the city is just black. I can't see where crime is more frequent. The sample on the right has fewer points, so the hotspots, the streets and the quiet areas become visible. Less data shows more here, provided that the sample represents the whole. Uniform random sampling is only an approximation, and there are better ones for spatial data. Instead of sampling I could aggregate, for example count per hexagon or draw a heatmap.
+  ref: Why talk about preprocessing?
+- t: free
+  topic: Pair-wise deletion
+  q: What is pair-wise deletion, and what is its problem?
+  points:
+  - A record is left out only in the analyses that need the missing attribute
+  - So less data is lost than with row-wise deletion
+  - Different analyses are then based on different subsets of records
+  - Their results can't be compared directly
+  model: With pair-wise deletion I don't throw a record away completely. I only leave it out of those analyses that need the missing attribute. That way I lose less data. But then each analysis is based on a different group of people. If one uses everybody with a known age and another everybody who said whether they smoke, the two groups may hardly overlap, so I can't compare the results.
+  ref: Forms of amputation
+- t: oral
+  topic: Data preprocessing
+  q: What has to happen to the data before you can visualize it?
+  points:
+  - Bad data leads to a convincing but wrong picture
+  - Profiling finds problems with formats, ranges, placeholders and consistency
+  - Wrangling repairs missing values and duplicates
+  - Transformation makes the data usable by sampling, aggregating or normalizing
+  - Imputation versus amputation, and showing what was imputed
+  follow:
+  - q: When do you delete and when do you impute?
+    a: Rule of thumb, under 5% delete rows, 5 to 40% impute, above 40% delete the column.
+  - q: What is the difference between stratified and quota sampling?
+    a: Stratified is random within proportional groups, quota guarantees a number per group and is not random.
+  - q: How would you simplify a line with thousands of points?
+    a: Douglas–Peucker, so keep the point farthest from the segment and repeat on both parts.
+  - q: How do you impute a missing eye color?
+    a: It is categorical, so with the mode, the most frequent value. For some attributes, such as sex, you shouldn't impute at all.
+  model: Visualizing bad data gives a convincing wrong picture, so there are three stages before mapping. Profiling finds the problems, so formats, value ranges, placeholders and consistency. Wrangling repairs them, for example missing values and duplicates. Transformation makes the data usable, by sampling, aggregating or normalising. For missing values I can impute, which keeps the data complete but invents values, or amputate, which is honest but loses data. The best compromise is to impute and show explicitly what was imputed.
+  ref: Key takeaways

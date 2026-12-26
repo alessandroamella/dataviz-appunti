@@ -1,0 +1,204 @@
+title: Visual Encoding
+note: 2026-08-31 - Lecture 2.md
+questions:
+- t: mc
+  topic: Data types
+  q: T-shirt sizes (S, M, L, XL). Which operations does this data support?
+  opts:
+  - Match and sort
+  - Match, sort and difference
+  - Match only
+  - Match, sort, difference and interpolate
+  why: Sizes are ordinal. You can tell them apart and order them, but L minus M is not an amount.
+  ref: Data types
+- t: mc
+  topic: Data types
+  q: Three guests are in school grades 0, 1 and 3. Which statement is meaningless for this data, if we treat grades as discrete?
+  opts:
+  - The average guest is in grade 1.3
+  - Two of the guests are two grades apart
+  - One of the guests is in a higher grade than another
+  - No two of the guests are in the same grade
+  why: Discrete data supports match, sort and difference, but not interpolation. There is no grade 1.3.
+  ref: Data types
+- t: mc
+  topic: Expressiveness
+  img: lecture02-p019.png
+  q: This chart has several problems. Which one is the most serious?
+  opts:
+  - Version numbers are indices, so a magnitude channel claims a comparison that means nothing
+  - The perspective makes the first bar look shorter than its real value
+  - The three bars use three colors although one color would have been enough
+  - The axis labels are placed on the right, far from the bar they belong to
+  why: The perspective distortion is real, but it could be fixed by drawing the chart flat. The version numbers would still not be quantities. Length says "more", and version 14 of one system is not more than version 11 of another. This is an error of expressiveness.
+  ref: "Case study: the 3D bar chart"
+- t: mc
+  topic: Effectiveness
+  q: Quantitative values can be mapped to color lightness or to position. Both show the order. Why does Mackinlay's scheme prefer position?
+  opts:
+  - It is more effective, because people decode values from position more accurately
+  - It is more expressive, because lightness cannot represent quantitative data at all
+  - It is more appropriate, because position takes less effort to implement
+  - It is preattentive, while differences in lightness are not
+  why: Effectiveness is the tie-breaker among channels that are already expressive. Position is ranked first for every data type.
+  ref: "Mapping criterion 2: Effectiveness"
+- t: mc
+  topic: Color scales
+  img: lecture02-evapotranspiration-077.png
+  q: The map shows a sharp vertical border in the middle of the country. The data changes smoothly there. What causes the border?
+  opts:
+  - The luminance of the color scale jumps up and down instead of changing monotonically
+  - The scale is a diverging one, and its midpoint is at the center of the country
+  - The classes have different widths, so the middle class covers too many values
+  - The counties in the west are larger, so their color dominates the picture
+  why: The grayscale legend shows it. Dark green and light green are neighbours in value but far apart in luminance, so a border appears that is not in the data.
+  ref: Not all color scales are equal
+- t: multi
+  topic: Color scales
+  q: Which properties should a sequential color scale have?
+  right:
+  - Equal steps in the data look like equal steps in color
+  - It stays readable for colorblind people
+  - Its luminance only goes up or only goes down
+  wrong:
+  - It uses as many different hues as possible
+  - Its lightest color marks the mean of the data
+  - Its hues have the same meaning in every culture
+  why: The three tests are perceptually equidistant, colorblind-safe and monotonic luminance. Viridis, Parula, CubeHelix and CubicYF pass all three. The rainbow scale fails all three.
+  ref: Not all color scales are equal
+- t: mc
+  topic: Color and tasks
+  q: Users want to find all films rated between 4 and 5 stars, no more and no less. Which color scale supports this task best?
+  opts:
+  - A diverging scale centered on that band
+  - A sequential multi-hue scale over the whole range
+  - A sequential single-hue scale over the whole range
+  - A categorical scale with one hue for each film
+  why: This is localization, so the band should pop out and the rest should recede. A sequential multi-hue scale is best for identification, that is, reading any single value.
+  ref: Task-driven color coding
+- t: mc
+  topic: Gestalt
+  img: lecture02-gestalt-example-041.png
+  q: Which Gestalt principle is NOT used here to show the clusters?
+  opts:
+  - Connection
+  - Enclosure
+  - Proximity
+  - Similarity
+  why: The points are near each other, share color and shape, and sit inside a hull. No line connects the items. The outline is the convex hull, which is enclosure.
+  ref: Gestalt principles of grouping
+- t: mc
+  topic: Color scales
+  q: Most values lie in a narrow range, but one outlier stretches the color scale so that everything else looks the same. Which technique solves this?
+  opts:
+  - Histogram equalization, giving each percentile an equal share of the scale
+  - Two-tone pseudo coloring, drawing each value as a mix of two colors
+  - A bivariate color scale, giving the outlier a second color dimension
+  - Desaturating the scale towards gray at regular intervals
+  why: With percentiles the outlier only uses the last tenth of the scale. The mapping is then non-linear, so you have to tell the reader explicitly.
+  ref: Histogram equalized
+- t: term
+  topic: Marks and channels
+  q: What do we call the properties of a mark, such as position, size or color, that encode the data?
+  a: [channels, channel, visual channels, visual variables, visual channel]
+  why: Marks are the objects (points, lines, areas, volumes). Channels are what you change about them.
+  ref: Marks & Channels
+- t: term
+  topic: Criteria
+  q: Which criterion is met when a visualization shows all the relations in the data, and only those?
+  a: [expressiveness, expressive, truthfulness]
+  why: Effectiveness is about the human visual system and the task. Appropriateness is about effort versus benefit.
+  ref: Expressiveness (Truthfulness)
+- t: term
+  topic: Criteria
+  q: Which criterion balances the effort of making a visualization against its benefit?
+  a: [appropriateness, efficiency, appropriate, efficient]
+  why: The book calls it efficiency, so that all three criteria start with an E.
+  ref: "Mapping criterion 3"
+- t: term
+  topic: Perception
+  q: Some features, such as a red dot among blue ones, are seen at once and without searching. What are such features called?
+  a: [preattentive, pre-attentive, preattentive features, pre-attentive features, preattentive attributes, pre-attentive attributes, preattentive cues]
+  why: They are processed in almost constant time. The order observed in class was position, then color, then size.
+  ref: Precedence among visual cues
+- t: term
+  topic: 2.5D
+  q: Flat 2D marks stand in a 3D landscape and always turn to face the viewer. What is this called?
+  a: [billboarding, billboards, billboard]
+  why: It is one of the two forms of 2.5D. The other one puts 3D marks on a flat 2D base.
+  ref: Use 2.5D
+- t: free
+  topic: Data types
+  q: Explain the four data types and the operations each one allows, with an example for each.
+  points:
+  - Categorical data only supports matching, for example eye color
+  - Ordinal data also supports sorting, for example T-shirt sizes
+  - Discrete data also supports differences, for example the number of children
+  - Continuous data also supports interpolation, for example temperature
+  - The operations are cumulative, so each level supports its own and all simpler ones
+  model: The operations form a cascade. With categorical data such as eye color I can only match, so say equal or not equal. Ordinal data such as T-shirt sizes can also be sorted, but the distance between sizes is undefined. Discrete data such as the number of children also allows differences, but there is nothing between two and three children. Continuous data such as temperature allows all of that, and I can also interpolate.
+  ref: Data types
+- t: free
+  topic: Trade-offs
+  q: Expressiveness and effectiveness can be in conflict. Explain this with single-hue and multi-hue color scales.
+  points:
+  - Expressiveness means showing all the relations in the data and only those; effectiveness means using human vision well for the task
+  - A single-hue scale is more expressive, because different hues suggest a difference of type that is not in the data
+  - A multi-hue scale is more effective, because it has a higher color resolution and values can be read more precisely
+  - You cannot fully satisfy both, so you choose according to the purpose or task
+  model: Quantitative data only says that one value is bigger than another. With a single hue from light to dark I show exactly that, so it is the expressive choice. If I use several hues, a green and a blue area look like different kinds of things, which the data doesn't say. But with shades of one blue I can hardly tell 14 from 16, while several hues give me a much higher resolution, so multi-hue is more effective for reading values. I can't have both, so I decide by the task.
+  ref: Multi-hue vs. single-hue
+- t: free
+  topic: Pie charts
+  q: You used a pie chart in your project. Everyone knows they are terrible. Defend it.
+  points:
+  - Admits the weakness, that angle and area rank below length, so comparing slices is harder than comparing bars
+  - It emphasizes the part-to-whole relation
+  - It imposes no order on unordered categories
+  - It has a guaranteed square aspect ratio, however many categories there are
+  - It has no bias from the reading direction
+  model: If the task were to compare the values, I would use bars, because length is ranked above angle and area in Mackinlay's scheme. But my task is to show how a whole is composed, and a pie makes the part-to-whole relation obvious. It also doesn't force an order on my categories, which have none, whereas in a bar chart one of them has to come first. And in a dashboard it always stays within its square, regardless of the number of categories.
+  ref: On pie charts
+- t: free
+  topic: Color scales
+  img: lecture02-p106.png
+  crop: 0 0 38 100
+  q: What is wrong with this color scale for showing continuous data? What would you use instead?
+  points:
+  - It is a rainbow scale and not perceptually equidistant, so equal steps in the data do not look equal
+  - Its luminance is not monotonic, so false borders appear and it fails in grayscale
+  - It is not colorblind-safe
+  - Suggests a better scale, such as Viridis or a single-hue sequential scale
+  model: This is a rainbow scale. Equal steps in the data don't give equal steps in color, since some steps stay within green and others jump from green to yellow. The luminance goes up and down, so I see edges that aren't in the data and it breaks when printed in grayscale. And it isn't safe for people with red-green deficiency. I would take Viridis, which is perceptually uniform, colorblind-safe and monotonic in luminance.
+  ref: Not all color scales are equal
+- t: free
+  topic: Labeling
+  q: Why is direct labeling usually better than a legend? Which types of labels are there, and how would you place many labels automatically?
+  points:
+  - With direct labels the eye does not have to travel to the legend and back
+  - Plain labels are simple and clearly attributed, but overlap in dense areas
+  - Circular labels are well attributed but hard to read, especially long ones
+  - Excentric labels are moved away and linked by a line, which avoids overlap but adds visual complexity
+  - An algorithm tries the cheap options first (4 positions, 8 positions, slider) and only then an excentric label
+  model: With a legend my eye goes back and forth, with a direct label I just follow the line and read its name at the end. Plain labels sit next to the mark but overlap in dense areas. Circular labels run around the mark and are hard to read. Excentric labels are moved to a free spot and connected with a leader line, at the cost of extra lines. To place them automatically I try four positions, then eight, then slide the label around the mark, and only if all that fails I use an excentric label. The cheap checks come first because of the runtime.
+  ref: Labeling
+- t: oral
+  topic: Visual encoding
+  q: Tell me about visual encoding. How do you get from data to a picture?
+  points:
+  - A chart consists of marks (points, lines, areas, volumes) and channels such as position, size and color
+  - The data type decides which operations are meaningful (match, sort, difference, interpolate)
+  - Expressiveness means showing all the relations in the data and only those
+  - Effectiveness means that people can read it well for their task, with Mackinlay's ranking as a guide
+  - Position is the strongest channel for every data type
+  follow:
+  - q: Can you give me an example where expressiveness and effectiveness are in conflict?
+    a: Single-hue versus multi-hue scales. Single-hue is more truthful, multi-hue has a higher resolution for reading values.
+  - q: What is wrong with the rainbow color scale?
+    a: It is not perceptually equidistant, its luminance is not monotonic, and it is not colorblind-safe.
+  - q: Is the version number of an operating system quantitative?
+    a: No, it is an index. Bars on it claim a difference that has no meaning, so it needs an identity channel.
+  - q: What do the Gestalt principles add to marks and channels?
+    a: They describe how several marks are perceived as a group, by proximity, similarity, enclosure, connection and so on.
+  model: A chart is built from marks, which are points, lines, areas and volumes, whose channels, such as position, size or color, encode data. Which channel fits depends on the data type. Categorical data can only be matched, ordinal also sorted, discrete also subtracted, continuous also interpolated. A mapping is expressive if it shows all the relations in the data and only those. It's effective if people can read it well for their task, and there Mackinlay's ranking helps, with position first for every data type. The two can conflict.
+  ref: Key takeaways

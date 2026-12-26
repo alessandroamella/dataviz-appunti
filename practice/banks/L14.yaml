@@ -1,0 +1,208 @@
+title: "Recap: the Lexicon"
+note: 2026-11-30 - Lecture 14.md
+questions:
+- t: mc
+  topic: Pick a chart
+  q: You have one qualitative and one quantitative attribute, the country and the income of 200 people in each of six countries. You want to compare how income is distributed. What do you draw?
+  opts:
+  - A trellis with one income histogram for each country
+  - A bar chart with the mean income of each country
+  - A line chart that connects the mean incomes of the countries
+  - A pie chart with one slice per country, sized by total income
+  why: The trellis takes the country away, and each panel is a simple 1D case with one quantitative attribute. A bar of the mean reduces 200 values to one, so the distribution is gone.
+  ref: 2D
+- t: mc
+  topic: Counting attributes
+  q: Each row is a flight, with the latitude and longitude of the departure airport and of the arrival airport. How do you classify this dataset, and what do you draw?
+  opts:
+  - Two spatial attributes, a start and a destination, so a flow map
+  - Four quantitative attributes, so parallel coordinates
+  - One spatial attribute, so a dot map of all the airports
+  - Two quantitative attributes and one spatial attribute, so a bubble map
+  why: A position counts as one attribute, because latitude alone means nothing. Departure and arrival are therefore two positions. Counting the four numbers separately leads to the wrong row of the lexicon.
+  ref: How dimensions are counted
+- t: mc
+  topic: Preconditions
+  q: A hospital stores a time and a blood pressure for every measurement. Often several patients are measured at the same time. Why can't you draw all of this as one line?
+  opts:
+  - A line needs a single value for each timestamp, and here there are several
+  - A line needs a y-axis that starts at zero, which hides the changes
+  - A line needs two timestamps for each value, a start and an end
+  - A line needs a quantitative x-axis, and time is a qualitative attribute
+  why: Quantitative by temporal is the line chart, but only with one value per timestamp. Otherwise the line does not know which value to go to next. Two timestamps are the precondition of a Gantt chart.
+  ref: 2D
+- t: mc
+  topic: Timestamps
+  q: You only have the timestamps of server errors. They come in bursts within minutes, followed by months of silence. What goes wrong with a histogram over time?
+  opts:
+  - Most of the axis is empty, and the bursts are squeezed into a few pixels
+  - It claims that values exist between two errors, although the errors are single events
+  - It needs a second attribute for the height of the bars, and timestamps have none
+  - It needs the start and the end of each error, and there is only one timestamp
+  why: A histogram of timestamps is fine if the events are regular and not too sparse. Here a time map is better, because it plots the durations before and after each event instead of time itself.
+  ref: 1D
+- t: mc
+  topic: Maps
+  img: lecture10-thematic-map-types-028.png
+  crop: 62.5 50 37 41
+  q: You have rainfall measurements from a number of weather stations. How do you get to a map like this one?
+  opts:
+  - Interpolate between the stations, then extract the isolines
+  - Average the stations in each state, then color the whole state
+  - Draw a circle at each station, then scale its area by the rainfall
+  - Count the stations in each grid cell, then color the cell by the count
+  why: This is an isopleth map, for a quantitative value given at points. The values in between come from inverse distance weighting. Averaging per state gives a choropleth map, whose regions are given in advance and do not arise from the values.
+  ref: 2D
+- t: mc
+  topic: Expressiveness
+  q: Four charts have one flaw each. Which flaw is a problem of expressiveness?
+  opts:
+  - A histogram whose bins have different widths
+  - A map whose color scale is not colorblind-safe
+  - A pie chart whose slices are hard to compare
+  - A scatterplot whose colors have no legend
+  why: With unequal bins you compare things that are not comparable, so the mapping is no longer true. In the other three the mapping is still true, just hard to read. That is effectiveness.
+  ref: "Final quiz: the whole semester"
+- t: mc
+  topic: Preconditions
+  img: lecture08-ternary-plot-007.png
+  crop: 0 14 49 86
+  q: You have three quantitative attributes and want to use this type of chart. What has to be true for your data?
+  opts:
+  - The three values of each item add up to 100%
+  - The three attributes are strongly correlated with each other
+  - There are only a few items, because each one needs space for a bubble
+  - There is only one item per timestamp, so that the order is clear
+  why: This is a ternary plot, which only works if the values sum to 1 or 100%. Without that constraint, take a bubble chart if the data is sparse, or parallel coordinates.
+  ref: 3D
+- t: multi
+  topic: Intervals
+  q: For which of these datasets is a Gantt chart suitable?
+  right:
+  - Project tasks with their first and last day
+  - Hospital stays with admission and discharge times
+  wrong:
+  - Exams with their date and the result, pass or fail
+  - Tweets with the time at which each was posted
+  - One temperature value for each day of a year
+  why: A Gantt bar needs a start point and an end point, so two temporal attributes. With a single timestamp there is no bar to draw. The triangular model has the same precondition.
+  ref: 2D
+- t: mc
+  topic: Task
+  q: You want to see whether eye color and hair color predict who fails a course. Only very few students fail. Why is a mosaic plot a bad choice?
+  opts:
+  - Its areas are proportional, so the few who failed are squashed together
+  - It is made for quantitative data, so the colors would have to be binned first
+  - It can show only two attributes, and pass or fail would be the third one
+  - It needs the same number of students for every combination of colors
+  why: The data types fit, since all three attributes are qualitative. But the task is about the failures, and they get the smallest area. So the data allows this chart and the task rules it out.
+  ref: The 5-dimensional example
+- t: term
+  topic: Timestamps
+  img: lecture09-time-map-037.png
+  crop: 46 0 40 100
+  q: Each point is one event, and its position is computed only from the timestamps of the events. What is this chart called?
+  a: [time map, timemap, time maps]
+  why: The axes are the duration since the previous event and the duration until the next one. Don't confuse it with a travel time map, which is a real map.
+  ref: 1D
+- t: term
+  topic: Maps
+  img: lecture10-thematic-map-types-028.png
+  crop: 62 0 38 41.5
+  q: Each color on this map stands for a category. What is this type of map called?
+  a: [chorochromatic map, chorochromatic, chorochromatic maps]
+  why: It is the standard map for qualitative by spatial. A choropleth map shows a quantitative value for each given region.
+  ref: 2D
+- t: term
+  topic: Recombining
+  q: You cut height into ranges such as 160–170 and 170–180 cm, so that you can use it like an ordinal attribute. What is this step called?
+  a: [binning, bin, bins, discretization, discretisation, discretizing]
+  why: It is the way out when you have one quantitative attribute too many. After that, trellises and parallel sets are available again.
+  ref: The building blocks
+- t: term
+  topic: Maps
+  q: A map shows how long it takes to reach each place from one starting point. What is it called?
+  a: [isochrone map, isochrone, travel time map, travel-time map, isochrone maps, isochronic map]
+  why: Temporal by spatial is normally a space-time cube. The isochrone map only fits if the time is a travel time from a starting point.
+  ref: 2D
+- t: term
+  topic: Graphs
+  q: The Sugiyama framework assigns nodes to layers, orders them within the layers and then sets their positions. For which kind of graph is it made?
+  a: [directed acyclic graph, DAG, DAGs, directed acyclic graphs, partially ordered sets, partially ordered set, poset, posets, acyclic directed graph]
+  why: Trees and networks in general were the common wrong answers in the quiz. The layers follow the direction of the edges, which only works for a partial order, that is, a graph without cycles.
+  ref: "Final quiz: the whole semester"
+- t: free
+  topic: Trellis
+  img: lecture08-trellis-cars-032.png
+  crop: 0 5 100 95
+  q: Each point is a car. The x-axis is its weight and color shows the number of cylinders. How many attributes does this chart show, and how does it fit them all in?
+  points:
+  - It shows five attributes
+  - Two quantitative ones, weight and MPG, are on position in each panel
+  - Two qualitative ones, the drive type and the vehicle type, are on the rows and columns
+  - Splitting by category leaves a simpler chart with fewer attributes in each panel
+  model: There are five attributes. Inside a panel I see an ordinary scatterplot, with weight and miles per gallon on position and the cylinders on color. The other two are qualitative, the drive type and the vehicle type, and they are taken out of the way by a trellis. One gives the rows and the other gives the columns. So each panel only has three attributes left, which I can still read.
+  ref: The building blocks
+- t: free
+  topic: Binning
+  img: lecture14-board-parallel-sets-binned-2570.png
+  q: Age is on the left and height is on the right. Only the connections of the first age group are drawn. Which chart is this, what was done to the data, and what does it show that a scatterplot doesn't show directly?
+  points:
+  - These are parallel sets, which are made for categorical data
+  - Both quantitative attributes were binned, and the bins are used as ordered categories
+  - Each axis is a stacked bar, so you see the distribution of each attribute
+  - The ribbons show the correlation between the two attributes
+  model: These are parallel sets. They are actually made for categorical data, so age and height were cut into bins first, and the bins act as ordinal categories. The advantage is that I see two things together. Each axis is a stacked bar, so I can read the distribution of age and of height, and the ribbons show how the two are related. For two quantitative attributes the normal choice is still a scatterplot, because it uses position twice.
+  ref: 2D
+- t: free
+  topic: Five attributes
+  q: Each row is a student, with height, grade, eye color, hair color and year. You want to compare the years. What do you draw, and which alternative do you reject?
+  points:
+  - Classifies the data as two quantitative, two qualitative and one temporal attribute, with no ready-made chart
+  - Uses a trellis with one panel per year
+  - Draws parallel sets of the other four attributes in each panel, with height and grade binned
+  - Rejects a scatterplot of height and grade with color and shape, which is correct but hard to compare between years
+  model: I have two quantitative attributes, two qualitative ones and time, and there is no standard chart for that. So I recombine. A trellis takes the year out, with one panel per year. In each panel I draw parallel sets of the other four, after binning height and grade. I can then compare how each axis changes over the years, and also the correlations. The alternative is a scatterplot of height and grade, with color for the eyes and shape for the hair. That is correct, but the channels interfere and it is very hard to compare from year to year.
+  ref: The 5-dimensional example
+- t: free
+  topic: Maps
+  q: For each US state you have the unemployment rate and the median income. Classify the data, then suggest a map and an alternative to it.
+  points:
+  - The data is two quantitative attributes and one spatial attribute
+  - The spatial attribute is the name of a region, so the areas are given and an isopleth map does not fit
+  - Suggests a choropleth map with a bivariate color scale
+  - Names an alternative, such as a choropleth map with bubbles on top or a glyph in each state
+  model: This is quantitative, quantitative and spatial, and the spatial attribute is a region and not a coordinate. With only one of the two values I would draw a choropleth map. With two values I use a choropleth map with a bivariate color scale, which is made for this case. An isopleth map would be wrong, because its regions arise from the values, and mine are given. As an alternative I could color the states by one value and put bubbles on top for the other, or put a small glyph in each state.
+  ref: 3D
+- t: free
+  topic: Categories over time
+  q: You have two datasets. One has the number of students who passed and failed each year, the other the network packets delivered and lost over time. What do you draw for each, and why not a Gantt chart?
+  points:
+  - Both are one qualitative and one temporal attribute
+  - The years are discrete, so a stacked bar chart
+  - The network traffic runs in continuous time, so a stacked area chart
+  - A Gantt chart needs a start and an end, and here there is only one timestamp
+  model: Both datasets have a qualitative attribute and time. The difference is the time. Years are discrete, so I draw one stacked bar per year with passed and failed. Network traffic is continuous, so I use a stacked area chart with delivered and lost. A Gantt chart doesn't work, because it draws a bar from a start to an end, and I only have a single timestamp for each item. Another option for both would be a trellis, with one panel per category and a simple time chart inside.
+  ref: 2D
+- t: oral
+  topic: The lexicon
+  q: I give you a dataset you have never seen. How do you decide which visualization to use?
+  points:
+  - Classify and count the attributes as quantitative, qualitative, temporal or spatial
+  - If there is a ready-made chart, check its precondition, such as one value per timestamp for a line chart
+  - If there is none, recombine, for example a trellis to take a qualitative attribute away
+  - Binning turns a quantitative attribute into ordered categories
+  - The data types tell you what is expressive, the task decides what is effective
+  follow:
+  - q: You have three quantitative attributes. What are your options?
+    a: A bubble chart if the data is sparse, parallel coordinates, or a ternary plot if the three values sum to 100%.
+  - q: Now one of the attributes is time. What can you do with it?
+    a: Put it into space with small multiples, or into the viewing time with an animation. With two quantitative attributes and one point per timestamp, a connected scatterplot also works.
+  - q: Which charts can you swap for each other?
+    a: Bar and pie chart, choropleth map and area cartogram, parallel sets and mosaic plot. What works for a scatterplot, such as binning, usually also works for a dot map.
+  - q: Give me a problem of expressiveness and one of effectiveness.
+    a: Unequal bins in a histogram make the mapping false, so that is expressiveness. A missing legend or colors that are not colorblind-safe leave it true but hard to read, so that is effectiveness.
+  - q: Four qualitative attributes. SPLOM, parallel coordinates or parallel sets?
+    a: Parallel sets. The other two are for quantitative data.
+  model: Given a dataset, I classify and count its attributes, which can be quantitative, qualitative, temporal or spatial. If there's a standard chart I check its precondition, for example one value per timestamp for a line chart. If there isn't one, I recombine. A trellis takes one qualitative attribute away, and binning turns a quantitative one into categories. That gives me what is expressive. Then the task decides which option is effective.
+  ref: The building blocks

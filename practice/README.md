@@ -1,0 +1,29 @@
+# Practice banks
+
+`banks/LNN.yaml` holds the questions of one lecture. `python3 practice/build.py` checks every bank, crops the images and writes the page data to `practice/site/`. `index.html` and `trainer.js` are the page. The artifact has four files: those two plus the generated `lectures.json` and `images.json` (`data/` and `img/` are only intermediate).
+
+## Format
+
+Every bank has `title`, `note` (file name in `appunti/`) and `questions`. Each question has `t` (type), `topic` (2-3 words), `q` and `ref`.
+
+| `t` | Fields | Answered by |
+| --- | --- | --- |
+| `mc` | `opts` (4, **the first one is right**, the page shuffles them), `why` | one click |
+| `multi` | `right`, `wrong` (lists), `why` | several ticks |
+| `term` | `a` (accepted spellings, best one first), `why` | typing the term, compared locally |
+| `free` | `points` (3-5, what a complete answer contains), `model` (spoken answer) | free text, graded by Claude against `points` |
+| `oral` | `points`, `model`, `follow` (list of `q` + `a`) | a spoken dialogue with follow-ups |
+
+- `ref`: start of a heading in the note, without `#`. For a heading that occurs twice write `Parent > Child`. The page shows that section after the answer, and Claude gets it for grading.
+- `img`: a file in `appunti/assets/`. Optional `crop: x y w h`, in percent. Look at the image first: it must not give the answer away (titles, captions, legends).
+- YAML: put the value in double quotes if it contains `: ` or ` #`, or starts with a quote or special character.
+
+## Writing rules
+
+- Per lecture: 8-9 `mc`/`multi`, 5 `term`, 5 `free`, 1 `oral` (last). 3-6 questions with an image.
+- Only facts that are in the note. Nothing the note marks as out of syllabus, uncertain or skipped in class. Skip logistics.
+- Ask for understanding (why, when, what goes wrong, what instead), not trivia such as years or authors.
+- Wrong options are plausible misconceptions, about as long as the right one and clearly wrong. No "all of the above".
+- `why` says why the right one is right and what is wrong about the tempting one. 1-3 sentences.
+- Plain, short English that a student could say at an oral exam. No em dashes, no "not X but Y" flourishes.
+- Critiques of charts are a separate section to come later: don't turn the "Vis critique" sections into questions.
