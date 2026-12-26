@@ -90,14 +90,15 @@ questions:
   why: Banking to 45 degrees is for line charts. With gaps above 100% the group falls apart, and around 40 bars the chart is already at its limit.
   ref: The bar/column chart
 - t: mc
+  id: mc8b
   topic: Tick marks
-  q: What does the Extended Wilkinson algorithm improve over the plain Wilkinson algorithm?
+  q: The ticks on an axis are at 36, 45, 54 and 63. What would you criticize?
   opts:
-  - It chooses nice numbers for the ticks, such as multiples of 5 or 10
-  - It leaves more empty space around the data
-  - It guarantees at most one tick on each axis
-  - It cuts the axis at zero for every chart type
-  why: Heckbert wastes space, R's pretty can leave a single tick, Wilkinson gives odd steps such as 36, 45, 54. Extended Wilkinson is the current gold standard.
+  - Steps of 9 are hard to reason with, so round numbers are better
+  - The axis does not start at zero, which is always a mistake
+  - The distances between the ticks are not equal
+  - Four ticks are too few to establish a scale
+  why: Readers estimate values between ticks, and that is easier with multiples of 5 or 10. The steps are equal here, and a zero baseline is only needed when length encodes the value.
   ref: Where to place the tick marks
 - t: term
   topic: Scatterplot
@@ -105,11 +106,16 @@ questions:
   a: [overplotting, over-plotting, overdraw]
   why: Remedies are transparency and jittering. Overcrowding is different, because there nothing is hidden but there are too many points to see a structure.
   ref: And if the plot is heavily overplotted?
-- t: term
+- t: mc
+  id: term2b
   topic: Line chart
-  q: What is the rule called that sets the aspect ratio of a line chart so that its segments have a slope of about 45°?
-  a: [banking to 45, banking to 45°, banking, banking to 45 degrees]
-  why: From Cleveland et al. (1988). People read the features of a line best around 45 degrees.
+  q: A line chart of 100 years is drawn in a narrow frame, and all you see are steep spikes. What would you change first?
+  opts:
+  - Make it wider, so that the slopes get closer to 45°
+  - Make it taller, so that the changes stand out more
+  - Start the y-axis at zero, so that the line is honest
+  - Replace the line with one bar for each year
+  why: People read the features of a line best at around 45°. A taller frame makes the slopes even steeper. The 45° are a rule of thumb, so 40° or 50° are fine too.
   ref: What is the right aspect ratio?
 - t: term
   topic: Scatterplot
@@ -118,17 +124,27 @@ questions:
   a: [connected scatterplot, connected scatter plot, connected scatter]
   why: Position shows two variables (miles driven and gas price), and the points are connected in the order of time.
   ref: The connected scatterplot
-- t: term
+- t: mc
+  id: term4b
   topic: Bar chart
-  q: A bar is replaced by a dot at the value and a thin stem to the axis. What is this chart called?
-  a: [lollipop chart, lollipop, lollipop plot]
-  why: It avoids the filled length, which would claim an accumulated amount. That suits values such as temperature.
+  q: You show the average temperature of ten cities. Why is a lollipop chart easier to justify than a bar chart?
+  opts:
+  - A filled bar suggests an amount that adds up, and temperature is not one
+  - The dot is read by its length, which is more accurate than position
+  - The thin stems make the axis and its labels unnecessary
+  - Bars must not be used when one of the axes is categorical
+  why: The filled length says "this quantity has accumulated here". The dot only marks a position, and the stem is more like a leader line to the label.
   ref: Shape of the bars
-- t: term
+- t: mc
+  id: term5b
   topic: Radial charts
-  q: What is the radial version of a bar chart called, in which the value is on the radius, as in Nightingale's famous diagram?
-  a: [coxcomb, coxcomb chart, windrose, windrose chart, polar area chart, rose chart, nightingale rose]
-  why: If the value is on the angle instead, it is a racetrack plot, like the rings on the Apple Watch.
+  q: Which data gives you the best argument for a radial chart?
+  opts:
+  - Wind strength for each compass direction
+  - Revenue of eight companies in one year
+  - Height and weight of 200 students
+  - House prices from 1990 to 2020
+  why: Compass directions are already arranged in a circle, so the layout matches the data. For the others, the circle has no meaning and only makes the values harder to compare.
   ref: Radial variants
 - t: free
   topic: Scatterplot

@@ -56,14 +56,15 @@ questions:
   why: The difference itself is computed and shown, so the reader needs no mental arithmetic. Juxtaposition puts the series side by side, superposition draws them on the same axes.
   ref: Why abstract the tasks
 - t: mc
+  id: mc6b
   topic: Design process
-  q: In which step of the Design Activity Framework is the high-fidelity prototype created?
+  q: You test your prototype. It shows single values well, but it turns out that the user has to compare days. Where do you go back to?
   opts:
-  - Make
-  - Ideate
-  - Deploy
-  - Understand
-  why: Ideate ends with sketches (low fidelity), make with a testable high-fidelity prototype, deploy with a usable system. Make does not mean building the real system.
+  - To "understand", because the requirement was wrong
+  - To "ideate", because another of the sketches will fix it
+  - To "make", because the prototype needs more work
+  - To "deploy", because the user first has to learn the tool
+  why: The problem is the task itself, so new sketches or better code would solve the wrong problem again. You go back to "ideate" only if the requirement was right but the idea was not.
   ref: Design Activity Framework (DAF)
 - t: mc
   topic: Nested model
@@ -76,17 +77,17 @@ questions:
   why: In the nested model each level has its own threat and its own validation. A benchmark only checks the algorithm. An ineffective encoding shows up in a lab study or by analysing the resulting image.
   ref: "Evaluation: Munzner's nested model"
 - t: multi
+  id: multi1b
   topic: Design principles
-  q: Which of these are design principles from the lecture?
+  q: The examiner points at a part of your project and asks "why is this here?". Which answers are good ones?
   right:
-  - Functional design
-  - Deliberate design
-  - Intuitive design
-  - Ethical design
+  - The bars are sorted by value, because users look for the largest country
+  - The color scale is centered on zero, because users have to tell gains from losses
   wrong:
-  - Reactive design
-  - Decorative design
-  why: Reactive design was the trap in the quiz. Deliberate design matters most for the exam, because every visual feature needs a reason.
+  - The library draws the grid lines like this by default
+  - The 3D effect makes the chart look more modern
+  - I feel that these colors look nicer together
+  why: Deliberate design means that every visual feature has a purpose. The two good answers name a task. A default, a fashion or a feeling is not a reason.
   ref: Guiding design principles
 - t: mc
   topic: Data structure
@@ -100,35 +101,55 @@ questions:
   - Graph
   why: One magnitude and one direction would be a vector, such as wind. As soon as one point needs more than one direction it is a tensor, as in diffusion imaging of the heart.
   ref: Data content — type and structure
-- t: term
+- t: mc
+  id: term1b
   topic: Interpolation
-  q: You estimate the temperature between weather stations with a weighted average in which near stations count more. What is this method called?
-  a: [inverse distance weighting, IDW, Shepard's method, shepard, shepard method, inverse-distance weighting]
-  why: It is called inverse because the weight falls with the distance. Calling it linear interpolation cost points in a mock exam.
-  ref: "Data context — interpolation: Inverse Distance Weighting"
+  q: You know the soil type (clay, sand or silt) at ten places. Why can't you fill the map between them with inverse distance weighting?
+  opts:
+  - A weighted average of categories has no meaning
+  - Ten places are too few for any kind of map
+  - The places do not lie on a regular grid
+  - The method only works for places at the same distance
+  why: The method computes a weighted average, so it needs quantitative data such as temperature. There is no value halfway between clay and sand.
+  ref: 'Data context — interpolation: Inverse Distance Weighting'
 - t: term
   topic: Tasks
   q: Tasks about single items are called elementary. What are tasks about whole sets, such as finding a trend, called?
   a: [synoptic, synoptic tasks, synoptic task]
   why: Every elementary task has a synoptic counterpart, for example lookup becomes pattern definition.
   ref: The task framework of Andrienko
-- t: term
+- t: mc
+  id: term3b
   topic: Tasks
-  q: Undo and redo, or add and remove, are pairs of opposite tasks. What is a task with a natural opposite called?
-  a: [bipolar, bipolar task, bipolar tasks]
-  why: If you support one of the pair, support the other as well. Tasks without an opposite, such as search, are unipolar.
+  q: In your tool, users can drag more attributes into the chart. What must you not forget?
+  opts:
+  - A way to take them out again
+  - A limit of seven attributes
+  - An animation for each new attribute
+  - A separate legend for each attribute
+  why: Adding and removing are opposite tasks. If you support one of the two, support the other one as well, just like undo and redo.
   ref: Unipolar vs. bipolar
-- t: term
+- t: mc
+  id: term4b
   topic: Design process
-  q: Which method takes you from brainstorming to one final design with a fixed number of sketched pages?
-  a: [five design sheets, five design sheet method, FDS, 5 design sheets, five design-sheets, five design sheet, five design sheets method]
-  why: Sheet 1 is the brainstorm, sheets 2 to 4 work out three alternatives, sheet 5 is the realization design.
+  q: In the five design sheets you first collect 15 to 20 rough ideas and then work out only three. What is the point of this?
+  opts:
+  - You see many options before you commit to one
+  - The user can pick a favorite from 20 finished drawings
+  - You practice drawing before the final design
+  - Each idea becomes one view of the final dashboard
+  why: The method is a funnel. If you start with one idea, you never find out what you missed. The first ideas can be rough, and even words are enough.
   ref: Five Design Sheet method (FDS)
-- t: term
+- t: mc
+  id: term5b
   topic: DIKW
-  q: Data, information, ___, wisdom. Which level is missing?
-  a: [knowledge]
-  why: Information says what is in the data (patterns), knowledge is a model that explains why, and wisdom is about what to do.
+  q: A scatterplot shows that ice cream sales and temperature rise together. What does it not tell you?
+  opts:
+  - Why the two are related
+  - Whether there are outliers
+  - Whether the relation is roughly linear
+  - Whether the relation is positive or negative
+  why: The chart shows what is in the data, such as trends, clusters and outliers. The reason behind it needs a model or an explanation, which is the step from information to knowledge.
   ref: What is data? The DIKW hierarchy
 - t: free
   topic: Abstraction

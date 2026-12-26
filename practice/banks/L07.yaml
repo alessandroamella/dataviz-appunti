@@ -107,13 +107,18 @@ questions:
   a: [luminance]
   why: Yellow and blue can have the same nominal brightness, and the blue still looks darker.
   ref: The third-hour quiz
-- t: term
+- t: mc
+  id: term3b
   topic: Van Wijk
   img: lecture07-vanwijk-model-005.png
   crop: 0 0 62 100
-  q: In this model, what does the S stand for?
-  a: [specification, the specification]
-  why: The specification defines how the data is turned into an image, for example as code or settings. Exploration changes it, which restarts the loop.
+  q: In this model, the user moves a slider to change the color scale. What changes first?
+  opts:
+  - The specification S, and then a new image is made
+  - The data D, and then the specification follows
+  - The image I, while the specification stays as it was
+  - The knowledge K, and then the perception follows
+  why: Exploration (E) changes the specification, which says how the data becomes an image. The data stays the same. The knowledge can only grow after the user has seen the new image.
   ref: Van Wijk's model
 - t: term
   topic: Three models

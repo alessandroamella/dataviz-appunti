@@ -104,12 +104,17 @@ questions:
   a: [inverse distance weighting, IDW, inverse distance weighted interpolation, inverse-distance weighting, inverse distance interpolation]
   why: The lecturer called this "the exam question". Plain "linear interpolation" is not the right answer.
   ref: Clarifications from the quiz
-- t: term
+- t: mc
+  id: term2b
   topic: Force-directed layout
-  q: A force-directed layout gets a velocity that is multiplied by 0.95 in every iteration, so the movements get smaller and smaller. What is this technique called?
-  a: [simulated annealing, annealing, simulated cooling]
-  why: At first the nodes make large jumps and find the right area, later they only settle locally. The layout is forced to converge.
-  ref: "Remedy 1: simulated annealing"
+  q: In a force-directed layout, the nodes keep jumping around and never settle. What helps?
+  opts:
+  - Smaller and smaller steps, so that nodes first find their area and then settle
+  - Larger and larger steps, so that nodes get to their final place sooner
+  - No repelling force, so that only the connected nodes move
+  - The same start positions again, until the layout settles by itself
+  why: Early large steps sort out the global arrangement, later small ones only the local one. The layout is forced to stop, but that does not mean it is the best one.
+  ref: 'Remedy 1: simulated annealing'
 - t: term
   topic: Implicit layouts
   img: lecture11-icicle-sunburst-039-040.png
@@ -118,18 +123,28 @@ questions:
   a: [icicle plot, icicle, icicle chart, icicle diagram, icicles]
   why: Each child touches its parent, so the relation is shown by adjacency. The radial version is the sunburst, which has more space on the outer levels.
   ref: "Adjacency: icicle plot and sunburst"
-- t: term
+- t: mc
+  id: term4b
   topic: Matrix ordering
-  q: In a similarity matrix, the values never increase when you move away from the main diagonal along a row or column. What is such a matrix called?
-  a: [Robinson matrix, robinson, robinsonian matrix, robinsonian, robinson form, near-robinson matrix]
-  why: Real data almost never allows a perfect one, so you look for a near-Robinson matrix by minimizing the violations.
+  q: After the rows and columns of a similarity matrix are reordered, dark blocks appear along the diagonal. What do they show?
+  opts:
+  - Groups of items that are similar to each other
+  - Items that are similar to all the others
+  - Values that were changed by the reordering
+  - Items that are placed there by mistake
+  why: The reordering changes no values, it only puts similar items next to each other. The groups were in the data before, but in a bad order they looked like noise.
   ref: The ordering decides everything
-- t: term
+- t: mc
+  id: term5b
   topic: Sugiyama
-  q: To reduce crossings, each node is placed at the average position of its neighbors in the layer above. What is this method called?
-  a: [barycenter method, barycentre method, barycenter, barycentre, barycenter heuristic, barycentric method, barycenter ordering]
-  why: You sort each layer by these averages and go down and up until the order is stable. It is a heuristic, so the optimum is not guaranteed.
-  ref: "2. Crossing reduction"
+  q: In a layered graph, each node is moved to the average position of its neighbors in the layer above. Why does the drawing get easier to read?
+  opts:
+  - The edges get shorter and usually cross less often
+  - The nodes with many edges become larger
+  - The number of layers gets smaller
+  - The edges all point in the same direction
+  why: A node in the middle of its neighbors has short, nearly parallel edges. It is a heuristic, so the result is good but not always the best possible one.
+  ref: 2. Crossing reduction
 - t: free
   topic: Force-directed layout
   q: Explain how a force-directed layout works. What is its main weakness, and how can you deal with it?

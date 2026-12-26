@@ -56,14 +56,15 @@ questions:
   why: Sizes are ordinal. There is an order, so a middle value exists, but you can't do arithmetic on them. The mean is for quantitative data, the mode for categorical data.
   ref: Forms of imputation
 - t: mc
+  id: mc6b
   topic: Amputation
-  q: An attribute is missing in 60% of the records. What does the rule of thumb say?
+  q: In a table of 50,000 patients, one attribute is missing for 90% of them. When can you still use this attribute?
   opts:
-  - Delete the column
-  - Delete the incomplete rows
-  - Impute the missing values
-  - Keep everything as it is
-  why: Under 5% you delete rows, between 5 and 40% you impute, above 40% you delete the column, because deleting the rows would destroy most of the dataset.
+  - When the values are missing at random
+  - When you fill the gaps with the mean of the other values
+  - When you draw the missing values as zero
+  - Never, because above 40% the column always has to go
+  why: The 40% limit is only a rule of thumb. If the gaps are random, the remaining 5,000 rows are a fair sample. If they are not random, for example only severe cases were measured, the result is biased.
   ref: Forms of amputation
 - t: mc
   topic: Sampling
@@ -87,51 +88,74 @@ questions:
   - Mean imputation, since enough values are left to average
   why: This is a missingness map. The sorted columns on the right are mostly empty, so you delete them. The green rows at the top are candidates for row-wise deletion.
   ref: "Vis support: missingness map"
-- t: multi
+- t: mc
+  id: multi1b
   topic: Benford
-  q: What is true about Benford's law?
-  right:
-  - It describes the distribution of the first digit
-  - A first digit of 1 is much more frequent than a 9
-  - It can hint at problems in data that should follow it
-  wrong:
-  - It says that all first digits are equally frequent
-  - It holds for every real dataset, so a deviation proves fraud
-  - It describes how often words occur in a text
-  why: About 30% of the first digits are a 1. It does not hold for vote counts per district, so a deviation there proves nothing. Word frequencies are Zipf's law.
-  ref: "Data space characteristics: is it plausible?"
-- t: term
+  q: Someone claims election fraud, because the votes per district do not follow Benford's law. What do you answer?
+  opts:
+  - The law does not hold for counts per district
+  - The law holds for every kind of count, so the claim is plausible
+  - Votes are too few for the law, so you need another election
+  - First digits are always random, so any pattern in them is suspicious
+  why: A deviation only means something if the data should follow the law in the first place. So before you use such a check, ask whether it applies to your data.
+  ref: 'Data space characteristics: is it plausible?'
+- t: mc
+  id: term1b
   topic: Missing values
-  q: Filling in a missing value with an estimate is called imputation. What do we call leaving out the missing data instead?
-  a: [amputation, data amputation, deletion]
-  why: It can be done by row, by column or pair-wise. It is the more truthful choice, but you lose data.
-  ref: Data wrangling
-- t: term
+  q: The sex of a few patients is missing in a medical dataset. What do you do?
+  opts:
+  - Leave it missing and do not invent it
+  - Fill in the most frequent value of the other patients
+  - Fill in the median of the other patients
+  - Guess it from the patient's first name
+  why: Every imputation is an invention. For categorical data the mode is possible in principle, but not for a variable that matters this much. A marketing company may guess, a medical study should not.
+  ref: Forms of imputation
+- t: mc
+  id: term2b
   topic: Line simplification
   img: lecture06-pip-douglas-peucker.png
   crop: 0 12 100 88
-  q: The line is simplified by always adding the point that is farthest from the current segment. Which algorithm is this?
-  a: [Douglas-Peucker, Douglas–Peucker, Ramer-Douglas-Peucker, Douglas Peucker, RDP, perceptually important points]
-  why: It is applied recursively to each new segment. It keeps the shape, which a random sample does not guarantee, and it also simplifies outlines on maps.
+  q: This method always adds the point that is farthest from the current line. Why is that better than picking the same number of points at random?
+  opts:
+  - Peaks and valleys survive, so the shape stays recognizable
+  - The chosen points are evenly spaced over time
+  - The mean of the series stays exactly the same
+  - No information about the series is lost
+  why: A random sample may skip the one peak that matters. This method looks for the points that define the shape. It still drops data, so it is a simplification.
   ref: Perceptually important points
-- t: term
+- t: mc
+  id: term3b
   topic: Imputation
-  q: You fill gaps in a time series with the most recent known value. What is this kind of imputation called?
-  a: [last observation carried forward, LOCF]
-  why: It gives a stepped line chart. It is imputation, but not interpolation, because the value stays the same until the next one arrives.
+  q: A thermostat sends a message only when its setting changes. How should you draw the setting over time?
+  opts:
+  - As a stepped line, because each value stays valid
+  - As a sloped line, because the setting changes gradually
+  - As separate dots, because nothing is known in between
+  - As one bar per message, because each message is a category
+  why: Between two messages the last value is still valid, so the step is the truth. A sloped line would show settings that never existed.
   ref: Forms of imputation
-- t: term
+- t: mc
+  id: term4b
   topic: De-duplication
-  q: There is no ID, so you combine similar names, date of birth and sex to find the same person twice. What is such a combination called?
-  a: [quasi-identifier, quasi identifier, quasiidentifier]
-  why: Similar names are found with fuzzy or phonetic matching, such as Metaphone.
+  q: Two records say "Smith, W. J., 1973.1.2, male" and "Bill Smith, Jan 2, 1973, male". There is no ID. What do you do?
+  opts:
+  - Merge them if name, birth date and sex fit
+  - Merge them right away, because the surname is the same
+  - Keep both, because the names are written differently
+  - Delete both, because one of them must be wrong
+  why: One attribute alone is not enough, because many people are called Smith. Several attributes together can identify a person almost like an ID. Dates and names need a common format first.
   ref: De-duplication
-- t: term
+- t: mc
+  id: term5b
   topic: Profiling
-  q: In a long text, a word's frequency is inversely proportional to its rank. Which law is this?
-  a: [Zipf's law, Zipf, Zipfs law, Zipf law]
-  why: On log-log axes it is a straight line. Like Benford's law, it can be used to check whether data is plausible.
-  ref: "Data space characteristics: is it plausible?"
+  q: A temperature sensor reports 20.12783, 23.5719, 27.0 and 21.33418. What makes you suspicious?
+  opts:
+  - 27.0 shows no noise, so a person may have typed it in
+  - 27.0 is the highest value, so it has to be an outlier
+  - The other values have too many decimals for a real sensor
+  - The values are not in ascending order
+  why: Noise does not cancel itself out, so a perfectly round value is odd, even though 27 degrees is plausible. You should ask whether the sensor was out of service.
+  ref: 'Data space characteristics: is it plausible?'
 - t: free
   topic: Missing values
   q: Some values in your dataset are missing. Which options do you have, and how do you decide?

@@ -102,17 +102,27 @@ questions:
   - Making the marks bigger the warmer they are
   why: If only the cold points matter, the warm ones are useless occlusion. Filtering by transparency is a technique from 2D that works in 3D too. Bigger warm marks or bars would hide even more.
   ref: "Exercise: the temperature in the rooms"
-- t: term
+- t: mc
+  id: term1b
   topic: Depth cues
-  q: Distant mountains look blurred, less saturated and bluish. What is this depth cue called?
-  a: [aerial perspective, atmospheric perspective, aerial, atmospheric, aerial/atmospheric perspective]
-  why: It comes from the scattering of light in the atmosphere and concerns color. Linear perspective concerns geometry, such as a road that narrows.
-  ref: "Pictorial: one image and one eye"
-- t: term
+  q: In a 3D bar chart, one bar partly covers another one. What does this tell you about depth?
+  opts:
+  - Which bar is in front, but not by how much
+  - Exactly how far the two bars are apart
+  - That the covered bar has the smaller value
+  - Nothing, because depth can only be seen with two eyes
+  why: Occlusion is only an ordinal cue. It also shows the price of 3D, because the covered part of the bar cannot be read.
+  ref: 'Pictorial: one image and one eye'
+- t: mc
+  id: term2b
   topic: Depth cues
-  q: From a train window, near things rush past while far things hardly move. What is this depth cue called?
-  a: [motion parallax, motion perspective, parallax]
-  why: It needs movement of the observer, the camera or the object. So a print cannot offer it, but a 3D viewer on a normal screen can.
+  q: You design a 3D scene for a printed poster. Which depth cue is not available to you?
+  opts:
+  - Motion parallax
+  - Occlusion
+  - Linear perspective
+  - Cast shadows
+  why: Motion parallax needs movement of the observer, the camera or the object, for example rotating the scene on a screen. The other three work in a single still image.
   ref: Binocular, oculomotor and motion
 - t: term
   topic: Depth cues
@@ -128,12 +138,17 @@ questions:
   a: [focus + context, focus+context, focus and context, focus plus context, "focus & context", focus context]
   why: The central panel is the focus and the side panels are the context. The compression is done by the perspective, not by a fisheye lens.
   ref: Why 3D has a bad reputation
-- t: term
+- t: mc
+  id: term5b
   topic: Situated vis
-  q: A car tire is made of a smart material that changes its color with the pressure. What do we call it when the object itself shows the data like this?
-  a: [embedded physicalization, physicalization, physicalisation, embedded physicalisation, data physicalization, embedded data physicalization, physical visualization]
-  why: In an embedded visualization there would be a small display on each tire. Here there is no display, because the object itself changes its appearance.
-  ref: "The spectrum: from non-situated"
+  q: A shop uses AR to warn staff about products that expire soon. When is this visualization embedded, and not just situated?
+  opts:
+  - When a mark appears on each product it is about
+  - When a chart of all the products hangs next to the shelf
+  - When the staff look at a dashboard while they are in the shop
+  - When the data on the display is updated in real time
+  why: Embedded means that the single marks sit at the objects they describe. A complete chart on site is situated. The device and the update rate do not matter.
+  ref: 'The spectrum: from non-situated'
 - t: free
   topic: Meanings of 3D
   q: "“3D visualization” can mean three different things. Explain them, give an example of each and say whether you would accept it."

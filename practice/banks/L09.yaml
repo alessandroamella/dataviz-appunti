@@ -115,11 +115,16 @@ questions:
   a: [extensive, extensive quantities, extensive quantity]
   why: Only extensive quantities can be stacked. Quantities such as temperature are intensive, and at most you can average them.
   ref: Extensive vs. intensive quantities
-- t: term
+- t: mc
+  id: term3b
   topic: Temporal tasks
-  q: In periodic data, the amplitude stays the same but the frequency varies. What is this kind of fluctuation called?
-  a: [jitter, jittering]
-  why: If the amplitude varies, it is called noise. Both are deviations from a periodicity.
+  q: A wind turbine often shows the same three events in the same order before it breaks down. What should your visualization make easy to find?
+  opts:
+  - Sequences of events
+  - The long-term trend
+  - The period of the rotation
+  - Single extreme values
+  why: The order of the events is the signal, so you need to see what follows what. Each event alone may look harmless, and a trend line would smooth it away.
   ref: Tasks on temporal data
 - t: term
   topic: Sequences
@@ -127,11 +132,16 @@ questions:
   a: [arc diagram, arc diagrams, arc chart, arc plot]
   why: The thickness of an arc is the length of the sequence, and its span is the distance in time. For periodicity you would use a spiral plot.
   ref: The task decides the visualization
-- t: term
+- t: mc
+  id: term5b
   topic: Interaction
-  q: You select a region of a time series and it appears enlarged in a new row below. You can select again in that row, and no level is lost. What is this technique called?
-  a: [stack zooming, stack zoom, stacked zooming, stack-zooming]
-  why: It is a hierarchical overview + detail, a tree of zooms. If you move a selection in the parent, all its children move too.
+  q: An analyst compares two short periods in a long time series and does not want to lose sight of the whole series. What do you suggest?
+  opts:
+  - Stack zooming, which opens both periods in a row below the overview
+  - Ordinary zooming, which fills the screen with one period
+  - An animation, which plays the series from start to end
+  - A shorter time axis, which cuts everything except the two periods
+  why: Stack zooming keeps every level visible, so nothing has to be remembered. Ordinary zooming and animation show one moment at a time, and cutting the axis removes the context.
   ref: Stack zooming
 - t: free
   topic: Aspects of time

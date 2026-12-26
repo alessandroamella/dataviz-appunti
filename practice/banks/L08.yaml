@@ -120,17 +120,27 @@ questions:
   a: [parallel sets, parallel set, parsets, parallel sets plot]
   why: Each axis is divided according to the number of items in each category, and ribbons connect the combinations between adjacent axes.
   ref: Parallel sets
-- t: term
+- t: mc
+  id: term4b
   topic: Glyphs
-  q: Which glyphs encode data in features such as the size of the eyes and the shape of the mouth, and were shown not to work?
-  a: [chernoff faces, chernoff face, chernoff, chernoff's faces]
-  why: The idea was that people are very good at reading faces. A study from 2000 showed that this does not carry over to reading data.
+  q: You want to show five attributes for each US state on one map. Which design is the easiest to defend?
+  opts:
+  - A star glyph on each state, with an inset for the small ones
+  - A cartoon face on each state, because people read faces well
+  - One color per state, mixed from five hues
+  - Five choropleth maps drawn on top of each other
+  why: A glyph shows several attributes in one place, and as small multiples the stars can be compared. Faces were shown not to work, and color scales already break down with three attributes.
   ref: Glyph
-- t: term
+- t: mc
+  id: term5b
   topic: Pixel-based
-  q: What do we call arrangements such as Hilbert or Morton, which keep neighbouring items close together and leave no gaps?
-  a: [space-filling curve, space-filling curves, space filling curve, space filling curves, spacefilling curve, spacefilling curves]
-  why: They order the pixels when the data has no natural structure. If the data has a temporal meaning, a calendar arrangement is an alternative.
+  q: Each pixel is one day of a stock price over ten years. You are looking for monthly and quarterly patterns. How do you arrange the pixels?
+  opts:
+  - As a calendar, so that months and quarters become visible
+  - Along a space-filling curve, so that close days stay close
+  - Sorted by value, so that equal colors form blocks
+  - In random order, so that no period gets too much weight
+  why: The order decides which patterns you can see. A calendar fits the task, but you lose the continuous reading from start to end. A space-filling curve is for data without such a natural structure.
   ref: Pixel-based techniques
 - t: free
   topic: Parallel coordinates

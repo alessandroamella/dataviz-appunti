@@ -97,23 +97,38 @@ questions:
   - Nothing, because finished layers can always be reused
   why: The axes are the lowest layer, and a zoom changes the coordinate system that everything else depends on. An interaction that leaves the coordinate system alone would keep the axes valid.
   ref: "Implementing PVA: software architecture"
-- t: term
+- t: mc
+  id: term1b
   topic: Foraging
-  q: In information foraging, what do we call the user's estimate of how promising a source looks before entering it?
-  a: [scent, information scent, the scent]
-  why: An animal judges in the same way how likely it is to find food somewhere. The patch is the place itself, for example a website or a database, and the diet is the set of sources you can consider.
+  q: Your search tool lists hundreds of datasets only by file name. What helps users most to decide which ones are worth opening?
+  opts:
+  - A small preview of what each dataset contains
+  - An animation when a dataset is opened
+  - A new random order at every visit
+  - A longer list, so that no dataset is missed
+  why: Users estimate how promising a source is before they enter it, and a file name gives them little to go on. A preview makes the estimate better and saves wasted visits.
   ref: Information foraging
-- t: term
+- t: mc
+  id: term2b
   topic: Sensemaking
-  q: In Klein's model of sensemaking, data is fitted to the user's mental model, and the mental model is fitted to the data. What is this mental model called?
-  a: [frame, the frame, frames]
-  why: When the data does not fit the frame, either the data or the frame is wrong. Confirming the expected means that the data fits, discovering the unexpected means that it does not.
+  q: You are sure that sales drop in winter, but the chart shows a peak in January. What should you do?
+  opts:
+  - Check the data, and also question your own assumption
+  - Trust the chart, because the data cannot be wrong
+  - Remove January, because it is clearly an outlier
+  - Pick a chart type in which the peak is less visible
+  why: When the data does not fit your mental model, either of the two can be wrong. Finding the unexpected is one of the main reasons to visualize data at all.
   ref: Sensemaking
-- t: term
+- t: mc
+  id: term3b
   topic: User roles
-  q: Which user role of progressive visual analytics looks for an intermediate result that is good enough, and then stops the process?
-  a: [searcher, the searcher]
-  why: It is like looking at the first results of a web search and then deciding or changing the query. For this role, the interesting results must arrive first.
+  q: A user wants to look at early results and stop as soon as they are good enough. What matters most for the order in which the data is processed?
+  opts:
+  - What the user is interested in comes first
+  - The oldest data comes first
+  - The data is processed in the order in which it is stored
+  - The rare cases come last
+  why: If the interesting results arrive at the end, stopping early gains nothing. It is like a web search, where people look at the first results and then decide or change the query.
   ref: R2
 - t: term
   topic: Types of PVA

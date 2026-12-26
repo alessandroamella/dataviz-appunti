@@ -2,14 +2,15 @@ title: Introduction
 note: 2026-08-24 - Lecture 1.md
 questions:
 - t: mc
+  id: mc1b
   topic: Definitions
-  q: Card says visualizations "should do for the mind what automobiles do for the feet". Which view of visualization is this?
+  q: A heatmap of polio cases by state and year makes its point without a caption. The same numbers in a spreadsheet do not. What does this show?
   opts:
-  - Visualization as a cognitive amplifier, with the emphasis on the product
-  - Visualization as a method of computing, with the emphasis on the process
-  - Visualization as a perceptual mapping, with the emphasis on the process
-  - Visualization as a communication channel, with the emphasis on the audience
-  why: Card (2008) wants visualization to amplify cognitive performance. Marty and Card describe the product. McCormick (a method of computing) and Owen (a mapping to perceptual representations) describe the process.
+  - A good chart moves work from memory to perception
+  - A heatmap contains more information than a table
+  - Charts are more precise than tables for reading single values
+  - Color is the strongest channel for quantitative data
+  why: The data is the same, but in the chart the eye finds the drop at once and working memory stays free. For looking up one exact number, the table is still better.
   ref: The 4 key definitions
 - t: mc
   topic: Pipeline
@@ -55,27 +56,28 @@ questions:
   why: A box plot summarizes five numbers, and very different distributions can share those five numbers. The violin adds a density estimate, the beeswarm shows each item, and narrow bins reveal the second peak.
   ref: Comparing chart types for distributions
 - t: mc
+  id: mc6b
   topic: Distributions
-  q: Which binning rule replaces the standard deviation with the interquartile range, so that outliers matter less?
+  q: With wide bins, a histogram of ages shows one peak. With narrower bins it shows two. What do you conclude?
   opts:
-  - Freedman–Diaconis
-  - Scott
-  - Sturges
-  - Rice
-  why: Freedman–Diaconis uses h = 2·IQR/∛n. Scott has the same form with 3.5σ. Sturges and Rice only use the number of items n.
+  - The bin width shapes the result, so try several before you describe the data
+  - The narrow bins are wrong, because the second peak can only be noise
+  - The wide bins are wrong, because a histogram needs as many bins as possible
+  - The data does not suit a histogram, because its shape should not depend on the bins
+  why: The number of bins is a design decision, and no single choice is "the right one". Narrow bins may show noise and wide bins may hide a real peak, so you compare.
   ref: Comparing chart types for distributions
 - t: multi
+  id: multi1b
   topic: Why visualize
-  q: What do the four datasets of Anscombe's quartet have (almost) in common?
+  q: A colleague only gives you the mean, the variance and the correlation of two variables. What might you still discover when you plot them?
   right:
-  - The mean of x and of y
-  - The variance of x and of y
-  - The correlation between x and y
-  - The regression line
+  - The relationship is a curve and not a line
+  - A single outlier creates the whole trend
+  - All points except one have the same x value
   wrong:
-  - The shape of the point cloud
-  - The number of outliers
-  why: Every listed statistic matches, but one set is noisy and linear, one is a curve, one is a perfect line with an outlier, and one is a vertical stack with a leverage point. That difference only shows when you plot them.
+  - The correlation is different from the one you were given
+  - The mean of x is higher than the one you were given
+  why: Anscombe's quartet has exactly these cases with the same statistics. The plot does not contradict the numbers, it shows what they leave out.
   ref: Anscombe's quartet
 - t: mc
   topic: 3D
@@ -87,17 +89,27 @@ questions:
   - Showing market shares as a tilted 3D pie
   why: The brain has its own geometry in the real world. The others are abstract data, where the third dimension only adds occlusion and perspective distortion.
   ref: 11. 2D vs. 3D
-- t: term
+- t: mc
+  id: term1b
   topic: Perception
-  q: A person sees lips saying "ga" while hearing "ba", and perceives "da". Which effect is this?
-  a: [McGurk effect, McGurk]
-  why: It shows that vision dominates the other senses. With eyes closed, the listener hears the right syllable again.
-  ref: Visual dominance
-- t: term
+  q: You want to show how five million incomes are distributed. Which chart is the worst fit?
+  opts:
+  - Beeswarm plot
+  - Histogram
+  - Box plot
+  - Violin plot
+  why: A beeswarm plot draws every single point without overlap, so it only works for small and medium datasets. The other three summarize the data first.
+  ref: Comparing chart types
+- t: mc
+  id: term2b
   topic: Modalities
-  q: What do we call the encoding of data in sound, such as the beeping heart monitor in an operating room?
-  a: [sonification, data sonification]
-  why: It is useful when the eyes are busy, as for the surgeon who has to look at the patient.
+  q: In an operating room, the heartbeat is also played as a beep. What is the best argument for this?
+  opts:
+  - It reaches surgeons while their eyes are on the patient
+  - Hearing is more precise than vision for reading values
+  - Sound can show more attributes at once than a chart
+  - A screen cannot show values that change over time
+  why: The visual channel is busy, so another sense takes over the alert. It is a choice based on the task, not a claim that sound is better than vision.
   ref: Non-visual and multimodal
 - t: term
   topic: Pipeline
@@ -105,11 +117,16 @@ questions:
   a: [mapping, visual mapping, visual encoding, encoding]
   why: Mapping assigns data attributes to marks and channels. Rendering then turns the geometry into an image.
   ref: 3. The visualization pipeline
-- t: term
+- t: mc
+  id: term4b
   topic: Why visualize
-  q: What is the name of the modern extension of Anscombe's quartet, with 13 datasets that include a dinosaur?
-  a: [Datasaurus Dozen, Datasaurus, the Datasaurus]
-  why: All 13 share means, standard deviations and correlation to two decimals. It is a reminder to look at the raw data before trusting a number.
+  q: Thirteen groups have the same mean, standard deviation and correlation. A colleague concludes that they all behave in the same way. What do you do first?
+  opts:
+  - Draw a small scatterplot of each group
+  - Compute the median of each group as well
+  - Draw the thirteen means as a bar chart with error bars
+  - Merge the groups, since they come from the same population
+  why: Very different shapes can share these statistics, as the Datasaurus examples show. More summary numbers can miss the difference again, a look at the raw points cannot.
   ref: The Datasaurus
 - t: free
   topic: Pipeline

@@ -121,11 +121,16 @@ questions:
   a: [preattentive, pre-attentive, preattentive features, pre-attentive features, preattentive attributes, pre-attentive attributes, preattentive cues]
   why: They are processed in almost constant time. The order observed in class was position, then color, then size.
   ref: Precedence among visual cues
-- t: term
+- t: mc
+  id: term5b
   topic: 2.5D
-  q: Flat 2D marks stand in a 3D landscape and always turn to face the viewer. What is this called?
-  a: [billboarding, billboards, billboard]
-  why: It is one of the two forms of 2.5D. The other one puts 3D marks on a flat 2D base.
+  q: Your manager insists on 3D for the car trips you recorded with GPS. Which design is the easiest to defend?
+  opts:
+  - A flat map with time as the height, and a map plane that can be moved up
+  - A 3D bar chart with one bar for each trip, seen from the side
+  - A 3D pie chart with the time spent on each road
+  - A realistic 3D city with a model of the car driving through it
+  why: In a space-time cube the third dimension carries data, and the movable map keeps the reference. In the other designs the depth encodes nothing and only adds occlusion and distortion.
   ref: Use 2.5D
 - t: free
   topic: Data types

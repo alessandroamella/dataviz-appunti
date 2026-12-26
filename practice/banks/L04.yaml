@@ -110,11 +110,16 @@ questions:
   a: [table lens, tablelens, the table lens]
   why: It is focus and context with distortion in one direction. The squashed rows use two-tone pseudo coloring, so you can still see where a move of the focus is worthwhile.
   ref: Table lens
-- t: term
+- t: mc
+  id: term4b
   topic: Zoom and pan
-  q: What is the diagram called that shows zooming and panning as movements of a window, with zoom level on the vertical axis?
-  a: [space-scale diagram, space scale diagram, space-scale diagrams]
-  why: Zooming moves the window along the vertical axis, panning moves it sideways. Smooth navigation is a curve in this diagram.
+  q: A user is zoomed in on a map and pans to a city far away. What stays the same on the way, and what is missing?
+  opts:
+  - The scale stays the same, but the overview is missing
+  - The overview stays the same, but the detail is missing
+  - The visible region stays the same, but the scale is missing
+  - Scale and overview stay the same, and nothing is missing
+  why: Panning moves the window at a constant zoom level. The user sees only details passing by, which is why it helps to zoom out first and in again at the target.
   ref: A theory of zoom & pan
 - t: term
   topic: Overview and detail

@@ -88,7 +88,7 @@ def build(path):
             t = q.get("t")
             if t not in NEED:
                 raise ValueError(f"unknown type {t!r}")
-            extra = set(q) - COMMON - NEED[t] - {"img", "crop"}
+            extra = set(q) - COMMON - NEED[t] - {"img", "crop", "id"}
             miss = (COMMON | NEED[t]) - set(q)
             if extra or miss:
                 raise ValueError(f"missing {sorted(miss)}, unexpected {sorted(extra)}")
@@ -123,9 +123,12 @@ def build(path):
     lid = path.stem
     counts = {}
     for q in qs:
-        # ids follow the type and its position, so a question keeps its history if text is corrected
-        counts[q["t"]] = counts.get(q["t"], 0) + 1
-        q["id"] = f"{lid}-{q['t']}{counts[q['t']]}"
+        # ids follow the type and its position, so a question keeps its history if text is corrected.
+        # A question that replaces another one has its own id (term4b): it starts without history
+        # and still counts as the old one (term), so the ids after it do not move.
+        kind = re.match("[a-z]+", q.get("id", q["t"]))[0]
+        counts[kind] = counts.get(kind, 0) + 1
+        q["id"] = f"{lid}-{q.get('id') or kind + str(counts[kind])}"
     return {"id": lid, "n": int(lid[1:]), "title": d["title"], "questions": qs, "sections": secs}, []
 
 

@@ -119,11 +119,16 @@ questions:
   a: [binning, bin, bins, discretization, discretisation, discretizing]
   why: It is the way out when you have one quantitative attribute too many. After that, trellises and parallel sets are available again.
   ref: The building blocks
-- t: term
+- t: mc
+  id: term4b
   topic: Maps
-  q: A map shows how long it takes to reach each place from one starting point. What is it called?
-  a: [isochrone map, isochrone, travel time map, travel-time map, isochrone maps, isochronic map]
-  why: Temporal by spatial is normally a space-time cube. The isochrone map only fits if the time is a travel time from a starting point.
+  q: You recorded where a delivery van was at each minute of the day. Why is a map of travel times (an isochrone map) the wrong chart?
+  opts:
+  - The data says when the van was somewhere, not how long it takes to get there
+  - The data has no quantitative attribute, and every map needs one
+  - A map can never show time, so you need a line chart
+  - The map only works for whole countries, not for single streets
+  why: Such a map needs the travel time from one starting point to every place. For time and position together, a space-time cube fits, or simply the route on a map.
   ref: 2D
 - t: term
   topic: Graphs

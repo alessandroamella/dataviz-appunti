@@ -98,24 +98,39 @@ questions:
   - It replaces the whole map with a more detailed one as soon as the user zooms in
   why: A usual lens changes what is inside it. Here the area outside, which matters least at that moment, holds the charts, and the map stays visible as a frame of reference.
   ref: Interactive excentric display
-- t: term
+- t: mc
+  id: term1b
   topic: Projections
-  q: You put identical small circles on the globe and look at their shapes after the projection. What is this tool called?
-  a: ["Tissot's indicatrix", tissot indicatrix, tissots indicatrix, tissot, indicatrix, "tissot's indicatrices", tissot circles]
-  why: Circles that stay circles mean that angles are preserved. Ellipses of equal area mean that areas are preserved.
-  ref: "How distortion shows up: Tissot's indicatrix"
-- t: term
+  q: You put identical circles on the globe. In your projection they stay circles, but some become much larger. For which task is this map a bad choice?
+  opts:
+  - Comparing how large two countries are
+  - Reading a compass direction at one place
+  - Recognizing the local shape of a coast
+  - Finding the neighbors of a country
+  why: Circles that stay circles mean that angles are preserved. The different sizes mean that areas are not, as in Mercator, where regions near the poles look far too large.
+  ref: 'How distortion shows up: Tissot''s indicatrix'
+- t: mc
+  id: term2b
   topic: Cartograms
   img: lecture10-mosaic-cartogram-037.png
-  q: Each tile stands for one vote in the Electoral College. What is this type of map called?
-  a: [mosaic cartogram, gridded cartogram, mosaic, gridded mosaic cartogram, mosaic map, tile cartogram]
-  why: Each region gets as many tiles as it has units, so you can count the value. A unit cartogram would give every state a single tile.
+  q: Each tile is one vote in the Electoral College. Why does this map suit the election result better than a map with the real borders?
+  opts:
+  - The area of a color shows the votes that decide the election
+  - The states are easier to recognize by their shape
+  - It shows where in each state the voters live
+  - All states have the same size, so none of them dominates
+  why: On a normal map, large states with few votes dominate the picture. Here you can even count the votes. The price is that the shapes of the states get distorted.
   ref: Gridded / mosaic cartogram
-- t: term
+- t: mc
+  id: term3b
   topic: Cartograms
-  q: Every region is replaced by a circle whose area is proportional to the value. What is this cartogram called?
-  a: [Dorling cartogram, dorling, dorling map]
-  why: The version with squares is the Demers cartogram. Simple shapes are easier to compare than deformed outlines, but you need labels.
+  q: You replace each country on a map with a circle whose area shows its population. What do you gain, and what do you lose?
+  opts:
+  - Sizes are easier to compare, but you need labels to recognize countries
+  - Positions become exact, but the sizes can no longer be compared
+  - Countries stay recognizable by their shape, but small ones disappear
+  - Borders stay exact, but the circles no longer show the population
+  why: Simple shapes are easier to compare than deformed outlines, and small countries stay readable. But without its outline, a country can only be recognized by its label and rough position.
   ref: Dorling and Demers
 - t: term
   topic: Travel time
@@ -123,11 +138,16 @@ questions:
   a: [isochrone map, isochrone, isochrones, travel time map, travel-time map, isochronic map]
   why: It is an isopleth map whose attribute is time. Red islands far from the center are probably places near a station.
   ref: Travel time map
-- t: term
+- t: mc
+  id: term5b
   topic: Simplification
-  q: The borders of a country are reduced to a small number of circle arcs. What is this called?
-  a: [map schematization, schematization, schematisation, map schematisation, arc schematization, schematized map]
-  why: Only the outline gets simpler. It is not a cartogram, because the areas are not adapted to any data.
+  q: A choropleth map of provinces draws the borders with only a few simple arcs. Is this a problem?
+  opts:
+  - No, because readers need the color of a province, not its exact border
+  - No, because the areas now show the data, as in a cartogram
+  - Yes, because the simple borders change the values of the provinces
+  - Yes, because a map must always show the borders exactly
+  why: The task is to read one value per province, so the border only has to be recognizable. The areas are not adapted to any data. With too few arcs, the country can no longer be recognized.
   ref: Map schematization
 - t: free
   topic: Expressiveness
