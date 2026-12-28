@@ -12,12 +12,10 @@ Format, logistics and required level of detail: [[2026-11-30 - Lecture 14#⭐ Th
 
 ## The scheme that applies to every answer
 
-```
-1. What it is, and why it exists          (one sentence)
-2. The 2–4 families / options             (the map of the topic)
-3. When to use which                      (data → expressiveness, task → effectiveness)
-4. "Which one should I go into?"          (then: how it works → limit → remedy)
-```
+1. **What it is, and why it exists** — one sentence.
+2. **The 2–4 families / options** — the map of the topic.
+3. **When to use which** — data → expressiveness, task → effectiveness.
+4. **“Which one should I go into?”** — then: how it works → limit → remedy.
 
 - «For which **kind of data**?» asks for the **expressiveness**; «for which **task**?» asks for the **effectiveness**. Swapping them is the mistake that cost the most marks in the mock exams.
 - Every *what* is followed by a *how* or a *why*.

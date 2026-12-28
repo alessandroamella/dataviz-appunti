@@ -46,7 +46,7 @@ Useful for placing a new deck in context: a lecture is one numbered section of t
 - Heavy use of **bold** for key terms, `-` bullet lists, and Markdown tables for side-by-side comparisons (e.g. the operations × data-types matrix with ✅ cells).
 - Blockquotes (`>`) for verbatim definitions/quotes from slides or the lecturer, with the citation (`*(Card, 2008)*`, `[Stevens 1946]`, `Munzner 2014`).
 - Math in LaTeX: inline `$...$`, display `$$...$$` — Obsidian renders both natively. Also used for pipelines/flows (`$\text{Raw Data} \xrightarrow{\text{Data Analysis}} \dots$`).
-- Fenced code blocks are fine for little ASCII taxonomies/trees when a table would be overkill.
+- **No ASCII diagrams** (trees, boxes, arrows drawn with characters): use the original figure from the deck/reading, a Markdown table, a list or a LaTeX flow. Fenced code blocks are only for code and pseudocode. Mermaid is not rendered by `print/build.py`.
 - Images: **one convention only** — bare Obsidian wikilink, `![[lecture02-p046.png]]`. No Markdown links, no path prefix, no alt text.
 - **Links between notes**: `[[2026-08-31 - Lecture 2]]` whenever a concept is properly defined in another note. Don't redefine it — link it. This is a vault, not a stack of PDFs, and at revision time the connections are half the value.
 - Don't invent structure/sections beyond what's needed to capture the material — no filler, no restating the obvious.
@@ -166,7 +166,7 @@ Not when you've covered every slide. When:
 
 - Explain concepts clearly, correctly, and at the right level — the user is using this as a learning tool, not a transcription service.
 - The existing notes expand well beyond the slides: they unpack terse bullets into worked micro-examples (what "interpolate" actually means for ordinal data, why an OS version number isn't a quantity), add tables the slides don't have, and add "why?" digressions. **That style is wanted** — when something is subtle, expand on it rather than copying the slide verbatim.
-- **Show, don't just tell.** This is a course about visual explanation, so use visuals — slide crops, Markdown tables, ASCII diagrams, purpose-built figures — under the test in *Images and figures* above.
+- **Show, don't just tell.** This is a course about visual explanation, so use visuals — slide crops, Markdown tables, purpose-built figures — under the test in *Images and figures* above.
 - Flag when something in the slides/transcripts seems inconsistent, or when you're inferring beyond what's stated.
 - If you didn't understand something from the sources, **say so** rather than filling the gap with something plausible. A note with an honest question mark is worth more than a paragraph that turns out to be wrong in the exam hall.
 - Treat file edits like any other content edit — still confirm before anything destructive. No commit/push automation assumed; commit only when asked.
