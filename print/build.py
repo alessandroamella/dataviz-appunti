@@ -32,8 +32,8 @@ CSS = ROOT / "print" / "print.css"
 CHROME = os.environ.get("CHROME", "chromium-browser")
 MAGICK = shutil.which("magick") or "convert"  # ImageMagick 6 (Ubuntu) has no `magick`
 
-EMBED = re.compile(r"!\[\[([^\]|\\]+)(?:\\?\|[^\]]*)?\]\]")
-WIKILINK = re.compile(r"\[\[([^\]|#\\]*)(#[^\]|\\]*)?(?:\\?\|([^\]]*))?\]\]")
+EMBED = re.compile(r"!\[\[(?![^\]]*\.mp4)([^\]|\\]+)(?:\\?\|[^\]]*)?\]\]")
+WIKILINK = re.compile(r"!?\[\[([^\]|#\\]*)(#[^\]|\\]*)?(?:\\?\|([^\]]*))?\]\]")
 COMMENT = re.compile(r"\s*%%.*?%%")
 CALLOUT = re.compile(r"^> \[!(\w+)\][+-]? ?(.*)$")
 HEADING = re.compile(r"^(#{1,6})\s+(.*?)\s*$")
