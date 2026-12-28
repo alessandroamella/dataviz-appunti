@@ -1,4 +1,6 @@
 .obsidian/workspace.json
+.obsidian/appearance.json
+.obsidian/graph.json
 .obsidian/plugins/*/data.json
 .obsidian/plugins/mcp-tools-istefox/embeddings/
 .DS_Store
