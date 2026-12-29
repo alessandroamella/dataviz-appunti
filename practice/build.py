@@ -3,7 +3,9 @@
 Usage: python3 practice/build.py [L08 L09 ...]   (no argument = all banks)
 """
 import base64
+import hashlib
 import json, re, sys
+import urllib.request
 from pathlib import Path
 import yaml
 from PIL import Image
@@ -61,8 +63,8 @@ def clean(t):
     return re.sub(r"\n{3,}", "\n\n", t).strip()
 
 
-def image(q):
-    src = NOTES / "assets" / q["img"]
+def image(q, box=(1400, 1100), quality=86):
+    src = NOTES / "assets" / q["img"] if "." in q["img"] else HERE / "figures" / f"{q['img']}.png"
     if not src.exists():
         raise ValueError(f"no such image: {q['img']}")
     im = Image.open(src).convert("RGBA")
@@ -77,9 +79,9 @@ def image(q):
         W, H = im.size
         im = im.crop((int(x * W), int(y * H), int(min(1, x + w) * W), int(min(1, y + h) * H)))
         name += "-c" + re.sub(r"\D+", "_", str(q["crop"]))
-    im.thumbnail((1400, 1100))
+    im.thumbnail(box)
     (SITE / "img").mkdir(parents=True, exist_ok=True)
-    im.save(SITE / "img" / f"{name}.webp", quality=86)
+    im.save(SITE / "img" / f"{name}.webp", quality=quality)
     return f"{name}.webp", im.size
 
 
@@ -160,6 +162,43 @@ def main():
     sys.exit(bad)
 
 
+def answers(lectures):
+    """banks/answers.yaml: a figure that is shown after the answer, by question id."""
+    show, errs = yaml.safe_load((HERE / "banks" / "answers.yaml").read_text()), []
+    qs = {q["id"]: q for b in lectures for q in b["questions"]}
+    for k, a in show.items():
+        try:
+            if k not in qs or {"img", "cap"} - set(a) or set(a) - {"img", "cap", "crop"}:
+                raise ValueError("no such question, or wrong keys")
+            f, size = image(a) if (SITE / "img" / Path(a["img"]).with_suffix(".webp")).name in {q.get("img") for q in qs.values()} else image(a, (1100, 900), 80)
+            if f == qs[k].get("img"):
+                raise ValueError("the question already shows this image")
+            qs[k]["show"] = {"img": f, "size": size, "cap": a["cap"]}
+        except ValueError as e:
+            errs.append(f"answer {k}: {e}")
+    return errs
+
+
+# What the chart code of Claude may use (site/draw.js). Fixed versions, checked against their hash.
+LIBS = {"d3@7.9.0/dist/d3.min.js": "f2094bbf6141b359722c4fe454eb6c4b0f0e42cc10cc7af921fc158fceb86539",
+        "vega@5.33.0/build/vega.min.js": "a71f14828abacac82fbe8adb07ce65cbb82561d8eef188053c4a1c09e0164dcb",
+        "vega-lite@5.23.0/build/vega-lite.min.js": "58c27358e26f2d319cf62f45bc17a4c8362f08645001df2ec8d341eee4097c7f",
+        "vega-interpreter@1.2.0/build/vega-interpreter.min.js": "13002339c7e6231ef919584cbdf7391b246ea5073f686ffd707c62628b7f87df"}
+
+
+def libs():
+    out = SITE / "draw-libs.js"
+    if out.exists():
+        return
+    parts = []
+    for path, sha in LIBS.items():
+        b = urllib.request.urlopen(f"https://cdn.jsdelivr.net/npm/{path}").read()
+        if hashlib.sha256(b).hexdigest() != sha:
+            sys.exit(f"wrong hash: {path}")
+        parts.append(f"/* {path} */\n" + re.sub(r"//# sourceMappingURL=.*", "", b.decode()))
+    out.write_text("\n;\n".join(parts) + "\n")
+
+
 PARTS = ["facts", "killer", "flaws", "fixes", "good"]
 
 
@@ -193,17 +232,21 @@ def critiques():
 def pack():
     """The page loads the questions first (lectures, critiques), then the images as data URIs."""
     lectures = [json.loads(p.read_text()) for p in sorted((SITE / "data").glob("L*.json"))]
+    wrong = answers(lectures)
     used = sorted({q["img"] for b in lectures for q in b["questions"] if "img" in q})
     uri = lambda f: "data:image/webp;base64," + base64.b64encode((SITE / "img" / f).read_bytes()).decode()
     (SITE / "lectures.json").write_text(json.dumps(lectures, ensure_ascii=False, indent=1))
     (SITE / "images.json").write_text(json.dumps({f: uri(f) for f in used}, indent=1))
+    shown = {q["show"]["img"] for b in lectures for q in b["questions"] if "show" in q}
+    (SITE / "answer-images.json").write_text(json.dumps({f: uri(f) for f in sorted(shown - set(used))}, indent=1))
+    libs()
     crits, errs = critiques()
     table, size = image({"img": "lecture02-p027.png"})
     (SITE / "critiques.json").write_text(json.dumps({"charts": crits, "table": {"img": table, "size": size}}, ensure_ascii=False, indent=1))
     used = {table, *(q["img"] for q in crits), *(q["fix"]["img"] for q in crits if "fix" in q)}
     (SITE / "critique-images.json").write_text(json.dumps({f: uri(f) for f in sorted(used)}, indent=1))
-    print(f"critiques: {len(crits)} charts", *errs, sep="\n")
-    return errs
+    print(f"answer figures: {sum('show' in q for b in lectures for q in b['questions'])}, critiques: {len(crits)} charts", *wrong, *errs, sep="\n")
+    return wrong + errs
 
 
 if __name__ == "__main__":

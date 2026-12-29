@@ -4,3 +4,6 @@ site/lectures.json
 site/images.json
 site/critiques.json
 site/critique-images.json
+site/answer-images.json
+site/draw-libs.js
+figures/

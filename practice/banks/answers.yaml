@@ -1,0 +1,164 @@
+# Figures shown after the answer. Key: id of the question (see site/data/LNN.json).
+# img: a name from figures.py, or a file in appunti/assets/ (then with its extension). Optional crop: x y w h, in percent.
+# cap: what to look at, one to three short sentences. It may name the wrong options.
+L01-mc1b: {img: lecture01-polio-044.png, cap: "The heatmap. You see the drop after the vaccine at once, without reading a number."}
+L01-mc4: {img: lecture01-berinato-design-space-074.png, cap: "The four quadrants. The hype cycle is at the top left: conceptual and declarative."}
+L01-mc5: {img: two_peaks, cap: "The same 200 people four times. Only the box plot hides that there are two groups."}
+L01-mc6b: {img: lecture01-histogram-binwidth-084.png, cap: "The same data with wider and narrower bins. The wide ones show one peak, the narrow ones show more, and some of it may be noise."}
+L01-multi1b: {img: lecture01-anscombe-040.png, cap: "Four datasets with the same mean, variance and correlation: a noisy line, a curve, a line with an outlier, and points that share one x value except for a single one."}
+L01-mc7: {img: lecture02-p049.png, cap: "A body part is 3D by nature, so the third dimension shows something real. For nerve fibres it is the same argument."}
+L01-term4b: {img: lecture01-datasaurus-041.png, cap: "All these groups have the same mean, standard deviation and correlation. Only the plots show how different they are."}
+L01-free1: {img: lecture01-pipeline-048.png, cap: "The pipeline. The user can go back to every stage."}
+L01-free2: {img: lecture01-datasaurus-041.png, cap: "Same statistics, very different data."}
+L01-free4: {img: two_peaks, cap: "Four ways to show the same ages. The box plot is compact but hides the two groups. The beeswarm shows each person, which is fine for one room."}
+L01-free5: {img: lecture01-berinato-design-space-074.png, cap: "The two axes and the four quadrants."}
+L01-term1b: {img: beeswarm, cap: "60,000 incomes already give a solid blob, and you have five million. The histogram counts first, so it works for any number."}
+L02-mc1: {img: lecture02-p008.png, cap: "Each data type allows everything to its right plus one more operation. Ordinal data stops at sorting."}
+L02-mc2: {img: lecture02-p008.png, cap: "Only continuous data allows interpolation, so 1.3 has no meaning for a discrete grade."}
+L02-mc4: {img: lightness_position, cap: "The same five values. Both show an order, but only the position lets you read how big a difference is."}
+L02-mc5: {img: rainbow, cap: "Below each scale is its gray copy. In the rainbow the lightness goes up and down, so you see borders that are not in the data."}
+L02-multi1: {img: rainbow, cap: "The rainbow fails, since its lightness goes up and then down. The other two only go in one direction and still work in gray."}
+L02-mc6: {img: films, cap: "Find the films with 4 to 5 stars in each version. With the centered scale they pop out. In the sequential ones they look like their neighbors, and with one hue per film there is no order at all."}
+L02-mc7: {img: lecture02-p040.png, cap: "All the principles. With connection, there would be lines between the items."}
+L02-mc8: {img: equalize, cap: "The same values twice. On the left one outlier (96) pushes all the others into dark purple. On the right each percentile gets its share, but look at the uneven steps of the legend."}
+L02-term1: {img: lecture02-p007.png, cap: "The channels. The mark stays the same, only one of its properties changes."}
+L02-term2: {img: line_bars, cap: "The line claims values between two products, which are not in the data. It is not expressive. The bars show only what is there."}
+L02-term4: {img: lecture02-p022.png, cap: "In each field you find the odd one at once, by its position, color or size."}
+L02-term5b: {img: lecture10-space-time-cube-045.png, cap: "A space-time cube. The map is the floor and time goes up, so the third dimension carries data."}
+L02-free1: {img: lecture02-p008.png, cap: "Data types and the operations they allow."}
+L02-free2: {img: lecture02-p080.png, cap: "Equal steps on both scales. The single hue only gets lighter, so it is honest but hard to read. With several hues you can name and find each value, but the steps no longer look equal."}
+L02-free3: {img: lecture02-pie-vs-bar-comparison-030.png, cap: "Three datasets. The pies look almost the same, but the bars show that A grows, B is flat and C declines. So defend the pie with another task: parts of a whole."}
+L02-free4: {img: lecture02-p078.png, cap: "Scales that you could use instead. Their lightness only goes in one direction."}
+L02-free5: {img: lecture02-p052.png, cap: "Direct labels at the end of the lines. All four are red, and you still know which one is which, without a legend."}
+L03-mc1: {img: line_bars, cap: "On the left, the line invents a trend and values in between. On the right, the same values as sorted bars."}
+L03-mc2: {img: truncated, cap: "Top: the cut axis turns 92 and 98 into a factor of four, because we read the length. Bottom: the line only uses position, so the cut makes the change visible and nothing becomes false."}
+L03-mc3: {img: lecture03-p026.png, cap: "Left to right: the plain scatterplot, hexagonal bins with a muddy mix of two colors, and the splatterplot with dense areas and single outliers."}
+L03-mc4: {img: stacked_temp, cap: "On the left, July reaches about 47 °C, a temperature that nobody measured. On the right, minimum and maximum are on the same axis."}
+L03-mc6: {img: lecture03-histogram-unequal-bins-070.png, cap: "The same data. With two bins of six years each (right), the decline turns into growth."}
+L03-mc7: {img: lecture03-p065.png, cap: "Unsorted by value on the left, sorted on the right. In the sorted one, countries of similar size are next to each other."}
+L03-multi1: {img: bar_rules, cap: "Without gaps or with huge gaps the bars don't read as one group. On the right they are long and thin, with a gap of about 60%, and start at zero."}
+L03-mc8b: {img: lecture03-tickmarks-011.png, cap: "The same data with four ways to place ticks. The axis with 36, 45, 54 and 63 is (c). The others use round numbers."}
+L03-term1: {img: overplot, cap: "Top: overplotting, where points hide each other exactly. Jitter and transparency help. Bottom: overcrowding, which needs binning or another summary."}
+L03-term2b: {img: banking, cap: "The same 100 years. Only in the wide frame are the slopes close to 45°."}
+L03-term4b: {img: lollipop, cap: "The filled bar looks like an amount of temperature. The dot only marks a position on the scale."}
+L03-term5b: {img: windrose, cap: "The same eight numbers. For wind, the direction on the chart is the real direction. For companies, the circle would mean nothing, and bars are easier to compare."}
+L03-free1: {img: overplot, cap: "Top: overplotting and its remedies. Bottom: overcrowding and binning."}
+L03-free2: {img: line_bars, cap: "One of the cases where a line makes no sense: categories. Bars are the alternative."}
+L03-free4: {img: lecture03-p068.png, cap: "Left: one bar per name, so it is a bar chart. Right: one bar per weight range, so it is a histogram."}
+L04-mc1: {img: lecture04-overview-detail-vs-focus-context-034.png, cap: "Left: overview and detail, with a separate small map. Right: focus and context, with the enlarged part inside the map."}
+L04-mc2: {img: lecture04-overview-detail-vs-focus-context-034.png, cap: "The left map separates the two in space, so you see both. With ordinary zooming you would only have one of them at a time."}
+L04-mc4: {img: lecture04-lens-pipeline-039.png, cap: "The lens is a small pipeline of its own. It takes data from any stage of the base pipeline and writes back to any stage."}
+L04-mc5: {img: lecture04-smooth-navigation-019.png, cap: "Zoom out until both places are in view, then zoom in on the target. The boxes on the right are the viewports on the way."}
+L04-mc6: {img: lecture04-highlight-dim-filter-047.png, cap: "The three levels. In the last one the unselected nodes are gone."}
+L04-mc7: {img: consistency, cap: "Top: blue means survived in one view and died in the other. Bottom: the same color has the same meaning everywhere."}
+L04-multi1: {img: lecture04-lens-examples-038.png, cap: "Some lenses. Each one changes the inside in a different way, and most of them don't simply magnify."}
+L04-term2: {img: brushing, cap: "The selection in the first view is the brush. The same items light up in the other views, which is the link."}
+L04-term4b: {img: lecture04-smooth-navigation-019.png, cap: "The remedy: zoom out before you move, so that the overview comes back on the way."}
+L04-term5: {img: lecture04-overview-detail-vs-focus-context-034.png, crop: 0 0 49 100, cap: "The small map in the corner, with a rectangle for the visible part."}
+L04-free1: {img: lecture04-overview-detail-vs-focus-context-034.png, cap: "Overview and detail on the left, focus and context on the right."}
+L04-free3: {img: brushing, cap: "Three views of the same items, linked by brushing. The accent color means selected in all of them."}
+L05-mc2: {img: lecture05-data-extent-009.png, cap: "One measured value can be valid only at its point, in its surroundings or everywhere. The data alone doesn't tell you which."}
+L05-mc4: {img: lookup, cap: "In a lookup you start from the date, in an inverse lookup from the value. A synoptic task asks about the whole curve."}
+L05-mc5: {img: lecture05-comparison-gleicher-030.png, cap: "The three ways side by side. Only in (c) the difference is computed for you."}
+L05-term1b: {img: soil, cap: "Between clay and sand there is no average, so the map can only take the nearest place. Between 12° and 15° there is one."}
+L05-term2: {img: lookup, cap: "The first two tasks ask about single items. The third one asks about the trend of all of them, so it is synoptic."}
+L05-free2: {img: lecture05-idw-power-parameter-011.png, cap: "Inverse distance weighting with a growing power. The higher it is, the more the nearest station decides."}
+L05-free4: {img: lecture05-nested-model-vs-daf-050.png, cap: "The steps of the framework next to the levels of the nested model."}
+L06-mc3: {img: missing, cap: "Top left is what happened in the chart. The other three are the alternatives, and only the last one is honest and keeps the trend."}
+L06-mc4: {img: missing, cap: "All four options for the same missing value. Zero invents a crash, a gap breaks the trend, and an unmarked value looks measured."}
+L06-mc7: {img: sampling, cap: "40 of 200 people, with the counts per group below. Stratified keeps the proportions exactly, random only roughly. This quota takes about the same number from each group."}
+L06-term1b: {img: lecture06-explicit-missing-026.png, cap: "An honest alternative to inventing values: missing ones get their own white bar, or their own place beside the axes."}
+L06-multi1b: {img: benford, cap: "The line is the law. It fits numbers that range from tens to millions. Districts have similar sizes, so their first digits can't follow it."}
+L06-term2b: {img: peaks, cap: "Both versions keep 14 of 200 points. The first keeps the peaks, the random one can miss them."}
+L06-term3b: {img: step, cap: "On the left, the line passes through settings that nobody chose. On the right, each value stays until the next message."}
+L06-free1: {img: missing, cap: "Four ways to deal with one missing value."}
+L06-free2: {img: sampling, cap: "The same people and three samples of 40. The numbers are the counts per group."}
+L06-free4: {img: lecture06-aggregation-036.png, cap: "Another option: aggregation. Boxes or hulls stand for many points."}
+L07-mc2: {img: lecture05-identify-vs-locate-022.png, cap: "The same data for two tasks. The scale on the left helps to read a value, the one on the right helps to find one. Neither is wrong, but each is only effective for its own task."}
+L07-mc3: {img: luminance, cap: "Red and green have different hues but almost the same luminance, so there is hardly any contrast between them. Yellow and navy have a lot."}
+L07-mc4: {img: cities, cap: "With shades, Turin looks like more than Aarhus. With hues the cities are only different."}
+L07-mc6: {img: spaghetti, cap: "The same lines in the same places. Only the drawing order changed."}
+L07-multi1: {img: lecture03-p068.png, cap: "The right one is a histogram: equal bins on a quantitative axis, no gaps, starts at zero. The left one has names on its axis."}
+L07-mc8: {img: consistency, cap: "What happens if the mapping is not synchronized (top). The same goes for a filter that only one view applies."}
+L07-term1: {img: cities, cap: "Hue (right) is an identity channel. Lightness (left) is a magnitude channel and claims an order."}
+L07-term2: {img: luminance, cap: "The colors and their gray copy. The number is the lightness that remains."}
+L07-free3: {img: lecture07-vanwijk-model-005.png, cap: "The model, for reference."}
+L07-free4: {img: lecture01-pipeline-048.png, cap: "The stages of the pipeline. Name one interaction for each."}
+L08-mc1: {img: five_attrs, cap: "The left chart shows x, y, size, color and shape. The points are the same as on the right, but try to see if color and size are related."}
+L08-mc2: {img: lecture08-splom-density-010.png, cap: "Points above the diagonal, density contours below it. Each pair of attributes would otherwise be drawn twice."}
+L08-mc4: {img: lecture08-pc-patterns-018.png, cap: "Each pattern as a scatterplot and between two parallel axes. A negative correlation makes the lines cross."}
+L08-mc5: {img: repeat_axis, cap: "At the bottom, weight appears twice, so it is next to power, MPG and acceleration."}
+L08-mc6: {img: sankey, cap: "In a factory, flows leave the system or go back. In parallel sets each car is on each axis exactly once."}
+L08-mc7: {img: trellis_splom, cap: "The same brush in both. In the trellis, the other panels show other items, so nothing happens there."}
+L08-term1: {img: lecture08-ternary-plot-007.png, cap: "The same samples, on the right with the named soil regions."}
+L08-term3: {img: lecture08-parallel-sets-titanic-024.png, cap: "The passengers of the Titanic. Each axis is one attribute, and the width of a ribbon is a number of people."}
+L08-term4b: {img: lecture08-glyph-variants-042.png, cap: "Star glyphs are at the top left. Each ray is one attribute, so one small mark per state is enough for five."}
+L08-term5b: {img: lecture08-pixel-arrangement-047.png, cap: "The same kind of data in two arrangements. Only the calendar on the right makes months and years visible as blocks."}
+L08-free1: {img: lecture08-alpha-blending-022.png, cap: "One remedy against clutter: transparent lines show where most items go."}
+L08-free2: {img: radar, cap: "The first two charts show the same six values. Only the order of the axes changed, and the shape and its area look very different."}
+L08-free4: {img: lecture08-trellis-earthquakes-034.png, cap: "Depth is cut into overlapping ranges, and each panel has about the same number of earthquakes."}
+L08-free5: {img: lecture08-pixel-arrangement-047.png, cap: "Line by line on the left, by calendar on the right. The arrangement decides what you can see."}
+L09-mc1: {img: lecture09-aspects-of-time-006.png, cap: "The ordinal scale (top left) is the simplest one, and it already has a before and an after."}
+L09-mc3: {img: gantt, cap: "Both show intervals. On the left they start and end at any instant (continuous), on the right they are fixed days (discrete)."}
+L09-mc5: {img: year_channel, cap: "The same nine points. With shapes you can't tell which year came first. Lightness shows the order, and a line shows it best."}
+L09-mc8: {img: lecture09-time-map-037.png, cap: "Short before and long after is at the top left: here it is the last tweet of the day."}
+L09-term2: {img: stacked_temp, cap: "What happens if you stack something that is not extensive. The sum of two temperatures has no meaning."}
+L09-term4: {img: lecture09-arc-diagram-015.png, cap: "Each arc connects two places where the same sequence occurs."}
+L09-term5b: {img: lecture09-stack-zooming-039.png, cap: "Each zoom adds a row below, and the colors show where it comes from."}
+L09-free1: {img: lecture09-aspects-of-time-006.png, cap: "The options for scale, scope and arrangement."}
+L09-free4: {img: lecture09-triangular-model-030.png, cap: "The same intervals as bars and as points. In the triangle an interval is a single point, and its height is the duration."}
+L10-mc1: {img: lecture10-tissot-three-projections-021.png, cap: "Three projections with the same circles. The one in the middle keeps the areas. The Mercator on the left keeps the shape, and its circles grow towards the poles."}
+L10-mc2: {img: lecture10-tissot-three-projections-021.png, cap: "In the Mercator (left), the circles near the poles are far too large. In the Mollweide (middle), all of them have the same area."}
+L10-mc4: {img: longitude, cap: "The two stations are neighbors, but as plain numbers their mean lands on the opposite side."}
+L10-mc5: {img: lecture10-choropleth-vs-isopleth-temperature-027.png, cap: "Left: one value for each state, with given borders. Right: areas that come from the values themselves, which suits temperature."}
+L10-multi1: {img: lecture10-dorling-demers-034.png, cap: "The Dorling cartogram uses circles and the Demers cartogram squares. In both, the area is the value."}
+L10-mc6: {img: lecture10-recmap-weights-036.png, cap: "Left: no empty space, and the states are far from where you look for them. Right: gaps are allowed, and the shape of the country comes back."}
+L10-mc8: {img: lecture10-excentric-displays-050.png, cap: "On the right, the charts sit around the lens and the country in the center stays visible."}
+L10-term1b: {img: lecture10-tissot-three-projections-021.png, cap: "The map in the question is like the Mercator on the left."}
+L10-term2b: {img: lecture10-land-vs-people-2012-006.png, cap: "The problem that such a map solves. Left: the normal map shows land. Right: the areas are scaled by people."}
+L10-term3b: {img: lecture10-dorling-demers-034.png, cap: "Left, each state is a circle. The sizes are easy to compare, but without labels you would not recognize the states."}
+L10-term4: {img: lecture10-isochrone-london-046.png, cap: "Travel time by public transport from the center of London. Red places are reached early, blue ones late."}
+L10-term5b: {img: lecture10-arc-schematization-042.png, cap: "From 238 arcs down to 6. With 18 you still recognize the country, with 6 you don't."}
+L10-free2: {img: lecture10-tissot-three-projections-021.png, cap: "Each projection keeps one property: angles, areas or distances."}
+L10-free4: {img: lecture10-flow-vs-edge-bundled-026.png, cap: "Bundling makes the main routes visible, but you can't follow a single flight anymore."}
+L10-free5: {img: lecture10-metromap-criteria-041.png, cap: "The criteria for a good metro map."}
+L11-mc1: {img: forces, cap: "The same graph. Without repulsion, all nodes end up in one place."}
+L11-multi1: {img: crossings, cap: "The same graph twice. On the right there are no crossings and no bends, and the symmetry is visible."}
+L11-mc2: {img: lecture11-barnes-hut-quadtree-021.png, cap: "Nodes in a distant cell of the quadtree are replaced by one big node, so there are far fewer pairs to compute."}
+L11-mc3: {img: k23, cap: "The matrix and the same graph with links. No edge connects two nodes of the same color."}
+L11-mc4: {img: lecture11-expected-deviation-030.png, cap: "A real matrix of flights, colored by the deviation from the expected value and not by the raw counts."}
+L11-mc5: {img: lecture11-slice-dice-vs-squarified-041-042.png, cap: "The steps of the algorithm. When a rectangle makes the ratio worse, as from step 2 to 3 (3/2 to 4/1), it moves to a new row."}
+L11-mc7: {img: lie_circles, cap: "726 is only 1.53 times 474. In the drawing, the area is 6.4 times as large."}
+L11-mc8: {img: lecture11-layer-assignment-049.png, cap: "The gray nodes are the dummies. After this step, every edge only goes to the next layer."}
+L11-term1: {img: lecture05-idw-power-parameter-011.png, cap: "The method with different powers. The higher the power, the more the nearest station counts."}
+L11-term3: {img: lecture11-icicle-sunburst-039-040.png, cap: "The icicle plot and its radial version, the sunburst."}
+L11-term4b: {img: lecture11-matrix-ordering-032.png, cap: "The same matrix before and after. The blocks on the diagonal are groups of similar items."}
+L11-term5b: {img: barycenter, cap: "The same graph. Moving each lower node to the average of its neighbors removes most crossings."}
+L11-free1: {img: lecture11-spring-embedder-010.png, cap: "The springs pull the nodes from a random start into a readable layout."}
+L11-free2: {img: matrix_dense, cap: "The same dense graph. As links it is a hairball, as a sorted matrix you see the four groups. Following a path is harder in the matrix."}
+L11-free4: {img: lecture11-layer-assignment-049.png, cap: "The first step of the framework. All the edges point down, so you see who eats whom."}
+L12-multi1: {img: bars3d, cap: "The bars at the back look smaller than equal ones at the front. That is the lie factor, and at the same time the cue that shows depth."}
+L12-multi2: {img: bars3d, cap: "Why comparison and occlusion are not benefits: in 3D some bars are hidden and all are hard to compare."}
+L12-mc7: {img: filter3d, cap: "The same room. If the warm values are transparent, the two cold spots appear."}
+L12-term1b: {img: bars3d, cap: "You can tell which bar is in front, but not how far it is from the next one. In 2D, nothing is hidden."}
+L12-term5b: {img: lecture12-situated-embedded-spectrum-030.png, cap: "The second picture is a complete chart in the shop (situated). In the third, the marks are on the products (embedded)."}
+L12-free1: {img: lecture02-2.5d-taxonomy-050.png, cap: "The space that the data lives in (columns) and the marks (rows) can each be 2D or 3D. Your three meanings are different cells or mixes of this."}
+L12-free3: {img: lecture12-situated-embedded-spectrum-030.png, cap: "The whole spectrum in a shop. Now do the same for a car."}
+L12-free5: {img: bars3d, cap: "Something to show the client: the same abstract numbers in 3D and in 2D."}
+L13-mc3: {img: lecture13-pva-process-027.png, cap: "Top: one result at the very end. Bottom: the complete result comes later, but the first useful one comes much earlier."}
+L13-mc4: {img: lecture13-pva-types-026.png, cap: "The layout is the type on the right: complete from the start, with growing quality. On the left the data itself grows."}
+L13-term4: {img: lecture13-pva-types-026.png, cap: "The iterative type is on the right."}
+L13-free1: {img: lecture13-ability-matrix-010.png, cap: "What each side is good at. Visual analytics combines the two."}
+L13-free2: {img: lecture13-pva-types-026.png, cap: "The two types side by side."}
+L14-mc1: {img: trellis_income, cap: "The six means are almost the same. Only the trellis shows that country B has two groups and F a small rich one."}
+L14-mc2: {img: lecture10-flow-vs-edge-bundled-026.png, cap: "Flow maps. Each line has a start and a destination."}
+L14-mc3: {img: zigzag, cap: "On the left the line jumps between the patients. With one line per patient there is one value for each timestamp again."}
+L14-mc4: {img: bursts, cap: "The same errors. The histogram is almost empty. In the time map, the dense cloud is the bursts, and the points far out are the long pauses."}
+L14-mc5: {img: isolines, cap: "The three steps from the stations to the map."}
+L14-mc6: {img: lecture03-histogram-unequal-bins-070.png, cap: "The left chart has bins of six and of two years, the right one has equal bins. The message turns around, so this is about truth and not about readability."}
+L14-multi1: {img: gantt, cap: "Each bar on the left needs a start and an end."}
+L14-mc8: {img: mosaic_few, cap: "In the mosaic plot, the group you care about almost disappears. Showing only the share that failed answers the question."}
+L14-term4b: {img: lecture10-isochrone-london-046.png, cap: "This is an isochrone map. It needs the travel time from one place to all the others, and not a route."}
+L14-term5: {img: lecture11-layer-assignment-049.png, cap: "The layers follow the direction of the edges. With a cycle this would not work."}
+L14-free4: {img: lecture02-p094.png, cap: "One option: a bivariate choropleth map. Two color scales are mixed into one."}
+L14-free5: {img: stacked_two, cap: "Years are discrete, so stacked bars. The packets arrive all the time, so stacked areas."}
