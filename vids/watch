@@ -1,0 +1,18 @@
+#!/usr/bin/env bash
+# Watch recordings with speech at 1.5x and pauses at 6x (needs mpv).
+#   vids/watch lecture07                 resumes where you left off
+#   vids/watch lecture07 --start=43:13   any mpv option works
+# Keys: [ ] speech speed, n fast pauses on/off, v subtitles, q quit.
+set -euo pipefail
+dir=$(cd "$(dirname "$(readlink -f "$0")")" && pwd)
+args=()
+for a in "$@"; do
+    case $a in
+        -*) args+=("$a") ;;
+        *)  f="$dir/videos/$(basename "$a" .mp4).mp4"
+            [[ -f $f ]] || { echo "No such recording: $a. Available:" >&2; (cd "$dir/videos" && ls ./*.mp4 | sed 's|^./||; s|\.mp4$||') >&2; exit 1; }
+            args+=("$f") ;;
+    esac
+done
+[[ ${#args[@]} -gt 0 ]] || { sed -n '2,5s/^# //p' "$0"; exit 1; }
+exec mpv --save-position-on-quit --script="$dir/fast_pauses.lua" "${args[@]}"
