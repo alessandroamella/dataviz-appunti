@@ -52,6 +52,8 @@ def section(lines, ref):
 
 def clean(t):
     t = "\n".join(l for l in t.split("\n") if "%%private%%" not in l)
+    # a video clip goes together with its caption line, which only links to the recording
+    t = re.sub(r"!\[\[[^\]]+\.mp4\]\]\n\*\(.*\)\*", "", t)
     t = re.sub(r"!\[\[[^\]]+\]\]", "", t)
     t = re.sub(r"\(?\*?\(?see \[\[[^\]]+\.mp4[^\]]*\]\]\)?\*?", "", t)
     t = re.sub(r"\[\[([^\]|#]+\.mp4)[^\]]*\]\]", "", t)
